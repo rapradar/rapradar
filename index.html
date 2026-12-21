@@ -133,48 +133,47 @@ const DISC_FORMATS={
 function isArtistCredit(credit,artist){const a=norm(artist);return String(credit||"").split(/,|&|\bfeat\b|\bfeaturing\b|\band\b/i).map(norm).includes(a);}
 function artistMatchesCatalog(x,a,allowFeatures=false){if(!isArtistCredit(x.artistName,a))return false;const expected=APPLE_ARTIST_IDS[a];if(!expected||Number(x.artistId)===expected)return true;const credits=String(x.artistName||"").split(/,|&|\bfeat\b|\bfeaturing\b|\band\b/i).map(s=>norm(s)).filter(Boolean);return allowFeatures&&credits.length>1&&credits.includes(norm(a));}
 async function loadAlbums(a){
- $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";$("artistAlbums").innerHTML='<div class="release">Lade Alben, EPs und Singles …</div>';
+ $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";
+ $("artistAlbums").innerHTML='<div class="release">Lade offizielle Spotify-Releases …</div>';
  try{
-  const albums=await catalog("/api/catalog/search?artist="+encodeURIComponent(a)+"&entity=album");
-  const items=(albums.results||[]).filter(x=>x.collectionId&&x.collectionName);
-  const seen=new Set();const unique=items.filter(x=>!seen.has(x.collectionId)&&seen.add(x.collectionId));
-  unique.sort((x,y)=>new Date(y.releaseDate)-new Date(x.releaseDate));
-  $("artistAlbums").innerHTML=unique.map((x,i)=>{const title=String(x.collectionName||"");const kind=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()]||(Number(x.trackCount)<=1?"Single":Number(x.trackCount)<=6?"EP":"Album");return `<button class="album" data-alb="${i}"><div class="cover"><img src="${esc(x.artworkUrl100?.replace("100x100","300x300")||"")}" alt=""></div><b>${esc(title)}</b><small>${kind} · ${new Date(x.releaseDate).toLocaleDateString("de-DE")} · ${x.trackCount} Tracks</small></button>`}).join("")||'<div class="release">Keine passenden Releases gefunden. Bitte später erneut versuchen.</div>';
-  [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((b,i)=>b.onclick=()=>openAlbum(unique[i]));
- }catch(e){$("artistAlbums").innerHTML='<div class="release">' + esc(e?.message||"Katalog konnte nicht geladen werden.") + '</div>';}
+  const catalog=await api("/api/artist-releases?artist="+encodeURIComponent(a));
+  const unique=(catalog.items||[]).filter(x=>x.id&&x.name);
+  unique.sort((x,y)=>new Date(y.release_date)-new Date(x.release_date));
+  $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
+  [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(unique[i]));
+ }catch(e){$("artistAlbums").innerHTML='<div class="release">'+esc(e.message||"Spotify-Katalog nicht erreichbar.")+'</div>';}
 }
 async function openAlbum(a){
  albumNow=a;albumReturn="artist";
- const releaseDate=new Date(a.releaseDate);
- const spotifySearch="https://open.spotify.com/search/"+encodeURIComponent((a.artistName||artistNow)+" "+a.collectionName);
- $("albumTitle").textContent=a.collectionName;
- $("albumMeta").textContent=(a.artistName||artistNow)+" · "+(Number.isNaN(releaseDate.getTime())?"Datum nicht verfügbar":releaseDate.toLocaleDateString("de-DE"));
- $("albumCover").innerHTML=`<img src="${esc(a.artworkUrl100?.replace("100x100","500x500")||"")}" alt="">`;
- const kind=DISC_FORMATS[artistNow]?.[a.collectionName]||DISC_FORMATS[artistNow]?.[String(a.collectionName||"").toUpperCase()]||(Number(a.trackCount)<=1?"Single":Number(a.trackCount)<=6?"EP":"Album");
- $("albumStats").innerHTML=`<span>${a.trackCount} Tracks</span><span>${kind}</span><span>Release: ${Number.isNaN(releaseDate.getTime())?"—":releaseDate.toLocaleDateString("de-DE")}</span><span><a href="${esc(spotifySearch)}" target="_blank" rel="noopener" style="color:inherit">Auf Spotify suchen ↗</a></span>`;
+ const releaseDate=new Date(a.release_date||"");
+ $("albumTitle").textContent=a.name||"Release";
+ $("albumMeta").textContent=(a.artists||[]).map(x=>x.name).join(", ")+" · "+(Number.isNaN(releaseDate.getTime())?"Datum nicht verfügbar":releaseDate.toLocaleDateString("de-DE"));
+ $("albumCover").innerHTML=a.image?'<img src="'+esc(a.image)+'" alt="">':"";
+ const spotifyUrl=a.spotify_url||("https://open.spotify.com/album/"+encodeURIComponent(a.id));
+ $("albumStats").innerHTML='<span>'+(a.total_tracks||"–")+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+(Number.isNaN(releaseDate.getTime())?"—":releaseDate.toLocaleDateString("de-DE"))+'</span><span><a href="'+esc(spotifyUrl)+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
  $("trackRows").innerHTML='<div class="track">Tracklist wird geladen …</div>';
  $("albumTotal").textContent="Nicht verfügbar";$("streamDate").textContent="";$("streamNote").textContent="";show("album");
  try{
-  const d=await catalog("/api/catalog/album?id="+encodeURIComponent(a.collectionId));
-  const tracks=(d.results||[]).filter(x=>x.wrapperType==="track");
-  const kworb=KWORB_STREAMS[artistNow]||KWORB_STREAMS[a.artistName]||null;
-  const rows=kworb?.songs||[];
+  const d=await api("/api/album?id="+encodeURIComponent(a.id));
+  const tracks=d.tracks||[],kworb=KWORB_STREAMS[artistNow]||null,rows=kworb?.songs||[];
+  const trackId=url=>{const m=String(url||"").match(/track\/([A-Za-z0-9]+)/);return m?m[1]:null;};
   let matched=0,total=0;
   $("trackRows").innerHTML=tracks.map((t,i)=>{
-   const hit=rows.find(k=>norm(k.title)===norm(t.trackName));
+   const hit=rows.find(k=>trackId(k.url)===t.id);
    if(hit){matched++;total+=Number(hit.streams)||0;}
-   const songSpotify=hit?.url||"https://open.spotify.com/search/"+encodeURIComponent((t.artistName||a.artistName)+" "+t.trackName);
-   return `<div class="track"><span class="n">${String(i+1).padStart(2,"0")}</span><div><b><a href="${esc(songSpotify)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(t.trackName)} ↗</a></b>${t.artistName!==a.artistName?`<small>feat. ${esc(t.artistName)}</small>`:""}</div><div class="streams">${hit?Number(hit.streams).toLocaleString("de-DE"):"–"}</div></div>`;
+   const guests=(t.artists||[]).map(x=>x.name).filter(n=>!(a.artists||[]).some(z=>z.name===n));
+   const link=t.spotify_url||("https://open.spotify.com/track/"+encodeURIComponent(t.id));
+   return '<div class="track"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b><a href="'+esc(link)+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">'+esc(t.name)+' ↗</a></b>'+(guests.length?'<small>feat. '+esc(guests.join(", "))+'</small>':"")+'</div><div class="streams">'+(hit?Number(hit.streams).toLocaleString("de-DE"):"–")+'<small>'+(hit&&hit.daily!=null?Number(hit.daily).toLocaleString("de-DE")+" täglich":"")+'</small></div></div>';
   }).join("")||'<div class="track">Keine Tracklist verfügbar.</div>';
   if(matched){
    $("albumTotal").textContent=total.toLocaleString("de-DE")+(matched<tracks.length?" · Teil-Summe":"");
    $("streamDate").textContent="Kworb-Snapshot · "+(kworb.updated||"Datum nicht angegeben");
-   $("streamNote").textContent=`${matched} von ${tracks.length} Tracks anhand exakt normalisierter Songtitel zugeordnet. Fehlende Werte werden nicht geschätzt; die Summe ist nur für zugeordnete Tracks.`;
+   $("streamNote").textContent=matched+" von "+tracks.length+" Tracks über Spotify-Track-IDs zugeordnet. "+(matched===tracks.length?"Vollständige Zuordnung.":"Die Summe ist ausdrücklich nur eine Teil-Summe.");
   }else{
    $("streamDate").textContent=kworb?"Kworb-Snapshot · "+(kworb.updated||"Datum nicht angegeben"):"Für diesen Artist keine Kworb-Songdaten eingebunden";
-   $("streamNote").textContent="Streams erscheinen nur, wenn ein Song eindeutig in den gespeicherten Kworb-Daten gefunden wird. Spotify-Suche öffnet den passenden Suchbegriff; eine offizielle Spotify-API-Verbindung besteht hier nicht.";
+   $("streamNote").textContent="Keine Kworb-Zeilen mit identischer Spotify-Track-ID gefunden. Es wird nicht anhand ähnlicher Songtitel geraten.";
   }
- }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar. Bitte später erneut versuchen.</div>';$("streamNote").textContent="Der Musikkatalog konnte die Tracklist gerade nicht laden.";}
+ }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar.</div>';$("streamNote").textContent=esc(e.message||"Spotify-Backend nicht erreichbar.");}
 }
 function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");}
 document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>show(b.dataset.open));
