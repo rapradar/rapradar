@@ -308,7 +308,8 @@ async function sendChat(){
  $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
-  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL};
+  const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
+  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles};
   const collaborationAnswer=await answerCollaborationQuestion(q);
   if(collaborationAnswer){
    chatHistory.push({role:"assistant",text:collaborationAnswer});addBubble("bot",collaborationAnswer);
@@ -328,7 +329,13 @@ $("aiAsk").onclick=sendChat;
 $("aiQ").addEventListener("keydown",e=>{if(e.key==="Enter")sendChat();});
 $("clearChat").onclick=()=>{chatHistory.length=0;$("chatLog").innerHTML="";addBubble("bot","Chat geleert. Was möchtest du wissen?");};
 $("refresh").onclick=()=>{render();$("sourceStatus").textContent="Ansicht aktualisiert · Katalog wird bei Bedarf geladen";};
-$("sourceStatus").textContent="Spotify-Backend noch nicht verbunden · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan · weitere Artists folgen";
+$("sourceStatus").textContent="Prüfe RAP-RADAR-Verbindungen …";
+api("/api/health").then(status=>{
+ const parts=[];
+ parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify nicht konfiguriert");
+ parts.push(status.aiConfigured?"KI-Chat verbunden":"KI-API-Schlüssel fehlt");
+ $("sourceStatus").textContent=parts.join(" · ")+" · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan";
+}).catch(()=>{$("sourceStatus").textContent="Backend gerade nicht erreichbar · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan";});
 
 render();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}
