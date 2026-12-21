@@ -49,7 +49,7 @@ async function spotify(path, env) {
 }
 
 async function findArtist(name, env) {
-  const result = await spotify("/search?type=artist&limit=50&q=" + encodeURIComponent('artist:"' + name + '"'), env);
+  const result = await spotify("/search?type=artist&limit=10&q=" + encodeURIComponent('artist:"' + name + '"'), env);
   const exact = (result.artists?.items || []).filter(item => norm(item.name) === norm(name));
   if (exact.length !== 1) {
     throw new Error(exact.length ? "Mehrere gleichnamige Spotify-Profile gefunden. Dieses Profil muss manuell eindeutig zugeordnet werden." : "Kein eindeutig passendes Spotify-Künstlerprofil gefunden.");
@@ -61,7 +61,7 @@ async function artistReleases(url, env) {
   const name = url.searchParams.get("artist");
   if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
   const artist = await findArtist(name, env);
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,appears_on&market=DE&limit=50";
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,appears_on&market=DE&limit=10";
   const all = [];
   let pages = 0;
   while (next && pages++ < 20) {
@@ -99,7 +99,7 @@ async function albumDetails(url, env) {
   const id = url.searchParams.get("id");
   if (!id || !/^[A-Za-z0-9]+$/.test(id)) return json({ error: "Ungültige Spotify-Album-ID." }, 400, env);
   const album = await spotify("/albums/" + encodeURIComponent(id) + "?market=DE", env);
-  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=50";
+  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=10";
   const tracks = [];
   let pages = 0;
   while (next && pages++ < 10) {
