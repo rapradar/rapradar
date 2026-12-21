@@ -140,16 +140,24 @@ async function aiChat(request, env) {
       topSongs: (data.songs || []).slice(0, 25).map(x => ({ title: x.title, streams: x.streams, daily: x.daily, spotifyTrackUrl: x.url, feature: x.feature }))
     };
   }
+  const spotifyCatalog = {};
+  for (const [artist, releases] of Object.entries(raw.spotifyCatalog || {})) {
+    spotifyCatalog[artist] = (Array.isArray(releases) ? releases : []).slice(0, 100).map(item => ({
+      id: item.id, name: item.name, type: item.rr_type, release_date: item.release_date,
+      total_tracks: item.total_tracks, spotify_url: item.spotify_url
+    }));
+  }
   const context = {
     artists: Array.isArray(raw.artists) ? raw.artists : [],
     specialReleases: Array.isArray(raw.special) ? raw.special : [],
+    loadedSpotifyDiscographies: spotifyCatalog,
     kworb
   };
   const history = (Array.isArray(body.history) ? body.history : []).slice(-10).map(item => ({
     role: item.role === "assistant" ? "assistant" : "user",
     content: String(item.text || "").slice(0, 2500)
   }));
-  const system = "Du bist RAP RADAR AI, der Musik- und Deutschrap-Assistent der Website RAP RADAR. Antworte auf Deutsch, freundlich und klar. Nutze ausschließlich die bereitgestellten RAP-RADAR-Daten. Erfinde keine Releases, Termine, Tracklisten oder Streams. Wenn Daten fehlen, sage das ausdrücklich. Kworb-Werte sind Snapshots mit Datenstand, keine Live-Werte. Die Datenbasis folgt als JSON:
+  const system = "Du bist RAP RADAR AI, der Musik- und Deutschrap-Assistent der Website RAP RADAR. Antworte auf Deutsch, freundlich und klar. Nutze ausschließlich die bereitgestellten RAP-RADAR-Daten. Die Spotify-Diskografien im Kontext sind nur für Artists geladen, deren Profile bereits in dieser Sitzung geöffnet wurden; wenn ein Artist dort fehlt, sage das transparent. Erfinde keine Releases, Termine, Tracklisten oder Streams. Wenn Daten fehlen, sage das ausdrücklich. Kworb-Werte sind Snapshots mit Datenstand, keine Live-Werte. Die Datenbasis folgt als JSON:
 " + JSON.stringify(context);
   const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
