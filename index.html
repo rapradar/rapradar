@@ -60,7 +60,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 </main>
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
 <section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">34 Künstler · Profil, Timeline & Diskografie</p><div id="artistGrid" class="artistgrid"></div></section>
-<section id="artist" class="view"><button class="back" data-backartists>← Artists</button><h1 class="viewtitle" id="artistTitle"></h1><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div></section>
+<section id="artist" class="view"><button class="back" data-backartists>← Artists</button><h1 class="viewtitle" id="artistTitle"></h1><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
 <section id="track" class="view"><button class="back" id="backTrack">← Zurück</button>
@@ -131,7 +131,7 @@ function renderJazeekStreams(filter=""){
  <a href="https://kworb.net/spotify/" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb öffnen ↗</a>`;
  const input=$("kworbSearch");if(input)input.addEventListener("input",()=>renderJazeekStreams(input.value));
 }
-function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("artistTitle").textContent=a;const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");}
+function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("artistTitle").textContent=a;const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");}
 async function chooseSpotifyProfile(a){
  $("artistUpcoming").style.display="none";$("artistStreams").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Suche Spotify-Profile für '+esc(a)+' …</div>';
@@ -142,6 +142,25 @@ async function chooseSpotifyProfile(a){
   $("artistAlbums").innerHTML='<div class="release"><b>Welches Spotify-Profil ist richtig?</b><small>Wähle das Profil des gesuchten Artists. Deine Auswahl wird auf diesem Gerät gespeichert.</small></div>'+matches.map((m,i)=>'<button class="album" data-profile="'+i+'"><div class="cover">'+(m.image?'<img src="'+esc(m.image)+'" alt="">':'')+'</div><b>'+esc(m.name)+'</b><small>'+Number(m.followers||0).toLocaleString("de-DE")+' Follower · Popularität '+Number(m.popularity||0)+' · '+esc((m.genres||[]).slice(0,3).join(", ")||"Genre nicht angegeben")+'</small></button>').join("");
   [...$("artistAlbums").querySelectorAll("[data-profile]")].forEach((btn,i)=>btn.onclick=()=>{localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),matches[i].id);loadAlbums(a,matches[i].id);});
  }catch(e){$("artistAlbums").innerHTML='<div class="release">'+esc(e.message||"Spotify-Profile konnten nicht geladen werden.")+'</div>';}
+}
+
+async function loadArtistFeatures(a){
+ $("artistUpcoming").style.display="none";$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="block";
+ $("artistFeatures").innerHTML='<div class="release">Suche Gastauftritte von '+esc(a)+' …</div>';
+ try{
+  const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase())||"";
+  let path="/api/artist-features?artist="+encodeURIComponent(a);
+  if(id)path+="&artistId="+encodeURIComponent(id);
+  const data=await api(path);
+  const albums=data.albums||[];
+  $("artistFeatures").innerHTML='<p class="mutednote">'+esc(data.note||"Spotify-Suchergebnisse")+' · '+data.found_tracks+' gefundene Tracks aus '+data.checked_tracks+' geprüften Treffern.</p>'+
+   (albums.map(album=>'<div class="section"><div class="sectionhead"><h3>'+esc(album.name)+'</h3><small>'+esc(album.release_date||"Datum unbekannt")+'</small></div>'+
+    (album.tracks||[]).map(track=>'<div class="track"><span class="n">♪</span><div><button class="track-open" data-feature-track="'+esc(track.id)+'">'+esc(track.name)+'</button><small>'+esc((track.artists||[]).map(x=>x.name).join(", "))+'</small></div><span></span></div>').join("")+'</div>').join("")||'<div class="release">In den geprüften Treffern wurden keine Gastauftritte gefunden.</div>');
+  [...$("artistFeatures").querySelectorAll("[data-feature-track]")].forEach(btn=>{const t=albums.flatMap(x=>x.tracks||[]).find(x=>x.id===btn.dataset.featureTrack);if(t)btn.onclick=()=>openTrack(t);});
+ }catch(e){
+  const matches=e.data?.matches||[];
+  $("artistFeatures").innerHTML='<div class="release">'+(e.data?.ambiguous?"Mehrere Spotify-Profile gefunden. Bitte zuerst „Spotify-Profil auswählen / ändern“ verwenden.":esc(e.message||"Gastauftritte konnten nicht geladen werden."))+'</div>';
+ }
 }
 async function loadAlbums(a,chosenArtistId=null){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";
@@ -228,9 +247,10 @@ document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>show("home"));
 document.querySelector("[data-backartists]").onclick=()=>show("artists");
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
  document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));
- $("artistAlbums").style.display="none";$("artistUpcoming").style.display="none";$("artistStreams").style.display="none";
+ $("artistAlbums").style.display="none";$("artistUpcoming").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";
  if(b.dataset.tab==="albums"){loadAlbums(artistNow);$("artistAlbums").style.display="grid";}
  else if(b.dataset.tab==="streams"){$("artistStreams").style.display="block";renderJazeekStreams();}
+ else if(b.dataset.tab==="features"){loadArtistFeatures(artistNow);}
  else $("artistUpcoming").style.display="block";
 });
 $("backAlbum").onclick=()=>show("artist");$("backTrack").onclick=()=>show(trackReturn);
