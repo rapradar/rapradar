@@ -325,6 +325,28 @@ async function searchSpotifyTracks(query, env, maxPages = 1) {
   return found;
 }
 
+
+async function searchSpotifyAlbums(query, env) {
+  const result = await spotify("/search?type=album&limit=10&q=" + encodeURIComponent(query), env);
+  return (result.albums?.items || []).map(album => ({
+    id: album.id, name: album.name,
+    artists: (album.artists || []).map(x => ({ id: x.id, name: x.name })),
+    release_date: album.release_date,
+    release_date_precision: album.release_date_precision,
+    total_tracks: album.total_tracks,
+    album_type: album.album_type,
+    image: album.images?.[0]?.url || null,
+    spotify_url: album.external_urls?.spotify || ("https://open.spotify.com/album/" + album.id)
+  }));
+}
+function findKworbTrack(trackId, kworbData) {
+  for (const [artist, data] of Object.entries(kworbData || {})) {
+    const rows = Array.isArray(data?.songs) ? data.songs : [];
+    const match = rows.find(row => String(row.url || "").match(/track\/([A-Za-z0-9]+)/)?.[1] === trackId);
+    if (match) return { artist, streams: Number(match.streams) || 0, daily: match.daily == null ? null : Number(match.daily), updated: data.updated || null, source: "Kworb snapshot" };
+  }
+  return null;
+}
 async function externalWebResearch(query, env) {
   const response = await fetch("https://api.openai.com/v1/responses", {
     method: "POST",
@@ -393,6 +415,14 @@ async function aiChat(request, env) {
     "- Unterscheide Gesamtstreams, tägliche Streams (daily) und Anzahl erfasster Tracks (tracks). Addiere keine Werte, wenn dadurch Doppelzählungen oder ungleiche Datenstände entstehen könnten.",
     "- Vergleiche Künstler nur anhand tatsächlich vorhandener und sinnvoll vergleichbarer Daten. Weise auf unterschiedliche Aktualisierungsdaten oder unterschiedlich große Datenabdeckungen hin. Behaupte keine Rangliste für alle Künstler, wenn nur ein Teil Daten hat.",
     "- Spotify-Release-Metadaten belegen nicht automatisch, ob etwas ein Album, eine EP oder eine Single ist. Wenn der Typ nicht eindeutig ist, nenne die vorhandene Einordnung vorsichtig und erkläre die Unsicherheit.",
+    "SPOTIFY-WERKZEUGE:",
+    "- Nutze die Spotify-Werkzeuge aktiv, wenn nach konkreten Songs, Erscheinungsdaten, Alben, Tracklisten, Diskografien, gemeinsamen Songs oder Vergleichen gefragt wird. Rate keine Metadaten aus deinem Vorwissen.",
+    "- Für einen Songvergleich suche beide Titel getrennt mit search_spotify_tracks. Vergleiche Streams nur, wenn beide Ergebnisse einen Kworb-Wert mit Datenstand haben. Vergleiche das Alter anhand der Spotify-Veröffentlichungsdaten; wenn Versionen/Remixe mehrdeutig sind, frage nach.",
+    "- Für Albumfragen suche zuerst mit search_spotify_albums und lade dann mit get_spotify_album die Trackliste. Nenne die Spotify-Trackanzahl. Addiere Streams nur aus exakten Kworb-Track-ID-Treffern und kennzeichne die Summe ausdrücklich als Teilsumme, wenn nicht alle Tracks abgedeckt sind.",
+    "- Für den erfolgreichsten Song eines Albums nutze die mitgelieferten Kworb-Werte der Albumtracks. Wenn kein Track einen Streamwert hat, sage das statt zu raten.",
+    "- Für erste/älteste Releases lade get_artist_discography und sortiere nach Veröffentlichungsdatum aufsteigend. Beachte, dass Spotify hier eigene Alben und Singles liefert, nicht alle Features oder jede historische Veröffentlichung.",
+    "- Für Gastauftritte nutze get_artist_features; für gemeinsame Songs nutze find_artist_collaborations. Kennzeichne deren Suchergebnisse als nicht garantiert vollständig.",
+    "- Verlinke konkrete Songs im Format [Songtitel](rapradar-track:SPOTIFY_TRACK_ID). Verlinke Alben mit normalen Spotify-URLs, sofern kein interner Album-Link verfügbar ist.",
     "ANALYSE:",
     "- Du darfst aus den gelieferten Zahlen einfache Summen, Differenzen, Anteile und Ranglisten berechnen. Rechne sorgfältig und zeige kurz, worauf das Ergebnis basiert.",
     "- Bei Fragen wie 'erfolgreichster Song' nutze nur die gelieferten Streamwerte und sage, ob du die Kworb-Auswahl oder eine vollständige Rangliste meinst.",
@@ -408,7 +438,15 @@ async function aiChat(request, env) {
     JSON.stringify(context)
   ].join("\n");
 
-  const tools = [];
+  const tools = [
+    { type: "function", function: { name: "search_spotify_tracks", description: "Suche Songs nach Titel und/oder Künstler in Spotify. Nutze dies für Veröffentlichungsdaten, Songvergleiche und die Identifikation konkreter Songs. Für Vergleiche beide Songs getrennt suchen.", parameters: { type: "object", properties: { query: { type: "string" }, pages: { type: "integer", minimum: 1, maximum: 5 } }, required: ["query"], additionalProperties: false } } },
+    { type: "function", function: { name: "search_spotify_albums", description: "Suche Alben, EPs und Singles nach Titel und Künstler in Spotify. Nutze dies für Albumfragen, Albumvergleiche und das Finden eines Albums vor dem Laden seiner Trackliste.", parameters: { type: "object", properties: { query: { type: "string" } }, required: ["query"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_spotify_album", description: "Lade ein Spotify-Album anhand seiner ID mit vollständiger verfügbarer Trackliste und ergänzten exakten Kworb-Trackwerten.", parameters: { type: "object", properties: { album_id: { type: "string" } }, required: ["album_id"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_spotify_track", description: "Lade Songdetails, Album, Veröffentlichungsdatum und exakte Kworb-Streamwerte zu einer Spotify-Track-ID.", parameters: { type: "object", properties: { track_id: { type: "string" } }, required: ["track_id"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_artist_discography", description: "Lade die Alben und Singles eines Künstlers. Nutze dies für erste/älteste Releases und Diskografiefragen. Verwende ein gespeichertes, vom Nutzer ausgewähltes Spotify-Profil.", parameters: { type: "object", properties: { artist_name: { type: "string" } }, required: ["artist_name"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_artist_features", description: "Suche nach Spotify-Gastauftritten eines Künstlers. Die Ergebnisse sind Suchtreffer und nicht garantiert vollständig.", parameters: { type: "object", properties: { artist_name: { type: "string" } }, required: ["artist_name"], additionalProperties: false } } },
+    { type: "function", function: { name: "find_artist_collaborations", description: "Finde Songs, bei denen zwei ausgewählte Künstler beide in den Spotify-Track-Credits stehen. Die Suche ist nicht garantiert vollständig.", parameters: { type: "object", properties: { artist1: { type: "string" }, artist2: { type: "string" } }, required: ["artist1", "artist2"], additionalProperties: false } } }
+  ];
   if (env.OPENAI_WEB_SEARCH_ENABLED === "true") {
     tools.push({ type: "function", function: { name: "research_web", description: "Recherchiere aktuelle Informationen außerhalb von RAP RADAR im Internet, insbesondere offizielle Release-Ankündigungen und Neuigkeiten. Nutze dies, wenn die internen Daten nicht ausreichen.", parameters: { type: "object", properties: { query: { type: "string" } }, required: ["query"], additionalProperties: false } } });
   }
@@ -444,7 +482,35 @@ async function aiChat(request, env) {
       try { args = JSON.parse(call.function?.arguments || "{}"); } catch {}
       let result;
       try {
-        if (call.function?.name === "research_web") {
+        if (call.function?.name === "search_spotify_tracks") {
+          const tracks = await searchSpotifyTracks(String(args.query || "").slice(0, 250), env, Number(args.pages || 1));
+          result = tracks.map(track => ({ ...track, kworb: findKworbTrack(track.id, raw.kworb) }));
+        } else if (call.function?.name === "search_spotify_albums") {
+          result = await searchSpotifyAlbums(String(args.query || "").slice(0, 250), env);
+        } else if (call.function?.name === "get_spotify_album") {
+          result = await (await albumDetails(new URL("https://rapradar.local/api/album?id=" + encodeURIComponent(String(args.album_id || ""))), env)).json();
+          if (result.tracks) {
+            result.tracks = result.tracks.map(track => ({ ...track, kworb: findKworbTrack(track.id, raw.kworb) }));
+            const matched = result.tracks.filter(track => track.kworb);
+            result.streams = { matched_tracks: matched.length, total_tracks: result.total_tracks || result.tracks.length, partial_streams: matched.reduce((sum, track) => sum + track.kworb.streams, 0), completeness: matched.length === (result.total_tracks || result.tracks.length) ? "complete" : "partial" };
+          }
+        } else if (call.function?.name === "get_spotify_track") {
+          result = await (await trackDetails(new URL("https://rapradar.local/api/track?id=" + encodeURIComponent(String(args.track_id || ""))), env)).json();
+          if (result.id) result.kworb = findKworbTrack(result.id, raw.kworb);
+        } else if (call.function?.name === "get_artist_discography") {
+          const artistName = String(args.artist_name || "").slice(0, 100);
+          const chosenId = raw.spotifyProfiles?.[artistName] || null;
+          result = await (await artistReleases(new URL("https://rapradar.local/api/artist-releases?artist=" + encodeURIComponent(artistName) + (chosenId ? "&artistId=" + encodeURIComponent(chosenId) : "")), env)).json();
+        } else if (call.function?.name === "get_artist_features") {
+          const artistName = String(args.artist_name || "").slice(0, 100);
+          const chosenId = raw.spotifyProfiles?.[artistName] || null;
+          result = await (await artistFeatures(new URL("https://rapradar.local/api/artist-features?artist=" + encodeURIComponent(artistName) + (chosenId ? "&artistId=" + encodeURIComponent(chosenId) : "")), env)).json();
+        } else if (call.function?.name === "find_artist_collaborations") {
+          const artist1 = String(args.artist1 || "").slice(0, 100), artist2 = String(args.artist2 || "").slice(0, 100);
+          const id1 = raw.spotifyProfiles?.[artist1] || null, id2 = raw.spotifyProfiles?.[artist2] || null;
+          result = await (await artistCollaborations(new URL("https://rapradar.local/api/collaborations?artist1=" + encodeURIComponent(artist1) + "&artist2=" + encodeURIComponent(artist2) + (id1 ? "&artistId1=" + encodeURIComponent(id1) : "") + (id2 ? "&artistId2=" + encodeURIComponent(id2) : "")), env)).json();
+          if (result.tracks) result.tracks = result.tracks.map(track => ({ ...track, kworb: findKworbTrack(track.id, raw.kworb) }));
+        } else if (call.function?.name === "research_web") {
           if (env.OPENAI_WEB_SEARCH_ENABLED !== "true") {
             result = { error: "Externe Recherche ist auf diesem RAP-RADAR-Worker noch nicht freigeschaltet." };
           } else {
