@@ -41,3 +41,7 @@ Do not paste API keys into the website, GitHub source files, or this chat.
 - Kworb is not scraped by this Worker. Existing Kworb snapshots remain in the frontend and are matched only by Spotify track ID. Unmatched rows are left blank.
 - Spotify API access, rate limits, and app-mode restrictions are controlled by Spotify and may change.
 - GitHub Pages hosts only the static frontend; it cannot execute this Worker automatically. The Worker must be deployed separately.
+
+## Connected deployment
+
+The repository is connected to Cloudflare Workers with the Worker project root set to `worker`. A commit on `main` triggers the configured `npx wrangler deploy` command.
