@@ -125,16 +125,25 @@ async function artistCollaborations(url, env) {
   if (!artist1 || !artist2 || normalizeArtistName(artist1) === normalizeArtistName(artist2)) {
     return json({ error: "Bitte zwei unterschiedliche Künstler angeben." }, 400, env);
   }
-  const id1 = url.searchParams.get("artistId1") || null;
-  const id2 = url.searchParams.get("artistId2") || null;
+  let id1 = url.searchParams.get("artistId1") || null;
+  let id2 = url.searchParams.get("artistId2") || null;
+  for (const [name, selected, slot] of [[artist1, id1, 1], [artist2, id2, 2]]) {
+    if (!selected) {
+      const profiles = await searchArtists(name, env);
+      if (profiles.length > 1) return json({
+        error: "Für " + name + " gibt es mehrere gleichnamige Spotify-Profile. Bitte im Künstlerprofil das richtige Profil auswählen.",
+        ambiguous_artist: name,
+        matches: profiles
+      }, 409, env);
+      if (!profiles.length) return json({ error: "Kein eindeutig passendes Spotify-Profil für " + name + " gefunden." }, 404, env);
+      if (slot === 1) id1 = profiles[0].id; else id2 = profiles[0].id;
+    }
+  }
   const q = 'artist:"' + artist1.replace(/["\\]/g, "") + '" artist:"' + artist2.replace(/["\\]/g, "") + '"';
   const tracks = await searchSpotifyTracks(q, env, 5);
-  const a1 = normalizeArtistName(artist1), a2 = normalizeArtistName(artist2);
   const matches = tracks.filter(track => {
     const credits = track.artists || [];
-    const has1 = credits.some(x => id1 ? x.id === id1 : normalizeArtistName(x.name) === a1);
-    const has2 = credits.some(x => id2 ? x.id === id2 : normalizeArtistName(x.name) === a2);
-    return has1 && has2;
+    return credits.some(x => x.id === id1) && credits.some(x => x.id === id2);
   });
   return json({
     artist1, artist2,
