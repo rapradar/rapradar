@@ -55,9 +55,10 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 <section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
-<footer><span>RAP RADAR · clean edition</span><span id="sourceStatus">Datenquellen werden geprüft</span></footer>
+<footer><span>RAP RADAR · Spotify API / Kworb snapshots</span><span id="sourceStatus">Spotify-Backend noch nicht verbunden</span></footer>
 </div>
-<button class="ai-fab" id="aiFab">✦ RADAR ASSISTENT</button><div class="ai-panel" id="aiPanel"><h3>RAP RADAR ASSISTENT</h3><p>Chat-Verlauf bleibt während dieser Sitzung erhalten</p><div class="chatlog" id="chatLog"><div class="bubble bot">Hey! Ich bin RAP RADAR AI. Frag mich zu Artists, Releases oder Streams. Für echte KI-Antworten muss die sichere Serververbindung aktiviert sein.</div></div><div class="airow"><input id="aiQ" placeholder="Nachricht schreiben …" autocomplete="off"><button id="aiAsk">Senden</button></div><div class="chattools"><span id="chatStatus">KI-Backend wird vorbereitet</span><button id="clearChat">Chat leeren</button></div></div>
+<button class="ai-fab" id="aiFab">✦ RAP RADAR AI</button><div class="ai-panel" id="aiPanel"><h3>RAP RADAR AI</h3><p>Chat-Verlauf bleibt während dieser Sitzung erhalten</p><div class="chatlog" id="chatLog"><div class="bubble bot">Hey! Ich bin RAP RADAR AI. Frag mich zu Artists, Releases oder Streams. Für echte KI-Antworten muss die sichere Serververbindung aktiviert sein.</div></div><div class="airow"><input id="aiQ" placeholder="Nachricht schreiben …" autocomplete="off"><button id="aiAsk">Senden</button></div><div class="chattools"><span id="chatStatus">KI-Backend wird vorbereitet</span><button id="clearChat">Chat leeren</button></div></div>
+<script src="./config.js"></script>
 <script>
 const ARTISTS=["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
 const SPECIAL=[
@@ -130,8 +131,6 @@ const DISC_FORMATS={
  "Amo":{"SSJ2":"Album","SSJ":"Album","Gangsta Chick":"Single","STRASSE":"Single","Red Bull Weiss":"Single","Juana":"Single","Puerto Rico":"Single","Mala Fama":"Single","Platz da":"Single","ONLY ONE":"Single","CASA CUBA":"Single","Testarossa":"Single"},
  "Nimo":{"Habeebeee":"Mixtape","Steinbock":"Mixtape","30 unter 30":"Mixtape","Emerald":"EP","Blackrock":"EP","Eins":"EP","Zwei":"EP","Drei":"EP","Vier":"EP","Jung & machen Geld":"EP","80er Film":"EP","Fünf":"EP","OnTouRage":"EP","I Hit You":"EP"}
 };
-function isArtistCredit(credit,artist){const a=norm(artist);return String(credit||"").split(/,|&|\bfeat\b|\bfeaturing\b|\band\b/i).map(norm).includes(a);}
-function artistMatchesCatalog(x,a,allowFeatures=false){if(!isArtistCredit(x.artistName,a))return false;const expected=APPLE_ARTIST_IDS[a];if(!expected||Number(x.artistId)===expected)return true;const credits=String(x.artistName||"").split(/,|&|\bfeat\b|\bfeaturing\b|\band\b/i).map(s=>norm(s)).filter(Boolean);return allowFeatures&&credits.length>1&&credits.includes(norm(a));}
 async function loadAlbums(a){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Lade offizielle Spotify-Releases …</div>';
@@ -197,7 +196,7 @@ async function sendChat(){
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
   const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL};
-  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12),context})});
+  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12,-1),context})});
   const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
   chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);
   $("chatStatus").textContent="RAP RADAR AI · verbunden";
