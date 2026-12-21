@@ -191,43 +191,27 @@ $("search").addEventListener("keydown",e=>{if(e.key!=="Enter")return;let q=e.tar
 $("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
 const chatHistory=[];
 function addBubble(role,text){const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");el.textContent=text;$("chatLog").appendChild(el);$("chatLog").scrollTop=$("chatLog").scrollHeight;}
-function localRadarAnswer(q){
- const z=q.toLowerCase(),prev=chatHistory.length?chatHistory[chatHistory.length-1].text.toLowerCase():"";
- const artist=ARTISTS.find(a=>z.includes(a.toLowerCase()))||ARTISTS.find(a=>prev.includes(a.toLowerCase()));
- if(/warum|wieso|wie/.test(z)&&/album|diskografie|laden/.test(z))return "Die Alben kommen aus dem iTunes-Musikkatalog. Ich habe den Abruf jetzt auf JSONP umgestellt: Dadurch kann die Seite die Daten auch ohne eigenes Backend und ohne CORS-Fetch laden. Öffne ein Artist-Profil und tippe auf „Diskografie“.";
- if(/kworb|streams|streaming/.test(z))return "Die Kworb-Verknüpfung ist vorbereitet, aber die Zahlen werden in dieser lokalen Version noch nicht automatisch ausgelesen. Deshalb stehen hier bewusst keine erfundenen Streamzahlen. Für echte Live-Zahlen direkt hinter jedem Song brauchen wir beim nächsten Schritt einen kleinen Online-Zwischenserver, der Kworb abruft und die Werte bereitstellt.";
- if(/mr.? picasso|idolinjo/.test(z))return "Idolinjos Album heißt MR. PICASSO Vol.1. Die Quellen widersprechen sich beim Tag: Amazon Music zeigt den 08.01.2027, andere Katalog-/Release-Seiten nennen den 22.01.2027. Im Radar ist es deshalb als Januar-Release mit offenem Datum markiert.";
- if(/yc/.test(z)||artist==="YC")return "YC ist für Januar 2027 als von dir gemeldeter Release vorgemerkt. Einen öffentlich bestätigten Titel oder genauen Termin konnte ich bisher nicht verifizieren.";
- if(/ja|genau|und dann|weiter|mehr dazu/.test(z)&&chatHistory.length>1)return "Ich beziehe mich auf unser vorheriges Thema. Sag mir kurz, welchen Teil du vertiefen willst – Artist, Album, Release oder Streams – dann bleibe ich genau dabei.";
- if(/hilfe|wie funktioniert|was kann/.test(z))return "Ich kann dir die RAP-RADAR-Funktionen erklären und die hinterlegten Artist-/Release-Infos durchsuchen. Der Chat merkt sich die Nachrichten in dieser Sitzung. Wichtig: Das ist ein lokaler Assistent und kein echtes ChatGPT-Modell – dafür wäre ein externer KI-Dienst nötig.";
- if(/release|single|freitag|album|ep|konzert|tour/.test(z)&&artist){const items=SPECIAL.filter(x=>x.artist.toLowerCase()===artist.toLowerCase());return items.length?items.map(x=>x.artist+" – "+x.title+" · "+x.date+" ("+x.status+")").join("\\n"):"Zu "+artist+" ist aktuell kein bestätigter kommender Release im Radar hinterlegt.";}
- if(artist)return artist+" ist in deiner Artist-Liste. Öffne das Profil und wähle „Alben & EPs“, um die Diskografie aus dem Musikkatalog zu laden.";
- if(/godspeed|boondawg/.test(z))return "Boondawg – GODSPEED ist als angekündigtes Projekt vorgemerkt. Ein bestätigtes Veröffentlichungsdatum liegt nicht vor.";
- return "Dazu habe ich gerade keine verifizierten Informationen im Radar. Ich möchte dir nichts ausdenken. Du kannst nach einem Artist, einem Release oder der Albumfunktion fragen.";
-}
-async function lookupSongReleaseDate(q){
- const artist=ARTISTS.find(a=>norm(q).includes(norm(a))) || (currentView==="artist"?artistNow:null);
- if(!artist)return null;
- let title=q.replace(/[?!.]/g," ").replace(/\b(wann|wurde|ist|kam|der|die|das|song|track|von|released|release|veröffentlicht|raus|erschienen|am|bitte|mir|sagen|kannst|du|weißt)\b/gi," ").replace(new RegExp(artist,"ig")," ").replace(/\s+/g," ").trim();
- if(title.length<2)return null;
- const known=VERIFIED_SONG_DATES[norm(artist)+"|"+norm(title)];
- if(known)return `${title} von ${artist} wurde am ${known} veröffentlicht. Quelle: offizieller Label-Eintrag.`;
+async function sendChat(){
+ const q=$("aiQ").value.trim();if(!q)return;
+ $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
+ $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
-  const d=await jsonp(CATALOG+"/search?term="+encodeURIComponent(title)+"&entity=song&country=de&limit=100");
-  const hits=(d.results||[]).filter(x=>norm(x.artistName)===norm(artist)&&norm(x.trackName)===norm(title));
-  const expected=APPLE_ARTIST_IDS[artist];
-  const hit=hits.filter(x=>!expected||Number(x.artistId)===expected).sort((a,b)=>new Date(b.releaseDate)-new Date(a.releaseDate))[0];
-  if(hit?.releaseDate)return `${hit.trackName} von ${artist} wurde laut Apple-Musikkatalog am ${new Date(hit.releaseDate).toLocaleDateString("de-DE")} veröffentlicht.`;
- }catch(e){}
- return null;
+  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL};
+  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12),context})});
+  const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
+  chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);
+  $("chatStatus").textContent="RAP RADAR AI · verbunden";
+ }catch(e){
+  const msg=(e.message||"KI-Backend noch nicht verbunden.")+" Sobald der sichere RAP-RADAR-Server eingerichtet und in RAP_RADAR_CONFIG.apiBase eingetragen ist, antwortet hier ein echtes KI-Modell – ohne Weiterleitung zu ChatGPT.";
+  addBubble("bot",msg);$("chatStatus").textContent="KI-Backend noch nicht verbunden";
+ }
 }
-async function sendChat(){const q=$("aiQ").value.trim();if(!q)return;$("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);$("chatStatus").textContent="Suche im Musikkatalog …";const dateAnswer=await lookupSongReleaseDate(q);const a=dateAnswer||localRadarAnswer(q);chatHistory.push({role:"assistant",text:a});addBubble("bot",a);$("chatStatus").textContent="Lokaler Radar-Assistent · Katalogdaten bei Release-Datumsfragen";}
 $("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
 $("aiAsk").onclick=sendChat;
 $("aiQ").addEventListener("keydown",e=>{if(e.key==="Enter")sendChat();});
 $("clearChat").onclick=()=>{chatHistory.length=0;$("chatLog").innerHTML="";addBubble("bot","Chat geleert. Was möchtest du wissen?");};
 $("refresh").onclick=()=>{render();$("sourceStatus").textContent="Ansicht aktualisiert · Katalog wird bei Bedarf geladen";};
-$("sourceStatus").textContent="Katalog: Apple Music · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan · weitere Artists folgen";
+$("sourceStatus").textContent="Spotify-Backend noch nicht verbunden · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan · weitere Artists folgen";
 
 render();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}
