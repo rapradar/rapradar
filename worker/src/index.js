@@ -61,7 +61,7 @@ async function artistReleases(url, env) {
   const name = url.searchParams.get("artist");
   if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
   const artist = await findArtist(name, env);
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single&market=DE&limit=10";
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,appears_on&market=DE&limit=10";
   const all = [];
   let pages = 0;
   while (next && pages++ < 20) {
