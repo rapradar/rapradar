@@ -151,6 +151,44 @@ async function artistCollaborations(url, env) {
   }, 200, env);
 }
 
+
+async function artistFeatures(url, env) {
+  const name = String(url.searchParams.get("artist") || "").trim();
+  if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
+  let artist;
+  try {
+    artist = await findArtist(name, env, url.searchParams.get("artistId"));
+  } catch (error) {
+    if (error.ambiguous) return json({ error: error.message, ambiguous: true, matches: error.matches }, 409, env);
+    throw error;
+  }
+  const tracks = await searchSpotifyTracks('artist:"' + name.replace(/["\\]/g, "") + '"', env, 5);
+  const guestTracks = tracks.filter(track =>
+    (track.artists || []).some(credit => credit.id === artist.id) &&
+    !(track.album_artists || []).some(credit => credit.id === artist.id)
+  );
+  const albums = new Map();
+  for (const track of guestTracks) {
+    const key = track.album_id || track.id;
+    if (!albums.has(key)) albums.set(key, {
+      id: track.album_id || null, name: track.album || "Unbekanntes Projekt",
+      release_date: track.release_date || null, image: track.album_image || null,
+      spotify_url: track.album_spotify_url || null, tracks: []
+    });
+    albums.get(key).tracks.push({
+      id: track.id, name: track.name, artists: track.artists,
+      release_date: track.release_date, spotify_url: track.spotify_url
+    });
+  }
+  return json({
+    artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify },
+    checked_tracks: tracks.length,
+    found_tracks: guestTracks.length,
+    albums: [...albums.values()].sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||""))),
+    note: "Gefundene Gastauftritte aus bis zu 50 Spotify-Suchtreffern. Nicht garantiert vollständig."
+  }, 200, env);
+}
+
 async function artistReleases(url, env) {
   const name = url.searchParams.get("artist");
   if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
@@ -264,6 +302,10 @@ async function searchSpotifyTracks(query, env, maxPages = 1) {
         name: track.name,
         artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
         album: track.album?.name || null,
+        album_id: track.album?.id || null,
+        album_image: track.album?.images?.[0]?.url || null,
+        album_artists: (track.album?.artists || []).map(x => ({ id: x.id, name: x.name })),
+        album_spotify_url: track.album?.external_urls?.spotify || null,
         release_date: track.album?.release_date || null,
         release_date_precision: track.album?.release_date_precision || null,
         spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
@@ -449,6 +491,7 @@ export default {
       }
       if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
       if (url.pathname === "/api/collaborations" && request.method === "GET") return await artistCollaborations(url, env);
+      if (url.pathname === "/api/artist-features" && request.method === "GET") return await artistFeatures(url, env);
       if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
       if (url.pathname === "/api/track" && request.method === "GET") return await trackDetails(url, env);
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
