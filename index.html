@@ -52,7 +52,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
 <section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">34 Künstler · Profil, Timeline & Diskografie</p><div id="artistGrid" class="artistgrid"></div></section>
 <section id="artist" class="view"><button class="back" data-backartists>← Artists</button><h1 class="viewtitle" id="artistTitle"></h1><p class="hint">Kommende Releases & Diskografie aus Apple Music · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div></section>
-<section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Album-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
+<section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 <section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
 <footer><span>RAP RADAR · clean edition</span><span id="sourceStatus">Datenquellen werden geprüft</span></footer>
@@ -142,17 +142,42 @@ function isArtistCredit(credit,artist){const a=norm(artist);return String(credit
 async function loadAlbums(a){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";$("artistAlbums").innerHTML='<div class="release">Lade Diskografie …</div>';
  try{let d=await catalog("/api/catalog/search?artist="+encodeURIComponent(a));let seen=new Set();let items=(d.results||[]).filter(x=>isArtistCredit(x.artistName,a)&&(!APPLE_ARTIST_IDS[a]||Number(x.artistId)===APPLE_ARTIST_IDS[a]||String(x.artistName||"").includes("&")||String(x.artistName||"").includes(","))&&x.collectionType!=="Compilation").filter(x=>!seen.has(x.collectionId)&&seen.add(x.collectionId)).sort((x,y)=>new Date(y.releaseDate)-new Date(x.releaseDate));
- // Singles aus der Diskografie-Ansicht entfernen; EP-/Mixtape-Korrekturen haben Vorrang vor Trackzahl.
- items=items.filter(x=>{const title=String(x.collectionName||"");const override=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()];return override||Number(x.trackCount)>1;});
- $("artistAlbums").innerHTML=items.map((x,i)=>{const title=String(x.collectionName||"");const kind=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()]||(Number(x.trackCount)<=6?"EP":"Album");return `<button class="album" data-alb="${i}"><div class="cover"><img src="${esc(x.artworkUrl100?.replace("100x100","300x300")||"")}" alt=""></div><b>${esc(title)}</b><small>${kind} · ${new Date(x.releaseDate).toLocaleDateString("de-DE")} · ${x.trackCount} Tracks</small></button>`}).join("")||'<div class="release">Keine passenden Album-/EP-/Mixtape-Releases dieses Artists gefunden.</div>';[...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((b,i)=>b.onclick=()=>openAlbum(items[i]));}catch(e){$("artistAlbums").innerHTML='<div class="release">Apple-Music-Katalog gerade nicht erreichbar. Bitte Verbindung prüfen und erneut versuchen.</div>';}
+ // Singles bleiben sichtbar; explizite Format-Korrekturen haben Vorrang.
+ items=items.filter(x=>Number(x.trackCount)>=1);
+ $("artistAlbums").innerHTML=items.map((x,i)=>{const title=String(x.collectionName||"");const kind=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()]||(Number(x.trackCount)<=1?"Single":Number(x.trackCount)<=6?"EP":"Album");return `<button class="album" data-alb="${i}"><div class="cover"><img src="${esc(x.artworkUrl100?.replace("100x100","300x300")||"")}" alt=""></div><b>${esc(title)}</b><small>${kind} · ${new Date(x.releaseDate).toLocaleDateString("de-DE")} · ${x.trackCount} Tracks</small></button>`}).join("")||'<div class="release">Keine passenden Album-/EP-/Mixtape-Releases dieses Artists gefunden.</div>';[...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((b,i)=>b.onclick=()=>openAlbum(items[i]));}catch(e){$("artistAlbums").innerHTML='<div class="release">Apple-Music-Katalog gerade nicht erreichbar. Bitte Verbindung prüfen und erneut versuchen.</div>';}
 }
 async function openAlbum(a){
- albumNow=a;albumReturn="artist";$("albumTitle").textContent=a.collectionName;$("albumMeta").textContent=a.artistName+" · "+new Date(a.releaseDate).toLocaleDateString("de-DE");$("albumCover").innerHTML=`<img src="${esc(a.artworkUrl100?.replace("100x100","500x500")||"")}" alt="">`;$("albumStats").innerHTML=`<span>${a.trackCount} Tracks</span><span>${Number(a.trackCount)<=1?"Single":Number(a.trackCount)<=6?"EP":"Album"}</span><span>Release: ${new Date(a.releaseDate).toLocaleDateString("de-DE")}</span>`;$("trackRows").innerHTML='<div class="track">Tracklist wird geladen …</div>';$("albumTotal").textContent="Nicht verfügbar";show("album");
- let kworb={};try{let r=await fetch("/api/kworb/artist?name="+encodeURIComponent(a.artistName));if(r.ok)kworb=await r.json();}catch(e){}
- try{let d=await catalog("/api/catalog/album?id="+encodeURIComponent(a.collectionId));let tracks=(d.results||[]).filter(x=>x.wrapperType==="track");let matched=0,total=0;
- $("trackRows").innerHTML=tracks.map((t,i)=>{let hit=(kworb.tracks||[]).find(k=>norm(k.title)===norm(t.trackName));if(hit){matched++;total+=Number(hit.streams)||0;}return `<div class="track"><span class="n">${String(i+1).padStart(2,"0")}</span><div><b>${esc(t.trackName)}</b>${t.artistName!==a.artistName?`<small>feat. ${esc(t.artistName)}</small>`:""}</div><div class="streams">${hit?Number(hit.streams).toLocaleString("de-DE"):"–"}</div></div>`}).join("");
- if(matched){$("albumTotal").textContent=total.toLocaleString("de-DE");$("streamDate").textContent="Kworb · "+(kworb.updatedAt||"Datenstand nicht angegeben");$("streamNote").textContent=`${matched} von ${tracks.length} Tracks anhand des Titels zugeordnet. Kworb erfasst nicht zwingend jeden Song; Gesamtwert ist die Summe der zugeordneten Tracks.`;}else{$("streamDate").textContent="Noch keine Kworb-Daten";$("streamNote").textContent="Die Tracklist kommt aus dem öffentlichen Musikkatalog. Kworb-Streams erscheinen, sobald das Backend den Künstler zuordnen und Daten abrufen kann.";}
- }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar.</div>';}
+ albumNow=a;albumReturn="artist";
+ const releaseDate=new Date(a.releaseDate);
+ const spotifySearch="https://open.spotify.com/search/"+encodeURIComponent((a.artistName||artistNow)+" "+a.collectionName);
+ $("albumTitle").textContent=a.collectionName;
+ $("albumMeta").textContent=(a.artistName||artistNow)+" · "+(Number.isNaN(releaseDate.getTime())?"Datum nicht verfügbar":releaseDate.toLocaleDateString("de-DE"));
+ $("albumCover").innerHTML=`<img src="${esc(a.artworkUrl100?.replace("100x100","500x500")||"")}" alt="">`;
+ const kind=Number(a.trackCount)<=1?"Single":Number(a.trackCount)<=6?"EP":"Album";
+ $("albumStats").innerHTML=`<span>${a.trackCount} Tracks</span><span>${kind}</span><span>Release: ${Number.isNaN(releaseDate.getTime())?"—":releaseDate.toLocaleDateString("de-DE")}</span><span><a href="${esc(spotifySearch)}" target="_blank" rel="noopener" style="color:inherit">Auf Spotify suchen ↗</a></span>`;
+ $("trackRows").innerHTML='<div class="track">Tracklist wird geladen …</div>';
+ $("albumTotal").textContent="Nicht verfügbar";$("streamDate").textContent="";$("streamNote").textContent="";show("album");
+ try{
+  const d=await catalog("/api/catalog/album?id="+encodeURIComponent(a.collectionId));
+  const tracks=(d.results||[]).filter(x=>x.wrapperType==="track");
+  const kworb=KWORB_STREAMS[artistNow]||KWORB_STREAMS[a.artistName]||null;
+  const rows=kworb?.songs||[];
+  let matched=0,total=0;
+  $("trackRows").innerHTML=tracks.map((t,i)=>{
+   const hit=rows.find(k=>norm(k.title)===norm(t.trackName));
+   if(hit){matched++;total+=Number(hit.streams)||0;}
+   const songSpotify=hit?.url||"https://open.spotify.com/search/"+encodeURIComponent((t.artistName||a.artistName)+" "+t.trackName);
+   return `<div class="track"><span class="n">${String(i+1).padStart(2,"0")}</span><div><b><a href="${esc(songSpotify)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(t.trackName)} ↗</a></b>${t.artistName!==a.artistName?`<small>feat. ${esc(t.artistName)}</small>`:""}</div><div class="streams">${hit?Number(hit.streams).toLocaleString("de-DE"):"–"}</div></div>`;
+  }).join("")||'<div class="track">Keine Tracklist verfügbar.</div>';
+  if(matched){
+   $("albumTotal").textContent=total.toLocaleString("de-DE")+(matched<tracks.length?" · Teil-Summe":"");
+   $("streamDate").textContent="Kworb-Snapshot · "+(kworb.updated||"Datum nicht angegeben");
+   $("streamNote").textContent=`${matched} von ${tracks.length} Tracks anhand exakt normalisierter Songtitel zugeordnet. Fehlende Werte werden nicht geschätzt; die Summe ist nur für zugeordnete Tracks.`;
+  }else{
+   $("streamDate").textContent=kworb?"Kworb-Snapshot · "+(kworb.updated||"Datum nicht angegeben"):"Für diesen Artist keine Kworb-Songdaten eingebunden";
+   $("streamNote").textContent="Streams erscheinen nur, wenn ein Song eindeutig in den gespeicherten Kworb-Daten gefunden wird. Spotify-Suche öffnet den passenden Suchbegriff; eine offizielle Spotify-API-Verbindung besteht hier nicht.";
+  }
+ }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar. Bitte später erneut versuchen.</div>';$("streamNote").textContent="Der Musikkatalog konnte die Tracklist gerade nicht laden.";}
 }
 function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");}
 document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>show(b.dataset.open));
@@ -173,7 +198,7 @@ function addBubble(role,text){const el=document.createElement("div");el.classNam
 function localRadarAnswer(q){
  const z=q.toLowerCase(),prev=chatHistory.length?chatHistory[chatHistory.length-1].text.toLowerCase():"";
  const artist=ARTISTS.find(a=>z.includes(a.toLowerCase()))||ARTISTS.find(a=>prev.includes(a.toLowerCase()));
- if(/warum|wieso|wie/.test(z)&&/album|diskografie|laden/.test(z))return "Die Alben kommen aus dem iTunes-Musikkatalog. Ich habe den Abruf jetzt auf JSONP umgestellt: Dadurch kann die Seite die Daten auch ohne eigenes Backend und ohne CORS-Fetch laden. Öffne ein Artist-Profil und tippe auf „Alben & EPs“.";
+ if(/warum|wieso|wie/.test(z)&&/album|diskografie|laden/.test(z))return "Die Alben kommen aus dem iTunes-Musikkatalog. Ich habe den Abruf jetzt auf JSONP umgestellt: Dadurch kann die Seite die Daten auch ohne eigenes Backend und ohne CORS-Fetch laden. Öffne ein Artist-Profil und tippe auf „Diskografie“.";
  if(/kworb|streams|streaming/.test(z))return "Die Kworb-Verknüpfung ist vorbereitet, aber die Zahlen werden in dieser lokalen Version noch nicht automatisch ausgelesen. Deshalb stehen hier bewusst keine erfundenen Streamzahlen. Für echte Live-Zahlen direkt hinter jedem Song brauchen wir beim nächsten Schritt einen kleinen Online-Zwischenserver, der Kworb abruft und die Werte bereitstellt.";
  if(/mr.? picasso|idolinjo/.test(z))return "Idolinjos Album heißt MR. PICASSO Vol.1. Die Quellen widersprechen sich beim Tag: Amazon Music zeigt den 08.01.2027, andere Katalog-/Release-Seiten nennen den 22.01.2027. Im Radar ist es deshalb als Januar-Release mit offenem Datum markiert.";
  if(/yc/.test(z)||artist==="YC")return "YC ist für Januar 2027 als von dir gemeldeter Release vorgemerkt. Einen öffentlich bestätigten Titel oder genauen Termin konnte ich bisher nicht verifizieren.";
