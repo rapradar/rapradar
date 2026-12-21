@@ -144,7 +144,7 @@ async function loadAlbums(a){
   const seen=new Set();const unique=items.filter(x=>!seen.has(x.collectionId)&&seen.add(x.collectionId));
   unique.sort((x,y)=>new Date(y.releaseDate)-new Date(x.releaseDate));
   $("artistAlbums").innerHTML=unique.map((x,i)=>{const title=String(x.collectionName||"");const kind=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()]||(Number(x.trackCount)<=1?"Single":Number(x.trackCount)<=6?"EP":"Album");return `<button class="album" data-alb="${i}"><div class="cover"><img src="${esc(x.artworkUrl100?.replace("100x100","300x300")||"")}" alt=""></div><b>${esc(title)}</b><small>${kind} · ${new Date(x.releaseDate).toLocaleDateString("de-DE")} · ${x.trackCount} Tracks</small></button>`}).join("")||'<div class="release">Keine passenden Releases gefunden. Bitte später erneut versuchen.</div>';
-  [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((b,i)=>b.onclick=()=>openAlbum(items[i]));
+  [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((b,i)=>b.onclick=()=>openAlbum(unique[i]));
  }catch(e){$("artistAlbums").innerHTML='<div class="release">Apple-Music-Katalog gerade nicht erreichbar. Bitte Verbindung prüfen und erneut versuchen.</div>';}
 }
 async function openAlbum(a){
