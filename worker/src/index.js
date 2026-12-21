@@ -114,6 +114,43 @@ async function albumHasArtistTrack(albumId, artistId, env) {
   return false;
 }
 
+
+function normalizeArtistName(value) {
+  return String(value || "").normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+async function artistCollaborations(url, env) {
+  const artist1 = String(url.searchParams.get("artist1") || "").trim();
+  const artist2 = String(url.searchParams.get("artist2") || "").trim();
+  if (!artist1 || !artist2 || normalizeArtistName(artist1) === normalizeArtistName(artist2)) {
+    return json({ error: "Bitte zwei unterschiedliche Künstler angeben." }, 400, env);
+  }
+  const id1 = url.searchParams.get("artistId1") || null;
+  const id2 = url.searchParams.get("artistId2") || null;
+  const q = 'artist:"' + artist1.replace(/["\\]/g, "") + '" artist:"' + artist2.replace(/["\\]/g, "") + '"';
+  const tracks = await searchSpotifyTracks(q, env, 5);
+  const a1 = normalizeArtistName(artist1), a2 = normalizeArtistName(artist2);
+  const matches = tracks.filter(track => {
+    const credits = track.artists || [];
+    const has1 = credits.some(x => id1 ? x.id === id1 : normalizeArtistName(x.name) === a1);
+    const has2 = credits.some(x => id2 ? x.id === id2 : normalizeArtistName(x.name) === a2);
+    return has1 && has2;
+  });
+  return json({
+    artist1, artist2,
+    found_count: matches.length,
+    search_results_checked: tracks.length,
+    completeness: "Spotify-Suchtreffer, keine garantierte vollständige Diskografie-Zählung",
+    tracks: matches.map(track => ({
+      id: track.id, name: track.name, artists: track.artists,
+      album: track.album, release_date: track.release_date,
+      release_date_precision: track.release_date_precision,
+      spotify_url: track.spotify_url
+    })),
+    source: "Spotify Web API"
+  }, 200, env);
+}
+
 async function artistReleases(url, env) {
   const name = url.searchParams.get("artist");
   if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
@@ -453,6 +490,7 @@ export default {
         return json({ artist: name, matches: await searchArtists(name, env) }, 200, env);
       }
       if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
+      if (url.pathname === "/api/collaborations" && request.method === "GET") return await artistCollaborations(url, env);
       if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
       if (url.pathname === "/api/track" && request.method === "GET") return await trackDetails(url, env);
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
