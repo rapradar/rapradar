@@ -193,6 +193,25 @@ async function albumDetails(url, env) {
   }, 200, env);
 }
 
+
+async function trackDetails(url, env) {
+  const id = url.searchParams.get("id");
+  if (!id || !/^[A-Za-z0-9]+$/.test(id)) return json({ error: "Ungültige Spotify-Track-ID." }, 400, env);
+  const track = await spotify("/tracks/" + encodeURIComponent(id) + "?market=DE", env);
+  const album = track.album || {};
+  return json({
+    id: track.id,
+    name: track.name,
+    artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
+    album: { id: album.id, name: album.name, release_date: album.release_date, release_date_precision: album.release_date_precision, image: album.images?.[0]?.url || null, spotify_url: album.external_urls?.spotify || null },
+    release_date: album.release_date || null,
+    duration_ms: track.duration_ms || null,
+    explicit: !!track.explicit,
+    spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id),
+    source: "Spotify Web API"
+  }, 200, env);
+}
+
 async function aiChat(request, env) {
   if (!env.OPENAI_API_KEY) return json({ error: "KI-API-Schlüssel fehlt noch in den sicheren Worker-Secrets." }, 503, env);
   const body = await request.json();
@@ -279,6 +298,7 @@ export default {
       }
       if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
       if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
+      if (url.pathname === "/api/track" && request.method === "GET") return await trackDetails(url, env);
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
       return json({ error: "Route nicht gefunden." }, 404, env);
     } catch (error) {
