@@ -76,7 +76,7 @@ const KWORB={
 let artistNow="",albumNow=null,albumReturn="artist";
 // Spotify und KI werden sicher ueber einen separaten Backend-Endpunkt bereitgestellt.
 const API_BASE=(window.RAP_RADAR_CONFIG&&window.RAP_RADAR_CONFIG.apiBase||"").replace(/\/$/,"");
-async function api(path,options={}){if(!API_BASE)throw Error("Spotify/KI-Backend ist noch nicht verbunden. Die sichere Server-Komponente muss zuerst bereitgestellt werden.");const r=await fetch(API_BASE+path,{...options,headers:{"Content-Type":"application/json",...(options.headers||{})}});const data=await r.json().catch(()=>({}));if(!r.ok)throw Error(data.error||"RAP-RADAR-Server nicht erreichbar.");return data;}
+async function api(path,options={}){if(!API_BASE)throw Error("Spotify/KI-Backend ist noch nicht verbunden. Die sichere Server-Komponente muss zuerst bereitgestellt werden.");const r=await fetch(API_BASE+path,{...options,headers:{"Content-Type":"application/json",...(options.headers||{})}});const data=await r.json().catch(()=>({}));if(!r.ok){const error=Error(data.error||"RAP-RADAR-Server nicht erreichbar.");error.data=data;throw error;}return data;}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let currentView="home";function show(id,push=true){document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");if(push&&id!==currentView){history.pushState({view:id},"");}currentView=id;window.scrollTo({top:0,behavior:"smooth"});}window.addEventListener("popstate",e=>{const id=e.state?.view||"home";document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");currentView=id;});history.replaceState({view:"home"},"");
@@ -119,17 +119,27 @@ function renderJazeekStreams(filter=""){
  const input=$("kworbSearch");if(input)input.addEventListener("input",()=>renderJazeekStreams(input.value));
 }
 function openArtist(a){artistNow=a;$("artistTitle").textContent=a;const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");}
-async function loadAlbums(a){
+async function loadAlbums(a,chosenArtistId=null){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";
- $("artistAlbums").innerHTML='<div class="release">Lade offizielle Spotify-Releases …</div>';
+ $("artistAlbums").innerHTML='<div class="release">Prüfe Spotify-Profil und lade Releases …</div>';
  try{
-  const catalog=await api("/api/artist-releases?artist="+encodeURIComponent(a));
+  const savedId=chosenArtistId||localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());
+  let path="/api/artist-releases?artist="+encodeURIComponent(a);
+  if(savedId)path+="&artistId="+encodeURIComponent(savedId);
+  const catalog=await api(path);
   const unique=(catalog.items||[]).filter(x=>x.id&&x.name);
   SPOTIFY_CATALOG_CACHE[a]=unique;
+  if(catalog.artist?.id)localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),catalog.artist.id);
   unique.sort((x,y)=>new Date(y.release_date)-new Date(x.release_date));
   $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(unique[i]));
- }catch(e){$("artistAlbums").innerHTML='<div class="release">'+esc(e.message||"Spotify-Katalog nicht erreichbar.")+'</div>';}
+ }catch(e){
+  const matches=e.data?.matches||[];
+  if(e.data?.ambiguous&&matches.length){
+   $("artistAlbums").innerHTML='<div class="release"><b>Mehrere Spotify-Profile mit diesem Namen</b><small>Bitte das richtige Profil auswählen. Deine Auswahl wird für RAP RADAR auf diesem Gerät gespeichert.</small></div>'+matches.map((m,i)=>'<button class="album" data-profile="'+i+'"><div class="cover">'+(m.image?'<img src="'+esc(m.image)+'" alt="">':'')+'</div><b>'+esc(m.name)+'</b><small>'+Number(m.followers||0).toLocaleString("de-DE")+' Follower · Popularität '+Number(m.popularity||0)+' · '+esc((m.genres||[]).slice(0,3).join(", ")||"Genre nicht angegeben")+'</small></button>').join("");
+   [...$("artistAlbums").querySelectorAll("[data-profile]")].forEach((btn,i)=>btn.onclick=()=>loadAlbums(a,matches[i].id));
+  }else{$("artistAlbums").innerHTML='<div class="release">'+esc(e.message||"Spotify-Katalog nicht erreichbar.")+'</div>';}
+ }
 }
 async function openAlbum(a){
  albumNow=a;albumReturn="artist";
