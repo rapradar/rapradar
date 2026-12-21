@@ -380,7 +380,7 @@ async function externalWebResearch(query, env) {
 }
 
 async function aiChat(request, env) {
-  if (!env.OPENAI_API_KEY) return json({ error: "KI-API-Schlüssel fehlt noch in den sicheren Worker-Secrets." }, 503, env);
+  if (!env.AI) return json({ error: "Workers AI ist noch nicht als Binding mit dem Variablennamen AI verbunden." }, 503, env);
   const body = await request.json();
   const message = String(body.message || "").slice(0, 4000);
   if (!message) return json({ error: "Nachricht fehlt." }, 400, env);
@@ -454,20 +454,19 @@ async function aiChat(request, env) {
   let finalText = "";
   let usedTools = 0;
   for (let round = 0; round < 4; round++) {
-    const response = await fetch("https://api.openai.com/v1/chat/completions", {
-      method: "POST",
-      headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
-      body: JSON.stringify({
-        model: env.OPENAI_MODEL || "gpt-4.1-mini",
+    let data;
+    const model = env.WORKERS_AI_MODEL || "@cf/meta/llama-3.1-8b-instruct";
+    try {
+      data = await env.AI.run(model, {
         messages,
         tools,
         tool_choice: "auto",
         temperature: 0.2,
         max_tokens: 1200
-      })
-    });
-    const data = await response.json();
-    if (!response.ok) return json({ error: "KI-Anfrage fehlgeschlagen: " + (data.error?.message || response.status) }, 502, env);
+      });
+    } catch (error) {
+      return json({ error: "Workers-AI-Anfrage fehlgeschlagen: " + (error?.message || "Unbekannter Fehler") }, 502, env);
+    }
     const choice = data.choices?.[0]?.message;
     if (!choice) break;
     messages.push(choice);
@@ -526,7 +525,7 @@ async function aiChat(request, env) {
     }
   }
   if (!finalText) finalText = "Ich konnte aus den verfügbaren Spotify-Daten gerade keine verlässliche Antwort bilden.";
-  return json({ answer: finalText, model: env.OPENAI_MODEL || "gpt-4.1-mini", tools_used: usedTools }, 200, env);
+  return json({ answer: finalText, model: env.WORKERS_AI_MODEL || "@cf/meta/llama-3.1-8b-instruct", provider: "Cloudflare Workers AI", tools_used: usedTools }, 200, env);
 }
 
 export default {
@@ -534,7 +533,7 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(env) });
     const url = new URL(request.url);
     try {
-      if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.OPENAI_API_KEY }, 200, env);
+      if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.AI, aiProvider: env.AI ? "Cloudflare Workers AI" : null }, 200, env);
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
         const name = url.searchParams.get("artist");
         if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
