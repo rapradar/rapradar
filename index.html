@@ -241,12 +241,13 @@ function addBubble(role,text){
  const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");
  if(role==="user"){el.textContent=text;}
  else{
-  const pattern=/\\[([^\\]]+)\\]\\(rapradar-track:([A-Za-z0-9]+)\\)/g;
+  const pattern=/\\[([^\\]]+)\\]\\((rapradar-track:[A-Za-z0-9]+|https?:\\/\\/[^)]+)\\)/g;
   let last=0,match;
   while((match=pattern.exec(String(text)))!==null){
    el.appendChild(document.createTextNode(String(text).slice(last,match.index)));
-   const trackId=match[2],trackName=match[1];const link=document.createElement("a");link.href="#";link.textContent=trackName;link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
-   link.onclick=e=>{e.preventDefault();openTrack({id:trackId,name:trackName,artists:[]});};
+   const label=match[1],target=match[2],link=document.createElement("a");link.textContent=label;link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
+   if(target.startsWith("rapradar-track:")){const trackId=target.slice("rapradar-track:".length);link.href="#";link.onclick=e=>{e.preventDefault();openTrack({id:trackId,name:label,artists:[]});};}
+   else{link.href=target;link.target="_blank";link.rel="noopener noreferrer";}
    el.appendChild(link);last=pattern.lastIndex;
   }
   el.appendChild(document.createTextNode(String(text).slice(last)));
