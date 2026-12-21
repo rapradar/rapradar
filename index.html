@@ -319,8 +319,8 @@ async function sendChat(){
   chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);
   $("chatStatus").textContent="RAP RADAR AI · verbunden";
  }catch(e){
-  const msg=(e.message||"KI-Backend noch nicht verbunden.")+" Sobald der sichere RAP-RADAR-Server eingerichtet und in RAP_RADAR_CONFIG.apiBase eingetragen ist, antwortet hier ein echtes KI-Modell – ohne Weiterleitung zu ChatGPT.";
-  addBubble("bot",msg);$("chatStatus").textContent="KI-Backend noch nicht verbunden";
+  const msg=e.message||"Die Anfrage konnte gerade nicht verarbeitet werden. Bitte später erneut versuchen.";
+  addBubble("bot",msg);$("chatStatus").textContent="RAP RADAR AI · Anfrage fehlgeschlagen";
  }
 }
 $("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
