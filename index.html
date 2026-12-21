@@ -60,6 +60,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 <button class="ai-fab" id="aiFab">✦ RAP RADAR AI</button><div class="ai-panel" id="aiPanel"><h3>RAP RADAR AI</h3><p>Chat-Verlauf bleibt während dieser Sitzung erhalten</p><div class="chatlog" id="chatLog"><div class="bubble bot">Hey! Ich bin RAP RADAR AI. Frag mich zu Artists, Releases oder Streams. Für echte KI-Antworten muss die sichere Serververbindung aktiviert sein.</div></div><div class="airow"><input id="aiQ" placeholder="Nachricht schreiben …" autocomplete="off"><button id="aiAsk">Senden</button></div><div class="chattools"><span id="chatStatus">KI-Backend wird vorbereitet</span><button id="clearChat">Chat leeren</button></div></div>
 <script src="./config.js"></script>
 <script>
+const SPOTIFY_CATALOG_CACHE={};
 const ARTISTS=["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
 const SPECIAL=[
 {artist:"Boondawg",title:"GODSPEED",date:"Kein bestätigtes Datum",status:"Angekündigt",info:"Albumprojekt angekündigt · Datum noch offen"},
@@ -124,6 +125,7 @@ async function loadAlbums(a){
  try{
   const catalog=await api("/api/artist-releases?artist="+encodeURIComponent(a));
   const unique=(catalog.items||[]).filter(x=>x.id&&x.name);
+  SPOTIFY_CATALOG_CACHE[a]=unique;
   unique.sort((x,y)=>new Date(y.release_date)-new Date(x.release_date));
   $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(unique[i]));
@@ -182,7 +184,7 @@ async function sendChat(){
  $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
-  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL};
+  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyCatalog:SPOTIFY_CATALOG_CACHE};
   const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12,-1),context})});
   const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
   chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);
