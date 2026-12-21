@@ -241,7 +241,7 @@ function addBubble(role,text){
  const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");
  if(role==="user"){el.textContent=text;}
  else{
-  const pattern=/\\[([^\\]]+)\\]\\((rapradar-track:[A-Za-z0-9]+|https?:\\/\\/[^)]+)\\)/g;
+  const pattern=/\[([^\]]+)\]\((rapradar-track:[A-Za-z0-9]+|https?:\/\/[^)]+)\)/g;
   let last=0,match;
   while((match=pattern.exec(String(text)))!==null){
    el.appendChild(document.createTextNode(String(text).slice(last,match.index)));
