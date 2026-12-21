@@ -1,4 +1,5 @@
 // RAP-RADAR Spotify API Worker – Cloudflare deployment entry point.
+// Cloudflare rebuild trigger: latest syntax fix is on main.
 let tokenCache = { value: null, expiresAt: 0 };
 
 const cors = (env) => ({
