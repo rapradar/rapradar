@@ -288,14 +288,13 @@ async function sendChat(){
  $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
-  const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
-  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyCatalog:SPOTIFY_CATALOG_CACHE,spotifyProfiles};
+  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL};
   const collaborationAnswer=await answerCollaborationQuestion(q);
   if(collaborationAnswer){
    chatHistory.push({role:"assistant",text:collaborationAnswer});addBubble("bot",collaborationAnswer);
    $("chatStatus").textContent="RAP RADAR AI · Spotify-Suche abgeschlossen";return;
   }
-  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12,-1),context})});
+  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12,-1).filter(item=>!(item.role==="assistant"&&String(item.text||"").includes("rapradar-track:"))),context})});
   const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
   chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);
   $("chatStatus").textContent="RAP RADAR AI · verbunden";
