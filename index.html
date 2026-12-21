@@ -245,8 +245,8 @@ function addBubble(role,text){
   let last=0,match;
   while((match=pattern.exec(String(text)))!==null){
    el.appendChild(document.createTextNode(String(text).slice(last,match.index)));
-   const link=document.createElement("a");link.href="#";link.textContent=match[1];link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
-   link.onclick=e=>{e.preventDefault();openTrack({id:match[2],name:match[1],artists:[]});};
+   const trackId=match[2],trackName=match[1];const link=document.createElement("a");link.href="#";link.textContent=trackName;link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
+   link.onclick=e=>{e.preventDefault();openTrack({id:trackId,name:trackName,artists:[]});};
    el.appendChild(link);last=pattern.lastIndex;
   }
   el.appendChild(document.createTextNode(String(text).slice(last)));
