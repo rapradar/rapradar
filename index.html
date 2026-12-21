@@ -208,7 +208,7 @@ async function openTrack(track){
  }catch(e){$("songStreams").textContent="Nicht verfügbar";$("songStreamNote").textContent=e.message||"Songdaten konnten nicht geladen werden.";}
 }
 async function openAlbum(a){
- albumNow=a;albumReturn="artist";
+ albumNow=a;albumReturn=currentView==="artist"?"artist":currentView;
  const releaseDate=new Date(a.release_date||"");
  $("albumTitle").textContent=a.name||"Release";
  $("albumMeta").textContent=(a.artists||[]).map(x=>x.name).join(", ")+" · "+(Number.isNaN(releaseDate.getTime())?"Datum nicht verfügbar":releaseDate.toLocaleDateString("de-DE"));
