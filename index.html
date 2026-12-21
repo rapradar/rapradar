@@ -137,7 +137,7 @@ const DISC_FORMATS={
  "Nimo":{"Habeebeee":"Mixtape","Steinbock":"Mixtape","30 unter 30":"Mixtape","Emerald":"EP","Blackrock":"EP","Eins":"EP","Zwei":"EP","Drei":"EP","Vier":"EP","Jung & machen Geld":"EP","80er Film":"EP","Fünf":"EP","OnTouRage":"EP","I Hit You":"EP"}
 };
 function isArtistCredit(credit,artist){const a=norm(artist);return String(credit||"").split(/,|&|\bfeat\b|\bfeaturing\b|\band\b/i).map(norm).includes(a);}
-function artistMatchesCatalog(x,a,allowFeatures=false){if(!isArtistCredit(x.artistName,a))return false;const expected=APPLE_ARTIST_IDS[a];if(!expected||Number(x.artistId)===expected)return true;const credits=String(x.artistName||"").split(/,|&|\\bfeat\\b|\\bfeaturing\\b|\\band\\b/i).map(s=>norm(s)).filter(Boolean);return allowFeatures&&credits.length>1&&credits.includes(norm(a));}
+function artistMatchesCatalog(x,a,allowFeatures=false){if(!isArtistCredit(x.artistName,a))return false;const expected=APPLE_ARTIST_IDS[a];if(!expected||Number(x.artistId)===expected)return true;const credits=String(x.artistName||"").split(/,|&|\bfeat\b|\bfeaturing\b|\band\b/i).map(s=>norm(s)).filter(Boolean);return allowFeatures&&credits.length>1&&credits.includes(norm(a));}
 async function loadAlbums(a){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";$("artistAlbums").innerHTML='<div class="release">Lade Alben, EPs und Singles …</div>';
  try{
@@ -170,7 +170,7 @@ async function openAlbum(a){
  $("albumTitle").textContent=a.collectionName;
  $("albumMeta").textContent=(a.artistName||artistNow)+" · "+(Number.isNaN(releaseDate.getTime())?"Datum nicht verfügbar":releaseDate.toLocaleDateString("de-DE"));
  $("albumCover").innerHTML=`<img src="${esc(a.artworkUrl100?.replace("100x100","500x500")||"")}" alt="">`;
- const kind=Number(a.trackCount)<=1?"Single":Number(a.trackCount)<=6?"EP":"Album";
+ const kind=DISC_FORMATS[artistNow]?.[a.collectionName]||DISC_FORMATS[artistNow]?.[String(a.collectionName||"").toUpperCase()]||(Number(a.trackCount)<=1?"Single":Number(a.trackCount)<=6?"EP":"Album");
  $("albumStats").innerHTML=`<span>${a.trackCount} Tracks</span><span>${kind}</span><span>Release: ${Number.isNaN(releaseDate.getTime())?"—":releaseDate.toLocaleDateString("de-DE")}</span><span><a href="${esc(spotifySearch)}" target="_blank" rel="noopener" style="color:inherit">Auf Spotify suchen ↗</a></span>`;
  $("trackRows").innerHTML='<div class="track">Tracklist wird geladen …</div>';
  $("albumTotal").textContent="Nicht verfügbar";$("streamDate").textContent="";$("streamNote").textContent="";show("album");
