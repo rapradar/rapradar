@@ -258,7 +258,8 @@ async function sendChat(){
  $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
-  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyCatalog:SPOTIFY_CATALOG_CACHE};
+  const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
+  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyCatalog:SPOTIFY_CATALOG_CACHE,spotifyProfiles};
   const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12,-1),context})});
   const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
   chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);
