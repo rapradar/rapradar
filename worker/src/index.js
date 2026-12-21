@@ -61,11 +61,20 @@ async function searchArtists(name, env) {
   }));
 }
 
-async function findArtist(name, env) {
+async function findArtist(name, env, requestedId) {
   const matches = await searchArtists(name, env);
-  if (matches.length !== 1) {
-    throw new Error(matches.length ? "Mehrere gleichnamige Spotify-Profile gefunden. Bitte über /api/artist-search?artist=" + encodeURIComponent(name) + " eindeutig zuordnen." : "Kein eindeutig passendes Spotify-Künstlerprofil gefunden.");
+  if (requestedId) {
+    const chosen = matches.find(item => item.id === requestedId);
+    if (!chosen) throw new Error("Das ausgewählte Spotify-Profil passt nicht exakt zum Künstlernamen. Bitte erneut auswählen.");
+    return chosen;
   }
+  if (matches.length > 1) {
+    const error = new Error("Mehrere gleichnamige Spotify-Profile gefunden.");
+    error.ambiguous = true;
+    error.matches = matches;
+    throw error;
+  }
+  if (!matches.length) throw new Error("Kein eindeutig passendes Spotify-Künstlerprofil gefunden.");
   return matches[0];
 }
 
@@ -83,7 +92,13 @@ async function albumHasArtistTrack(albumId, artistId, env) {
 async function artistReleases(url, env) {
   const name = url.searchParams.get("artist");
   if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
-  const artist = await findArtist(name, env);
+  let artist;
+  try {
+    artist = await findArtist(name, env, url.searchParams.get("artistId"));
+  } catch (error) {
+    if (error.ambiguous) return json({ error: error.message, ambiguous: true, matches: error.matches }, 409, env);
+    throw error;
+  }
   let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,appears_on&market=DE&limit=10";
   const all = [];
   let pages = 0;
