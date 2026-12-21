@@ -250,7 +250,7 @@ async function aiChat(request, env) {
     "Antworte hilfreich und selbstbewusst, aber niemals sicherer, als es die Daten erlauben.",
     "RAP-RADAR-DATEN (JSON):",
     JSON.stringify(context)
-  ].join("\\n");
+  ].join("\n");
   const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
