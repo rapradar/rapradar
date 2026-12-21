@@ -1,6 +1,9 @@
 // RAP-RADAR Spotify API Worker – Cloudflare deployment entry point.
 // Cloudflare rebuild trigger: latest syntax fix is on main.
 let tokenCache = { value: null, expiresAt: 0 };
+const spotifyResponseCache = new Map();
+const spotifyRequestsInFlight = new Map();
+const SPOTIFY_CACHE_TTL = 15 * 60 * 1000;
 
 const cors = (env) => ({
   "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
@@ -39,13 +42,35 @@ async function spotifyToken(env) {
 }
 
 async function spotify(path, env) {
-  const token = await spotifyToken(env);
-  const response = await fetch("https://api.spotify.com/v1" + path, {
-    headers: { "Authorization": "Bearer " + token }
-  });
-  const data = await response.json();
-  if (!response.ok) throw new Error("Spotify-API: " + (data.error?.message || response.status));
-  return data;
+  const key = String(path);
+  const cached = spotifyResponseCache.get(key);
+  if (cached && Date.now() < cached.expiresAt) return cached.data;
+  if (spotifyRequestsInFlight.has(key)) return await spotifyRequestsInFlight.get(key);
+
+  const requestPromise = (async () => {
+    const token = await spotifyToken(env);
+    const response = await fetch("https://api.spotify.com/v1" + path, {
+      headers: { "Authorization": "Bearer " + token }
+    });
+    const data = await response.json();
+    if (!response.ok) {
+      if (response.status === 429) {
+        const retryAfter = Number(response.headers.get("Retry-After") || 0);
+        const wait = retryAfter > 0 ? " Bitte warte etwa " + retryAfter + " Sekunden." : " Bitte warte einige Minuten.";
+        throw new Error("Spotify ist gerade ausgelastet (Rate-Limit)." + wait + " Bereits geladene Daten bleiben erhalten.");
+      }
+      throw new Error("Spotify-API: " + (data.error?.message || response.status));
+    }
+    spotifyResponseCache.set(key, { data, expiresAt: Date.now() + SPOTIFY_CACHE_TTL });
+    return data;
+  })();
+
+  spotifyRequestsInFlight.set(key, requestPromise);
+  try {
+    return await requestPromise;
+  } finally {
+    spotifyRequestsInFlight.delete(key);
+  }
 }
 
 async function searchArtists(name, env) {
