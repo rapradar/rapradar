@@ -48,13 +48,36 @@ async function spotify(path, env) {
   return data;
 }
 
-async function findArtist(name, env) {
+async function searchArtists(name, env) {
   const result = await spotify("/search?type=artist&limit=10&q=" + encodeURIComponent('artist:"' + name + '"'), env);
-  const exact = (result.artists?.items || []).filter(item => norm(item.name) === norm(name));
-  if (exact.length !== 1) {
-    throw new Error(exact.length ? "Mehrere gleichnamige Spotify-Profile gefunden. Dieses Profil muss manuell eindeutig zugeordnet werden." : "Kein eindeutig passendes Spotify-Künstlerprofil gefunden.");
+  return (result.artists?.items || []).filter(item => norm(item.name) === norm(name)).map(item => ({
+    id: item.id,
+    name: item.name,
+    followers: item.followers?.total || 0,
+    popularity: item.popularity || 0,
+    genres: item.genres || [],
+    image: item.images?.[0]?.url || null,
+    spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/artist/" + item.id)
+  }));
+}
+
+async function findArtist(name, env) {
+  const matches = await searchArtists(name, env);
+  if (matches.length !== 1) {
+    throw new Error(matches.length ? "Mehrere gleichnamige Spotify-Profile gefunden. Bitte über /api/artist-search?artist=" + encodeURIComponent(name) + " eindeutig zuordnen." : "Kein eindeutig passendes Spotify-Künstlerprofil gefunden.");
   }
-  return exact[0];
+  return matches[0];
+}
+
+async function albumHasArtistTrack(albumId, artistId, env) {
+  let next = "/albums/" + encodeURIComponent(albumId) + "/tracks?market=DE&limit=10";
+  let pages = 0;
+  while (next && pages++ < 10) {
+    const page = await spotify(next, env);
+    if ((page.items || []).some(track => (track.artists || []).some(credit => credit.id === artistId))) return true;
+    next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+  }
+  return false;
 }
 
 async function artistReleases(url, env) {
@@ -70,11 +93,18 @@ async function artistReleases(url, env) {
     next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
   }
   const seen = new Set();
-  const items = all.filter(item => {
+  const unique = all.filter(item => {
     if (!item.id || seen.has(item.id) || !["album", "single"].includes(item.album_type)) return false;
     seen.add(item.id);
     return true;
-  }).map(item => {
+  });
+  const verified = [];
+  for (const item of unique) {
+    const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);
+    if (isFeature && !(await albumHasArtistTrack(item.id, artist.id, env))) continue;
+    verified.push(item);
+  }
+  const items = verified.map(item => {
     const count = Number(item.total_tracks || 0);
     const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);
     const baseType = item.album_type === "album" ? "Album" : (count > 1 ? "EP / Single" : "Single");
@@ -181,6 +211,11 @@ export default {
     const url = new URL(request.url);
     try {
       if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.OPENAI_API_KEY }, 200, env);
+      if (url.pathname === "/api/artist-search" && request.method === "GET") {
+        const name = url.searchParams.get("artist");
+        if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
+        return json({ artist: name, matches: await searchArtists(name, env) }, 200, env);
+      }
       if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
       if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
