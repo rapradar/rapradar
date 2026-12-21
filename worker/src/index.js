@@ -59,7 +59,7 @@ async function artistReleases(url, env) {
   const name = url.searchParams.get("artist");
   if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
   const artist = await findArtist(name, env);
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single&market=DE&limit=50";
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,appears_on&market=DE&limit=50";
   const all = [];
   let pages = 0;
   while (next && pages++ < 20) {
@@ -74,7 +74,7 @@ async function artistReleases(url, env) {
     return true;
   }).map(item => {
     const count = Number(item.total_tracks || 0);
-    const type = item.album_type === "album" ? "Album" : (count > 1 ? "EP / Single" : "Single");
+    const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);\n    const baseType = item.album_type === "album" ? "Album" : (count > 1 ? "EP / Single" : "Single");\n    const type = isFeature ? "Feature · " + baseType : baseType;
     return {
       id: item.id,
       name: item.name,
