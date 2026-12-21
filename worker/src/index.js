@@ -213,17 +213,28 @@ async function trackDetails(url, env) {
 }
 
 
-async function searchSpotifyTracks(query, env) {
-  const result = await spotify("/search?type=track&limit=10&q=" + encodeURIComponent(query), env);
-  return (result.tracks?.items || []).map(track => ({
-    id: track.id,
-    name: track.name,
-    artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
-    album: track.album?.name || null,
-    release_date: track.album?.release_date || null,
-    release_date_precision: track.album?.release_date_precision || null,
-    spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
-  }));
+async function searchSpotifyTracks(query, env, maxPages = 1) {
+  const found = [];
+  const seen = new Set();
+  for (let page = 0; page < Math.min(5, Math.max(1, maxPages)); page++) {
+    const result = await spotify("/search?type=track&limit=10&offset=" + (page * 10) + "&q=" + encodeURIComponent(query), env);
+    const items = result.tracks?.items || [];
+    for (const track of items) {
+      if (!track.id || seen.has(track.id)) continue;
+      seen.add(track.id);
+      found.push({
+        id: track.id,
+        name: track.name,
+        artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
+        album: track.album?.name || null,
+        release_date: track.album?.release_date || null,
+        release_date_precision: track.album?.release_date_precision || null,
+        spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
+      });
+    }
+    if (items.length < 10) break;
+  }
+  return found;
 }
 
 async function spotifyAlbumForAI(id, env) {
@@ -345,9 +356,9 @@ async function aiChat(request, env) {
     "Wenn externe Websuche verfügbar ist und die Frage aktuelle Ankündigungen, Gerüchte, Touren oder Neuigkeiten betrifft, nutze research_web, falls die Spotify- und RAP-RADAR-Daten keine sichere Antwort liefern.",
     "Bei externer Recherche sage ausdrücklich: 'Ich habe außerhalb von RAP RADAR recherchiert.' Unterscheide offizielle Bestätigungen, Medienberichte und unbestätigte Gerüchte. Nenne Quellen mit anklickbaren Links im Format [Quellentitel](https://...).",
     "AKTUALITÄT:",
-    "- Du hast in diesem Endpunkt keinen Live-Webzugriff. Behaupte nicht, gerade Spotify, Kworb, News oder Social Media geprüft zu haben. Für brandaktuelle Fragen erkläre, dass die vorliegenden Daten dafür möglicherweise nicht aktuell genug sind.",
+    "- Behaupte niemals, externe Quellen geprüft zu haben, wenn research_web nicht tatsächlich aufgerufen wurde. Wenn das Recherchewerkzeug nicht verfügbar ist, sage offen, dass Live-Webrecherche hier noch nicht aktiviert ist.",
     "Wenn es um einen Song geht, nutze Spotify-Suchwerkzeuge, statt nur aus dem Gedächtnis zu antworten. Wenn du eine Track-ID hast, gib Songtitel als interne RAP-RADAR-Links aus: [Songtitel](rapradar-track:TRACK_ID). Verwende diese Linkform nur für echte Spotify-Track-IDs aus Werkzeugergebnissen.",
-    "Bei Fragen nach gemeinsamen Songs zweier Künstler suche gezielt mit beiden Künstlernamen in Spotify. Zähle nur Treffer, bei denen beide Künstler in den tatsächlichen Track-Credits stehen. Spotify-Suchergebnisse sind nicht zwingend vollständig; kennzeichne die Anzahl deshalb als gefundene Treffer und nicht als garantiert vollständige Gesamtzahl.",
+    "Bei Fragen nach gemeinsamen Songs zweier Künstler suche gezielt mit beiden Künstlernamen in Spotify und fordere bis zu 5 Suchseiten an. Zähle nur Treffer, bei denen beide Künstler in den tatsächlichen Track-Credits stehen. Spotify-Suchergebnisse sind nicht zwingend vollständig; kennzeichne die Anzahl deshalb als gefundene Treffer und nicht als garantiert vollständige Gesamtzahl.",
     "Bei Albumfragen lade mit get_spotify_album die Trackliste nach. Nenne Trackzahlen aus Spotify und verlinke gefundene Songs mit [Titel](rapradar-track:ID).",
     "Bei Fragen nach der Diskografie, dem ältesten Release oder dem ersten Album eines Künstlers nutze get_artist_discography. Falls ein Spotify-Profil bereits vom Nutzer ausgewählt wurde, verwende genau dieses Profil. Eigene Alben und Singles sind derzeit die zuverlässige Basis; Feature-Auftritte sind in dieser Diskografieansicht noch nicht vollständig enthalten.",
     "Antworte hilfreich und selbstbewusst, aber niemals sicherer, als es die Daten erlauben.",
@@ -356,7 +367,7 @@ async function aiChat(request, env) {
   ].join("\n");
 
   const tools = [
-    { type: "function", function: { name: "search_spotify_tracks", description: "Suche Songs in Spotify nach Titel, Künstler oder mehreren Künstlern. Nutze dies für Song-Suche, gemeinsame Songs und Veröffentlichungsdaten.", parameters: { type: "object", properties: { query: { type: "string", description: "Spotify-Suchanfrage, zum Beispiel artist:\"Reezy\" artist:\"Jazeek\"" } }, required: ["query"], additionalProperties: false } } },
+    { type: "function", function: { name: "search_spotify_tracks", description: "Suche Songs in Spotify nach Titel, Künstler oder mehreren Künstlern. Nutze dies für Song-Suche, gemeinsame Songs und Veröffentlichungsdaten.", parameters: { type: "object", properties: { query: { type: "string", description: "Spotify-Suchanfrage, zum Beispiel artist:\"Reezy\" artist:\"Jazeek\"" }, pages: { type: "integer", minimum: 1, maximum: 5, description: "Für gemeinsame Songs 5, für normale Suche 1." } }, required: ["query"], additionalProperties: false } } },
     { type: "function", function: { name: "get_spotify_album", description: "Lade Album-Metadaten und vollständige verfügbare Trackliste eines Spotify-Albums.", parameters: { type: "object", properties: { album_id: { type: "string" } }, required: ["album_id"], additionalProperties: false } } },
     { type: "function", function: { name: "get_spotify_track", description: "Lade Metadaten eines Songs anhand seiner Spotify-Track-ID, insbesondere Album und Veröffentlichungsdatum.", parameters: { type: "object", properties: { track_id: { type: "string" } }, required: ["track_id"], additionalProperties: false } } },
     { type: "function", function: { name: "get_artist_discography", description: "Lade die Spotify-Alben und Singles eines Künstlers. Nutze dies für Fragen nach ältesten Releases, Diskografie und Alben.", parameters: { type: "object", properties: { artist_name: { type: "string" } }, required: ["artist_name"], additionalProperties: false } } }
@@ -397,7 +408,7 @@ async function aiChat(request, env) {
       let result;
       try {
         if (call.function?.name === "search_spotify_tracks") {
-          result = (await searchSpotifyTracks(String(args.query || "").slice(0, 250), env)).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
+          result = (await searchSpotifyTracks(String(args.query || "").slice(0, 250), env, Number(args.pages || 1))).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
         } else if (call.function?.name === "get_spotify_album") {
           result = await spotifyAlbumForAI(String(args.album_id || ""), env);
           result.tracks = (result.tracks || []).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
