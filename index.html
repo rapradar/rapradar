@@ -219,12 +219,17 @@ async function openAlbum(a){
  $("albumTotal").textContent="Nicht verfügbar";$("streamDate").textContent="";$("streamNote").textContent="";show("album");
  try{
   const d=await api("/api/album?id="+encodeURIComponent(a.id));
-  const tracks=d.tracks||[],kworb=KWORB_STREAMS[artistNow]||null,rows=kworb?.songs||[];
-  const trackId=url=>{const m=String(url||"").match(/track\/([A-Za-z0-9]+)/);return m?m[1]:null;};
-  let matched=0,total=0;
+  Object.assign(a,{name:d.name||a.name,artists:d.artists||a.artists||[],release_date:d.release_date||a.release_date,total_tracks:d.total_tracks||a.total_tracks,rr_type:d.rr_type||a.rr_type,image:d.image||a.image,spotify_url:d.spotify_url||a.spotify_url});
+  $("albumTitle").textContent=a.name||"Release";
+  $("albumMeta").textContent=(a.artists||[]).map(x=>x.name).join(", ")+" · "+(a.release_date||"Datum nicht verfügbar");
+  $("albumCover").innerHTML=a.image?'<img src="'+esc(a.image)+'" alt="">':"";
+  const tracks=d.tracks||[],kworbEntries=Object.entries(KWORB_STREAMS);
+  const findKworbTrack=id=>{for(const [artist,source] of kworbEntries){const match=(source.songs||[]).find(row=>String(row.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===id);if(match)return {artist,source,match};}return null;};
+  let matched=0,total=0;const hitRows=[];
+  $("albumStats").innerHTML='<span>'+a.total_tracks+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+esc(a.release_date||"—")+'</span><span><a href="'+esc(a.spotify_url||"#")+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
   $("trackRows").innerHTML=tracks.map((t,i)=>{
-   const hit=rows.find(k=>trackId(k.url)===t.id);
-   if(hit){matched++;total+=Number(hit.streams)||0;}
+   const found=findKworbTrack(t.id),hit=found?.match;
+   if(hit){matched++;total+=Number(hit.streams)||0;hitRows.push(found);}
    const guests=(t.artists||[]).map(x=>x.name).filter(n=>!(a.artists||[]).some(z=>z.name===n));
    const link=t.spotify_url||("https://open.spotify.com/track/"+encodeURIComponent(t.id));
    return '<div class="track"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b><button class="track-open" data-track="'+esc(t.id)+'">'+esc(t.name)+'</button></b>'+(guests.length?'<small>feat. '+esc(guests.join(", "))+'</small>':"")+'</div><div class="streams">'+(hit?Number(hit.streams).toLocaleString("de-DE"):"–")+'<small>'+(hit&&hit.daily!=null?Number(hit.daily).toLocaleString("de-DE")+" täglich":"")+'</small></div></div>';
@@ -233,10 +238,11 @@ async function openAlbum(a){
 
   if(matched){
    $("albumTotal").textContent=total.toLocaleString("de-DE")+(matched<tracks.length?" · Teil-Summe":"");
-   $("streamDate").textContent="Kworb-Snapshot · "+(kworb.updated||"Datum nicht angegeben");
-   $("streamNote").textContent=matched+" von "+tracks.length+" Tracks über Spotify-Track-IDs zugeordnet. "+(matched===tracks.length?"Vollständige Zuordnung.":"Die Summe ist ausdrücklich nur eine Teil-Summe.");
+   const dates=[...new Set(hitRows.map(x=>x.source.updated).filter(Boolean))];
+   $("streamDate").textContent="Kworb-Snapshot · "+(dates.length===1?dates[0]:dates.length>1?"mehrere Datenstände":"Datum nicht angegeben");
+   $("streamNote").textContent=matched+" von "+tracks.length+" Tracks über exakte Spotify-Track-IDs zugeordnet. "+(matched===tracks.length?"Vollständige Zuordnung.":"Die Summe ist ausdrücklich nur eine Teil-Summe.");
   }else{
-   $("streamDate").textContent=kworb?"Kworb-Snapshot · "+(kworb.updated||"Datum nicht angegeben"):"Für diesen Artist keine Kworb-Songdaten eingebunden";
+   $("streamDate").textContent=hitRows.length?"Kworb-Snapshot":"Keine passenden Kworb-Songdaten";
    $("streamNote").textContent="Keine Kworb-Zeilen mit identischer Spotify-Track-ID gefunden. Es wird nicht anhand ähnlicher Songtitel geraten.";
   }
  }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar.</div>';$("streamNote").textContent=esc(e.message||"Spotify-Backend nicht erreichbar.");}
@@ -253,7 +259,7 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
  else if(b.dataset.tab==="features"){loadArtistFeatures(artistNow);}
  else $("artistUpcoming").style.display="block";
 });
-$("backAlbum").onclick=()=>show("artist");$("backTrack").onclick=()=>show(trackReturn);
+$("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 $("search").addEventListener("keydown",e=>{if(e.key!=="Enter")return;let q=e.target.value.trim().toLowerCase();if(!q)return;let a=ARTISTS.find(x=>x.toLowerCase().includes(q));if(a)openArtist(a);else{show("artists");$("artistGrid").innerHTML='<div class="release">Kein Artist aus deiner Liste gefunden.</div>';}});
 $("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
 const chatHistory=[];
@@ -261,12 +267,13 @@ function addBubble(role,text){
  const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");
  if(role==="user"){el.textContent=text;}
  else{
-  const pattern=/\[([^\]]+)\]\((rapradar-track:[A-Za-z0-9]+|https?:\/\/[^)]+)\)/g;
+  const pattern=/\[([^\]]+)\]\((rapradar-track:[A-Za-z0-9]+|rapradar-album:[A-Za-z0-9]+|https?:\/\/[^)]+)\)/g;
   let last=0,match;
   while((match=pattern.exec(String(text)))!==null){
    el.appendChild(document.createTextNode(String(text).slice(last,match.index)));
    const label=match[1],target=match[2],link=document.createElement("a");link.textContent=label;link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
    if(target.startsWith("rapradar-track:")){const trackId=target.slice("rapradar-track:".length);link.href="#";link.onclick=e=>{e.preventDefault();openTrack({id:trackId,name:label,artists:[]});};}
+   else if(target.startsWith("rapradar-album:")){const albumId=target.slice("rapradar-album:".length);link.href="#";link.onclick=e=>{e.preventDefault();openAlbum({id:albumId,name:label,artists:[],spotify_url:"https://open.spotify.com/album/"+albumId});};}
    else{link.href=target;link.target="_blank";link.rel="noopener noreferrer";}
    el.appendChild(link);last=pattern.lastIndex;
   }
