@@ -1,0 +1,7 @@
+name = "rap-radar-api"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+
+[vars]
+OPENAI_MODEL = "gpt-4.1-mini"
+ALLOWED_ORIGIN = "*"
