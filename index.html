@@ -118,19 +118,6 @@ function renderJazeekStreams(filter=""){
  const input=$("kworbSearch");if(input)input.addEventListener("input",()=>renderJazeekStreams(input.value));
 }
 function openArtist(a){artistNow=a;$("artistTitle").textContent=a;const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");}
-// Manuelle Formatkorrekturen für Projekte, die Apple Music teils nur als "Album" führt.
-// Die Tracklisten und Cover werden weiterhin direkt aus dem Musikkatalog geladen.
-const DISC_FORMATS={
- "Jazeek":{"1709":"Mixtape","BLACK (Remix)":"Single","BLACK":"Single","LET ME LOVE YOU":"Single","WER BIST DU DENN?":"Single","gimme luv <3":"Single","THUG LIFE":"Single","CDY":"Single","OYE!":"Single","Miami":"Single","Marbella":"Single"},
- "Reezy":{"Hot Gyal Summer":"EP","Nur damit Du weisst 2":"EP","No Album":"EP","Nur damit Du weisst":"EP","Quentin Quarantino":"EP","Tropfenemoji":"Mixtape","Feueremoji":"Mixtape","Nur damit du weisst 3":"EP"},
- "Pajel":{"Glocks & Roses":"EP","Seelenfrieden":"EP"},
- "PaulK":{"KALTER WESTEN":"EP","BONN CHANCE":"EP"},
- "Saliou":{},
- "Dardan":{"Hallo Deutschrap":"Mixtape","Hypnotize":"EP","Dardy Luther King":"EP","Dardy Luther King (Pt. I)":"EP","Dardy Luther King (Pt. II)":"EP","Emerald":"EP","Blackrock":"EP","Rush Hour":"EP"},
- "Aymen":{},
- "Amo":{"SSJ2":"Album","SSJ":"Album","Gangsta Chick":"Single","STRASSE":"Single","Red Bull Weiss":"Single","Juana":"Single","Puerto Rico":"Single","Mala Fama":"Single","Platz da":"Single","ONLY ONE":"Single","CASA CUBA":"Single","Testarossa":"Single"},
- "Nimo":{"Habeebeee":"Mixtape","Steinbock":"Mixtape","30 unter 30":"Mixtape","Emerald":"EP","Blackrock":"EP","Eins":"EP","Zwei":"EP","Drei":"EP","Vier":"EP","Jung & machen Geld":"EP","80er Film":"EP","Fünf":"EP","OnTouRage":"EP","I Hit You":"EP"}
-};
 async function loadAlbums(a){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Lade offizielle Spotify-Releases …</div>';
