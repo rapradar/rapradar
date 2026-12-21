@@ -272,6 +272,13 @@ async function aiChat(request, env) {
       total_tracks: item.total_tracks, spotify_url: item.spotify_url
     }));
   }
+  function kworbForTrack(trackId) {
+    for (const [artist, data] of Object.entries(raw.kworb || {})) {
+      const match = (data.songs || []).find(song => String(song.url || "").match(/track\/([A-Za-z0-9]+)/)?.[1] === trackId);
+      if (match) return { artist, streams: match.streams, daily: match.daily, updated: data.updated || null };
+    }
+    return null;
+  }
   const context = {
     artists: Array.isArray(raw.artists) ? raw.artists : [],
     specialReleases: Array.isArray(raw.special) ? raw.special : [],
@@ -349,12 +356,13 @@ async function aiChat(request, env) {
       let result;
       try {
         if (call.function?.name === "search_spotify_tracks") {
-          result = await searchSpotifyTracks(String(args.query || "").slice(0, 250), env);
+          result = (await searchSpotifyTracks(String(args.query || "").slice(0, 250), env)).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
         } else if (call.function?.name === "get_spotify_album") {
           result = await spotifyAlbumForAI(String(args.album_id || ""), env);
+          result.tracks = (result.tracks || []).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
         } else if (call.function?.name === "get_spotify_track") {
           const track = await spotify("/tracks/" + encodeURIComponent(String(args.track_id || "")) + "?market=DE", env);
-          result = { id: track.id, name: track.name, artists: (track.artists || []).map(x => x.name), release_date: track.album?.release_date || null, album: track.album?.name || null, album_id: track.album?.id || null, spotify_url: track.external_urls?.spotify || null };
+          result = { id: track.id, name: track.name, artists: (track.artists || []).map(x => x.name), release_date: track.album?.release_date || null, album: track.album?.name || null, album_id: track.album?.id || null, spotify_url: track.external_urls?.spotify || null, kworb: kworbForTrack(track.id) };
         } else {
           result = { error: "Unbekanntes Datenwerkzeug." };
         }
