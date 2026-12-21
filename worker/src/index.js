@@ -116,7 +116,7 @@ async function albumHasArtistTrack(albumId, artistId, env) {
 
 
 function normalizeArtistName(value) {
-  return String(value || "").normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  return String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 
 async function artistCollaborations(url, env) {
@@ -315,30 +315,6 @@ async function searchSpotifyTracks(query, env, maxPages = 1) {
   }
   return found;
 }
-
-async function spotifyAlbumForAI(id, env) {
-  const album = await spotify("/albums/" + encodeURIComponent(id) + "?market=DE", env);
-  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=10";
-  const tracks = [];
-  let pages = 0;
-  while (next && pages++ < 10) {
-    const page = await spotify(next, env);
-    tracks.push(...(page.items || []));
-    next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
-  }
-  return {
-    id: album.id, name: album.name, release_date: album.release_date,
-    total_tracks: album.total_tracks, album_type: album.album_type,
-    artists: (album.artists || []).map(x => x.name),
-    spotify_url: album.external_urls?.spotify || ("https://open.spotify.com/album/" + album.id),
-    tracks: tracks.map(track => ({
-      id: track.id, name: track.name, track_number: track.track_number,
-      artists: (track.artists || []).map(x => x.name),
-      spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
-    }))
-  };
-}
-
 
 async function externalWebResearch(query, env) {
   const response = await fetch("https://api.openai.com/v1/responses", {
