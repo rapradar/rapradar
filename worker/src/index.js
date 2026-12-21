@@ -212,6 +212,43 @@ async function trackDetails(url, env) {
   }, 200, env);
 }
 
+
+async function searchSpotifyTracks(query, env) {
+  const result = await spotify("/search?type=track&limit=10&q=" + encodeURIComponent(query), env);
+  return (result.tracks?.items || []).map(track => ({
+    id: track.id,
+    name: track.name,
+    artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
+    album: track.album?.name || null,
+    release_date: track.album?.release_date || null,
+    release_date_precision: track.album?.release_date_precision || null,
+    spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
+  }));
+}
+
+async function spotifyAlbumForAI(id, env) {
+  const album = await spotify("/albums/" + encodeURIComponent(id) + "?market=DE", env);
+  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=10";
+  const tracks = [];
+  let pages = 0;
+  while (next && pages++ < 10) {
+    const page = await spotify(next, env);
+    tracks.push(...(page.items || []));
+    next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+  }
+  return {
+    id: album.id, name: album.name, release_date: album.release_date,
+    total_tracks: album.total_tracks, album_type: album.album_type,
+    artists: (album.artists || []).map(x => x.name),
+    spotify_url: album.external_urls?.spotify || ("https://open.spotify.com/album/" + album.id),
+    tracks: tracks.map(track => ({
+      id: track.id, name: track.name, track_number: track.track_number,
+      artists: (track.artists || []).map(x => x.name),
+      spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
+    }))
+  };
+}
+
 async function aiChat(request, env) {
   if (!env.OPENAI_API_KEY) return json({ error: "KI-API-Schlüssel fehlt noch in den sicheren Worker-Secrets." }, 503, env);
   const body = await request.json();
@@ -266,23 +303,69 @@ async function aiChat(request, env) {
     "- Wenn die Daten keine sichere Antwort erlauben, sage genau, welche Information fehlt und welche Aussage trotzdem möglich ist.",
     "AKTUALITÄT:",
     "- Du hast in diesem Endpunkt keinen Live-Webzugriff. Behaupte nicht, gerade Spotify, Kworb, News oder Social Media geprüft zu haben. Für brandaktuelle Fragen erkläre, dass die vorliegenden Daten dafür möglicherweise nicht aktuell genug sind.",
+    "Wenn es um einen Song geht, nutze Spotify-Suchwerkzeuge, statt nur aus dem Gedächtnis zu antworten. Wenn du eine Track-ID hast, gib Songtitel als interne RAP-RADAR-Links aus: [Songtitel](rapradar-track:TRACK_ID). Verwende diese Linkform nur für echte Spotify-Track-IDs aus Werkzeugergebnissen.",
+    "Bei Fragen nach gemeinsamen Songs zweier Künstler suche gezielt mit beiden Künstlernamen in Spotify. Zähle nur Treffer, bei denen beide Künstler in den tatsächlichen Track-Credits stehen. Spotify-Suchergebnisse sind nicht zwingend vollständig; kennzeichne die Anzahl deshalb als gefundene Treffer und nicht als garantiert vollständige Gesamtzahl.",
+    "Bei Albumfragen lade mit get_spotify_album die Trackliste nach. Nenne Trackzahlen aus Spotify und verlinke gefundene Songs mit [Titel](rapradar-track:ID).",
     "Antworte hilfreich und selbstbewusst, aber niemals sicherer, als es die Daten erlauben.",
     "RAP-RADAR-DATEN (JSON):",
     JSON.stringify(context)
   ].join("\n");
-  const response = await fetch("https://api.openai.com/v1/chat/completions", {
-    method: "POST",
-    headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model: env.OPENAI_MODEL || "gpt-4.1-mini",
-      messages: [{ role: "system", content: system }, ...history, { role: "user", content: message }],
-      temperature: 0.3,
-      max_tokens: 1100
-    })
-  });
-  const data = await response.json();
-  if (!response.ok) return json({ error: "KI-Anfrage fehlgeschlagen: " + (data.error?.message || response.status) }, 502, env);
-  return json({ answer: data.choices?.[0]?.message?.content || "Ich konnte gerade keine Antwort erzeugen.", model: data.model || env.OPENAI_MODEL || "gpt-4.1-mini" }, 200, env);
+
+  const tools = [
+    { type: "function", function: { name: "search_spotify_tracks", description: "Suche Songs in Spotify nach Titel, Künstler oder mehreren Künstlern. Nutze dies für Song-Suche, gemeinsame Songs und Veröffentlichungsdaten.", parameters: { type: "object", properties: { query: { type: "string", description: "Spotify-Suchanfrage, zum Beispiel artist:\"Reezy\" artist:\"Jazeek\"" } }, required: ["query"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_spotify_album", description: "Lade Album-Metadaten und vollständige verfügbare Trackliste eines Spotify-Albums.", parameters: { type: "object", properties: { album_id: { type: "string" } }, required: ["album_id"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_spotify_track", description: "Lade Metadaten eines Songs anhand seiner Spotify-Track-ID, insbesondere Album und Veröffentlichungsdatum.", parameters: { type: "object", properties: { track_id: { type: "string" } }, required: ["track_id"], additionalProperties: false } } }
+  ];
+  const messages = [{ role: "system", content: system }, ...history, { role: "user", content: message }];
+  let finalText = "";
+  let usedTools = 0;
+  for (let round = 0; round < 4; round++) {
+    const response = await fetch("https://api.openai.com/v1/chat/completions", {
+      method: "POST",
+      headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        model: env.OPENAI_MODEL || "gpt-4.1-mini",
+        messages,
+        tools,
+        tool_choice: "auto",
+        temperature: 0.2,
+        max_tokens: 1200
+      })
+    });
+    const data = await response.json();
+    if (!response.ok) return json({ error: "KI-Anfrage fehlgeschlagen: " + (data.error?.message || response.status) }, 502, env);
+    const choice = data.choices?.[0]?.message;
+    if (!choice) break;
+    messages.push(choice);
+    const calls = choice.tool_calls || [];
+    if (!calls.length) { finalText = choice.content || ""; break; }
+    for (const call of calls) {
+      if (++usedTools > 6) {
+        messages.push({ role: "tool", tool_call_id: call.id, content: JSON.stringify({ error: "Maximale Anzahl an Datenabfragen für eine Antwort erreicht." }) });
+        continue;
+      }
+      let args = {};
+      try { args = JSON.parse(call.function?.arguments || "{}"); } catch {}
+      let result;
+      try {
+        if (call.function?.name === "search_spotify_tracks") {
+          result = await searchSpotifyTracks(String(args.query || "").slice(0, 250), env);
+        } else if (call.function?.name === "get_spotify_album") {
+          result = await spotifyAlbumForAI(String(args.album_id || ""), env);
+        } else if (call.function?.name === "get_spotify_track") {
+          const track = await spotify("/tracks/" + encodeURIComponent(String(args.track_id || "")) + "?market=DE", env);
+          result = { id: track.id, name: track.name, artists: (track.artists || []).map(x => x.name), release_date: track.album?.release_date || null, album: track.album?.name || null, album_id: track.album?.id || null, spotify_url: track.external_urls?.spotify || null };
+        } else {
+          result = { error: "Unbekanntes Datenwerkzeug." };
+        }
+      } catch (error) {
+        result = { error: error?.message || "Spotify-Daten konnten nicht geladen werden." };
+      }
+      messages.push({ role: "tool", tool_call_id: call.id, content: JSON.stringify(result) });
+    }
+  }
+  if (!finalText) finalText = "Ich konnte aus den verfügbaren Spotify-Daten gerade keine verlässliche Antwort bilden.";
+  return json({ answer: finalText, model: env.OPENAI_MODEL || "gpt-4.1-mini", tools_used: usedTools }, 200, env);
 }
 
 export default {
