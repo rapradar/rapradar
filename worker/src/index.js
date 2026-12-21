@@ -462,16 +462,24 @@ async function aiChat(request, env) {
         tools,
         tool_choice: "auto",
         temperature: 0.2,
-        max_tokens: 1200
+        max_tokens: 1200,
+        chat_template_kwargs: { enable_thinking: false }
       });
     } catch (error) {
       return json({ error: "Workers-AI-Anfrage fehlgeschlagen: " + (error?.message || "Unbekannter Fehler") }, 502, env);
     }
-    const choice = data.choices?.[0]?.message;
-    if (!choice) break;
+    const choice = data.choices?.[0]?.message || (data.response ? { role: "assistant", content: data.response, tool_calls: data.tool_calls || [] } : null);
+    if (!choice) {
+      return json({ error: "Das KI-Modell hat eine unerwartete Antwortstruktur geliefert.", debug: { model, responseKeys: Object.keys(data || {}) } }, 502, env);
+    }
     messages.push(choice);
     const calls = choice.tool_calls || [];
-    if (!calls.length) { finalText = choice.content || ""; break; }
+    if (!calls.length) {
+      finalText = typeof choice.content === "string" ? choice.content : "";
+      if (!finalText && typeof choice.reasoning === "string") finalText = choice.reasoning;
+      if (!finalText) return json({ error: "Das KI-Modell hat keine Textantwort zurückgegeben.", debug: { model } }, 502, env);
+      break;
+    }
     for (const call of calls) {
       if (++usedTools > 6) {
         messages.push({ role: "tool", tool_call_id: call.id, content: JSON.stringify({ error: "Maximale Anzahl an Datenabfragen für eine Antwort erreicht." }) });
