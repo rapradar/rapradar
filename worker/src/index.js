@@ -158,8 +158,7 @@ async function aiChat(request, env) {
     role: item.role === "assistant" ? "assistant" : "user",
     content: String(item.text || "").slice(0, 2500)
   }));
-  const system = "Du bist RAP RADAR AI, der Musik- und Deutschrap-Assistent der Website RAP RADAR. Antworte auf Deutsch, freundlich und klar. Nutze ausschließlich die bereitgestellten RAP-RADAR-Daten. Die Spotify-Diskografien im Kontext sind nur für Artists geladen, deren Profile bereits in dieser Sitzung geöffnet wurden; wenn ein Artist dort fehlt, sage das transparent. Erfinde keine Releases, Termine, Tracklisten oder Streams. Wenn Daten fehlen, sage das ausdrücklich. Kworb-Werte sind Snapshots mit Datenstand, keine Live-Werte. Die Datenbasis folgt als JSON:
-" + JSON.stringify(context);
+  const system = "Du bist RAP RADAR AI, der Musik- und Deutschrap-Assistent der Website RAP RADAR. Antworte auf Deutsch, freundlich und klar. Nutze ausschließlich die bereitgestellten RAP-RADAR-Daten. Die Spotify-Diskografien im Kontext sind nur für Artists geladen, deren Profile bereits in dieser Sitzung geöffnet wurden; wenn ein Artist dort fehlt, sage das transparent. Erfinde keine Releases, Termine, Tracklisten oder Streams. Wenn Daten fehlen, sage das ausdrücklich. Kworb-Werte sind Snapshots mit Datenstand, keine Live-Werte. Die Datenbasis folgt als JSON:\n" + JSON.stringify(context);
   const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
