@@ -124,7 +124,10 @@ async function artistReleases(url, env) {
     if (error.ambiguous) return json({ error: error.message, ambiguous: true, matches: error.matches }, 409, env);
     throw error;
   }
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,appears_on&market=DE&limit=10";
+  // Load the artist's own albums and singles first. Feature appearances
+  // are intentionally excluded here because verifying each one requires
+  // many extra Spotify requests and can trigger long rate limits.
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single&market=DE&limit=10";
   const all = [];
   let pages = 0;
   while (next && pages++ < 20) {
@@ -138,13 +141,7 @@ async function artistReleases(url, env) {
     seen.add(item.id);
     return true;
   });
-  const verified = [];
-  for (const item of unique) {
-    const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);
-    if (isFeature && !(await albumHasArtistTrack(item.id, artist.id, env))) continue;
-    verified.push(item);
-  }
-  const items = verified.map(item => {
+  const items = unique.map(item => {
     const count = Number(item.total_tracks || 0);
     const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);
     const baseType = item.album_type === "album" ? "Album" : (count > 1 ? "EP / Single" : "Single");
@@ -162,7 +159,7 @@ async function artistReleases(url, env) {
       spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
     };
   }).sort((a, b) => String(b.release_date).localeCompare(String(a.release_date)));
-  return json({ artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify }, items, source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
+  return json({ artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify }, items, note: "Schnellansicht: eigene Alben und Singles. Feature-Auftritte werden separat geladen, damit die Diskografie nicht durch viele Zusatzanfragen ausgebremst wird.", source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
 }
 
 async function albumDetails(url, env) {
