@@ -424,7 +424,7 @@ async function aiChat(request, env) {
           const artistUrl = new URL("https://rapradar.local/api/artist-releases?artist=" + encodeURIComponent(artistName) + (chosenId ? "&artistId=" + encodeURIComponent(chosenId) : ""));
           const artistResponse = await artistReleases(artistUrl, env);
           result = await artistResponse.json();
-          if (!artistResponse.ok) result = { error: result.error || "Künstler-Diskografie nicht verfügbar." };
+          if (!artistResponse.ok && !result.ambiguous) result = { error: result.error || "Künstler-Diskografie nicht verfügbar." };
         } else if (call.function?.name === "get_spotify_track") {
           const track = await spotify("/tracks/" + encodeURIComponent(String(args.track_id || "")) + "?market=DE", env);
           result = { id: track.id, name: track.name, artists: (track.artists || []).map(x => x.name), release_date: track.album?.release_date || null, album: track.album?.name || null, album_id: track.album?.id || null, spotify_url: track.external_urls?.spotify || null, kworb: kworbForTrack(track.id) };
