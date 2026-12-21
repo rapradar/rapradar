@@ -78,9 +78,7 @@ const CATALOG="https://itunes.apple.com";
 const APPLE_ARTIST_IDS={"Jazeek":1599246909,"Kane":1734041333,"Milano":1477956853,"Kalim":1399342801,"Saliou":353926641,"Amo":521956047};
 const VERIFIED_SONG_DATES={"jazeek|marbella":"14.11.2025"};
 function jsonp(url){return new Promise((resolve,reject)=>{const cb="rr_jsonp_"+Math.random().toString(36).slice(2);const script=document.createElement("script");let done=false;const finish=(err,data)=>{if(done)return;done=true;clearTimeout(timer);delete window[cb];script.remove();err?reject(err):resolve(data);};window[cb]=data=>finish(null,data);script.onerror=()=>finish(Error("Musikkatalog nicht erreichbar"));const timer=setTimeout(()=>finish(Error("Zeitüberschreitung beim Musikkatalog")),12000);script.src=url+(url.includes("?")?"&":"?")+"callback="+cb;document.head.appendChild(script);});}
-async function catalog(path){const u=new URL(path,"https://rap-radar.local");if(u.pathname.includes("/catalog/search")){const artist=u.searchParams.get("artist")||"";const entity=u.searchParams.get("entity")||"album";let d=await jsonp(CATALOG+"/search?term="+encodeURIComponent(artist)+"&entity="+encodeURIComponent(entity)+"&country=de&limit=200");
- d.results=(d.results||[]).filter(x=>entity==="song"?artistMatchesCatalog(x,artist,true):(!APPLE_ARTIST_IDS[artist]||Number(x.artistId)===APPLE_ARTIST_IDS[artist])&&isArtistCredit(x.artistName,artist));
- return d;}return await jsonp(CATALOG+"/lookup?id="+encodeURIComponent(u.searchParams.get("id")||"")+"&entity=song&limit=200");}
+async function catalog(path){const u=new URL(path,"https://rap-radar.local");if(u.pathname.includes("/catalog/search")){const artist=u.searchParams.get("artist")||"";let artistId=APPLE_ARTIST_IDS[artist];if(!artistId){const found=await jsonp(CATALOG+"/search?term="+encodeURIComponent(artist)+"&entity=musicArtist&country=de&limit=50");const exact=(found.results||[]).filter(x=>norm(x.artistName)===norm(artist));if(exact.length!==1)throw Error(exact.length?"Mehrere gleichnamige Künstlerprofile gefunden – bitte manuell prüfen.":"Kein eindeutig passendes Künstlerprofil gefunden.");artistId=Number(exact[0].artistId);if(!artistId)throw Error("Künstler-ID fehlt.");}const d=await jsonp(CATALOG+"/lookup?id="+artistId+"&entity=album&limit=200");d.results=(d.results||[]).filter(x=>x.wrapperType==="collection"&&Number(x.artistId)===artistId&&x.collectionType!=="Compilation");return d;}return await jsonp(CATALOG+"/lookup?id="+encodeURIComponent(u.searchParams.get("id")||"")+"&entity=song&limit=200");}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let currentView="home";function show(id,push=true){document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");if(push&&id!==currentView){history.pushState({view:id},"");}currentView=id;window.scrollTo({top:0,behavior:"smooth"});}window.addEventListener("popstate",e=>{const id=e.state?.view||"home";document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");currentView=id;});history.replaceState({view:"home"},"");
@@ -141,25 +139,11 @@ function artistMatchesCatalog(x,a,allowFeatures=false){if(!isArtistCredit(x.arti
 async function loadAlbums(a){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";$("artistAlbums").innerHTML='<div class="release">Lade Alben, EPs und Singles …</div>';
  try{
-  const [albums,songs]=await Promise.all([
-   catalog("/api/catalog/search?artist="+encodeURIComponent(a)+"&entity=album"),
-   catalog("/api/catalog/search?artist="+encodeURIComponent(a)+"&entity=song")
-  ]);
-  const items=[],seen=new Set();
-  for(const x of (albums.results||[])){
-   if(!artistMatchesCatalog(x,a,false)||x.collectionType==="Compilation"||!x.collectionId||seen.has(x.collectionId))continue;
-   seen.add(x.collectionId);items.push(x);
-  }
-  // Song-Suche ergänzt Singles und Feature-Releases, die in der Album-Suche fehlen.
-  // Mehrteilige Veröffentlichungen werden über ihre collectionId nur einmal geführt.
-  for(const t of (songs.results||[])){
-   if(!artistMatchesCatalog(t,a,true)||!t.collectionId||seen.has(t.collectionId)||!t.collectionName)continue;
-   if(t.collectionType==="Compilation")continue;
-   seen.add(t.collectionId);
-   items.push({...t,wrapperType:"collection",collectionName:t.collectionName,artistName:t.collectionArtist||t.artistName,trackCount:Number(t.trackCount)||1});
-  }
-  items.sort((x,y)=>new Date(y.releaseDate)-new Date(x.releaseDate));
-  $("artistAlbums").innerHTML=items.map((x,i)=>{const title=String(x.collectionName||"");const kind=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()]||(Number(x.trackCount)<=1?"Single":Number(x.trackCount)<=6?"EP":"Album");return `<button class="album" data-alb="${i}"><div class="cover"><img src="${esc(x.artworkUrl100?.replace("100x100","300x300")||"")}" alt=""></div><b>${esc(title)}</b><small>${kind} · ${new Date(x.releaseDate).toLocaleDateString("de-DE")} · ${x.trackCount} Tracks</small></button>`}).join("")||'<div class="release">Keine passenden Releases gefunden. Bitte später erneut versuchen.</div>';
+  const albums=await catalog("/api/catalog/search?artist="+encodeURIComponent(a)+"&entity=album");
+  const items=(albums.results||[]).filter(x=>x.collectionId&&x.collectionName);
+  const seen=new Set();const unique=items.filter(x=>!seen.has(x.collectionId)&&seen.add(x.collectionId));
+  unique.sort((x,y)=>new Date(y.releaseDate)-new Date(x.releaseDate));
+  $("artistAlbums").innerHTML=unique.map((x,i)=>{const title=String(x.collectionName||"");const kind=DISC_FORMATS[a]?.[title]||DISC_FORMATS[a]?.[title.toUpperCase()]||(Number(x.trackCount)<=1?"Single":Number(x.trackCount)<=6?"EP":"Album");return `<button class="album" data-alb="${i}"><div class="cover"><img src="${esc(x.artworkUrl100?.replace("100x100","300x300")||"")}" alt=""></div><b>${esc(title)}</b><small>${kind} · ${new Date(x.releaseDate).toLocaleDateString("de-DE")} · ${x.trackCount} Tracks</small></button>`}).join("")||'<div class="release">Keine passenden Releases gefunden. Bitte später erneut versuchen.</div>';
   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((b,i)=>b.onclick=()=>openAlbum(items[i]));
  }catch(e){$("artistAlbums").innerHTML='<div class="release">Apple-Music-Katalog gerade nicht erreichbar. Bitte Verbindung prüfen und erneut versuchen.</div>';}
 }
