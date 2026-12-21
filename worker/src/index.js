@@ -283,6 +283,7 @@ async function aiChat(request, env) {
     artists: Array.isArray(raw.artists) ? raw.artists : [],
     specialReleases: Array.isArray(raw.special) ? raw.special : [],
     loadedSpotifyDiscographies: spotifyCatalog,
+    selectedSpotifyArtistProfiles: raw.spotifyProfiles || {},
     kworb
   };
   const history = (Array.isArray(body.history) ? body.history : []).slice(-10).map(item => ({
@@ -313,6 +314,7 @@ async function aiChat(request, env) {
     "Wenn es um einen Song geht, nutze Spotify-Suchwerkzeuge, statt nur aus dem Gedächtnis zu antworten. Wenn du eine Track-ID hast, gib Songtitel als interne RAP-RADAR-Links aus: [Songtitel](rapradar-track:TRACK_ID). Verwende diese Linkform nur für echte Spotify-Track-IDs aus Werkzeugergebnissen.",
     "Bei Fragen nach gemeinsamen Songs zweier Künstler suche gezielt mit beiden Künstlernamen in Spotify. Zähle nur Treffer, bei denen beide Künstler in den tatsächlichen Track-Credits stehen. Spotify-Suchergebnisse sind nicht zwingend vollständig; kennzeichne die Anzahl deshalb als gefundene Treffer und nicht als garantiert vollständige Gesamtzahl.",
     "Bei Albumfragen lade mit get_spotify_album die Trackliste nach. Nenne Trackzahlen aus Spotify und verlinke gefundene Songs mit [Titel](rapradar-track:ID).",
+    "Bei Fragen nach der Diskografie, dem ältesten Release oder dem ersten Album eines Künstlers nutze get_artist_discography. Falls ein Spotify-Profil bereits vom Nutzer ausgewählt wurde, verwende genau dieses Profil. Eigene Alben und Singles sind derzeit die zuverlässige Basis; Feature-Auftritte sind in dieser Diskografieansicht noch nicht vollständig enthalten.",
     "Antworte hilfreich und selbstbewusst, aber niemals sicherer, als es die Daten erlauben.",
     "RAP-RADAR-DATEN (JSON):",
     JSON.stringify(context)
@@ -321,7 +323,8 @@ async function aiChat(request, env) {
   const tools = [
     { type: "function", function: { name: "search_spotify_tracks", description: "Suche Songs in Spotify nach Titel, Künstler oder mehreren Künstlern. Nutze dies für Song-Suche, gemeinsame Songs und Veröffentlichungsdaten.", parameters: { type: "object", properties: { query: { type: "string", description: "Spotify-Suchanfrage, zum Beispiel artist:\"Reezy\" artist:\"Jazeek\"" } }, required: ["query"], additionalProperties: false } } },
     { type: "function", function: { name: "get_spotify_album", description: "Lade Album-Metadaten und vollständige verfügbare Trackliste eines Spotify-Albums.", parameters: { type: "object", properties: { album_id: { type: "string" } }, required: ["album_id"], additionalProperties: false } } },
-    { type: "function", function: { name: "get_spotify_track", description: "Lade Metadaten eines Songs anhand seiner Spotify-Track-ID, insbesondere Album und Veröffentlichungsdatum.", parameters: { type: "object", properties: { track_id: { type: "string" } }, required: ["track_id"], additionalProperties: false } } }
+    { type: "function", function: { name: "get_spotify_track", description: "Lade Metadaten eines Songs anhand seiner Spotify-Track-ID, insbesondere Album und Veröffentlichungsdatum.", parameters: { type: "object", properties: { track_id: { type: "string" } }, required: ["track_id"], additionalProperties: false } } },
+    { type: "function", function: { name: "get_artist_discography", description: "Lade die Spotify-Alben und Singles eines Künstlers. Nutze dies für Fragen nach ältesten Releases, Diskografie und Alben.", parameters: { type: "object", properties: { artist_name: { type: "string" } }, required: ["artist_name"], additionalProperties: false } } }
   ];
   const messages = [{ role: "system", content: system }, ...history, { role: "user", content: message }];
   let finalText = "";
@@ -360,6 +363,13 @@ async function aiChat(request, env) {
         } else if (call.function?.name === "get_spotify_album") {
           result = await spotifyAlbumForAI(String(args.album_id || ""), env);
           result.tracks = (result.tracks || []).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
+        } else if (call.function?.name === "get_artist_discography") {
+          const artistName = String(args.artist_name || "").slice(0, 100);
+          const chosenId = raw.spotifyProfiles?.[artistName] || null;
+          const artistUrl = new URL("https://rapradar.local/api/artist-releases?artist=" + encodeURIComponent(artistName) + (chosenId ? "&artistId=" + encodeURIComponent(chosenId) : ""));
+          const artistResponse = await artistReleases(artistUrl, env);
+          result = await artistResponse.json();
+          if (!artistResponse.ok) result = { error: result.error || "Künstler-Diskografie nicht verfügbar." };
         } else if (call.function?.name === "get_spotify_track") {
           const track = await spotify("/tracks/" + encodeURIComponent(String(args.track_id || "")) + "?market=DE", env);
           result = { id: track.id, name: track.name, artists: (track.artists || []).map(x => x.name), release_date: track.album?.release_date || null, album: track.album?.name || null, album_id: track.album?.id || null, spotify_url: track.external_urls?.spotify || null, kworb: kworbForTrack(track.id) };
