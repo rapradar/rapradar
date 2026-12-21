@@ -255,7 +255,7 @@ function addBubble(role,text){
  $("chatLog").appendChild(el);$("chatLog").scrollTop=$("chatLog").scrollHeight;
 }
 
-function normalizeArtistForSearch(value){return String(value||"").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");}
+function normalizeArtistForSearch(value){return String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");}
 function collaborationArtistsFromQuestion(question){
  const q=normalizeArtistForSearch(question);
  const found=ARTISTS.filter(name=>{const n=normalizeArtistForSearch(name);return n.length>=3&&q.includes(n);});
@@ -263,24 +263,24 @@ function collaborationArtistsFromQuestion(question){
  return unique.length>=2?unique.slice(0,2):null;
 }
 async function answerCollaborationQuestion(question){
- if(!/(gemeinsam|zusammen|miteinander|collab|feature|feat\\.?)/i.test(question))return null;
+ if(!/(gemeinsam|zusammen|miteinander|collab|feature|feat\.?)/i.test(question))return null;
  const pair=collaborationArtistsFromQuestion(question);if(!pair)return null;
  const [artist1,artist2]=pair;
  const id1=localStorage.getItem("rr-spotify-artist:"+artist1.toLowerCase())||"";
  const id2=localStorage.getItem("rr-spotify-artist:"+artist2.toLowerCase())||"";
  const url="/api/collaborations?artist1="+encodeURIComponent(artist1)+"&artist2="+encodeURIComponent(artist2)+(id1?"&artistId1="+encodeURIComponent(id1):"")+(id2?"&artistId2="+encodeURIComponent(id2):"");
  const data=await api(url);
- let answer="**"+artist1+" × "+artist2+"**\\n\\nIch habe **"+data.found_count+" gemeinsame Songs** in den durchsuchten Spotify-Ergebnissen gefunden. Geprüft wurden "+data.search_results_checked+" Suchtreffer.\\n\\n";
+ let answer="**"+artist1+" × "+artist2+"**\n\nIch habe **"+data.found_count+" gemeinsame Songs** in den durchsuchten Spotify-Ergebnissen gefunden. Geprüft wurden "+data.search_results_checked+" Suchtreffer.\n\n";
  if(data.tracks.length){
   answer+=data.tracks.map((track,index)=>{
    let line=(index+1)+". ["+track.name+"](rapradar-track:"+track.id+")";
    if(track.release_date)line+=" · "+track.release_date;
-   const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
+   const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
    if(hit)line+=" · "+Number(hit.match.streams).toLocaleString("de-DE")+" Streams (Kworb, "+(hit.source.updated||"Datenstand unbekannt")+")";
    return line;
-  }).join("\\n");
+  }).join("\n");
  }else answer+="In den geprüften Ergebnissen wurde kein gemeinsamer Song mit beiden Künstlern in den Track-Credits gefunden.";
- answer+="\\n\\n_Hinweis: Das ist die Zahl der gefundenen Treffer, keine garantierte vollständige Zählung der gesamten Karriere._";
+ answer+="\n\n_Hinweis: Das ist die Zahl der gefundenen Treffer, keine garantierte vollständige Zählung der gesamten Karriere._";
  return answer;
 }
 async function sendChat(){
