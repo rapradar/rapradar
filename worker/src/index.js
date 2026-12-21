@@ -249,6 +249,39 @@ async function spotifyAlbumForAI(id, env) {
   };
 }
 
+
+async function externalWebResearch(query, env) {
+  const response = await fetch("https://api.openai.com/v1/responses", {
+    method: "POST",
+    headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: env.OPENAI_RESEARCH_MODEL || "gpt-6.3-astra",
+      tools: [{ type: "web_search", search_context_size: "medium" }],
+      max_tool_calls: 4,
+      input: "Recherchiere aktuell und quellenbasiert für RAP RADAR. Frage: " + String(query || "").slice(0, 1000) + "\nBevorzuge offizielle Künstler-, Label- und Streaming-Plattform-Quellen. Trenne bestätigte Ankündigungen klar von Gerüchten. Nenne Veröffentlichungsdaten nur, wenn sie durch Quellen gestützt sind. Gib eine kurze Zusammenfassung und die verwendeten Quellen mit URL und Titel an."
+    })
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error("Externe Recherche nicht verfügbar: " + (data.error?.message || response.status));
+  const output = data.output || [];
+  const textParts = [];
+  const sources = [];
+  for (const item of output) {
+    if (item.type !== "message") continue;
+    for (const content of (item.content || [])) {
+      if (content.type === "output_text" && content.text) {
+        textParts.push(content.text);
+        for (const annotation of (content.annotations || [])) {
+          if (annotation.type === "url_citation" && annotation.url) {
+            sources.push({ title: annotation.title || annotation.url, url: annotation.url });
+          }
+        }
+      }
+    }
+  }
+  return { summary: textParts.join("\n"), sources: sources.filter((source, index, all) => all.findIndex(x => x.url === source.url) === index) };
+}
+
 async function aiChat(request, env) {
   if (!env.OPENAI_API_KEY) return json({ error: "KI-API-Schlüssel fehlt noch in den sicheren Worker-Secrets." }, 503, env);
   const body = await request.json();
@@ -309,6 +342,8 @@ async function aiChat(request, env) {
     "- Bei Künstlervergleichen nenne zuerst das Ergebnis, danach die wichtigsten Zahlen und Einschränkungen.",
     "- Wenn die Frage mehrere mögliche Bedeutungen hat, stelle eine kurze Rückfrage, statt zu raten.",
     "- Wenn die Daten keine sichere Antwort erlauben, sage genau, welche Information fehlt und welche Aussage trotzdem möglich ist.",
+    "Wenn externe Websuche verfügbar ist und die Frage aktuelle Ankündigungen, Gerüchte, Touren oder Neuigkeiten betrifft, nutze research_web, falls die Spotify- und RAP-RADAR-Daten keine sichere Antwort liefern.",
+    "Bei externer Recherche sage ausdrücklich: 'Ich habe außerhalb von RAP RADAR recherchiert.' Unterscheide offizielle Bestätigungen, Medienberichte und unbestätigte Gerüchte. Nenne Quellen mit anklickbaren Links im Format [Quellentitel](https://...).",
     "AKTUALITÄT:",
     "- Du hast in diesem Endpunkt keinen Live-Webzugriff. Behaupte nicht, gerade Spotify, Kworb, News oder Social Media geprüft zu haben. Für brandaktuelle Fragen erkläre, dass die vorliegenden Daten dafür möglicherweise nicht aktuell genug sind.",
     "Wenn es um einen Song geht, nutze Spotify-Suchwerkzeuge, statt nur aus dem Gedächtnis zu antworten. Wenn du eine Track-ID hast, gib Songtitel als interne RAP-RADAR-Links aus: [Songtitel](rapradar-track:TRACK_ID). Verwende diese Linkform nur für echte Spotify-Track-IDs aus Werkzeugergebnissen.",
@@ -326,6 +361,9 @@ async function aiChat(request, env) {
     { type: "function", function: { name: "get_spotify_track", description: "Lade Metadaten eines Songs anhand seiner Spotify-Track-ID, insbesondere Album und Veröffentlichungsdatum.", parameters: { type: "object", properties: { track_id: { type: "string" } }, required: ["track_id"], additionalProperties: false } } },
     { type: "function", function: { name: "get_artist_discography", description: "Lade die Spotify-Alben und Singles eines Künstlers. Nutze dies für Fragen nach ältesten Releases, Diskografie und Alben.", parameters: { type: "object", properties: { artist_name: { type: "string" } }, required: ["artist_name"], additionalProperties: false } } }
   ];
+  if (env.OPENAI_WEB_SEARCH_ENABLED === "true") {
+    tools.push({ type: "function", function: { name: "research_web", description: "Recherchiere aktuelle Informationen außerhalb von RAP RADAR im Internet, insbesondere offizielle Release-Ankündigungen und Neuigkeiten. Nutze dies, wenn die internen Daten nicht ausreichen.", parameters: { type: "object", properties: { query: { type: "string" } }, required: ["query"], additionalProperties: false } } });
+  }
   const messages = [{ role: "system", content: system }, ...history, { role: "user", content: message }];
   let finalText = "";
   let usedTools = 0;
@@ -363,6 +401,12 @@ async function aiChat(request, env) {
         } else if (call.function?.name === "get_spotify_album") {
           result = await spotifyAlbumForAI(String(args.album_id || ""), env);
           result.tracks = (result.tracks || []).map(track => ({ ...track, kworb: kworbForTrack(track.id) }));
+        } else if (call.function?.name === "research_web") {
+          if (env.OPENAI_WEB_SEARCH_ENABLED !== "true") {
+            result = { error: "Externe Recherche ist auf diesem RAP-RADAR-Worker noch nicht freigeschaltet." };
+          } else {
+            result = await externalWebResearch(String(args.query || "").slice(0, 1000), env);
+          }
         } else if (call.function?.name === "get_artist_discography") {
           const artistName = String(args.artist_name || "").slice(0, 100);
           const chosenId = raw.spotifyProfiles?.[artistName] || null;
