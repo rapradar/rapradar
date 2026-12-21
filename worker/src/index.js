@@ -1,0 +1,180 @@
+let tokenCache = { value: null, expiresAt: 0 };
+
+const cors = (env) => ({
+  "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
+  "Access-Control-Allow-Methods": "GET,POST,OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type",
+  "Content-Type": "application/json; charset=utf-8",
+  "Cache-Control": "no-store"
+});
+
+function json(data, status, env) {
+  return new Response(JSON.stringify(data), { status: status || 200, headers: cors(env) });
+}
+
+function norm(value) {
+  return String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+async function spotifyToken(env) {
+  if (!env.SPOTIFY_CLIENT_ID || !env.SPOTIFY_CLIENT_SECRET) {
+    throw new Error("Spotify-Zugangsdaten fehlen auf dem Server.");
+  }
+  if (tokenCache.value && Date.now() < tokenCache.expiresAt - 60000) return tokenCache.value;
+  const credentials = btoa(env.SPOTIFY_CLIENT_ID + ":" + env.SPOTIFY_CLIENT_SECRET);
+  const response = await fetch("https://accounts.spotify.com/api/token", {
+    method: "POST",
+    headers: {
+      "Authorization": "Basic " + credentials,
+      "Content-Type": "application/x-www-form-urlencoded"
+    },
+    body: "grant_type=client_credentials"
+  });
+  const data = await response.json();
+  if (!response.ok || !data.access_token) throw new Error("Spotify-Anmeldung fehlgeschlagen: " + (data.error_description || data.error || response.status));
+  tokenCache = { value: data.access_token, expiresAt: Date.now() + (data.expires_in || 3600) * 1000 };
+  return tokenCache.value;
+}
+
+async function spotify(path, env) {
+  const token = await spotifyToken(env);
+  const response = await fetch("https://api.spotify.com/v1" + path, {
+    headers: { "Authorization": "Bearer " + token }
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error("Spotify-API: " + (data.error?.message || response.status));
+  return data;
+}
+
+async function findArtist(name, env) {
+  const result = await spotify("/search?type=artist&limit=50&q=" + encodeURIComponent('artist:"' + name + '"'), env);
+  const exact = (result.artists?.items || []).filter(item => norm(item.name) === norm(name));
+  if (exact.length !== 1) {
+    throw new Error(exact.length ? "Mehrere gleichnamige Spotify-Profile gefunden. Dieses Profil muss manuell eindeutig zugeordnet werden." : "Kein eindeutig passendes Spotify-Künstlerprofil gefunden.");
+  }
+  return exact[0];
+}
+
+async function artistReleases(url, env) {
+  const name = url.searchParams.get("artist");
+  if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
+  const artist = await findArtist(name, env);
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single&market=DE&limit=50";
+  const all = [];
+  let pages = 0;
+  while (next && pages++ < 20) {
+    const page = await spotify(next.replace("https://api.spotify.com/v1", ""), env);
+    all.push(...(page.items || []));
+    next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+  }
+  const seen = new Set();
+  const items = all.filter(item => {
+    if (!item.id || seen.has(item.id) || !["album", "single"].includes(item.album_type)) return false;
+    seen.add(item.id);
+    return true;
+  }).map(item => {
+    const count = Number(item.total_tracks || 0);
+    const type = item.album_type === "album" ? "Album" : (count > 1 ? "EP / Single" : "Single");
+    return {
+      id: item.id,
+      name: item.name,
+      album_type: item.album_type,
+      rr_type: type,
+      release_date: item.release_date,
+      release_date_precision: item.release_date_precision,
+      total_tracks: count,
+      artists: (item.artists || []).map(x => ({ id: x.id, name: x.name })),
+      image: item.images?.[0]?.url || null,
+      spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
+    };
+  }).sort((a, b) => String(b.release_date).localeCompare(String(a.release_date)));
+  return json({ artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify }, items, source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
+}
+
+async function albumDetails(url, env) {
+  const id = url.searchParams.get("id");
+  if (!id || !/^[A-Za-z0-9]+$/.test(id)) return json({ error: "Ungültige Spotify-Album-ID." }, 400, env);
+  const album = await spotify("/albums/" + encodeURIComponent(id) + "?market=DE", env);
+  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=50";
+  const tracks = [];
+  let pages = 0;
+  while (next && pages++ < 10) {
+    const page = await spotify(next, env);
+    tracks.push(...(page.items || []));
+    next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+  }
+  return json({
+    id: album.id,
+    name: album.name,
+    release_date: album.release_date,
+    total_tracks: album.total_tracks,
+    rr_type: album.album_type === "album" ? "Album" : (album.total_tracks > 1 ? "EP / Single" : "Single"),
+    artists: (album.artists || []).map(x => ({ id: x.id, name: x.name })),
+    image: album.images?.[0]?.url || null,
+    spotify_url: album.external_urls?.spotify || ("https://open.spotify.com/album/" + album.id),
+    tracks: tracks.map(track => ({
+      id: track.id,
+      name: track.name,
+      track_number: track.track_number,
+      artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
+      spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
+    }))
+  }, 200, env);
+}
+
+async function aiChat(request, env) {
+  if (!env.OPENAI_API_KEY) return json({ error: "KI-API-Schlüssel fehlt noch in den sicheren Worker-Secrets." }, 503, env);
+  const body = await request.json();
+  const message = String(body.message || "").slice(0, 4000);
+  if (!message) return json({ error: "Nachricht fehlt." }, 400, env);
+  const raw = body.context || {};
+  const kworb = {};
+  for (const [artist, data] of Object.entries(raw.kworb || {})) {
+    kworb[artist] = {
+      updated: data.updated,
+      total: data.total,
+      daily: data.daily,
+      tracks: data.tracks,
+      topSongs: (data.songs || []).slice(0, 25).map(x => ({ title: x.title, streams: x.streams, daily: x.daily, spotifyTrackUrl: x.url, feature: x.feature }))
+    };
+  }
+  const context = {
+    artists: Array.isArray(raw.artists) ? raw.artists : [],
+    specialReleases: Array.isArray(raw.special) ? raw.special : [],
+    kworb
+  };
+  const history = (Array.isArray(body.history) ? body.history : []).slice(-10).map(item => ({
+    role: item.role === "assistant" ? "assistant" : "user",
+    content: String(item.text || "").slice(0, 2500)
+  }));
+  const system = "Du bist RAP RADAR AI, der Musik- und Deutschrap-Assistent der Website RAP RADAR. Antworte auf Deutsch, freundlich und klar. Nutze ausschließlich die bereitgestellten RAP-RADAR-Daten. Erfinde keine Releases, Termine, Tracklisten oder Streams. Wenn Daten fehlen, sage das ausdrücklich. Kworb-Werte sind Snapshots mit Datenstand, keine Live-Werte. Die Datenbasis folgt als JSON:\n" + JSON.stringify(context);
+  const response = await fetch("https://api.openai.com/v1/chat/completions", {
+    method: "POST",
+    headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: env.OPENAI_MODEL || "gpt-4.1-mini",
+      messages: [{ role: "system", content: system }, ...history, { role: "user", content: message }],
+      temperature: 0.3,
+      max_tokens: 700
+    })
+  });
+  const data = await response.json();
+  if (!response.ok) return json({ error: "KI-Anfrage fehlgeschlagen: " + (data.error?.message || response.status) }, 502, env);
+  return json({ answer: data.choices?.[0]?.message?.content || "Ich konnte gerade keine Antwort erzeugen.", model: data.model || env.OPENAI_MODEL || "gpt-4.1-mini" }, 200, env);
+}
+
+export default {
+  async fetch(request, env) {
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(env) });
+    const url = new URL(request.url);
+    try {
+      if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.OPENAI_API_KEY }, 200, env);
+      if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
+      if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
+      if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
+      return json({ error: "Route nicht gefunden." }, 404, env);
+    } catch (error) {
+      return json({ error: error?.message || "Unbekannter Serverfehler." }, 502, env);
+    }
+  }
+};
