@@ -422,7 +422,7 @@ async function aiChat(request, env) {
     "- Für den erfolgreichsten Song eines Albums nutze die mitgelieferten Kworb-Werte der Albumtracks. Wenn kein Track einen Streamwert hat, sage das statt zu raten.",
     "- Für erste/älteste Releases lade get_artist_discography und sortiere nach Veröffentlichungsdatum aufsteigend. Beachte, dass Spotify hier eigene Alben und Singles liefert, nicht alle Features oder jede historische Veröffentlichung.",
     "- Für Gastauftritte nutze get_artist_features; für gemeinsame Songs nutze find_artist_collaborations. Kennzeichne deren Suchergebnisse als nicht garantiert vollständig.",
-    "- Verlinke konkrete Songs im Format [Songtitel](rapradar-track:SPOTIFY_TRACK_ID). Verlinke Alben mit normalen Spotify-URLs, sofern kein interner Album-Link verfügbar ist.",
+    "- Verlinke konkrete Songs im Format [Songtitel](rapradar-track:SPOTIFY_TRACK_ID). Verlinke konkrete Alben intern im Format [Albumtitel](rapradar-album:SPOTIFY_ALBUM_ID), wenn die Album-ID aus einem Werkzeugergebnis vorliegt; so öffnet sich das RAP-RADAR-Albumprofil.",
     "ANALYSE:",
     "- Du darfst aus den gelieferten Zahlen einfache Summen, Differenzen, Anteile und Ranglisten berechnen. Rechne sorgfältig und zeige kurz, worauf das Ergebnis basiert.",
     "- Bei Fragen wie 'erfolgreichster Song' nutze nur die gelieferten Streamwerte und sage, ob du die Kworb-Auswahl oder eine vollständige Rangliste meinst.",
