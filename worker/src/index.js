@@ -1,3 +1,4 @@
+// RAP-RADAR Spotify API Worker – Cloudflare deployment entry point.
 let tokenCache = { value: null, expiresAt: 0 };
 
 const cors = (env) => ({
