@@ -53,14 +53,14 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 <div class="searchbox"><span>⌕</span><input id="search" placeholder="Artist, Song oder Album suchen …"></div>
 <div class="tiles">
 <button class="tile" data-open="current"><div class="glyph">♫</div><div><h2>Aktuelle Releases</h2><p>Songs am nächsten Release-Freitag</p><div class="num" id="currentCount">Lade …</div></div></button>
-<button class="tile" data-open="artists"><div class="glyph">◫</div><div><h2>Artists</h2><p>Deine Künstler im Überblick</p><div class="num">34 Künstler</div></div></button>
+<button class="tile" data-open="artists"><div class="glyph">◫</div><div><h2>Artists</h2><p>Deine Künstler im Überblick</p><div class="num">35 Künstler</div></div></button>
 <button class="tile" data-open="special"><div class="glyph">✳</div><div><h2>Sonderreleases</h2><p>Alben, EPs & besondere Projekte</p><div class="num" id="specialCount">Ankündigungen</div></div></button>
 <button class="tile" data-open="concerts"><div class="glyph">⌁</div><div><h2>Konzerte</h2><p>Touren & Live-Termine</p><div class="num" id="concertCount">Termine</div></div></button>
 </div>
 <div class="section"><div class="sectionhead"><h3>Als Nächstes</h3><small>Nur bestätigte Song-Releases</small></div><div id="nextSongs" class="mini-list"></div></div>
 </main>
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
-<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">34 Künstler · Profil, Timeline & Diskografie</p><div id="artistGrid" class="artistgrid"></div></section>
+<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">35 Künstler · Profil, Timeline & Diskografie</p><div id="artistGrid" class="artistgrid"></div></section>
 <section id="artist" class="view"><button class="back" data-backartists>← Artists</button><h1 class="viewtitle" id="artistTitle"></h1><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
@@ -75,7 +75,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 <script src="./config.js"></script>
 <script>
 const SPOTIFY_CATALOG_CACHE={};
-const ARTISTS=["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
+const ARTISTS=["CAVE","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
 const SPECIAL=[
 {artist:"Boondawg",title:"GODSPEED",date:"Kein bestätigtes Datum",status:"Angekündigt",info:"Albumprojekt angekündigt · Datum noch offen"},
 {artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"Januar 2027 · Datum widersprüchlich",status:"Angekündigt",info:"Amazon Music nennt 08.01.; weitere Katalog-/Release-Seiten nennen 22.01.2027."},
