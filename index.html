@@ -237,7 +237,22 @@ $("backAlbum").onclick=()=>show("artist");$("backTrack").onclick=()=>show(trackR
 $("search").addEventListener("keydown",e=>{if(e.key!=="Enter")return;let q=e.target.value.trim().toLowerCase();if(!q)return;let a=ARTISTS.find(x=>x.toLowerCase().includes(q));if(a)openArtist(a);else{show("artists");$("artistGrid").innerHTML='<div class="release">Kein Artist aus deiner Liste gefunden.</div>';}});
 $("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
 const chatHistory=[];
-function addBubble(role,text){const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");el.textContent=text;$("chatLog").appendChild(el);$("chatLog").scrollTop=$("chatLog").scrollHeight;}
+function addBubble(role,text){
+ const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");
+ if(role==="user"){el.textContent=text;}
+ else{
+  const pattern=/\\[([^\\]]+)\\]\\(rapradar-track:([A-Za-z0-9]+)\\)/g;
+  let last=0,match;
+  while((match=pattern.exec(String(text)))!==null){
+   el.appendChild(document.createTextNode(String(text).slice(last,match.index)));
+   const link=document.createElement("a");link.href="#";link.textContent=match[1];link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
+   link.onclick=e=>{e.preventDefault();openTrack({id:match[2],name:match[1],artists:[]});};
+   el.appendChild(link);last=pattern.lastIndex;
+  }
+  el.appendChild(document.createTextNode(String(text).slice(last)));
+ }
+ $("chatLog").appendChild(el);$("chatLog").scrollTop=$("chatLog").scrollHeight;
+}
 async function sendChat(){
  const q=$("aiQ").value.trim();if(!q)return;
  $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
