@@ -455,7 +455,7 @@ async function aiChat(request, env) {
   let usedTools = 0;
   for (let round = 0; round < 4; round++) {
     let data;
-    const model = env.WORKERS_AI_MODEL || "@cf/meta/llama-3.1-8b-instruct";
+    const model = env.WORKERS_AI_MODEL || "@cf/google/gemma-4-26b-a4b-it";
     try {
       data = await env.AI.run(model, {
         messages,
@@ -525,7 +525,7 @@ async function aiChat(request, env) {
     }
   }
   if (!finalText) finalText = "Ich konnte aus den verfügbaren Spotify-Daten gerade keine verlässliche Antwort bilden.";
-  return json({ answer: finalText, model: env.WORKERS_AI_MODEL || "@cf/meta/llama-3.1-8b-instruct", provider: "Cloudflare Workers AI", tools_used: usedTools }, 200, env);
+  return json({ answer: finalText, model: env.WORKERS_AI_MODEL || "@cf/google/gemma-4-26b-a4b-it", provider: "Cloudflare Workers AI", tools_used: usedTools }, 200, env);
 }
 
 export default {
