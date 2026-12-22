@@ -95,6 +95,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 .artist-card-info b{font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .artist-card-info small{font-size:11px;color:#aeb2b8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .artist-directory-status{font-size:12px;color:#aeb2b8;margin:0 0 15px}
+.artist-tools{margin:0 0 16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.artist-tools .pillbtn{border:1px solid var(--line);border-radius:9px;color:var(--ink);font-weight:700}.artist-tools .stream-note{margin:9px 0 0;line-height:1.5}
 .refresh-icon{display:inline-block;font-size:17px;line-height:1;vertical-align:-1px;margin-right:5px}
 .iconbtn.refreshing .refresh-icon{animation:rr-spin .8s linear infinite}
 .iconbtn.refresh-success{background:#29352a;border-color:#718366;color:#d6e2c6}
@@ -249,6 +250,12 @@ async function loadKworbLive(a){
 }
 const KWORB_CACHE_KEY="rr-kworb-stats-v1";
 function readKworbCache(name){try{return JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}")[name]||null;}catch(_){return null;}}
+function refreshArtistCardsFromStorage(){
+ let rows=[];try{rows=JSON.parse(localStorage.getItem("rr-spotify-directory-v2")||"[]");}catch(_){}
+ const byName=new Map(rows.map(x=>[norm(x.name),x]));
+ for(const name of ARTISTS){try{const saved=JSON.parse(localStorage.getItem("rr-spotify-profile:"+name.toLowerCase())||"null");if(saved?.id&&!byName.has(norm(name)))byName.set(norm(name),{name,matches:[saved],status:"matched"});}catch(_){}}
+ renderArtistCards(ARTISTS.map(name=>byName.get(norm(name))||({name,matches:[],status:"error"})));
+}
 function writeKworbCache(name,data){try{const all=JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}");all[name]=data;localStorage.setItem(KWORB_CACHE_KEY,JSON.stringify(all));}catch(_){}}
 function fmtCompactStreams(n){n=Number(n)||0;return n>=1e9?(n/1e9).toFixed(2).replace(".",",")+" Mrd.":n>=1e6?(n/1e6).toFixed(1).replace(".",",")+" Mio.":n.toLocaleString("de-DE");}
 async function syncAllKworb(){
@@ -276,7 +283,7 @@ async function syncAllKworb(){
    ok++;
   }catch(error){failed++;if(cache[job.name])writeKworbCache(job.name,cache[job.name]);}
   done++;
-  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"cached"})));
+  refreshArtistCardsFromStorage();
   if(done<jobs.length)await new Promise(resolve=>setTimeout(resolve,900));
  }
  status.textContent="Fertig: "+ok+" Artists mit Kworb-Daten aktualisiert · "+failed+" Abrufe fehlgeschlagen · "+missing+" Profile noch nicht eindeutig zugeordnet. Vorhandene ältere Daten bleiben erhalten.";
