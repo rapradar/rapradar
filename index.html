@@ -161,28 +161,58 @@ function renderArtistCards(items){
   const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
   const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
   const initials=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
-  const sub=profile&&Number.isFinite(profile.followers)&&profile.followers>0?(profile.followers.toLocaleString("de-DE")+" Spotify-Follower"):(item.status==="ambiguous"?"Spotify-Profil auswählen":item.status==="not_found"?"Kein exakter Spotify-Treffer":item.status==="error"?"Profilbild nicht geladen":"Spotify-Profil wird geladen");
+  const sub=profile&&Number.isFinite(profile.followers)&&profile.followers>0?(profile.followers.toLocaleString("de-DE")+" Spotify-Follower"):(item.status==="ambiguous"?"Spotify-Profil auswählen":item.status==="not_found"?"Kein exakter Spotify-Treffer":item.status==="error"?"Spotify vorübergehend nicht verfügbar":"Spotify-Profil noch nicht zugeordnet");
   const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="" onerror="this.style.display=\'none\'">':"";
   return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
  }).join("");
  host.querySelectorAll("[data-artist]").forEach(button=>button.onclick=()=>openArtist(button.dataset.artist));
 }
 async function loadArtistDirectory(force=false){
- const status=$("artistDirectoryStatus");
+ const status=$("artistDirectoryStatus"),cacheKey="rr-spotify-directory-v2",quotaKey="rr-spotify-quota-until";
+ let cached=[];try{cached=JSON.parse(localStorage.getItem(cacheKey)||"[]");}catch{}
+ const cachedByName=new Map(cached.map(item=>[norm(item.name),item]));
+ // Keep locally selected profiles even if the Spotify directory request is currently blocked.
+ for(const name of ARTISTS){
+  try{const saved=JSON.parse(localStorage.getItem("rr-spotify-profile:"+name.toLowerCase())||"null");
+   if(saved?.id&&!cachedByName.has(norm(name)))cachedByName.set(norm(name),{name,matches:[saved],status:"matched"});
+  }catch{}
+ }
+ let items=[...cachedByName.values()];
+ if(items.length)renderArtistCards(ARTISTS.map(name=>cachedByName.get(norm(name))||({name,matches:[],status:"error"})));
  if(status.dataset.loaded==="1"&&!force)return;
- status.textContent="Lade verifizierte Spotify-Künstlerprofile und Profilbilder …";
+ const pauseUntil=Number(localStorage.getItem(quotaKey)||0);
+ if(pauseUntil>Date.now()){
+  const minutes=Math.ceil((pauseUntil-Date.now())/60000);
+  status.textContent="Spotify-Kontingent pausiert · bereits gefundene Profile bleiben sichtbar · erneuter Versuch in ca. "+minutes+" Min.";
+  status.dataset.loaded="1";return;
+ }
+ const known=new Set(items.filter(x=>["matched","ambiguous","not_found"].includes(x.status)).map(x=>norm(x.name)));
+ const missing=ARTISTS.filter(name=>!known.has(norm(name)));
+ if(!missing.length){status.textContent="Alle gespeicherten Spotify-Profile geladen.";status.dataset.loaded="1";return;}
+ status.textContent="Lade noch fehlende Spotify-Profile ("+missing.length+") …";
  try{
-  const result=await api("/api/artist-directory?names="+encodeURIComponent(ARTISTS.join("|")));
-  renderArtistCards(result.items||[]);
-  const items=result.items||[];
-  const matched=items.filter(x=>x.status==="matched").length;
-  const ambiguous=items.filter(x=>x.status==="ambiguous").length;
-  const failed=items.filter(x=>x.status==="error"||x.status==="not_found").length;
-  status.textContent=matched+" eindeutige Spotify-Profile · "+ambiguous+" müssen ggf. ausgewählt werden"+(failed?" · "+failed+" ohne eindeutiges Profil":"");
+  const result=await api("/api/artist-directory?names="+encodeURIComponent(missing.join("|")));
+  const fresh=result.items||[];
+  for(const item of fresh){if(item.status==="matched"||item.status==="ambiguous"||item.status==="not_found")cachedByName.set(norm(item.name),item);}
+  items=[...cachedByName.values()];
+  localStorage.setItem(cacheKey,JSON.stringify(items));
+  renderArtistCards(ARTISTS.map(name=>cachedByName.get(norm(name))||({name,matches:[],status:"error"})));
+  const matched=items.filter(x=>x.status==="matched").length,ambiguous=items.filter(x=>x.status==="ambiguous").length;
+  if(result.quotaExceeded){
+   const until=Date.now()+Math.max(60,Number(result.retryAfter)||3600)*1000;
+   localStorage.setItem(quotaKey,String(until));
+   status.textContent="Spotify-Kontingent vorübergehend ausgeschöpft · "+matched+" Profile gesichert · automatische erneute Suche nach Ablauf der Sperre.";
+  }else{
+   const failed=missing.length-fresh.filter(x=>x.status==="matched"||x.status==="ambiguous"||x.status==="not_found").length;
+   status.textContent=matched+" eindeutige Spotify-Profile · "+ambiguous+" mehrdeutige Profile"+(failed?" · "+failed+" noch offen":"");
+  }
   status.dataset.loaded="1";
  }catch(error){
-  status.textContent="Spotify-Profile konnten gerade nicht geladen werden: "+(error.message||"Backend nicht erreichbar");
-  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"error"})));
+  if(error.data?.reason==="QUOTA_EXCEEDED"||error.data?.reason==="RATE_LIMITED"){
+   const seconds=Math.max(60,Number(error.data.retryAfter)||3600);localStorage.setItem(quotaKey,String(Date.now()+seconds*1000));
+  }
+  status.textContent="Spotify gerade pausiert: "+(error.message||"Backend nicht erreichbar")+". Bereits gespeicherte Profile bleiben sichtbar.";
+  status.dataset.loaded="1";
  }
 }
 function render(){
@@ -287,7 +317,7 @@ async function loadAlbums(a,chosenArtistId=null){
   const matches=e.data?.matches||[];
   if(e.data?.ambiguous&&matches.length){
    $("artistAlbums").innerHTML='<div class="release"><b>Mehrere Spotify-Profile mit diesem Namen</b><small>Bitte das richtige Profil auswählen. Deine Auswahl wird für RAP RADAR auf diesem Gerät gespeichert.</small></div>'+matches.map((m,i)=>'<button class="album" data-profile="'+i+'"><div class="cover">'+(m.image?'<img src="'+esc(m.image)+'" alt="">':'')+'</div><b>'+esc(m.name)+'</b><small>'+Number(m.followers||0).toLocaleString("de-DE")+' Follower · Popularität '+Number(m.popularity||0)+' · '+esc((m.genres||[]).slice(0,3).join(", ")||"Genre nicht angegeben")+'</small></button>').join("");
-   [...$("artistAlbums").querySelectorAll("[data-profile]")].forEach((btn,i)=>btn.onclick=()=>loadAlbums(a,matches[i].id));
+   [...$("artistAlbums").querySelectorAll("[data-profile]")].forEach((btn,i)=>btn.onclick=()=>{localStorage.setItem("rr-spotify-profile:"+a.toLowerCase(),JSON.stringify(matches[i]));localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),matches[i].id);loadAlbums(a,matches[i].id);});
   }else{$("artistAlbums").innerHTML='<div class="release">'+esc(e.message||"Spotify-Katalog nicht erreichbar.")+'</div>';}
  }
 }
@@ -521,7 +551,7 @@ $("refresh").onclick=async()=>{
   parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify-Zugangsdaten fehlen");
   parts.push(status.aiConfigured?"Workers AI verbunden":"Workers-AI-Binding fehlt");
   $("sourceStatus").textContent="Zuletzt geprüft: "+new Date().toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})+" · "+parts.join(" · ");
-  if(currentView==="artists")await loadArtistDirectory(true);
+  if(currentView==="artists")await loadArtistDirectory(false);
   button.classList.remove("refreshing");button.classList.add("refresh-success");
   button.innerHTML='<span class="refresh-icon">✓</span>Aktualisiert';
  }catch(error){
