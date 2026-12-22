@@ -388,7 +388,11 @@ async function runCatalogSearch(raw){
  const host=$("searchResults");host.hidden=false;host.innerHTML='<div class="search-results-head">Suche Songs und Releases auf Spotify …</div>';
  let query=raw.trim(),normalized=norm(query);
  let artist=ARTISTS.find(x=>normalized.includes(norm(x)));
- let rest=artist?query.replace(new RegExp(artist.replace(/[.*+?^${}()|[\]\\]/g,"\\$("search").addEventListener("keydown",e=>{if(e.key!=="Enter")return;let q=e.target.value.trim().toLowerCase();if(!q)return;let a=ARTISTS.find(x=>x.toLowerCase().includes(q));if(a)openArtist(a);else{show("artists");$("artistGrid").innerHTML='<div class="release">Kein Artist aus deiner Liste gefunden.</div>';}});"),"i"),"").trim():query;
+ let rest=query;
+ if(artist){
+  const at=query.toLowerCase().indexOf(artist.toLowerCase());
+  if(at>=0)rest=(query.slice(0,at)+" "+query.slice(at+artist.length)).trim();
+ };
  const alias=SEARCH_ALIASES[norm(rest)]||SEARCH_ALIASES[normalized];
  if(alias){artist=alias.artist;rest=alias.album;}
  if(artist&&rest){
