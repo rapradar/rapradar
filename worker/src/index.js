@@ -78,7 +78,7 @@ async function searchArtists(name, env) {
   return (result.artists?.items || []).filter(item => norm(item.name) === norm(name)).map(item => ({
     id: item.id,
     name: item.name,
-    followers: item.followers?.total || 0,
+    followers: Number.isFinite(item.followers?.total) && item.followers.total > 0 ? item.followers.total : null,
     popularity: item.popularity || 0,
     genres: item.genres || [],
     image: item.images?.[0]?.url || null,
