@@ -115,7 +115,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <div class="section"><div class="sectionhead"><h3>Als Nächstes</h3><small>Nur bestätigte Song-Releases</small></div><div id="nextSongs" class="mini-list"></div></div>
 </main>
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
-<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div id="artistGrid" class="artistgrid"></div></section>
+<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div class="artist-tools"><button class="pillbtn" id="syncKworbAll">Streams für verfügbare Artists aktualisieren</button><p class="stream-note" id="kworbBatchStatus">Noch keine automatische Sammelaktualisierung gestartet.</p></div><div id="artistGrid" class="artistgrid"></div></section>
 <section id="artist" class="view"><button class="back" data-backartists>← Artists</button><div class="artist-hero"><img class="artist-avatar" id="artistProfileImage" alt="" style="display:none"><div class="artist-identity"><div class="sub">ARTIST-PROFIL</div><h1 class="viewtitle" id="artistTitle"></h1></div></div><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
@@ -161,7 +161,7 @@ function renderArtistCards(items){
   const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
   const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
   const initials=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
-  const sub=profile&&Number.isFinite(profile.followers)&&profile.followers>0?(profile.followers.toLocaleString("de-DE")+" Spotify-Follower"):(item.status==="ambiguous"?"Spotify-Profil auswählen":item.status==="not_found"?"Kein exakter Spotify-Treffer":item.status==="error"?"Spotify vorübergehend nicht verfügbar":"Spotify-Profil noch nicht zugeordnet");
+  const streamCache=readKworbCache(item.name); const streamLabel=streamCache?.total?fmtCompactStreams(streamCache.total)+" Streams · "+(streamCache.updated||"Kworb"):(profile?"Spotify-Profil zugeordnet":"Profil noch offen"); const sub=streamLabel+(profile&&Number.isFinite(profile.followers)&&profile.followers>0?" · "+profile.followers.toLocaleString("de-DE")+" Follower":"");
   const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="" onerror="this.style.display=\'none\'">':"";
   return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
  }).join("");
@@ -246,6 +246,41 @@ async function loadKworbLive(a){
    host.innerHTML='<div class="release"><div><b>Kworb-Daten gerade nicht verfügbar</b><small>'+(esc(error.message||"Abruf fehlgeschlagen"))+'. Es werden keine Zahlen geschätzt.</small></div></div>';
   }
  }
+}
+const KWORB_CACHE_KEY="rr-kworb-stats-v1";
+function readKworbCache(name){try{return JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}")[name]||null;}catch(_){return null;}}
+function writeKworbCache(name,data){try{const all=JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}");all[name]=data;localStorage.setItem(KWORB_CACHE_KEY,JSON.stringify(all));}catch(_){}}
+function fmtCompactStreams(n){n=Number(n)||0;return n>=1e9?(n/1e9).toFixed(2).replace(".",",")+" Mrd.":n>=1e6?(n/1e6).toFixed(1).replace(".",",")+" Mio.":n.toLocaleString("de-DE");}
+async function syncAllKworb(){
+ const button=$("syncKworbAll"),status=$("kworbBatchStatus");
+ if(button.disabled)return;
+ button.disabled=true;
+ const cache=(()=>{try{return JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}");}catch(_){return {};}})();
+ const jobs=[];
+ for(const name of ARTISTS){
+  let id=localStorage.getItem("rr-spotify-artist:"+name.toLowerCase());
+  if(!id&&KWORB[name])id=KWORB[name].match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
+  if(id)jobs.push({name,id});
+ }
+ const missing=ARTISTS.length-jobs.length;
+ if(!jobs.length){status.textContent="Noch keine eindeutig zugeordneten Spotify-IDs vorhanden. Bitte zuerst die Profile auswählen, sobald Spotify wieder verfügbar ist.";button.disabled=false;return;}
+ let done=0,ok=0,failed=0;
+ status.textContent="Starte Kworb-Abgleich: "+jobs.length+" eindeutig zugeordnete Artists · "+missing+" Profile noch offen.";
+ for(const job of jobs){
+  status.textContent="Kworb-Abgleich "+(done+1)+"/"+jobs.length+" · "+job.name+" …";
+  try{
+   const data=await api("/api/kworb?artistId="+encodeURIComponent(job.id));
+   if(!data.songs?.length||!Number(data.total)||!data.updated)throw new Error("unvollständige Quelle");
+   writeKworbCache(job.name,{...data,artistId:job.id,live:true});
+   if(KWORB_STREAMS[job.name])KWORB_STREAMS[job.name]={...data,live:true};
+   ok++;
+  }catch(error){failed++;if(cache[job.name])writeKworbCache(job.name,cache[job.name]);}
+  done++;
+  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"cached"})));
+  if(done<jobs.length)await new Promise(resolve=>setTimeout(resolve,900));
+ }
+ status.textContent="Fertig: "+ok+" Artists mit Kworb-Daten aktualisiert · "+failed+" Abrufe fehlgeschlagen · "+missing+" Profile noch nicht eindeutig zugeordnet. Vorhandene ältere Daten bleiben erhalten.";
+ button.disabled=false;
 }
 function fmtStreams(n){return Number(n).toLocaleString("de-DE");}
 function renderJazeekStreams(filter=""){
@@ -422,6 +457,7 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
  else if(b.dataset.tab==="features"){loadArtistFeatures(artistNow);}
  else $("artistUpcoming").style.display="block";
 });
+const kworbBatchButton=$("syncKworbAll");if(kworbBatchButton)kworbBatchButton.onclick=syncAllKworb;
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 const SEARCH_ALIASES={
  "mvp":{artist:"Jazeek",album:"Most Valuable Playa"},
