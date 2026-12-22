@@ -86,6 +86,24 @@ async function searchArtists(name, env) {
   }));
 }
 
+async function artistDirectory(url, env) {
+  const names = [...new Set(String(url.searchParams.get("names") || "").split("|").map(x => x.trim()).filter(Boolean))].slice(0, 40);
+  if (!names.length) return json({ error: "Keine Künstlernamen angegeben." }, 400, env);
+  const items = [];
+  for (let i = 0; i < names.length; i += 3) {
+    const batch = await Promise.all(names.slice(i, i + 3).map(async name => {
+      try {
+        const matches = await searchArtists(name, env);
+        return { name, matches, status: matches.length === 0 ? "not_found" : matches.length === 1 ? "matched" : "ambiguous" };
+      } catch (error) {
+        return { name, matches: [], status: "error", error: error?.message || "Spotify-Suche fehlgeschlagen." };
+      }
+    }));
+    items.push(...batch);
+  }
+  return json({ items, source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
+}
+
 async function findArtist(name, env, requestedId) {
   const matches = await searchArtists(name, env);
   if (requestedId) {
@@ -546,6 +564,9 @@ export default {
         const name = url.searchParams.get("artist");
         if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
         return json({ artist: name, matches: await searchArtists(name, env) }, 200, env);
+      }
+      if (url.pathname === "/api/artist-directory" && request.method === "GET") {
+        return await artistDirectory(url, env);
       }
       if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
       if (url.pathname === "/api/collaborations" && request.method === "GET") return await artistCollaborations(url, env);
