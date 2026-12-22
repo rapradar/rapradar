@@ -387,6 +387,98 @@ async function searchCatalog(url, env) {
   }, 200, env);
 }
 
+function decodeKworbText(value) {
+  return String(value || "")
+    .replace(/<[^>]*>/g, "")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&#x27;/gi, "'")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/\s+/g, " ").trim();
+}
+function kworbNumber(value) {
+  const digits = String(value || "").replace(/[^0-9]/g, "");
+  return digits ? Number(digits) : null;
+}
+function parseKworbPage(html) {
+  const dateMatch = html.match(/Last updated:\s*(\d{4})\/(\d{2})\/(\d{2})/i);
+  if (!dateMatch) throw new Error("Kworb-Datum wurde nicht erkannt.");
+  const updated = dateMatch[3] + "." + dateMatch[2] + "." + dateMatch[1];
+  const rows = [...html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(match => match[1]);
+  const summary = {};
+  const songs = [];
+  for (const row of rows) {
+    const cells = [...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(x => x[1]);
+    if (!cells.length) continue;
+    const label = decodeKworbText(cells[0]).toLowerCase();
+    if (["streams", "daily", "tracks"].includes(label)) {
+      summary[label] = cells.slice(1).map(kworbNumber);
+      continue;
+    }
+    const link = row.match(/<a\b[^>]*href=["']([^"']*open\.spotify\.com\/track\/([A-Za-z0-9]+)[^"']*)["'][^>]*>([\s\S]*?)<\/a>/i);
+    if (!link || cells.length < 2) continue;
+    const title = decodeKworbText(link[3]);
+    const streams = kworbNumber(cells[1]);
+    const daily = cells.length > 2 ? kworbNumber(cells[2]) : null;
+    if (!title || streams == null) continue;
+    const firstCellText = decodeKworbText(cells[0]);
+    songs.push({
+      title, streams, daily,
+      feature: /^\*/.test(firstCellText) || /^\s*\*/.test(row.replace(/<[^>]*>/g, "")),
+      url: "https://open.spotify.com/track/" + link[2]
+    });
+  }
+  if (!summary.streams?.[0] || !summary.tracks?.[0] || !songs.length) {
+    throw new Error("Kworb-Seite enthält keine vollständig erkennbaren Streamtabellen. Der bisherige Datenstand bleibt erhalten.");
+  }
+  return {
+    updated,
+    total: summary.streams[0],
+    lead: summary.streams[1] ?? null,
+    solo: summary.streams[2] ?? null,
+    featureTotal: summary.streams[3] ?? null,
+    daily: summary.daily?.[0] ?? null,
+    tracks: summary.tracks[0],
+    songs,
+    source: "Kworb",
+    retrieved_at: new Date().toISOString(),
+    rowsMissing: false
+  };
+}
+async function kworbArtistData(url, env) {
+  const artistId = String(url.searchParams.get("artistId") || "");
+  if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
+  const target = "https://kworb.net/spotify/artist/" + artistId + "_songs.html";
+  const cacheKey = new Request("https://rap-radar-cache.local/kworb/" + artistId);
+  try {
+    const cached = await caches.default.match(cacheKey);
+    if (cached) {
+      const data = await cached.json();
+      return json({ ...data, cache: "24h" }, 200, env);
+    }
+  } catch (_) {}
+  const response = await fetch(target, {
+    headers: { "User-Agent": "RAP-RADAR/1.0 (artist statistics; contact via website)", "Accept": "text/html" }
+  });
+  if (!response.ok) return json({ error: "Kworb ist gerade nicht erreichbar (HTTP " + response.status + "). Der bisherige Datenstand bleibt erhalten." }, 502, env);
+  const html = await response.text();
+  let data;
+  try { data = parseKworbPage(html); }
+  catch (error) { return json({ error: error.message || "Kworb-Daten konnten nicht gelesen werden." }, 502, env); }
+  data.artistId = artistId;
+  data.kworbUrl = target;
+  try {
+    await caches.default.put(cacheKey, new Response(JSON.stringify(data), {
+      headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=86400" }
+    }));
+  } catch (_) {}
+  return json({ ...data, cache: "fresh" }, 200, env);
+}
+
 function findKworbTrack(trackId, kworbData) {
   for (const [artist, data] of Object.entries(kworbData || {})) {
     const rows = Array.isArray(data?.songs) ? data.songs : [];
@@ -591,6 +683,7 @@ export default {
     try {
       if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.AI, aiProvider: env.AI ? "Cloudflare Workers AI" : null }, 200, env);
       if (url.pathname === "/api/search" && request.method === "GET") return await searchCatalog(url, env);
+      if (url.pathname === "/api/kworb" && request.method === "GET") return await kworbArtistData(url, env);
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
         const name = url.searchParams.get("artist");
         if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
