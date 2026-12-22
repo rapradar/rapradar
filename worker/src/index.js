@@ -55,9 +55,14 @@ async function spotify(path, env) {
     const data = await response.json();
     if (!response.ok) {
       if (response.status === 429) {
-        const retryAfter = Number(response.headers.get("Retry-After") || 0);
-        const wait = retryAfter > 0 ? " Bitte warte etwa " + retryAfter + " Sekunden." : " Bitte warte einige Minuten.";
-        throw new Error("Spotify ist gerade ausgelastet (Rate-Limit)." + wait + " Bereits geladene Daten bleiben erhalten.");
+        const retryAfter = Math.max(0, Number(response.headers.get("Retry-After") || 0));
+        const reason = data.error?.reason || null;
+        const error = new Error(reason === "QUOTA_EXCEEDED"
+          ? "Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Bereits geladene Künstlerprofile bleiben erhalten."
+          : "Spotify begrenzt gerade die Anfragerate. Bereits geladene Künstlerprofile bleiben erhalten.");
+        error.code = reason || "RATE_LIMITED";
+        error.retryAfter = retryAfter;
+        throw error;
       }
       throw new Error("Spotify-API: " + (data.error?.message || response.status));
     }
@@ -90,18 +95,27 @@ async function artistDirectory(url, env) {
   const names = [...new Set(String(url.searchParams.get("names") || "").split("|").map(x => x.trim()).filter(Boolean))].slice(0, 40);
   if (!names.length) return json({ error: "Keine Künstlernamen angegeben." }, 400, env);
   const items = [];
+  let quotaExceeded = false, retryAfter = 0, quotaReason = null;
   for (let i = 0; i < names.length; i += 3) {
     const batch = await Promise.all(names.slice(i, i + 3).map(async name => {
       try {
         const matches = await searchArtists(name, env);
         return { name, matches, status: matches.length === 0 ? "not_found" : matches.length === 1 ? "matched" : "ambiguous" };
       } catch (error) {
+        if (error.code === "QUOTA_EXCEEDED" || error.code === "RATE_LIMITED") {
+          quotaExceeded = true;
+          retryAfter = Math.max(retryAfter, Number(error.retryAfter) || 0);
+          quotaReason = error.code;
+        }
         return { name, matches: [], status: "error", error: error?.message || "Spotify-Suche fehlgeschlagen." };
       }
     }));
     items.push(...batch);
+    // A 429 applies to the app's shared quota bucket. Stop immediately instead of
+    // sending the remaining artist searches into the same blocked bucket.
+    if (quotaExceeded) break;
   }
-  return json({ items, source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
+  return json({ items, quotaExceeded, quotaReason, retryAfter, remainingNames: quotaExceeded ? names.slice(items.length) : [], source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
 }
 
 async function findArtist(name, env, requestedId) {
@@ -593,6 +607,9 @@ export default {
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
       return json({ error: "Route nicht gefunden." }, 404, env);
     } catch (error) {
+      if (error.code === "QUOTA_EXCEEDED" || error.code === "RATE_LIMITED") {
+        return json({ error: error.message, reason: error.code, retryAfter: Number(error.retryAfter) || 0 }, 429, env);
+      }
       return json({ error: error?.message || "Unbekannter Serverfehler." }, 502, env);
     }
   }
