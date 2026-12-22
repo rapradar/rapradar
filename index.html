@@ -46,10 +46,42 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 .song-info .stats span{background:var(--soft);padding:7px 9px;border-radius:8px;font-size:10px}
 .song-stream{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums}
 @media(max-width:520px){.song-hero{grid-template-columns:94px 1fr;gap:12px}.song-cover{width:94px}.song-stream{font-size:18px}}
+
+/* RAP RADAR · Dark / Underground redesign */
+:root{--bg:#101114;--card:#1b1d22;--ink:#f2f2ef;--muted:#a1a4aa;--line:#353840;--green:#a4b18c;--soft:#292e29;--dark:#30382f}
+body{background:var(--bg);color:var(--ink);font-size:15px;line-height:1.6}
+.wrap{max-width:1160px;padding:30px 30px 64px}
+header{margin-bottom:38px}.symbol{width:42px;height:42px;border-radius:13px;background:#d6ddca;color:#171a16;font-size:19px}.word{font-size:18px;letter-spacing:.18em}.sub{font-size:10px;color:#a5a8ad}
+.iconbtn{background:#202228;border:1px solid #444852;border-radius:12px;padding:11px 15px;font-size:13px;font-weight:700;color:var(--ink)}
+.intro{margin-bottom:25px}.intro h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.055em}.intro p{font-size:14px;color:#b1b4ba}.date{font-size:12px}
+.searchbox input{background:#1b1d22;border:1px solid #444852;border-radius:14px;padding:16px 18px 16px 46px;font-size:15px;color:var(--ink)}
+.tiles{gap:14px}.tile{min-height:168px;background:#1b1d22;border:1px solid #393d45;border-radius:18px;padding:19px;box-shadow:0 8px 26px #0003}.tile:hover{background:#22252b;border-color:#69715f;box-shadow:0 12px 30px #0005}.tile .glyph{font-size:26px;color:#b1bf9a}.tile h2{font-size:19px;margin:12px 0 4px}.tile p{font-size:12px;color:#aeb1b7}.tile .num{font-size:12px;color:#b7c39f}
+.section{margin-top:34px}.sectionhead{margin-bottom:14px}.sectionhead h3{font-size:20px}.sectionhead small{font-size:12px;color:#aeb1b7}
+.mini-list{gap:12px}.mini{background:#1b1d22;border:1px solid #393d45;border-radius:14px;padding:15px 17px}.mini strong{font-size:14px}.mini span{font-size:12px}
+.viewtitle{font-size:34px;letter-spacing:-.05em}.hint{font-size:13px;color:#aeb1b7;margin-bottom:22px}.back{font-size:14px;padding-bottom:20px;color:#c0c3c8}
+.artistgrid{gap:11px}.artist{background:#1b1d22;border:1px solid #393d45;border-radius:14px;padding:16px 13px;font-size:14px;min-height:68px;color:var(--ink)}.artist:hover{background:#25282e;border-color:#788268}
+.pills{gap:10px;border-color:#383b43}.pillbtn{font-size:13px;padding:12px 15px;color:#b2b5bb}.pillbtn.active{border-color:#a6b48f;color:#f5f5f1}
+.cards{grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}.album{background:#1b1d22;border:1px solid #393d45;border-radius:16px;padding:11px;color:var(--ink)}.cover{border-radius:11px}.album b{font-size:14px;margin:10px 0 4px}.album small{font-size:11px;color:#aeb1b7}
+.release-list{gap:11px}.release{background:#1b1d22;border:1px solid #393d45;border-radius:15px;padding:16px 18px}.release b{font-size:15px}.release small{font-size:12px;color:#b0b3b9}.status{background:#2c332b;color:#c2d0ad;padding:7px 10px;font-size:11px;font-weight:700}
+.albumtop h1{font-size:30px}.albumtop p{font-size:13px}.albumcover{border-radius:16px}.stats span{font-size:11px;background:#22252a;border-color:#41454d;color:#c1c4c9;padding:7px 10px}
+.tracktable{background:#1b1d22;border:1px solid #393d45;border-radius:15px}.trackhead{background:#25282e;color:#b9bdc3;font-size:11px;padding:13px 15px}.track{border-color:#343840;padding:13px 15px}.track b{font-size:14px}.track small{font-size:11px}.streams{font-size:12px;color:#c4c7cc}.total{background:#25282e;padding:16px;font-size:13px}.mutednote{font-size:12px;color:#aeb1b7}
+.stream-summary{gap:12px}.stream-stat{background:#1b1d22;border:1px solid #393d45;border-radius:15px;padding:16px}.stream-stat b{font-size:21px}.stream-stat small{font-size:11px}.stream-row{background:#1b1d22;border-color:#343840;padding:14px 16px}.stream-row b{font-size:14px}.stream-row small{font-size:11px}.stream-count{font-size:14px}
+/* Home AI is now the main feature, not a tiny floating widget. */
+.ai-fab{display:none!important}.ai-panel{display:block;position:static;width:100%;max-width:none;margin:28px 0 30px;padding:22px;background:#1b1d22;border:1px solid #424751;border-radius:20px;box-shadow:0 16px 40px #0004}
+.ai-panel h3{font-size:22px;letter-spacing:-.03em;margin:0 0 3px}.ai-panel p{font-size:13px;color:#aeb2b8;margin:0 0 14px}
+.chatlog{height:310px;min-height:220px;padding:16px 4px;margin:14px 0;border-top:1px solid #3b3f47;border-bottom:1px solid #3b3f47;gap:14px}
+.bubble{max-width:94%;padding:13px 16px;border-radius:15px;font-size:14px;line-height:1.7;white-space:normal;overflow-wrap:anywhere}
+.bubble.bot{background:#25282e;color:#f0f0ed;border-bottom-left-radius:5px}.bubble.user{background:#35402f;color:#f5f5f1;border-bottom-right-radius:5px}
+.bubble strong{font-weight:800;color:#fff}.bubble h3{font-size:16px;margin:10px 0 5px}.bubble p{font-size:14px;margin:6px 0 10px;color:inherit}.bubble ul{margin:5px 0 10px;padding-left:22px}.bubble li{margin:3px 0}
+.airow{display:flex;align-items:stretch;gap:10px}.airow textarea{display:block;min-width:0;flex:1;min-height:58px;max-height:180px;resize:vertical;border:1px solid #50555f;border-radius:13px;padding:14px 16px;font:14px/1.5 inherit;background:#111317;color:#f2f2ef;outline:none}.airow textarea:focus{border-color:#a7b58f;box-shadow:0 0 0 2px #a7b58f26}.airow button{border:0;background:#c0cba9;color:#171b16;border-radius:13px;padding:0 22px;font-size:14px;font-weight:800;min-width:104px}.chattools{margin-top:10px}.chattools button{font-size:12px;color:#b7bbc1;padding:7px 0}
+.artist-hero{display:flex;align-items:center;gap:18px;margin:0 0 15px}.artist-avatar{width:82px;height:82px;flex:0 0 82px;border-radius:50%;object-fit:cover;background:#2c3036;border:2px solid #51565e}.artist-identity{min-width:0}.artist-identity .sub{margin-bottom:3px}.artist-identity h1{font-size:34px;letter-spacing:-.05em;margin:0;line-height:1.1}
+footer{border-color:#363941;color:#969ba3;font-size:11px}
+@media(max-width:680px){.wrap{padding:18px 15px 48px}.tiles{gap:10px}.tile{min-height:140px;padding:15px}.tile h2{font-size:17px}.tile p{font-size:11px}.artistgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.artist{min-height:62px;padding:13px 11px}.viewtitle{font-size:30px}.ai-panel{padding:16px;margin:22px 0}.chatlog{height:280px}.bubble{font-size:13px;padding:12px 13px}.bubble p{font-size:13px}.airow{align-items:stretch}.airow textarea{font-size:14px;min-height:60px}.airow button{min-width:78px;padding:0 13px}.artist-avatar{width:68px;height:68px;flex-basis:68px}.artist-identity h1{font-size:29px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh">↻ Aktualisieren</button></div></header>
 <main id="home" class="view on">
 <div class="intro"><div><h1>Dein Rap. Dein Radar.</h1><p>Alles Wichtige. Ohne Umwege.</p></div><div class="date" id="today"></div></div>
+<div class="ai-panel" id="aiPanel"><h3>Frag RAP RADAR AI</h3><p>Alles über Deutschrap, Artists, Songs, Releases, Features und Streams – frag einfach drauflos.</p><div class="chatlog" id="chatLog"><div class="bubble bot">Hey! Ich bin RAP RADAR AI. Was möchtest du wissen? Ich kann dir bei Artists, Releases, Features und verfügbaren Spotify- und Kworb-Statistiken helfen.</div></div><div class="airow"><textarea id="aiQ" rows="2" placeholder="Frag mich alles über Deutschrap …" autocomplete="off"></textarea><button id="aiAsk">Senden ↑</button></div><div class="chattools"><span id="chatStatus">KI-Backend wird vorbereitet</span><button id="clearChat">Chat leeren</button></div></div>
 <div class="searchbox"><span>⌕</span><input id="search" placeholder="Artist, Song oder Album suchen …"></div>
 <div class="tiles">
 <button class="tile" data-open="current"><div class="glyph">♫</div><div><h2>Aktuelle Releases</h2><p>Songs am nächsten Release-Freitag</p><div class="num" id="currentCount">Lade …</div></div></button>
@@ -61,7 +93,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 </main>
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
 <section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">35 Künstler · Profil, Timeline & Diskografie</p><div id="artistGrid" class="artistgrid"></div></section>
-<section id="artist" class="view"><button class="back" data-backartists>← Artists</button><h1 class="viewtitle" id="artistTitle"></h1><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
+<section id="artist" class="view"><button class="back" data-backartists>← Artists</button><div class="artist-hero"><img class="artist-avatar" id="artistProfileImage" alt="" style="display:none"><div class="artist-identity"><div class="sub">ARTIST-PROFIL</div><h1 class="viewtitle" id="artistTitle"></h1></div></div><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
 <section id="track" class="view"><button class="back" id="backTrack">← Zurück</button>
@@ -71,7 +103,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 <section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
 <footer><span>RAP RADAR · Spotify API / Kworb snapshots</span><span id="sourceStatus">Spotify-Backend noch nicht verbunden</span></footer>
 </div>
-<button class="ai-fab" id="aiFab">✦ RAP RADAR AI</button><div class="ai-panel" id="aiPanel"><h3>RAP RADAR AI</h3><p>Chat-Verlauf bleibt während dieser Sitzung erhalten</p><div class="chatlog" id="chatLog"><div class="bubble bot">Hey! Ich bin RAP RADAR AI. Frag mich zu Artists, Releases oder Streams. Für echte KI-Antworten muss die sichere Serververbindung aktiviert sein.</div></div><div class="airow"><input id="aiQ" placeholder="Nachricht schreiben …" autocomplete="off"><button id="aiAsk">Senden</button></div><div class="chattools"><span id="chatStatus">KI-Backend wird vorbereitet</span><button id="clearChat">Chat leeren</button></div></div>
+
 <script src="./config.js"></script>
 <script>
 const SPOTIFY_CATALOG_CACHE={};
@@ -133,7 +165,17 @@ function renderJazeekStreams(filter=""){
  <a href="https://kworb.net/spotify/" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb öffnen ↗</a>`;
  const input=$("kworbSearch");if(input)input.addEventListener("input",()=>renderJazeekStreams(input.value));
 }
-function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("artistTitle").textContent=a;const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");}
+async function loadArtistProfileImage(a){
+ const img=$("artistProfileImage");img.style.display="none";img.removeAttribute("src");
+ try{
+  const result=await api("/api/artist-search?artist="+encodeURIComponent(a));
+  const matches=result.matches||[];
+  const saved=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());
+  const profile=saved?matches.find(x=>x.id===saved):(matches.length===1?matches[0]:null);
+  if(profile?.image){img.src=profile.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";}
+ }catch(_){/* Kein Profilbild verfügbar: Profil bleibt sauber ohne Platzhalter. */}
+}
+function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("artistTitle").textContent=a;loadArtistProfileImage(a);const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");}
 async function chooseSpotifyProfile(a){
  $("artistUpcoming").style.display="none";$("artistStreams").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Suche Spotify-Profile für '+esc(a)+' …</div>';
@@ -263,23 +305,39 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
 });
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 $("search").addEventListener("keydown",e=>{if(e.key!=="Enter")return;let q=e.target.value.trim().toLowerCase();if(!q)return;let a=ARTISTS.find(x=>x.toLowerCase().includes(q));if(a)openArtist(a);else{show("artists");$("artistGrid").innerHTML='<div class="release">Kein Artist aus deiner Liste gefunden.</div>';}});
-$("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
 const chatHistory=[];
 function addBubble(role,text){
  const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");
  if(role==="user"){el.textContent=text;}
  else{
-  const pattern=/\[([^\]]+)\]\((rapradar-track:[A-Za-z0-9]+|rapradar-album:[A-Za-z0-9]+|https?:\/\/[^)]+)\)/g;
-  let last=0,match;
-  while((match=pattern.exec(String(text)))!==null){
-   el.appendChild(document.createTextNode(String(text).slice(last,match.index)));
-   const label=match[1],target=match[2],link=document.createElement("a");link.textContent=label;link.style.color="inherit";link.style.fontWeight="700";link.style.textDecoration="underline";
-   if(target.startsWith("rapradar-track:")){const trackId=target.slice("rapradar-track:".length);link.href="#";link.onclick=e=>{e.preventDefault();openTrack({id:trackId,name:label,artists:[]});};}
-   else if(target.startsWith("rapradar-album:")){const albumId=target.slice("rapradar-album:".length);link.href="#";link.onclick=e=>{e.preventDefault();openAlbum({id:albumId,name:label,artists:[],spotify_url:"https://open.spotify.com/album/"+albumId});};}
-   else{link.href=target;link.target="_blank";link.rel="noopener noreferrer";}
-   el.appendChild(link);last=pattern.lastIndex;
+  const lines=String(text).split(/\r?\n/);let list=null;
+  function inline(parent,value){
+   const re=/\*\*(.+?)\*\*|\[([^\]]+)\]\((rapradar-track:[A-Za-z0-9]+|rapradar-album:[A-Za-z0-9]+|https?:\/\/[^)]+)\)/g;
+   let last=0,m;
+   while((m=re.exec(value))!==null){
+    parent.appendChild(document.createTextNode(value.slice(last,m.index)));
+    if(m[1]){const strong=document.createElement("strong");strong.textContent=m[1];parent.appendChild(strong);}
+    else{const a=document.createElement("a");a.textContent=m[2];a.style.color="inherit";a.style.fontWeight="800";a.style.textDecoration="underline";const target=m[3];
+     if(target.startsWith("rapradar-track:")){const id=target.slice(14);a.href="#";a.onclick=e=>{e.preventDefault();openTrack({id,name:m[2],artists:[]});};}
+     else if(target.startsWith("rapradar-album:")){const id=target.slice(14);a.href="#";a.onclick=e=>{e.preventDefault();openAlbum({id,name:m[2],artists:[],spotify_url:"https://open.spotify.com/album/"+id});};}
+     else{a.href=target;a.target="_blank";a.rel="noopener noreferrer";}
+     parent.appendChild(a);
+    }
+    last=re.lastIndex;
+   }
+   parent.appendChild(document.createTextNode(value.slice(last)));
   }
-  el.appendChild(document.createTextNode(String(text).slice(last)));
+  for(const raw of lines){
+   const line=raw.trim();
+   if(!line){list=null;continue;}
+   if(/^[-•]\s+/.test(line)){
+    if(!list){list=document.createElement("ul");el.appendChild(list);}
+    const li=document.createElement("li");inline(li,line.replace(/^[-•]\s+/,""));list.appendChild(li);continue;
+   }
+   list=null;
+   if(/^#{1,3}\s+/.test(line)){const h=document.createElement("h3");inline(h,line.replace(/^#{1,3}\s+/,""));el.appendChild(h);continue;}
+   const p=document.createElement("p");inline(p,line);el.appendChild(p);
+  }
  }
  $("chatLog").appendChild(el);$("chatLog").scrollTop=$("chatLog").scrollHeight;
 }
@@ -335,7 +393,7 @@ async function sendChat(){
 }
 $("aiFab").onclick=()=>$("aiPanel").classList.toggle("open");
 $("aiAsk").onclick=sendChat;
-$("aiQ").addEventListener("keydown",e=>{if(e.key==="Enter")sendChat();});
+$("aiQ").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendChat();}});
 $("clearChat").onclick=()=>{chatHistory.length=0;$("chatLog").innerHTML="";addBubble("bot","Chat geleert. Was möchtest du wissen?");};
 $("refresh").onclick=async()=>{
  const button=$("refresh");
