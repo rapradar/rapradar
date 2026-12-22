@@ -5,7 +5,7 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:1080px;margin:auto;padding:26px 26px 54px}
 header{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.logo{display:flex;align-items:center;gap:10px}.symbol{width:34px;height:34px;border-radius:11px;background:var(--dark);color:#f6f4ec;display:grid;place-items:center;font-weight:900}.word{font-size:15px;font-weight:900;letter-spacing:.15em}.sub{font-size:9px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}.right{display:flex;gap:8px;align-items:center}.iconbtn{border:1px solid var(--line);background:var(--card);border-radius:11px;padding:8px 11px;color:var(--ink);font-size:12px}
 .intro{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}.intro h1{font-size:clamp(27px,4vw,39px);letter-spacing:-.06em;line-height:1.04;margin:0}.intro p{color:var(--muted);margin:7px 0 0;font-size:12px}.date{font-size:11px;color:var(--muted);text-align:right}
-.searchbox{position:relative;margin:0 0 20px}.searchbox input{width:100%;border:1px solid var(--line);background:var(--card);border-radius:13px;padding:13px 15px 13px 40px;outline:none;font-size:13px}.searchbox span{position:absolute;left:14px;top:10px;font-size:18px;color:var(--muted)}
+.searchbox{position:relative;margin:0 0 9px;display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:5px 7px 5px 38px;min-height:49px}.searchbox textarea{width:100%;min-width:0;max-height:120px;resize:none;overflow-y:auto;border:0;outline:none;background:transparent;padding:9px 2px;color:var(--ink);font:13px/1.45 Inter,system-ui,sans-serif}.searchbox .search-glyph{position:absolute;left:14px;top:12px;font-size:18px;color:var(--muted)}.searchbox button{flex:0 0 auto;border:0;border-radius:10px;background:var(--dark);color:white;padding:9px 12px;font-size:11px;font-weight:750}.searchbox #searchClose{background:transparent;color:var(--muted);font-size:21px;padding:4px 8px}.ai-answer-panel{margin:0 0 20px;padding:13px;background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:0 8px 25px #2222}.ai-answer-panel[hidden]{display:none}.ai-answer-head{display:flex;align-items:center;justify-content:space-between;font-size:12px;margin-bottom:8px}.ai-answer-head button{border:0;background:transparent;color:var(--muted);font-size:22px;padding:0 5px}.ai-answer-panel .chatlog{height:auto;max-height:360px;min-height:36px;overflow:auto;display:flex;flex-direction:column;gap:8px;padding:5px 2px;margin:0;border:0}
 .search-results{margin:-8px 0 22px;background:#1b1d22;border:1px solid #444852;border-radius:15px;overflow:hidden}
 .search-results[hidden]{display:none}.search-results-head{padding:12px 15px;color:#aeb2b8;font-size:12px;border-bottom:1px solid #393d45}
 .search-result{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;border-bottom:1px solid #343840;background:transparent;color:var(--ink);text-align:left}
@@ -34,7 +34,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 
 .stream-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0}
 .stream-stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px}
-.stream-stat b{display:block;font-size:17px;letter-spacing:-.03em;overflow-wrap:anywhere;word-break:normal;line-height:1.2}.stream-stat small{color:var(--muted);font-size:10px}
+.stream-stat b{display:block;font-size:17px;letter-spacing:-.03em;overflow-wrap:normal;word-break:keep-all;line-height:1.2;font-variant-numeric:tabular-nums}.stream-stat .kworb-date{display:block;white-space:normal}.stream-stat .kworb-date span{display:inline-block;white-space:nowrap}.stream-stat small{color:var(--muted);font-size:10px}
 .stream-note{font-size:11px;color:var(--muted);margin:10px 0 14px}
 .stream-search{width:100%;border:1px solid var(--line);background:var(--card);border-radius:11px;padding:11px 12px;margin:4px 0 10px;color:var(--ink)}
 .stream-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:11px 12px;border-bottom:1px solid var(--line);background:var(--card)}
@@ -100,13 +100,12 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 .iconbtn.refresh-success{background:#29352a;border-color:#718366;color:#d6e2c6}
 .iconbtn.refresh-error{background:#382a29;border-color:#8b5a54;color:#f1c8c3}
 @keyframes rr-spin{to{transform:rotate(360deg)}}
-@media(max-width:680px){.artistgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.artist-card-info{padding:11px 12px 13px}.artist-card-info b{font-size:14px}.artist-card-info small{font-size:10px}}
+@media(max-width:680px){.artistgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.artist-card{border-radius:15px}.artist-card-info{padding:9px 7px 11px;text-align:center}.artist-card-info b{font-size:12px}.artist-card-info small{display:none}.artist-card-art{border-radius:13px}.searchbox{padding-left:34px}.searchbox textarea{font-size:12px}.searchbox button{padding:8px 9px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh"><span class="refresh-icon">↻</span>Aktualisieren</button></div></header>
 <main id="home" class="view on">
 <div class="intro"><div><h1>Dein Rap. Dein Radar.</h1><p>Alles Wichtige. Ohne Umwege.</p></div><div class="date" id="today"></div></div>
-<div class="ai-panel" id="aiPanel"><h3>Frag RAP RADAR AI</h3><p>Alles über Deutschrap, Artists, Songs, Releases, Features und Streams – frag einfach drauflos.</p><div class="chatlog" id="chatLog"><div class="bubble bot">Hey! Ich bin RAP RADAR AI. Was möchtest du wissen? Ich kann dir bei Artists, Releases, Features und verfügbaren Spotify- und Kworb-Statistiken helfen.</div></div><div class="airow"><textarea id="aiQ" rows="2" placeholder="Frag mich alles über Deutschrap …" autocomplete="off"></textarea><button id="aiAsk">Senden ↑</button></div><div class="chattools"><span id="chatStatus">Prüfe KI-Verbindung …</span><button id="clearChat">Chat leeren</button></div></div>
-<div class="searchbox"><span>⌕</span><input id="search" placeholder="Artist, Song oder Album suchen …"></div><div id="searchResults" class="search-results" hidden></div>
+<div class="searchbox" id="mainSearchBox"><span class="search-glyph">⌕</span><textarea id="search" rows="1" placeholder="Artist, Song oder Album suchen …" autocomplete="off"></textarea><button id="aiModeToggle" type="button">KI fragen</button><button id="searchClose" type="button" hidden aria-label="KI schließen">×</button></div><div id="searchResults" class="search-results" hidden></div><section id="aiAnswerPanel" class="ai-answer-panel" hidden><div class="ai-answer-head"><b>RAP RADAR AI</b><button id="closeAI" type="button" aria-label="KI schließen">×</button></div><div class="chatlog" id="chatLog"><div class="bubble bot">Frag mich nach Artists, Songs, Releases, Features und verfügbaren Streams.</div></div><div class="chattools"><span id="chatStatus">Prüfe KI-Verbindung …</span><button id="clearChat">Chat leeren</button></div></section>
 <div class="tiles">
 <button class="tile" data-open="current"><div class="glyph">♫</div><div><h2>Aktuelle Releases</h2><p>Songs am nächsten Release-Freitag</p><div class="num" id="currentCount">Lade …</div></div></button>
 <button class="tile" data-open="artists"><div class="glyph">◫</div><div><h2>Artists</h2><p>Deine Künstler im Überblick</p><div class="num">35 Künstler</div></div></button>
@@ -155,12 +154,14 @@ function list(items){return items.length?items.map(x=>`<div class="release"><div
 
 function renderArtistCards(items){
  const host=$("artistGrid");
- const sorted=items.slice().sort((a,b)=>a.name.localeCompare(b.name,"de"));
+ const order=["Jazeek","Reezy","Dardan","Billa Joe","Pajel","Faroon","Luciano","Amo","Aymen","Kane","Saliou","Milano","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","PaulK","Nimo","Boondawg","Benno!","Idolinjo","Marlo","Pepino","Sampagne","Summer Cem","Azet","Drake","Don Toliver","PARTYNEXTDOOR","CAVE"];
+ const rank=new Map(order.map((name,index)=>[norm(name),index]));
+ const sorted=items.slice().sort((a,b)=>(rank.get(norm(a.name))??999)-(rank.get(norm(b.name))??999)||a.name.localeCompare(b.name,"de"));
  host.innerHTML=sorted.map(item=>{
   const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
   const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
   const initials=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
-  const sub=profile?(profile.followers.toLocaleString("de-DE")+" Spotify-Follower"):(item.status==="ambiguous"?"Spotify-Profil auswählen":item.status==="not_found"?"Kein exakter Spotify-Treffer":item.status==="error"?"Profilbild nicht geladen":"Spotify-Profil wird gesucht");
+  const sub=profile&&Number.isFinite(profile.followers)&&profile.followers>0?(profile.followers.toLocaleString("de-DE")+" Spotify-Follower"):(item.status==="ambiguous"?"Spotify-Profil auswählen":item.status==="not_found"?"Kein exakter Spotify-Treffer":item.status==="error"?"Profilbild nicht geladen":"Spotify-Profil wird geladen");
   const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="" onerror="this.style.display=\'none\'">':"";
   return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
  }).join("");
@@ -206,7 +207,7 @@ function renderJazeekStreams(filter=""){
  <div class="stream-summary">
   <div class="stream-stat"><b>${fmtB(d.total)}</b><small>Streams gesamt</small></div>
   <div class="stream-stat"><b>${fmtStreams(d.tracks)}</b><small>Kworb-Tracks</small></div>
-  <div class="stream-stat"><b>${esc(d.updated)}</b><small>Letztes Update</small></div>
+  <div class="stream-stat"><b class="kworb-date">${esc(d.updated).replace(/^(\d{2}\.\d{2}\.)(\d{4})$/, "$1<span>$2</span>")}</b><small>Letztes Update</small></div>
  </div>
  <div class="stream-note">${d.outdated?'<b>AKTUELLERE DATEN SIND NICHT VERFÜGBAR (STAND 2025).</b> · ':''}Spotify-Streams laut Kworb · Snapshot vom ${esc(d.updated)}. Tageswerte sind Momentaufnahmen und nicht live.</div>
  <div class="stream-summary">
@@ -411,15 +412,12 @@ async function runCatalogSearch(raw){
  const data=await api("/api/search?q="+encodeURIComponent(query));
  renderSearchResults(data);
 }
-$("search").addEventListener("keydown",async e=>{
- if(e.key!=="Enter")return;
- const q=e.target.value.trim();if(!q)return;
- const normalized=norm(q);
- const artist=ARTISTS.find(x=>norm(x)===normalized||normalized===norm(x));
- if(artist){$("searchResults").hidden=true;openArtist(artist);return;}
- try{await runCatalogSearch(q);}catch(error){$("searchResults").hidden=false;$("searchResults").innerHTML='<div class="search-results-head">'+esc(error.message||"Suche gerade nicht verfügbar.")+'</div>';}
-});
-$("search").addEventListener("input",()=>{$("searchResults").hidden=true;});
+let aiMode=false;
+function setAIMode(enabled){aiMode=enabled;$("aiModeToggle").textContent=enabled?"Senden ↑":"KI fragen";$("search").placeholder=enabled?"Frag RAP RADAR AI …":"Artist, Song oder Album suchen …";$("searchClose").hidden=!enabled;$("searchResults").hidden=true;if(!enabled){$("aiAnswerPanel").hidden=true;$("search").value="";}$("search").focus();}
+$("aiModeToggle").onclick=()=>{if(aiMode)sendChat();else setAIMode(true);};
+$("searchClose").onclick=()=>setAIMode(false);$("closeAI").onclick=()=>setAIMode(false);
+$("search").addEventListener("input",()=>{$("searchResults").hidden=true;const el=$("search");el.style.height="auto";el.style.height=Math.min(el.scrollHeight,120)+"px";});
+$("search").addEventListener("keydown",async e=>{if(e.key!=="Enter"||e.shiftKey)return;e.preventDefault();const q=e.target.value.trim();if(!q)return;if(aiMode){sendChat();return;}const normalized=norm(q),artist=ARTISTS.find(x=>norm(x)===normalized);if(artist){$("searchResults").hidden=true;openArtist(artist);return;}try{await runCatalogSearch(q);}catch(error){$("searchResults").hidden=false;$("searchResults").innerHTML='<div class="search-results-head">'+esc(error.message||"Suche gerade nicht verfügbar.")+'</div>';}});
 const chatHistory=[];
 function addBubble(role,text){
  const el=document.createElement("div");el.className="bubble "+(role==="user"?"user":"bot");
@@ -486,8 +484,9 @@ async function answerCollaborationQuestion(question){
  return answer;
 }
 async function sendChat(){
- const q=$("aiQ").value.trim();if(!q)return;
- $("aiQ").value="";chatHistory.push({role:"user",text:q});addBubble("user",q);
+ const q=$("search").value.trim();if(!q)return;
+ $("search").value="";$("search").style.height="auto";$("aiAnswerPanel").hidden=false;
+ chatHistory.push({role:"user",text:q});addBubble("user",q);
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
   const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
@@ -506,8 +505,6 @@ async function sendChat(){
   addBubble("bot",msg);$("chatStatus").textContent="RAP RADAR AI · Anfrage fehlgeschlagen";
  }
 }
-$("aiAsk").onclick=sendChat;
-$("aiQ").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();sendChat();}});
 $("clearChat").onclick=()=>{chatHistory.length=0;$("chatLog").innerHTML="";addBubble("bot","Chat geleert. Was möchtest du wissen?");};
 $("refresh").onclick=async()=>{
  const button=$("refresh");
