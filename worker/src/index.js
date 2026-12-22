@@ -453,7 +453,7 @@ async function kworbArtistData(url, env) {
   const artistId = String(url.searchParams.get("artistId") || "");
   if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
   const target = "https://kworb.net/spotify/artist/" + artistId + "_songs.html";
-  const cacheKey = new Request("https://rap-radar-cache.local/kworb/" + artistId);
+  const cacheKey = new Request(new URL("/__kworb_cache/" + artistId, url.origin).toString());
   try {
     const cached = await caches.default.match(cacheKey);
     if (cached) {
