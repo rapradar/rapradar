@@ -357,6 +357,22 @@ async function searchSpotifyAlbums(query, env) {
     spotify_url: album.external_urls?.spotify || ("https://open.spotify.com/album/" + album.id)
   }));
 }
+async function searchCatalog(url, env) {
+  const query = String(url.searchParams.get("q") || "").trim().slice(0, 250);
+  if (!query) return json({ error: "Suchbegriff fehlt." }, 400, env);
+  const [tracks, albums] = await Promise.all([
+    searchSpotifyTracks(query, env, 3),
+    searchSpotifyAlbums(query, env)
+  ]);
+  return json({
+    query,
+    tracks: tracks.slice(0, 15),
+    albums: albums.slice(0, 12),
+    source: "Spotify Web API",
+    retrieved_at: new Date().toISOString()
+  }, 200, env);
+}
+
 function findKworbTrack(trackId, kworbData) {
   for (const [artist, data] of Object.entries(kworbData || {})) {
     const rows = Array.isArray(data?.songs) ? data.songs : [];
@@ -560,6 +576,7 @@ export default {
     const url = new URL(request.url);
     try {
       if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.AI, aiProvider: env.AI ? "Cloudflare Workers AI" : null }, 200, env);
+      if (url.pathname === "/api/search" && request.method === "GET") return await searchCatalog(url, env);
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
         const name = url.searchParams.get("artist");
         if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
