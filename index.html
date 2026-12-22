@@ -309,7 +309,10 @@ async function loadAlbums(a,chosenArtistId=null){
   const catalog=await api(path);
   const unique=(catalog.items||[]).filter(x=>x.id&&x.name);
   SPOTIFY_CATALOG_CACHE[a]=unique;
-  if(catalog.artist?.id)localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),catalog.artist.id);
+  if(catalog.artist?.id){
+   localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),catalog.artist.id);
+   localStorage.setItem("rr-spotify-profile:"+a.toLowerCase(),JSON.stringify(catalog.artist));
+  }
   unique.sort((x,y)=>new Date(y.release_date)-new Date(x.release_date));
   $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(unique[i]));
