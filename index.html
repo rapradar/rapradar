@@ -73,7 +73,7 @@ header{margin-bottom:38px}.symbol{width:42px;height:42px;border-radius:13px;back
 .bubble{max-width:94%;padding:13px 16px;border-radius:15px;font-size:14px;line-height:1.7;white-space:normal;overflow-wrap:anywhere}
 .bubble.bot{background:#25282e;color:#f0f0ed;border-bottom-left-radius:5px}.bubble.user{background:#35402f;color:#f5f5f1;border-bottom-right-radius:5px}
 .bubble strong{font-weight:800;color:#fff}.bubble h3{font-size:16px;margin:10px 0 5px}.bubble p{font-size:14px;margin:6px 0 10px;color:inherit}.bubble ul{margin:5px 0 10px;padding-left:22px}.bubble li{margin:3px 0}
-.airow{display:flex;align-items:stretch;gap:10px}.airow textarea{display:block;min-width:0;flex:1;min-height:58px;max-height:180px;resize:vertical;border:1px solid #50555f;border-radius:13px;padding:14px 16px;font:14px/1.5 inherit;background:#111317;color:#f2f2ef;outline:none}.airow textarea:focus{border-color:#a7b58f;box-shadow:0 0 0 2px #a7b58f26}.airow button{border:0;background:#c0cba9;color:#171b16;border-radius:13px;padding:0 22px;font-size:14px;font-weight:800;min-width:104px}.chattools{margin-top:10px}.chattools button{font-size:12px;color:#b7bbc1;padding:7px 0}
+.airow{display:flex;align-items:stretch;gap:10px}.airow textarea{display:block;min-width:0;flex:1;min-height:58px;max-height:180px;resize:vertical;border:1px solid #50555f;border-radius:13px;padding:14px 16px;font-family:inherit;font-size:14px;line-height:1.5;background:#111317;color:#f2f2ef;outline:none}.airow textarea:focus{border-color:#a7b58f;box-shadow:0 0 0 2px #a7b58f26}.airow button{border:0;background:#c0cba9;color:#171b16;border-radius:13px;padding:0 22px;font-size:14px;font-weight:800;min-width:104px}.chattools{margin-top:10px}.chattools button{font-size:12px;color:#b7bbc1;padding:7px 0}
 .artist-hero{display:flex;align-items:center;gap:18px;margin:0 0 15px}.artist-avatar{width:82px;height:82px;flex:0 0 82px;border-radius:50%;object-fit:cover;background:#2c3036;border:2px solid #51565e}.artist-identity{min-width:0}.artist-identity .sub{margin-bottom:3px}.artist-identity h1{font-size:34px;letter-spacing:-.05em;margin:0;line-height:1.1}
 footer{border-color:#363941;color:#969ba3;font-size:11px}
 @media(max-width:680px){.wrap{padding:18px 15px 48px}.tiles{gap:10px}.tile{min-height:140px;padding:15px}.tile h2{font-size:17px}.tile p{font-size:11px}.artistgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.artist{min-height:62px;padding:13px 11px}.viewtitle{font-size:30px}.ai-panel{padding:16px;margin:22px 0}.chatlog{height:280px}.bubble{font-size:13px;padding:12px 13px}.bubble p{font-size:13px}.airow{align-items:stretch}.airow textarea{font-size:14px;min-height:60px}.airow button{min-width:78px;padding:0 13px}.artist-avatar{width:68px;height:68px;flex-basis:68px}.artist-identity h1{font-size:29px}}
@@ -184,7 +184,7 @@ async function chooseSpotifyProfile(a){
   const matches=result.matches||[];
   if(!matches.length){$("artistAlbums").innerHTML='<div class="release">Spotify hat kein exakt gleichnamiges Profil gefunden. Schick mir in dem Fall den Spotify-Profillink, damit wir es prüfen können.</div>';return;}
   $("artistAlbums").innerHTML='<div class="release"><b>Welches Spotify-Profil ist richtig?</b><small>Wähle das Profil des gesuchten Artists. Deine Auswahl wird auf diesem Gerät gespeichert.</small></div>'+matches.map((m,i)=>'<button class="album" data-profile="'+i+'"><div class="cover">'+(m.image?'<img src="'+esc(m.image)+'" alt="">':'')+'</div><b>'+esc(m.name)+'</b><small>'+Number(m.followers||0).toLocaleString("de-DE")+' Follower · Popularität '+Number(m.popularity||0)+' · '+esc((m.genres||[]).slice(0,3).join(", ")||"Genre nicht angegeben")+'</small></button>').join("");
-  [...$("artistAlbums").querySelectorAll("[data-profile]")].forEach((btn,i)=>btn.onclick=()=>{localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),matches[i].id);loadAlbums(a,matches[i].id);});
+  [...$("artistAlbums").querySelectorAll("[data-profile]")].forEach((btn,i)=>btn.onclick=()=>{localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),matches[i].id);loadArtistProfileImage(a);loadAlbums(a,matches[i].id);});
  }catch(e){$("artistAlbums").innerHTML='<div class="release">'+esc(e.message||"Spotify-Profile konnten nicht geladen werden.")+'</div>';}
 }
 
@@ -318,8 +318,8 @@ function addBubble(role,text){
     parent.appendChild(document.createTextNode(value.slice(last,m.index)));
     if(m[1]){const strong=document.createElement("strong");strong.textContent=m[1];parent.appendChild(strong);}
     else{const a=document.createElement("a");a.textContent=m[2];a.style.color="inherit";a.style.fontWeight="800";a.style.textDecoration="underline";const target=m[3];
-     if(target.startsWith("rapradar-track:")){const id=target.slice(14);a.href="#";a.onclick=e=>{e.preventDefault();openTrack({id,name:m[2],artists:[]});};}
-     else if(target.startsWith("rapradar-album:")){const id=target.slice(14);a.href="#";a.onclick=e=>{e.preventDefault();openAlbum({id,name:m[2],artists:[],spotify_url:"https://open.spotify.com/album/"+id});};}
+     if(target.startsWith("rapradar-track:")){const id=target.slice(15);a.href="#";a.onclick=e=>{e.preventDefault();openTrack({id,name:m[2],artists:[]});};}
+     else if(target.startsWith("rapradar-album:")){const id=target.slice(15);a.href="#";a.onclick=e=>{e.preventDefault();openAlbum({id,name:m[2],artists:[],spotify_url:"https://open.spotify.com/album/"+id});};}
      else{a.href=target;a.target="_blank";a.rel="noopener noreferrer";}
      parent.appendChild(a);
     }
