@@ -1060,9 +1060,9 @@ $("refresh").onclick=async()=>{
   const parts=[];
   parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify-Zugangsdaten fehlen");
   parts.push(status.aiConfigured?"Workers AI verbunden":"Workers-AI-Binding fehlt");
- parts.push("Kworb-Profile: "+(status.kworbRegistered??"unbekannt"));
+ parts.push("Kworb: "+(status.kworbRegistered??"unbekannt")+" registriert · "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
  parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
-  parts.push("Kworb-Profile: "+(status.kworbRegistered??"unbekannt"));
+  parts.push("Kworb: "+(status.kworbRegistered??"unbekannt")+" registriert · "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
   parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
   $("sourceStatus").textContent="Zuletzt geprüft: "+new Date().toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})+" · "+parts.join(" · ");
   if(currentView==="artists")await loadArtistDirectory(false);
