@@ -84,5 +84,24 @@ assert.equal(tomorrow.prepare(), true, "the fresh daily deck should be playable"
 assert.equal(tomorrow.stats().played, 1, "the new day's opening duel should be persisted");
 
 assert.equal(40 * 39 / 2, 780, "40 unique tracks should yield 780 unordered duels");
+// Exhaust the full pool through the same right-to-left progression used by the game.
+storage.clear();
+const exhaustive = makeGame();
+assert.equal(exhaustive.prepare(), true);
+const seen = new Set([exhaustive.pairKey(exhaustive.left(), exhaustive.right())]);
+let guard = 0;
+while (exhaustive.stats().remaining > 0 && guard++ < 40) {
+  exhaustive.setLeft(exhaustive.right());
+  const candidate = exhaustive.next();
+  assert.ok(candidate, "rotation must find another unplayed pair until the pool is exhausted");
+  const key = exhaustive.pairKey(exhaustive.left(), candidate);
+  assert.ok(!seen.has(key), "rotation must never repeat an unordered pair");
+  exhaustive.setRight(candidate);
+  exhaustive.mark(exhaustive.left(), candidate);
+  seen.add(key);
+}
+assert.equal(seen.size, 28, "rotation must expose every one of the 28 pairs");
+assert.equal(exhaustive.stats().remaining, 0, "the full pool should be exhausted only after all pairs were used");
+
 console.log("Higher or Lower persisted rotation: PASS");
-console.log("Cooldown, pair uniqueness, artist-selection scope, persistence and daily reset: PASS");
+console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, daily reset and full-pool traversal: PASS");
