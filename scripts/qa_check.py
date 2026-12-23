@@ -52,6 +52,27 @@ duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
 require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
 
+# New game experiences must be present and explain their controls to players.
+for marker in (
+    'id="openReleaseOrder"', 'id="openTracklistDetective"',
+    'id="releaseOrderSetup"', 'id="tracklistSetup"',
+    'function rrStartReleaseOrder()', 'function rrStartTracklist()',
+    'function rrSubmitTracklist()', 'function rrNormalizeSong(',
+    'function rrEditDistance(', 'id="tracklistSuggestions"',
+    'data-track-mode="missing"', 'data-track-mode="wrong"',
+    'function rrHandleLocalAssistantCommand(',
+    'releaseCalendar: raw.releaseCalendar', 'gameStats: raw.gameStats'
+):
+    require(marker in html or marker in worker, "missing new-game/AI invariant: " + marker)
+
+# Rotation must never discard every remaining pair solely because of the right-card cooldown.
+require("function hlChooseUnplayedPair(" in html, "global unplayed-pair fallback missing")
+require("const fresh=pairs.filter(pair=>!recent.has(String(pair[1].id)))" in html,
+        "right-card cooldown preference missing")
+require("if(fresh.length)pairs=fresh" in html,
+        "cooldown must be a preference, not a hard exclusion")
+require("artistPairCounts" in html, "artist-pair balancing counters missing")
+
 print("RAP RADAR QA invariants: PASS")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
