@@ -17,4 +17,4 @@ binding = "KWORB_KV"
 id = "36c5a3e02779419baba08ca97aebfaea"
 
 [triggers]
-crons = ["0 3 * * *"]
+crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]
