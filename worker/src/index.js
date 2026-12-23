@@ -510,7 +510,7 @@ function parseKworbPage(html) {
     updated,total:summary.streams[0],lead:summary.streams[1]??null,solo:summary.streams[2]??null,featureTotal:summary.streams[3]??null,
     daily:summary.daily?.[0]??null,leadDaily:summary.daily?.[1]??null,soloDaily:summary.daily?.[2]??null,featureDaily:summary.daily?.[3]??null,
     tracks:summary.tracks[0],leadTracks:summary.tracks?.[1]??null,soloTracks:summary.tracks?.[2]??null,featureTracks:summary.tracks?.[3]??null,
-    songs,source:"Kworb",retrieved_at:new Date().toISOString(),rowsMissing:false
+    songs,source:"Kworb",parserVersion:2,retrieved_at:new Date().toISOString(),rowsMissing:false
   };
 }
 function parseKworbAlbumPage(html) {
@@ -546,7 +546,8 @@ async function fetchKworbById(artistId, previous = null) {
   if (!dateMatch) throw new Error("Kworb-Datum wurde nicht erkannt.");
   const sourceDate = dateMatch[3] + "." + dateMatch[2] + "." + dateMatch[1];
   const unchanged = previous?.updated === sourceDate;
-  if (unchanged && !kworbSnapshotHasGaps(previous)) {
+  const parserNeedsRefresh = Number(previous?.parserVersion || 0) < 2;
+  if (unchanged && !parserNeedsRefresh && !kworbSnapshotHasGaps(previous)) {
     return { ...previous, artistId, kworbUrl: target, unchanged: true, source: "Kworb" };
   }
   const data = parseKworbPage(html);
@@ -560,7 +561,7 @@ async function fetchKworbById(artistId, previous = null) {
   data.artistId = artistId;
   data.kworbUrl = target;
   data.unchanged = unchanged;
-  if (unchanged && previous) {
+  if (unchanged && previous && !parserNeedsRefresh) {
     const merged = { ...previous };
     for (const field of ["total","lead","solo","featureTotal","daily","leadDaily","soloDaily","featureDaily","tracks","leadTracks","soloTracks","featureTracks"]) {
       if (merged[field] == null && data[field] != null) merged[field] = data[field];
