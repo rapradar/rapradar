@@ -1104,5 +1104,22 @@ function rrApplyLanguage(lang){
 let rrLanguage=localStorage.getItem(RR_LANG_KEY)==="en"?"en":"de";
 $("languageToggle").onclick=()=>{rrLanguage=rrLanguage==="de"?"en":"de";localStorage.setItem(RR_LANG_KEY,rrLanguage);rrApplyLanguage(rrLanguage);};
 rrApplyLanguage(rrLanguage);
+function rrTranslateAdded(root){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;
+ while((node=walker.nextNode())){
+  const raw=node.nodeValue,trimmed=raw.trim();if(!trimmed)continue;
+  const translated=rrLanguage==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
+  if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
+ }
+}
+new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(node=>{
+ if(node.nodeType===Node.TEXT_NODE){
+  const raw=node.nodeValue,trimmed=raw.trim();const translated=rrLanguage==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
+  if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
+ }else if(node.nodeType===Node.ELEMENT_NODE)rrTranslateAdded(node);
+}))).observe(document.body,{childList:true,subtree:true});
+document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el=>{
+ const p=el.getAttribute("placeholder");if(RR_I18N[p])el.setAttribute("data-placeholder-de",p);
+});
 
 </script></body></html>
