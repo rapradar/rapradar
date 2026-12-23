@@ -515,23 +515,44 @@ function parseKworbPage(html) {
     solo: summary.streams[2] ?? null,
     featureTotal: summary.streams[3] ?? null,
     daily: summary.daily?.[0] ?? null,
+    leadDaily: summary.daily?.[1] ?? null,
+    soloDaily: summary.daily?.[2] ?? null,
+    featureDaily: summary.daily?.[3] ?? null,
     tracks: summary.tracks[0],
+    leadTracks: summary.tracks?.[1] ?? null,
+    soloTracks: summary.tracks?.[2] ?? null,
+    featureTracks: summary.tracks?.[3] ?? null,
     songs,
     source: "Kworb",
     retrieved_at: new Date().toISOString(),
     rowsMissing: false
   };
 }
-async function fetchKworbById(artistId) {
+function kworbSnapshotHasGaps(data) {
+  return !data || data.lead == null || data.solo == null || data.featureTotal == null ||
+    data.daily == null || data.leadDaily == null || data.soloDaily == null ||
+    data.featureDaily == null || data.leadTracks == null || data.soloTracks == null ||
+    data.featureTracks == null || !Array.isArray(data.songs) ||
+    data.songs.length < Number(data.tracks || 0);
+}
+async function fetchKworbById(artistId, previous = null) {
   const target = "https://kworb.net/spotify/artist/" + artistId + "_songs.html";
   const response = await fetch(target, {
     headers: { "User-Agent": "RAP-RADAR/1.0 (artist statistics; contact via website)", "Accept": "text/html" }
   });
   if (!response.ok) throw new Error("Kworb HTTP " + response.status);
   const html = await response.text();
+  const dateMatch = html.match(/Last updated:\\s*(\\d{4})\\/(\\d{2})\\/(\\d{2})/i);
+  if (!dateMatch) throw new Error("Kworb-Datum wurde nicht erkannt.");
+  const sourceDate = dateMatch[3] + "." + dateMatch[2] + "." + dateMatch[1];
+  const unchanged = previous?.updated === sourceDate;
+  if (unchanged && !kworbSnapshotHasGaps(previous)) {
+    return { ...previous, artistId, kworbUrl: target, unchanged: true, source: "Kworb" };
+  }
   const data = parseKworbPage(html);
   data.artistId = artistId;
   data.kworbUrl = target;
+  data.unchanged = unchanged;
   return data;
 }
 
@@ -569,7 +590,8 @@ async function searchKworbArtistProfiles(name, env) {
   const candidates = [];
   for (const item of selected) {
     try {
-      const data = await fetchKworbById(item.id);
+      const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + item.id, "json") : null;
+      const data = await fetchKworbById(item.id, previous);
       candidates.push({
         id: item.id, name: item.name, exact: normalizeKworbArtistName(item.name) === query,
         updated: data.updated, total: data.total, daily: data.daily, tracks: data.tracks,
@@ -582,9 +604,10 @@ async function searchKworbArtistProfiles(name, env) {
   }
   if (exact.length === 1 && candidates[0]?.data) {
     const data = candidates[0].data;
-    const saved = await saveKworbSnapshot(env, data);
-    const responseData = saved.saved ? data : (saved.previous || data);
-    return { artist: name, exact: true, data: { ...responseData, persistence: saved.saved ? "saved" : "kept_newer_snapshot" }, candidates: [] };
+    const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + data.artistId, "json") : null;
+    const saved = data.unchanged ? { saved: false, previous } : await saveKworbSnapshot(env, data);
+    const responseData = data.unchanged ? data : (saved.saved ? data : (saved.previous || data));
+    return { artist: name, exact: true, data: { ...responseData, persistence: data.unchanged ? "unchanged_date" : (saved.saved ? "updated" : "kept_newer_snapshot") }, candidates: [] };
   }
   return { artist: name, exact: exact.length > 0, candidates: candidates.map(({ data, ...candidate }) => candidate) };
 }
@@ -615,10 +638,12 @@ async function kworbArtistData(url, env) {
   const artistId = String(url.searchParams.get("artistId") || "");
   if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
   try {
-    const data = await fetchKworbById(artistId);
+    const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json") : null;
+    const data = await fetchKworbById(artistId, previous);
+    if (data.unchanged) return json({ ...data, persistence: "unchanged_date", cache: "kworb_date_checked" }, 200, env);
     const saved = await saveKworbSnapshot(env, data);
     const responseData = saved.saved ? data : (saved.previous || data);
-    return json({ ...responseData, persistence: saved.saved ? "saved" : "kept_newer_snapshot", cache: "bypassed" }, 200, env);
+    return json({ ...responseData, persistence: saved.saved ? "updated" : "kept_newer_snapshot", cache: "bypassed" }, 200, env);
   } catch (error) {
     const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json").catch(() => null) : null;
     if (previous) return json({ ...previous, persistence: "previous_snapshot_kept", refreshError: error.message }, 200, env);
