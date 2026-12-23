@@ -462,6 +462,58 @@ async function fetchKworbById(artistId) {
   return data;
 }
 
+function normalizeKworbArtistName(value) {
+  return decodeKworbText(value).normalize("NFKD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+async function searchKworbArtistProfiles(name, env) {
+  const query = normalizeKworbArtistName(name);
+  if (!query) throw new Error("Künstlername fehlt.");
+  let directory = env.KWORB_KV ? await env.KWORB_KV.get("directory:kworb-artists", "json") : null;
+  if (!directory || !Array.isArray(directory.artists) || Date.now() - Number(directory.fetchedAt || 0) > 86400000) {
+    const response = await fetch("https://kworb.net/spotify/artists.html", {
+      headers: { "User-Agent": "RAP-RADAR/1.0 (artist statistics; contact via website)", "Accept": "text/html" }
+    });
+    if (!response.ok) throw new Error("Kworb-Künstlerverzeichnis HTTP " + response.status);
+    const html = await response.text();
+    const artists = [];
+    const pattern = /<a\\b[^>]*href=["'](?:https?:\\/\\/kworb\\.net)?\\/spotify\\/artist\\/([A-Za-z0-9]{22})(?:_songs)?\\.html[^"']*["'][^>]*>([\\s\\S]*?)<\\/a>/gi;
+    for (const match of html.matchAll(pattern)) {
+      const artistName = decodeKworbText(match[2]);
+      if (artistName) artists.push({ id: match[1], name: artistName });
+    }
+    const unique = [...new Map(artists.map(item => [item.id, item])).values()];
+    directory = { fetchedAt: Date.now(), artists: unique };
+    if (env.KWORB_KV) await env.KWORB_KV.put("directory:kworb-artists", JSON.stringify(directory), { expirationTtl: 86400 });
+  }
+  const exact = directory.artists.filter(item => normalizeKworbArtistName(item.name) === query);
+  const pool = exact.length ? exact : directory.artists
+    .map(item => ({ ...item, score: normalizeKworbArtistName(item.name).includes(query) || query.includes(normalizeKworbArtistName(item.name)) ? 1 : 0 }))
+    .filter(item => item.score)
+    .slice(0, 5);
+  const selected = pool.slice(0, 4);
+  const candidates = [];
+  for (const item of selected) {
+    try {
+      const data = await fetchKworbById(item.id);
+      candidates.push({
+        id: item.id, name: item.name, exact: normalizeKworbArtistName(item.name) === query,
+        updated: data.updated, total: data.total, daily: data.daily, tracks: data.tracks,
+        sampleSongs: data.songs.slice(0, 3).map(song => ({ title: song.title, streams: song.streams })),
+        kworbUrl: data.kworbUrl, data
+      });
+    } catch (error) {
+      candidates.push({ id: item.id, name: item.name, exact: normalizeKworbArtistName(item.name) === query, error: error.message, kworbUrl: "https://kworb.net/spotify/artist/" + item.id + "_songs.html" });
+    }
+  }
+  if (exact.length === 1 && candidates[0]?.data) {
+    const data = candidates[0].data;
+    const saved = await saveKworbSnapshot(env, data);
+    return { artist: name, exact: true, data: { ...data, persistence: saved.saved ? "saved" : "kept_newer_snapshot" }, candidates: [] };
+  }
+  return { artist: name, exact: exact.length > 0, candidates: candidates.map(({ data, ...candidate }) => candidate) };
+}
+
 async function saveKworbSnapshot(env, data) {
   if (!env.KWORB_KV) throw new Error("KWORB_KV-Binding fehlt.");
   const key = "artist:" + data.artistId;
@@ -723,6 +775,11 @@ export default {
       if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.AI, aiProvider: env.AI ? "Cloudflare Workers AI" : null }, 200, env);
       if (url.pathname === "/api/search" && request.method === "GET") return await searchCatalog(url, env);
       if (url.pathname === "/api/kworb" && request.method === "GET") return await kworbArtistData(url, env);
+      if (url.pathname === "/api/kworb-search" && request.method === "GET") {
+        const name = String(url.searchParams.get("artist") || "").trim();
+        if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
+        return json(await searchKworbArtistProfiles(name, env), 200, env);
+      }
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
         const name = url.searchParams.get("artist");
         if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
