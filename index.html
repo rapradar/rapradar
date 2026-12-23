@@ -1072,11 +1072,10 @@ function hlTrackId(row){
 }
 async function hlEnsureSelectedKworbSources(){
  for(const artist of hlSelected){
-  const current=hlKworbSources()[artist];
-  if(current?.songs?.some(row=>hlTrackId(row)&&Number(row.streams)>0))continue;
   const id=artistSpotifyId(artist);
   if(!id)continue;
   try{
+   // The backend applies its own refresh window; always ask so missing album snapshots can be backfilled.
    const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
    if(Array.isArray(data.songs)&&data.songs.length){
     KWORB_STREAMS[artist]=data;
@@ -1101,22 +1100,34 @@ function hlNormalizeTrackTitle(value){
  return String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
   .replace(/\(feat\.?[^)]*\)|\[feat\.?[^\]]*\]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 }
+function hlNormalizeAlbumTitle(value){
+ return String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
+  .replace(/\(.*?\)|\[.*?\]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+}
 async function hlLoadAlbumPool(){
- const sources=hlKworbSources(),streamById=new Map(),streamByTitle=new Map();
+ const sources=hlKworbSources(),pool=[],skipped=[];
  for(const artist of hlSelected){
-  for(const row of (sources[artist]?.songs||[])){
+  const source=sources[artist]||{};
+  const songRows=Array.isArray(source.songs)?source.songs:[];
+  const albumRows=Array.isArray(source.albums)?source.albums:[];
+  const streamById=new Map(),streamByTitle=new Map();
+  for(const row of songRows){
    const id=hlTrackId(row),streams=Number(row.streams);
    if(!id||!Number.isFinite(streams)||streams<=0)continue;
    streamById.set(id,streams);
-   const titleKey=hlNormalizeTrackTitle(row.title||row.name);
-   if(titleKey){
-    if(!streamByTitle.has(titleKey))streamByTitle.set(titleKey,[]);
-    streamByTitle.get(titleKey).push({id,streams,artist});
-   }
+   const key=hlNormalizeTrackTitle(row.title||row.name);
+   if(key){if(!streamByTitle.has(key))streamByTitle.set(key,[]);streamByTitle.get(key).push({id,streams});}
   }
- }
- const pool=[],skipped=[];
- for(const artist of hlSelected){
+  const albumById=new Map(),albumByTitle=new Map();
+  for(const row of albumRows){
+   const match=String(row.url||row.spotify_url||"").match(/album\/([A-Za-z0-9]+)/);
+   const id=row.id||match?.[1],streams=Number(row.streams);
+   if(!Number.isFinite(streams)||streams<=0)continue;
+   const entry={id,title:row.title||row.name||"",streams};
+   if(id)albumById.set(String(id),entry);
+   const key=hlNormalizeAlbumTitle(entry.title);
+   if(key)albumByTitle.set(key,entry);
+  }
   let catalog=SPOTIFY_CATALOG_CACHE[artist];
   if(!Array.isArray(catalog)||!catalog.length){
    try{catalog=JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(artist))||"[]");}catch(_){catalog=[];}
@@ -1132,36 +1143,38 @@ async function hlLoadAlbumPool(){
     if(result.artist?.id)localStorage.setItem("rr-spotify-artist:"+artist.toLowerCase(),result.artist.id);
    }catch(_){skipped.push(artist);continue;}
   }
-  // Only genuine Spotify album releases by this artist. Singles and appears_on/feature releases never become albums.
   const albums=catalog.filter(x=>{
-   const type=String(x.album_type||"").toLowerCase();
-   const credit=String(x.rr_type||"").toLowerCase();
+   const type=String(x.album_type||"").toLowerCase(),credit=String(x.rr_type||"").toLowerCase();
    return x.id&&type==="album"&&!credit.startsWith("feature")&&
     (Array.isArray(x.artists)?x.artists.some(a=>String(a.name||"").toLowerCase()===artist.toLowerCase()):true);
   }).sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||"")));
   for(const item of albums){
    try{
-    const data=await api("/api/album?id="+encodeURIComponent(item.id));
-    const tracks=data.tracks||[];
-    if(tracks.length<2)continue;
-    // Confirm album ownership from Spotify's album-level artist credits, not track features.
-    if(Array.isArray(data.artists)&&data.artists.length&&!data.artists.some(a=>String(a.name||"").toLowerCase()===artist.toLowerCase()))continue;
-    let total=0,matched=0;
-    const missing=[];
-    for(const track of tracks){
-     let streams=streamById.get(track.id);
-     // Spotify can expose a different track ID for a single and its album version.
-     // Use title fallback only when that title maps unambiguously to one Kworb track.
-     if(!streams){
-      const candidates=streamByTitle.get(hlNormalizeTrackTitle(track.name))||[];
-      const unique=[...new Map(candidates.map(x=>[x.id,x])).values()];
-      if(unique.length===1)streams=unique[0].streams;
+    const direct=albumById.get(String(item.id))||albumByTitle.get(hlNormalizeAlbumTitle(item.name));
+    let total=0,matched=0,missing=[];
+    if(direct){
+     // Prefer Kworb's dedicated album total when it matches the Spotify release.
+     total=direct.streams;matched=1;
+    }else{
+     const data=await api("/api/album?id="+encodeURIComponent(item.id));
+     const tracks=data.tracks||[];
+     if(tracks.length<2)continue;
+     if(Array.isArray(data.artists)&&data.artists.length&&!data.artists.some(a=>String(a.name||"").toLowerCase()===artist.toLowerCase()))continue;
+     for(const track of tracks){
+      let streams=streamById.get(track.id);
+      if(!streams){
+       const candidates=streamByTitle.get(hlNormalizeTrackTitle(track.name))||[];
+       const unique=[...new Map(candidates.map(x=>[x.id,x])).values()];
+       if(unique.length===1)streams=unique[0].streams;
+      }
+      if(Number.isFinite(streams)&&streams>0){total+=streams;matched++;}
+      else missing.push(track.name||"Unbekannter Song");
      }
-     if(Number.isFinite(streams)&&streams>0){total+=streams;matched++;}
-     else missing.push(track.name||"Unbekannter Song");
+     if(matched===0||total<=0)continue;
+     pool.push({id:item.id,title:data.name||item.name,artist,streams:total,cover:data.image||item.image||null,kind:"album",trackCount:tracks.length,matchedTracks:matched,missingTracks:missing,partial:missing.length>0,streamSource:"track_sum",spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)});
+     continue;
     }
-    if(matched===0||total<=0)continue;
-    pool.push({id:item.id,title:data.name||item.name,artist,streams:total,cover:data.image||item.image||null,kind:"album",trackCount:tracks.length,matchedTracks:matched,missingTracks:missing,partial:missing.length>0,spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)});
+    pool.push({id:item.id,title:item.name,artist,streams:total,cover:item.image||null,kind:"album",trackCount:Number(item.total_tracks)||0,matchedTracks:1,missingTracks:[],partial:false,streamSource:"kworb_album",spotifyUrl:item.spotify_url||("https://open.spotify.com/album/"+item.id)});
    }catch(_){}
   }
  }
