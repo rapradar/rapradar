@@ -871,7 +871,7 @@ export default {
           if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
           const artist = await spotify("/artists/" + encodeURIComponent(artistId), env);
           return json({ id: artist.id, name: artist.name, image: artist.images?.[0]?.url || null, followers: Number(artist.followers?.total) || null, popularity: Number(artist.popularity) || 0, genres: artist.genres || [], spotify_url: artist.external_urls?.spotify || ("https://open.spotify.com/artist/" + artist.id) }, 200, env);
-        }, 7 * 24 * 60 * 60 * 1000);
+        }, 24 * 60 * 60 * 1000);
       }
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
         return await cachedSpotifyEndpoint(url, env, "artist-search", async () => {
@@ -883,7 +883,7 @@ export default {
       if (url.pathname === "/api/artist-directory" && request.method === "GET") {
         return await artistDirectory(url, env);
       }
-      if (url.pathname === "/api/artist-releases" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-releases", () => artistReleases(url, env), 12 * 60 * 60 * 1000);
+      if (url.pathname === "/api/artist-releases" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-releases", () => artistReleases(url, env), 24 * 60 * 60 * 1000);
       if (url.pathname === "/api/collaborations" && request.method === "GET") return await artistCollaborations(url, env);
       if (url.pathname === "/api/artist-features" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-features", () => artistFeatures(url, env), 6 * 60 * 60 * 1000);
       if (url.pathname === "/api/album" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "album-details", () => albumDetails(url, env), 90 * 24 * 60 * 60 * 1000);
