@@ -70,6 +70,8 @@ require('function rrGoBack(' in html and 'rrBackToGames(){rrShowNewGame("gameHom
         "previous-page and game-selection navigation missing")
 require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html,
         "game play screens need browser history entries")
+require('id="gamePlayBackToList"' in html and '$("gamePlayBackToList").onclick=()=>rrBackToGames();' in html,
+        "Higher or Lower play screen needs a visible route back to game selection")
 require('grid-auto-rows:148px' in html and '.tile{height:148px;min-height:148px' in html,
         "home tiles must keep fixed dimensions across language changes")
 require('#languageToggle,#refresh{width:42px;height:38px;min-width:42px' in html,
