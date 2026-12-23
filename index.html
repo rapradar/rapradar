@@ -200,14 +200,14 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <section id="charts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Charts</h1><p class="hint">Die wichtigsten deutschen Musikcharts – direkt zur Originalquelle.</p><div class="chart-link-grid"><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/single" target="_blank" rel="noopener"><span class="chart-link-icon">♫</span><b>Single-Charts</b><small>Offizielle Top 100 · aktuelle Woche</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/images/Top10Jahrescharts2025.pdf#page=1" target="_blank" rel="noopener"><span class="chart-link-icon">↗</span><b>Single-Jahrescharts</b><small>Top 10 · Deutschland 2025</small><span class="chart-link-open">Jahrescharts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/album" target="_blank" rel="noopener"><span class="chart-link-icon">▣</span><b>Album-Charts</b><small>Offizielle Top 100 · aktuelle Woche</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/images/Top10Jahrescharts2025.pdf#page=1" target="_blank" rel="noopener"><span class="chart-link-icon">▤</span><b>Album-Jahrescharts</b><small>Top 10 · Deutschland 2025</small><span class="chart-link-open">Jahrescharts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/hiphop" target="_blank" rel="noopener"><span class="chart-link-icon">⌁</span><b>Hip-Hop-Charts</b><small>Offizielle HipHop-Charts · Alben</small><span class="chart-link-open">Charts öffnen ↗</span></a></div><p class="stream-note" style="margin-top:14px">Die Jahrescharts verlinken auf die offizielle Top-10-Jahresauswertung 2025. Single- und Album-Übersicht stehen getrennt im selben PDF.</p></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 <section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
-<section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Es werden vollständige Spotify-Diskografien geprüft. Album-Streams kommen bevorzugt direkt aus Kworb; fehlende Albumwerte werden aus zugeordneten Track-Streams berechnet. Nicht zugeordnete Songs werden separat angezeigt.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div></section>
+<section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div></section>
 <footer><span>RAP RADAR · Spotify API / Kworb snapshots</span><span id="sourceStatus">Spotify-Backend noch nicht verbunden</span></footer>
 </div>
 
 <script src="./config.js"></script>
 <script>
 const SPOTIFY_CATALOG_CACHE={};
-const spotifyCatalogStorageKey=name=>"rr-spotify-catalog-v4:"+name.toLowerCase();
+const spotifyCatalogStorageKey=name=>"rr-spotify-catalog-v5:"+name.toLowerCase();
 const ARTISTS=["CAVE","Ché Salah","Dorian","Jamin","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR","Chris Brown"];
 const ARTIST_LABELS={
 "Dorian":"GOLD LEAGUE",
@@ -1114,6 +1114,7 @@ function hlNormalizeAlbumTitle(value){
 }
 async function hlLoadAlbumPool(){
  const sources=hlKworbSources(),pool=[],skipped=[],audit=[];
+ const MIN_COVERAGE=0.75;
  for(const artist of hlSelected){
   const source=sources[artist]||{};
   const songRows=Array.isArray(source.songs)?source.songs:[];
@@ -1136,15 +1137,12 @@ async function hlLoadAlbumPool(){
    const key=hlNormalizeAlbumTitle(entry.title);
    if(key){if(!albumTitles.has(key))albumTitles.set(key,[]);albumTitles.get(key).push(entry);}
   }
-  // Always refresh the artist catalog through the versioned endpoint. This avoids
-  // a stale localStorage catalog silently hiding recent albums or collaborations.
   let catalog=[],catalogFresh=false,artistId=artistSpotifyId(artist)||"";
   try{
-   const path="/api/artist-releases?artist="+encodeURIComponent(artist)+(artistId?"&artistId="+encodeURIComponent(artistId):"")+"&catalogVersion=4";
+   const path="/api/artist-releases?artist="+encodeURIComponent(artist)+(artistId?"&artistId="+encodeURIComponent(artistId):"")+"&catalogVersion=5";
    const result=await api(path);
    if(Array.isArray(result.items)&&result.items.length){
-    catalog=result.items.filter(x=>x.id&&x.name);
-    catalogFresh=true;
+    catalog=result.items.filter(x=>x.id&&x.name);catalogFresh=true;
     if(result.artist?.id){artistId=result.artist.id;localStorage.setItem("rr-spotify-artist:"+artist.toLowerCase(),artistId);}
     SPOTIFY_CATALOG_CACHE[artist]=catalog;
     try{localStorage.setItem(spotifyCatalogStorageKey(artist),JSON.stringify(catalog));}catch(_){}
@@ -1152,7 +1150,7 @@ async function hlLoadAlbumPool(){
   }catch(error){
    try{catalog=JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(artist))||"[]");}catch(_){catalog=[];}
    if(!catalog.length&&Array.isArray(SPOTIFY_CATALOG_CACHE[artist]))catalog=SPOTIFY_CATALOG_CACHE[artist];
-   if(!catalog.length){skipped.push(artist);audit.push({artist,checked:0,playable:0,missing:0,error:error.message||"Diskografie nicht verfügbar"});continue;}
+   if(!catalog.length){skipped.push(artist);audit.push({artist,checked:0,playable:0,missing:0,missingTitles:[],error:error.message||"Diskografie nicht verfügbar"});continue;}
   }
   const eligible=catalog.filter(x=>{
    const type=String(x.album_type||"").toLowerCase(),tracks=Number(x.total_tracks)||0;
@@ -1165,54 +1163,57 @@ async function hlLoadAlbumPool(){
    ):!credit.startsWith("feature");
    return x.id&&albumOrEP&&isPrimary&&!credit.startsWith("feature");
   });
-  const seen=new Set(),artistAudit={artist,checked:eligible.length,playable:0,missing:0,missingTitles:[],stale:!catalogFresh};
+  const seen=new Set(),artistAudit={artist,checked:0,playable:0,missing:0,missingTitles:[],stale:!catalogFresh};
   for(const item of eligible){
-   if(seen.has(String(item.id)))continue;seen.add(String(item.id));
+   if(seen.has(String(item.id)))continue;seen.add(String(item.id));artistAudit.checked++;
    try{
+    // Always inspect the actual album tracklist, even when Kworb has an album total.
+    const data=await api("/api/album?id="+encodeURIComponent(item.id));
+    const tracks=Array.isArray(data.tracks)?data.tracks:[];
+    const expected=tracks.length||Number(item.total_tracks)||0;
+    if(!expected){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (Trackliste fehlt)");continue;}
+    const albumArtists=Array.isArray(data.artists)?data.artists:[];
+    if(albumArtists.length&&!albumArtists.some(a=>
+     (artistId&&String(a.id||"")===String(artistId))||
+     String(a.name||"").trim().toLowerCase()===artist.toLowerCase()
+    ))continue;
+    let matched=0,trackSum=0,missing=[];
+    for(const track of tracks){
+     let streams=streamById.get(track.id);
+     if(!streams){
+      const candidates=streamByTitle.get(hlNormalizeTrackTitle(track.name))||[];
+      const unique=[...new Map(candidates.map(x=>[x.id,x])).values()];
+      if(unique.length===1)streams=unique[0].streams;
+     }
+     if(Number.isFinite(streams)&&streams>0){matched++;trackSum+=streams;}
+     else missing.push(track.name||"Unbekannter Song");
+    }
+    const coverage=expected?matched/expected:0;
+    if(coverage<MIN_COVERAGE){
+     artistAudit.missing++;
+     artistAudit.missingTitles.push(item.name+" ("+matched+"/"+expected+" Songs, "+Math.round(coverage*100)+"%)");
+     continue;
+    }
     let direct=albumById.get(String(item.id))||null;
     if(!direct){
      const matches=albumTitles.get(hlNormalizeAlbumTitle(item.name))||[];
      if(matches.length===1)direct=matches[0];
     }
-    let total=0,matched=0,missing=[];
-    let albumData=null;
-    if(direct){
-     total=direct.streams;matched=Number(item.total_tracks)||1;
-    }else{
-     albumData=await api("/api/album?id="+encodeURIComponent(item.id));
-     const tracks=Array.isArray(albumData.tracks)?albumData.tracks:[];
-     if(tracks.length<2){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (keine Album-Trackliste)");continue;}
-     const albumArtists=Array.isArray(albumData.artists)?albumData.artists:[];
-     if(albumArtists.length&&!albumArtists.some(a=>
-      (artistId&&String(a.id||"")===String(artistId))||String(a.name||"").toLowerCase()===artist.toLowerCase()
-     ))continue;
-     for(const track of tracks){
-      let streams=streamById.get(track.id);
-      if(!streams){
-       const candidates=streamByTitle.get(hlNormalizeTrackTitle(track.name))||[];
-       const unique=[...new Map(candidates.map(x=>[x.id,x])).values()];
-       if(unique.length===1)streams=unique[0].streams;
-      }
-      if(Number.isFinite(streams)&&streams>0){total+=streams;matched++;}
-      else missing.push(track.name||"Unbekannter Song");
-     }
-     if(matched===0||total<=0){
-      artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (keine passenden Kworb-Songs)");continue;
-     }
-    }
-    const expected=Number(item.total_tracks)||matched;
-    const partial=!direct&&missing.length>0;
+    const useAlbumTotal=!!direct;
+    const total=useAlbumTotal?direct.streams:trackSum;
+    if(!Number.isFinite(total)||total<=0){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (kein gültiger Streamwert)");continue;}
     pool.push({
-     id:item.id,title:albumData?.name||item.name,artist,streams:total,
-     cover:albumData?.image||item.image||null,kind:"album",
+     id:item.id,title:data.name||item.name,artist,streams:total,
+     cover:data.image||item.image||null,kind:"album",
      trackCount:expected,matchedTracks:matched,missingTracks:missing,
-     partial,streamSource:direct?"kworb_album":"track_sum",
-     spotifyUrl:albumData?.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)
+     coveragePercent:Math.round(coverage*100),partial:matched<expected,
+     streamSource:useAlbumTotal?"kworb_album":"track_sum",
+     spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)
     });
     artistAudit.playable++;
-    if(partial){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" ("+missing.length+" Songs ohne Kworb-Treffer)");}
+    if(matched<expected)artistAudit.missingTitles.push(item.name+" (spielbar mit "+matched+"/"+expected+" Songs)");
    }catch(error){
-    artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (Ladefehler)");
+    artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (Trackliste/Streams nicht ladbar)");
    }
   }
   audit.push(artistAudit);
@@ -1329,7 +1330,7 @@ async function startHigherLower(){
    hlPairs=hlBuildAlbumPairs(hlPool);
    if(!hlPairs.length){$("gameSetupStatus").textContent="Es konnten keine Album-Paarungen gebildet werden.";return;}
    hlIndex=0;[hlLeft,hlRight]=hlPairs[0];
-   const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+" von "+x.checked+" Alben spielbar"+(x.stale?" (gespeicherte Diskografie)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
+   const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.stale?" (gespeicherte Diskografie)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
   }else{
    hlPool=hlFreshRoundOrder(hlPool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;
   }
