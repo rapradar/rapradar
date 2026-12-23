@@ -52,18 +52,34 @@ duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
 require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
 
-# New game experiences must be present and explain their controls to players.
+# Current game selection: Higher or Lower + Tracklist Detective only.
 for marker in (
-    'id="openReleaseOrder"', 'id="openTracklistDetective"',
-    'id="releaseOrderSetup"', 'id="tracklistSetup"',
-    'function rrStartReleaseOrder()', 'function rrStartTracklist()',
-    'function rrSubmitTracklist()', 'function rrNormalizeSong(',
+    'id="openHigherLower"', 'id="openTracklistDetective"', 'id="tracklistSetup"',
+    'function rrStartTracklist()', 'function rrSubmitTracklist()', 'function rrNormalizeSong(',
     'function rrEditDistance(', 'id="tracklistSuggestions"',
     'data-track-mode="missing"', 'data-track-mode="wrong"',
     'function rrHandleLocalAssistantCommand(',
     'releaseCalendar: raw.releaseCalendar', 'gameStats: raw.gameStats'
 ):
-    require(marker in html or marker in worker, "missing new-game/AI invariant: " + marker)
+    require(marker in html or marker in worker, "missing game/AI invariant: " + marker)
+require('id="openReleaseOrder"' not in html and 'id="releaseOrderSetup"' not in html and 'function rrStartReleaseOrder()' not in html,
+        "Release-Reihenfolge must remain removed")
+require('id="concerts"' in html and 'data-open="concerts"' in html,
+        "Concerts tile and destination must remain present")
+require('function rrGoBack(' in html and 'rrBackToGames(){rrShowNewGame("gameHome",true);}' in html,
+        "previous-page and game-selection navigation missing")
+require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html,
+        "game play screens need browser history entries")
+require('grid-auto-rows:148px' in html and '.tile{height:148px;min-height:148px' in html,
+        "home tiles must keep fixed dimensions across language changes")
+require('#languageToggle,#refresh{width:42px;height:38px;min-width:42px' in html,
+        "header controls must keep stable dimensions")
+require('.game-instructions,.game-instructions *{color:#20231f!important}' in html,
+        "game instructions need explicit dark-on-light contrast")
+require('@media(min-width:1100px)' in html and '.wrap{max-width:1320px' in html,
+        "laptop responsive layout missing")
+require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastChecked < 24*60*60*1000' in worker,
+        "Kworb snapshot refresh is not configured for daily eligibility")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
 require("function hlChooseUnplayedPair(" in html, "global unplayed-pair fallback missing")
@@ -78,5 +94,7 @@ require('["album","single","compilation"].includes(String(item.album_type||"").t
         "release-order game must include real Spotify release types")
 
 print("RAP RADAR QA invariants: PASS")
+print("Game selection: Higher or Lower + Tracklist Detective")
+print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
