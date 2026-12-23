@@ -36,7 +36,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 .stream-stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px}
 .stream-stat b{display:block;font-size:17px;letter-spacing:-.03em;overflow-wrap:normal;word-break:keep-all;line-height:1.2;font-variant-numeric:tabular-nums}.stream-stat .kworb-date{display:block;white-space:normal}.stream-stat .kworb-date span{display:inline-block;white-space:nowrap}.stream-stat small{color:var(--muted);font-size:10px}
 .stream-note{font-size:11px;color:var(--muted);margin:10px 0 14px}#kworbBatchStatus{white-space:pre-line;overflow-wrap:anywhere;line-height:1.55}
-.stream-search{width:100%;border:1px solid var(--line);background:var(--card);border-radius:11px;padding:11px 12px;margin:4px 0 10px;color:var(--ink)}
+.compare-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px}.compare-controls label{display:grid;gap:6px;color:var(--muted);font-size:12px}.compare-controls button{grid-column:1/-1;justify-self:start}.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.compare-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}.compare-card h3{margin:0 0 12px;font-size:16px}.compare-metric{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px}.compare-metric:last-child{border-bottom:0}.compare-metric span{color:var(--muted)}.compare-shared{margin-top:14px}.compare-shared a{color:inherit;text-decoration:none}.compare-note{color:var(--muted);font-size:11px;line-height:1.5;margin:10px 0}@media(max-width:420px){.compare-grid{grid-template-columns:1fr}}.stream-search{width:100%;border:1px solid var(--line);background:var(--card);border-radius:11px;padding:11px 12px;margin:4px 0 10px;color:var(--ink)}
 .stream-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:11px 12px;border-bottom:1px solid var(--line);background:var(--card)}
 .stream-row:first-child{border-radius:12px 12px 0 0}.stream-row:last-child{border-radius:0 0 12px 12px;border-bottom:0}
 .stream-row b{font-size:12px}.stream-row small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
@@ -108,7 +108,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <div class="intro"><div><h1>Dein Rap. Dein Radar.</h1><p>Alles Wichtige. Ohne Umwege.</p></div><div class="date" id="today"></div></div>
 <div class="searchbox" id="mainSearchBox"><span class="search-glyph">⌕</span><textarea id="search" rows="1" placeholder="Artist, Song oder Album suchen …" autocomplete="off"></textarea><button id="aiModeToggle" type="button">KI fragen</button><button id="searchClose" type="button" hidden aria-label="KI schließen">×</button></div><div id="searchResults" class="search-results" hidden></div><section id="aiAnswerPanel" class="ai-answer-panel" hidden><div class="ai-answer-head"><b>RAP RADAR AI</b><button id="closeAI" type="button" aria-label="KI schließen">×</button></div><div class="chatlog" id="chatLog"><div class="bubble bot">Frag mich nach Artists, Songs, Releases, Features und verfügbaren Streams.</div></div><div class="chattools"><span id="chatStatus">Prüfe KI-Verbindung …</span><button id="clearChat">Chat leeren</button></div></section>
 <div class="tiles">
-<button class="tile" data-open="current"><div class="glyph">♫</div><div><h2>Aktuelle Releases</h2><p>Songs am nächsten Release-Freitag</p><div class="num" id="currentCount">Lade …</div></div></button>
+<button class="tile" data-open="current"><div class="glyph">♫</div><div><h2>Release-Kalender</h2><p>Bestätigte kommende Releases deiner Artists</p><div class="num" id="currentCount">Lade …</div></div></button>
 <button class="tile" data-open="artists"><div class="glyph">◫</div><div><h2>Artists</h2><p>Deine Künstler im Überblick</p><div class="num">35 Künstler</div></div></button>
 <button class="tile" data-open="special"><div class="glyph">✳</div><div><h2>Sonderreleases</h2><p>Alben, EPs & besondere Projekte</p><div class="num" id="specialCount">Ankündigungen</div></div></button>
 <button class="tile" data-open="concerts"><div class="glyph">⌁</div><div><h2>Konzerte</h2><p>Touren & Live-Termine</p><div class="num" id="concertCount">Termine</div></div></button>
@@ -117,8 +117,9 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <div class="section"><div class="sectionhead"><h3>Als Nächstes</h3><small>Nur bestätigte Song-Releases</small></div><div id="nextSongs" class="mini-list"></div></div>
 
 </main>
-<section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
-<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div class="artist-tools"><button class="pillbtn" id="syncKworbAll">Kworb-Streams & Profile aktualisieren</button><p class="stream-note">Aktualisiert die Kworb-Daten zugeordneten Artists und sucht Profile für die übrigen. Die Spotify-Diskografie wird davon nicht neu geladen.</p><p class="stream-note" id="kworbBatchStatus">Noch keine automatische Sammelaktualisierung gestartet.</p></div><div id="artistGrid" class="artistgrid"></div></section>
+<section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Release-Kalender</h1><p class="hint">Bestätigte Singles, EPs und Alben deiner Artists. Jeder Eintrag soll Quelle und Datenstand zeigen.</p><div id="currentList" class="release-list"></div></section>
+<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div class="artist-tools"><button class="pillbtn" id="syncKworbAll">Kworb-Streams & Profile aktualisieren</button><p class="stream-note">Aktualisiert die Kworb-Daten zugeordneten Artists und sucht Profile für die übrigen. Die Spotify-Diskografie wird davon nicht neu geladen.</p><p class="stream-note" id="kworbBatchStatus">Noch keine automatische Sammelaktualisierung gestartet.</p><button class="pillbtn" id="openArtistCompare">Künstler vergleichen</button></div><div id="artistGrid" class="artistgrid"></div></section>
+<section id="compare" class="view"><button class="back" data-backartists>← Artists</button><h1 class="viewtitle">Künstlervergleich</h1><p class="hint">Vergleiche Spotify-Streams, Tageswerte, Songanzahl und gemeinsame Songs. Unterschiedliche Datenstände werden sichtbar markiert.</p><div class="compare-controls"><label>Artist 1<select id="compareArtist1" class="stream-search"></select></label><label>Artist 2<select id="compareArtist2" class="stream-search"></select></label><button class="pillbtn" id="runArtistCompare">Vergleich starten</button></div><div id="artistCompareResult" class="release-list"><div class="release">Wähle zwei Artists aus und starte den Vergleich.</div></div></section>
 <section id="artist" class="view"><button class="back" data-backartists>← Artists</button><div class="artist-hero"><img class="artist-avatar" id="artistProfileImage" alt="" style="display:none"><div class="artist-identity"><div class="sub">ARTIST-PROFIL</div><div class="artist-name-line"><h1 class="viewtitle" id="artistTitle"></h1><button class="favorite-toggle" id="favoriteArtist" type="button" aria-pressed="false">☆ Favorisieren</button></div><small class="favorite-status" id="favoriteArtistStatus" aria-live="polite"></small></div></div><div class="artist-bio" id="artistBio"></div><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
@@ -467,8 +468,8 @@ function renderJazeekStreams(filter=""){
  const d=KWORB_STREAMS[artistNow];
  if(!d){renderKworbCandidates(artistNow);return;}
  const q=norm(filter);
- const updatedMatch=String(d.updated||'').match(/^(\d{4})[/-](\d{2})[/-](\d{2})$/);
- const updatedAgeDays=updatedMatch?Math.floor((Date.now()-Date.UTC(Number(updatedMatch[1]),Number(updatedMatch[2])-1,Number(updatedMatch[3])))/86400000):0;
+ const updatedStamp=kworbDateStamp(d.updated);
+ const updatedAgeDays=updatedStamp?Math.floor((Date.now()-updatedStamp)/86400000):0;
  const sourceIsOld=updatedAgeDays>120;
  const rows=d.songs.filter(x=>!q||norm(x.title).includes(q));
  const fmtB=n=>n==null?'—':(n>=1000000000?(n/1000000000).toFixed(3).replace('.',',')+' Mrd.':n>=1000000?(n/1000000).toFixed(1).replace('.',',')+' Mio.':fmtStreams(n));
@@ -504,13 +505,23 @@ function renderJazeekStreams(filter=""){
 async function loadArtistProfileImage(a){
  const img=$("artistProfileImage"),key="rr-spotify-profile:"+a.toLowerCase();
  img.style.display="none";img.removeAttribute("src");
+ img.onerror=()=>{img.style.display="none";};
  let cached=null;try{cached=JSON.parse(localStorage.getItem(key)||"null");}catch(_){}
  if(cached?.image){img.src=cached.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";}
+ const saved=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());
+ const mapped=KWORB[a]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
+ const artistId=saved||mapped;
  try{
-  const result=await api("/api/artist-search?artist="+encodeURIComponent(a),{cache:"no-store"});
-  const matches=result.matches||[];
-  const saved=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());
-  const profile=saved?matches.find(x=>x.id===saved):(matches.length===1?matches[0]:null);
+  let profile=null;
+  if(artistId){
+   profile=await api("/api/artist-profile?artistId="+encodeURIComponent(artistId),{cache:"no-store"});
+   if(norm(profile.name)!==norm(a))profile=null;
+  }
+  if(!profile){
+   const result=await api("/api/artist-search?artist="+encodeURIComponent(a),{cache:"no-store"});
+   const matches=result.matches||[];
+   profile=saved?matches.find(x=>x.id===saved):(matches.length===1?matches[0]:null);
+  }
   if(profile?.image){
    localStorage.setItem(key,JSON.stringify(profile));
    img.src=profile.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";
@@ -657,7 +668,51 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
  else if(b.dataset.tab==="features"){loadArtistFeatures(artistNow);}
  else $("artistUpcoming").style.display="block";
 });
+function populateArtistCompare(){
+ const options=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).map(name=>'<option value="'+esc(name)+'">'+esc(name)+'</option>').join("");
+ $("compareArtist1").innerHTML=options;$("compareArtist2").innerHTML=options;
+ $("compareArtist1").value=ARTISTS.includes("Jazeek")?"Jazeek":ARTISTS[0];
+ $("compareArtist2").value=ARTISTS.includes("Reezy")?"Reezy":ARTISTS[1];
+}
+function artistSpotifyId(name){
+ return localStorage.getItem("rr-spotify-artist:"+name.toLowerCase())||KWORB[name]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
+}
+async function runArtistCompare(){
+ const a=$("compareArtist1").value,b=$("compareArtist2").value,host=$("artistCompareResult");
+ if(!a||!b||norm(a)===norm(b)){host.innerHTML='<div class="release">Bitte zwei unterschiedliche Artists auswählen.</div>';return;}
+ host.innerHTML='<div class="release">Lade Vergleichsdaten …</div>';
+ const ids=[artistSpotifyId(a),artistSpotifyId(b)];
+ const names=[a,b],data=[KWORB_STREAMS[a]||readKworbCache(a),KWORB_STREAMS[b]||readKworbCache(b)];
+ for(let i=0;i<2;i++){
+  if(!data[i]?.songs?.length&&ids[i]){
+   try{
+    const fetched=await api("/api/kworb?artistId="+encodeURIComponent(ids[i]));
+    if(fetched.songs?.length&&fetched.total){data[i]=fetched;KWORB_STREAMS[names[i]]=fetched;writeKworbCache(names[i],{...fetched,artistId:ids[i],live:!fetched.refreshError});}
+   }catch(_){}
+  }
+ }
+ const fmt=n=>n==null?"—":fmtCompactStreams(n);
+ const card=(name,d)=>'<div class="compare-card"><h3>'+esc(name)+'</h3><div class="compare-metric"><span>Streams gesamt</span><b>'+fmt(d?.total)+'</b></div><div class="compare-metric"><span>Als Lead</span><b>'+fmt(d?.lead)+'</b></div><div class="compare-metric"><span>Solo</span><b>'+fmt(d?.solo)+'</b></div><div class="compare-metric"><span>Als Feature</span><b>'+fmt(d?.featureTotal)+'</b></div><div class="compare-metric"><span>Täglich</span><b>'+fmt(d?.daily)+'</b></div><div class="compare-metric"><span>Erfasste Songs</span><b>'+(d?.tracks??"—")+'</b></div><div class="compare-note">'+(d?.updated?"Datenstand: "+esc(d.updated):"Keine Kworb-Daten verfügbar")+'</div></div>';
+ let html='<div class="compare-grid">'+card(a,data[0])+card(b,data[1])+'</div>';
+ if(data[0]?.updated&&data[1]?.updated){
+  const gap=Math.abs(kworbDateStamp(data[0].updated)-kworbDateStamp(data[1].updated))/86400000;
+  if(gap>30)html+='<p class="compare-note">Achtung: Die Datenstände liegen '+Math.round(gap)+' Tage auseinander. Der Streamvergleich ist deshalb nur eingeschränkt fair.</p>';
+ }
+ if(data[0]?.total!=null&&data[1]?.total!=null){
+  const delta=Math.abs(Number(data[0].total)-Number(data[1].total));
+  html+='<p class="compare-note">Abstand beim Gesamtwert: '+fmt(delta)+' Streams. Die Zahlen beziehen sich auf die jeweils ausgewiesenen Kworb-Datenstände.</p>';
+ }
+ host.innerHTML=html+'<div class="compare-shared"><h3>Gemeinsame Songs</h3><div class="compare-note">Spotify-Suchtreffer; die Liste ist nicht garantiert vollständig.</div><div id="compareSharedSongs" class="release-list"><div class="release">Suche gemeinsame Songs …</div></div></div>';
+ if(ids[0]&&ids[1]){
+  try{
+   const result=await api("/api/collaborations?artist1="+encodeURIComponent(a)+"&artist2="+encodeURIComponent(b)+"&artistId1="+encodeURIComponent(ids[0])+"&artistId2="+encodeURIComponent(ids[1]));
+   const rows=result.tracks||[];
+   $("compareSharedSongs").innerHTML=rows.length?rows.map(t=>'<div class="release"><div><b>'+esc(t.name)+'</b><small>'+esc((t.artists||[]).map(x=>x.name).join(", "))+' · '+esc(t.release_date||"Datum unbekannt")+'</small></div><a href="'+esc(t.spotify_url||("https://open.spotify.com/track/"+t.id))+'" target="_blank" rel="noopener">Spotify ↗</a></div>').join(""):'<div class="release">Keine gemeinsamen Songs in den geprüften Spotify-Suchtreffern gefunden.</div>';
+  }catch(e){$("compareSharedSongs").innerHTML='<div class="release">'+esc(e.message||"Gemeinsame Songs konnten nicht geladen werden.")+'</div>';}
+ }else $("compareSharedSongs").innerHTML='<div class="release">Für mindestens einen Artist ist noch kein eindeutiges Spotify-Profil gespeichert. Wähle das Profil zuerst im Künstlerprofil aus.</div>';
+}
 const kworbBatchButton=$("syncKworbAll");if(kworbBatchButton)kworbBatchButton.onclick=syncAllKworb;
+populateArtistCompare();$("openArtistCompare").onclick=()=>show("compare");$("runArtistCompare").onclick=runArtistCompare;
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 const SEARCH_ALIASES={
  "mvp":{artist:"Jazeek",album:"Most Valuable Playa"},
