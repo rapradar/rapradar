@@ -282,7 +282,7 @@ const SPECIAL=[
 {artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"EP",status:"Angekündigt",source:"PURE.HONEST.MUSIC",sourceUrl:"https://purehonestmusic.com/concerts/idolinjo-2027-01-22",info:"EP mit sieben Tracks; Vorstellung am 22. Januar 2027."},
 {artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",type:"Album / Tape",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
 ];
-const SONGS=[];const CONCERTS=[];
+const SONGS=[];
 // Eindeutige Kworb-Profile (Spotify-Künstler-IDs), nicht anhand des Namens erraten.
 const KWORB={
   "Jazeek":"https://kworb.net/spotify/artist/1E8mXBWN7AXZCOPYbOky4J_songs.html",
@@ -494,8 +494,8 @@ async function loadReleaseCalendar(){
 }
 function render(){
  $("today").textContent=new Date().toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
-$("specialCount").textContent=SPECIAL.length+" Projekte";$("concertCount").textContent=CONCERTS.length+" Termine";
- $("specialList").innerHTML=list(SPECIAL);$("concertList").innerHTML=list(CONCERTS);
+$("specialCount").textContent=SPECIAL.length+" Projekte";
+ $("specialList").innerHTML=list(SPECIAL);
  $("nextSongs").innerHTML=SONGS.length?SONGS.slice(0,4).map(x=>`<div class="mini"><div><strong>${esc(x.title)}</strong><br><span>${esc(x.artist)} · ${esc(x.date||"Freitag")}</span></div><span class="tag">Single</span></div>`).join(""):'<div class="mini"><div><strong>Aktuell keine bestätigten Singles</strong><br><span>Nur bestätigte Songs werden angezeigt.</span></div></div>';
  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"loading"})));
  renderReleaseCalendar();
