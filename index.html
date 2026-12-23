@@ -143,7 +143,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <script src="./config.js"></script>
 <script>
 const SPOTIFY_CATALOG_CACHE={};
-const ARTISTS=["CAVE","Ché Salah","Dorian","Jamin","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
+const ARTISTS=["CAVE","Ché Salah","Chris Brown","Dorian","Jamin","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
 const ARTIST_LABELS={
 "Dorian":"GOLD LEAGUE",
 "Jamin":"Hypnotize Entertainment · frühere Releases: Good Kid Records",
@@ -208,6 +208,7 @@ const KWORB={
   "Dorian":"https://kworb.net/spotify/artist/3Wxidvy1joh0HaRNyvpIdb_songs.html",
   "Jamin":"https://kworb.net/spotify/artist/742hF8NzfLAfwg7pwSh1x9_songs.html",
   "Ché Salah":"https://kworb.net/spotify/artist/6WOkXoxrbPnZXLHVcNqJCT_songs.html",
+  "Chris Brown":"https://kworb.net/spotify/artist/7bXgB6jMjp9ATFy66eO08Z_songs.html",
   "Luciano":"https://kworb.net/spotify/artist/3CJKkU0XuElRT1z8rEtIYg_songs.html",
   "Don Toliver":"https://kworb.net/spotify/artist/4Gso3d4CscCijv0lmajZWs_songs.html",
   "Drake":"https://kworb.net/spotify/artist/3TVXtAsR1Inumwj472S9r4_songs.html",
@@ -260,7 +261,7 @@ function toggleFavoriteArtist(name){
  refreshArtistCardsFromStorage();
 }
 async function ensureArtistCardProfileImage(name){
- if(!["Amo","CAVE"].includes(name))return;
+ if(!["Amo","CAVE","Dorian","Jamin","Ché Salah","Chris Brown"].includes(name))return;
  const key="rr-spotify-profile:"+name.toLowerCase();
  let cached=null;try{cached=JSON.parse(localStorage.getItem(key)||"null");}catch(_){}
  if(cached?.image)return;
