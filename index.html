@@ -367,12 +367,12 @@ async function loadArtistDirectory(force=false){
  }
 }
 let liveCalendarReleases=[];
-function calendarDate(value){const m=String(value||"").match(/^(\\d{4})-(\\d{2})-(\\d{2})$/);return m?new Date(Number(m[1]),Number(m[2])-1,Number(m[3])):null;}
+function calendarDate(value){const m=String(value||"").match(/^(\d{4})-(\d{2})-(\d{2})$/);return m?new Date(Number(m[1]),Number(m[2])-1,Number(m[3])):null;}
 function calendarSourceLink(item){return item.sourceUrl||item.source_url||"";}
 function renderReleaseCalendar(){
  const host=$("releaseCalendar");if(!host)return;
  const now=new Date(),startYear=now.getFullYear(),endYear=startYear+1;
- const localItems=[...SPECIAL.filter(x=>x.date&&/^\\d{2}\\.\\d{2}\\.\\d{4}$/.test(x.date)).map(x=>{const [d,m,y]=x.date.split(".");return {artist:x.artist,title:x.title,date:y+"-"+m+"-"+d,type:/single/i.test(x.type||"")?"Single":"Album",status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),...liveCalendarReleases];
+ const localItems=[...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).map(x=>{const [d,m,y]=x.date.split(".");return {artist:x.artist,title:x.title,date:y+"-"+m+"-"+d,type:/single/i.test(x.type||"")?"Single":"Album",status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),...liveCalendarReleases];
  const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc"));
  const unique=[...new Map(filtered.map(x=>[norm(x.artist)+"|"+norm(x.title)+"|"+x.date,x])).values()];
  let html="";
