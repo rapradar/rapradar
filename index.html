@@ -376,6 +376,7 @@ function renderReleaseCalendar(){
  const localItems=[...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).map(x=>{const [d,m,y]=x.date.split(".");return {artist:x.artist,title:x.title,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),...sourceSeeds,...liveCalendarReleases];
  const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc"));
  const unique=[...new Map(filtered.map(x=>[norm(x.artist)+"|"+norm(x.title)+"|"+x.date,x])).values()];
+ $("currentCount").textContent=unique.length+" Releases";
  let html="";
  for(let year=startYear;year<=endYear;year++){
   html+='<h2 class="calendar-year">'+year+'</h2>';
@@ -407,7 +408,6 @@ async function loadReleaseCalendar(){
   const data=await api("/api/releases");
   liveCalendarReleases=Array.isArray(data.items)?data.items:[];
   renderReleaseCalendar();
-  $("currentCount").textContent=liveCalendarReleases.length+SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).length+" Releases";
   status.textContent="Quellencheck: "+(data.checkedAt?new Date(data.checkedAt).toLocaleString("de-DE"):"noch nicht gelaufen")+" · "+liveCalendarReleases.length+" gefundene Einträge";
  }catch(error){
   liveCalendarReleases=[];renderReleaseCalendar();
@@ -416,7 +416,7 @@ async function loadReleaseCalendar(){
 }
 function render(){
  $("today").textContent=new Date().toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
- $("currentCount").textContent=(liveCalendarReleases.length+SPECIAL.filter(x=>x.date&&x.date!=="Kein bestätigtes Datum").length)+" Releases";$("specialCount").textContent=SPECIAL.length+" Projekte";$("concertCount").textContent=CONCERTS.length+" Termine";
+$("specialCount").textContent=SPECIAL.length+" Projekte";$("concertCount").textContent=CONCERTS.length+" Termine";
  $("specialList").innerHTML=list(SPECIAL);$("concertList").innerHTML=list(CONCERTS);
  $("nextSongs").innerHTML=SONGS.length?SONGS.slice(0,4).map(x=>`<div class="mini"><div><strong>${esc(x.title)}</strong><br><span>${esc(x.artist)} · ${esc(x.date||"Freitag")}</span></div><span class="tag">Single</span></div>`).join(""):'<div class="mini"><div><strong>Aktuell keine bestätigten Singles</strong><br><span>Nur bestätigte Songs werden angezeigt.</span></div></div>';
  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"loading"})));\n renderReleaseCalendar();
