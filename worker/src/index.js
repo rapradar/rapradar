@@ -487,10 +487,11 @@ async function searchKworbArtistProfiles(name, env) {
     if (env.KWORB_KV) await env.KWORB_KV.put("directory:kworb-artists", JSON.stringify(directory), { expirationTtl: 86400 });
   }
   const exact = directory.artists.filter(item => normalizeKworbArtistName(item.name) === query);
-  const pool = exact.length ? exact : directory.artists
-    .map(item => ({ ...item, score: normalizeKworbArtistName(item.name).includes(query) || query.includes(normalizeKworbArtistName(item.name)) ? 1 : 0 }))
+  const pool = exact.length ? exact : (query.length >= 4 ? directory.artists
+    .map(item => ({ ...item, score: normalizeKworbArtistName(item.name).includes(query) ? 1 : 0 }))
     .filter(item => item.score)
-    .slice(0, 5);
+    .sort((a, b) => normalizeKworbArtistName(a.name).length - normalizeKworbArtistName(b.name).length)
+    .slice(0, 5) : []);
   const selected = pool.slice(0, 4);
   const candidates = [];
   for (const item of selected) {
