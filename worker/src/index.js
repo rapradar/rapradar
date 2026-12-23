@@ -668,7 +668,7 @@ async function kworbArtistData(url, env) {
     const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json") : null;
     const checkedKey = "kworb:checked:" + artistId;
     const lastChecked = env.KWORB_KV ? Number(await env.KWORB_KV.get(checkedKey) || 0) : 0;
-    if (previous && Array.isArray(previous.albums) && lastChecked && Date.now() - lastChecked < 48 * 60 * 60 * 1000) {
+    if (previous && Array.isArray(previous.albums) && previous.albums.length > 0 && lastChecked && Date.now() - lastChecked < 48 * 60 * 60 * 1000) {
       return json({ ...previous, persistence: "cached_within_48h", cache: "scheduled_check_window" }, 200, env);
     }
     const data = await fetchKworbById(artistId, previous);
