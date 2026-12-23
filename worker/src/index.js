@@ -686,7 +686,7 @@ async function fetchReleaseYear(year) {
     const href = links[0]?.[1] || url;
     const releaseDate = dateMatch[3]+"-"+dateMatch[2]+"-"+dateMatch[1];
     if (!title) continue;
-    items.push({id:normalizeReleaseName(artist+"-"+title+"-"+releaseDate),artist,title,date:releaseDate,type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:new URL(href,url).href});
+    items.push({id:normalizeReleaseName(artist+"-"+title+"-"+releaseDate),artist,title,date:releaseDate,type:"Album / EP",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:new URL(href,url).href});
   }
   return items;
 }
@@ -710,8 +710,9 @@ async function scheduledJobs(controller, env) {
   if (berlinHour === 1 && env.KWORB_KV) {
     const last = Number(await env.KWORB_KV.get("kworb:last-full-check") || 0);
     if (Date.now()-last >= 48*60*60*1000) {
-      await scheduledKworbRefresh(env,controller);
-      await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
+      const result = await scheduledKworbRefresh(env,controller);
+      if (result.failed === 0) await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
+      else console.error("Kworb run incomplete; retrying on next daily 01:00 Berlin trigger.",result);
     }
   }
   if (berlinHour === 3) {
@@ -725,19 +726,23 @@ async function scheduledKworbRefresh(env, controller) {
     return;
   }
   const ids = await env.KWORB_KV.get("registry:artist_ids", "json") || [];
+  let failed = 0, checked = 0, changed = 0;
   for (const artistId of ids) {
-    if (!/^[A-Za-z0-9]{22}$/.test(artistId)) continue;
+    if (!/^[A-Za-z0-9]{22}$/.test(artistId)) { failed++; continue; }
+    checked++;
     try {
       const previous = await env.KWORB_KV.get("artist:" + artistId, "json");
       const data = await fetchKworbById(artistId, previous);
-      if (!data.unchanged) await saveKworbSnapshot(env, data);
+      if (!data.unchanged) { await saveKworbSnapshot(env, data); changed++; }
     } catch (error) {
+      failed++;
       console.error("Kworb refresh failed for " + artistId + ": " + (error?.message || error));
       // Keep the last known-good KV snapshot untouched.
     }
     // Be polite to the public source and avoid burst requests.
     await new Promise(resolve => setTimeout(resolve, 1200));
   }
+  return {checked,failed,changed,total:ids.length};
 }
 
 function findKworbTrack(trackId, kworbData) {
