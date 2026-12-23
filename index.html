@@ -1153,8 +1153,15 @@ async function hlLoadAlbumPool(){
   }
   const albums=catalog.filter(x=>{
    const type=String(x.album_type||"").toLowerCase(),credit=String(x.rr_type||"").toLowerCase();
-   return x.id&&type==="album"&&!credit.startsWith("feature")&&
-    (Array.isArray(x.artists)?x.artists.some(a=>String(a.name||"").toLowerCase()===artist.toLowerCase()):true);
+   const tracks=Number(x.total_tracks)||0;
+   // Spotify sometimes classifies multi-track EPs as "single"; include those,
+   // while excluding one-track singles such as Power or Throw That Thang.
+   const isAlbumOrEP=type==="album"||(type==="single"&&tracks>1)||type==="compilation";
+   const primaryCredit=Array.isArray(x.artists)?x.artists.some(a=>
+    String(a.name||"").toLowerCase()===artist.toLowerCase()||
+    (artistSpotifyId(artist)&&a.id===artistSpotifyId(artist))
+   ):true;
+   return x.id&&isAlbumOrEP&&!credit.startsWith("feature")&&primaryCredit;
   }).sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||"")));
   for(const item of albums){
    try{
@@ -1260,14 +1267,14 @@ async function hlGuess(guess){
   hlLeft=hlRight;
   grid.classList.remove("hl-shift");
   hlIndex++;
-  if(hlIndex>=hlPool.length){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML='<b>Alle verfügbaren Songs geschafft!</b> Du hast '+hlStreak+' richtige Antworten in Folge geschafft.';$("guessHigher").disabled=true;$("guessLower").disabled=true;return;}
+  if(hlIndex>=hlPool.length){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML='<b>Alle verfügbaren Songs geschafft!</b> Du hast '+hlStreak+' richtige Antworten in Folge geschafft.';$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}
   hlRight=hlPool[hlIndex];
  }else{
   hlIndex++;
   if(hlIndex>=hlPairs.length){
    hlOver=true;hlSaveBest();$("gameResult").hidden=false;
    $("gameResult").innerHTML='<b>Alle Album-Paarungen geschafft!</b> Du hast alle '+hlPairs.length.toLocaleString("de-DE")+' möglichen Duelle aus '+hlPool.length+' Alben richtig beantwortet. Glückwunsch!';
-   $("guessHigher").disabled=true;$("guessLower").disabled=true;return;
+   $("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;
   }
   [hlLeft,hlRight]=hlPairs[hlIndex];
  }
