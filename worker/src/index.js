@@ -671,6 +671,8 @@ async function fetchReleaseYear(year) {
   const response = await fetch(url,{headers:{"User-Agent":"RAP-RADAR/1.0 (release calendar)","Accept":"text/html"}});
   if (!response.ok) throw new Error("Deutscherapper " + year + " HTTP " + response.status);
   const html = await response.text();
+  const parts = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date());
+  const todayBerlin = parts.find(x=>x.type==="year").value+"-"+parts.find(x=>x.type==="month").value+"-"+parts.find(x=>x.type==="day").value;
   const items = [];
   for (const match of html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
     const row = match[1];
