@@ -1073,7 +1073,9 @@ api("/api/health").then(status=>{
  const parts=[];
  parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify nicht konfiguriert");
  parts.push(status.aiConfigured?"Workers AI verbunden":"Workers-AI-Binding fehlt");
- $("sourceStatus").textContent=parts.join(" · ")+" · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan";
+ parts.push("Kworb-Profile: "+(status.kworbRegistered??"unbekannt"));
+ parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
+ $("sourceStatus").textContent=parts.join(" · ");
  $("chatStatus").textContent=status.aiConfigured?"RAP RADAR AI · verbunden":"RAP RADAR AI · nicht verbunden";
 }).catch(()=>{$("sourceStatus").textContent="Backend gerade nicht erreichbar · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan";$("chatStatus").textContent="RAP RADAR AI · Backend nicht erreichbar";});
 
