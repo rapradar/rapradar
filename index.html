@@ -316,7 +316,7 @@ function renderArtistCards(items){
  host.innerHTML=(favoriteItems.length?'<div class="artist-group-label">FAVORITEN · '+favoriteItems.length+'/9</div>'+cardMarkup(favoriteItems):"")+
   (otherItems.length?'<div class="artist-group-label">ALLE ARTISTS · A–Z</div>'+cardMarkup(otherItems):"");
  host.querySelectorAll("[data-artist]").forEach(button=>button.onclick=()=>openArtist(button.dataset.artist));
- ["Amo","CAVE","Dorian","Jamin","Ché Salah","Chris Brown"].forEach(name=>ensureArtistCardProfileImage(name));
+ ["Amo","CAVE","Dorian","Jamin","Ché Salah"].forEach(name=>ensureArtistCardProfileImage(name));
 }
 async function loadArtistDirectory(force=false){
  const status=$("artistDirectoryStatus"),cacheKey="rr-spotify-directory-v2",quotaKey="rr-spotify-quota-until";
@@ -406,6 +406,7 @@ async function loadReleaseCalendar(){
   const data=await api("/api/releases");
   liveCalendarReleases=Array.isArray(data.items)?data.items:[];
   renderReleaseCalendar();
+  $("currentCount").textContent=liveCalendarReleases.length+SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).length+" Releases";
   status.textContent="Quellencheck: "+(data.checkedAt?new Date(data.checkedAt).toLocaleString("de-DE"):"noch nicht gelaufen")+" · "+liveCalendarReleases.length+" gefundene Einträge";
  }catch(error){
   liveCalendarReleases=[];renderReleaseCalendar();
@@ -1071,5 +1072,6 @@ api("/api/health").then(status=>{
 }).catch(()=>{$("sourceStatus").textContent="Backend gerade nicht erreichbar · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan";$("chatStatus").textContent="RAP RADAR AI · Backend nicht erreichbar";});
 
 render();
+loadReleaseCalendar();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));}
 </script></body></html>
