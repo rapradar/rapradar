@@ -1034,7 +1034,7 @@ function hlShuffle(items){
  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
  return out;
 }
-function hlRecentKey(){return "rr-hl-recent-round-v6:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();}
+function hlRecentKey(){return "rr-hl-recent-round-v7:"+hlMode;}
 function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"||typeof x==="number").map(String).slice(-12):[];}catch(_){return [];}}
 function hlRecordRound(left,right){if(!right?.id)return;const rounds=hlReadRecentRounds();rounds.push(String(right.id));try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-12)));}catch(_){}}
 function hlRecordOpeningPair(){hlRecordRound(hlLeft,hlRight);}
