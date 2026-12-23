@@ -1193,7 +1193,8 @@ async function hlLoadAlbumPool(){
    }catch(_){}
   }
  }
- return {pool,skipped};
+ const uniquePool=[...new Map(pool.map(item=>[String(item.id),item])).values()];
+ return {pool:uniquePool,skipped};
 }
 async function hlEnrichItem(item){
  if(!item||item.cover||item.kind==="album"||hlTrackInfoCache.has(item.id))return item;
@@ -1235,7 +1236,7 @@ async function hlShowPair(){
  $("gameRightStreams").textContent="?";
  $("gameResult").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
- $("gameQuestion").textContent=hlMode==="single"?"Hat der rechte Song mehr oder weniger Streams?":"Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
+ $("gameQuestion").textContent=hlMode==="single"?"Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
 }
 function hlUpdateBest(){
  if(hlStreak>hlBest)hlBest=hlStreak;
