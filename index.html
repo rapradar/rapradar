@@ -166,7 +166,7 @@ const ARTIST_BIOS={
 "Sampagne":{text:"Sampagne steht für den modernen, melodischen Sound der jüngeren Berliner Rap-Generation. Mit „tempo“ und „It Girl“ erreichte er 2024 jeweils Platz zwei der deutschen Singlecharts und begleitete Cro auf Tour.",source:"https://www.universal-music.de/sampagne/biografie"},
 "Dardan":{text:"Dardan Mushkolaj wurde in Stuttgart geboren und verbindet Trap, Drill, Grime und melodische R&B-Einflüsse. Mit „Wer macht Para?“ ging 2016 ein früher Song viral; später folgten Chart-Erfolge und Kollaborationen, unter anderem mit Azet.",source:"https://www.allmusic.com/artist/dardan-mn0003634946"},
 "Azet":{text:"Azet ist ein Dresdner Rapper mit kosovo-albanischen Wurzeln und Teil der KMN Gang. Mit Songs und Projekten wie „Fast Life“ prägte er den melodischen Straßenrap der späten 2010er und landete zahlreiche Charterfolge.",source:"https://hiphop.de/magazin/hintergrund/azets-aufbruch-in-eine-neue-welt"},
-"Drake":{text:"Drake ist ein kanadischer Rapper, Sänger und Songwriter aus Toronto. Bekannt wurde er zunächst als Schauspieler und ab 2009 mit Mixtapes wie „So Far Gone“; sein Mix aus Rap, R&B und Pop machte ihn zu einem globalen Chart-Künstler.",source:"https://www.allmusic.com/artist/drake-mn000 tod"},
+"Drake":{text:"Drake ist ein kanadischer Rapper, Sänger und Songwriter aus Toronto. Bekannt wurde er zunächst als Schauspieler und ab 2009 mit Mixtapes wie „So Far Gone“; sein Mix aus Rap, R&B und Pop machte ihn zu einem globalen Chart-Künstler.",source:"https://www.allmusic.com/artist/drake-mn000052288"},
 "Don Toliver":{text:"Don Toliver ist ein Rapper und Sänger aus Houston, dessen melodischer Trap stark von R&B geprägt ist. Internationale Aufmerksamkeit bekam er 2018 mit seinem Feature auf Travis Scotts „Can't Say“; 2020 folgte sein Debütalbum „Heaven or Hell“. ",source:"https://www.allmusic.com/artist/don-toliver-mn0003746917"},
 "PARTYNEXTDOOR":{text:"PARTYNEXTDOOR ist ein kanadischer Sänger, Songwriter und Produzent aus Mississauga. Er wurde als früher Signing bei OVO Sound bekannt und verbindet atmosphärischen R&B mit Hip-Hop- und Dancehall-Einflüssen.",source:"https://www.allmusic.com/artist/partynextdoor-mn0003173557"}
 };
@@ -500,14 +500,20 @@ function renderJazeekStreams(filter=""){
  });
 }
 async function loadArtistProfileImage(a){
- const img=$("artistProfileImage");img.style.display="none";img.removeAttribute("src");
+ const img=$("artistProfileImage"),key="rr-spotify-profile:"+a.toLowerCase();
+ img.style.display="none";img.removeAttribute("src");
+ let cached=null;try{cached=JSON.parse(localStorage.getItem(key)||"null");}catch(_){}
+ if(cached?.image){img.src=cached.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";}
  try{
-  const result=await api("/api/artist-search?artist="+encodeURIComponent(a));
+  const result=await api("/api/artist-search?artist="+encodeURIComponent(a),{cache:"no-store"});
   const matches=result.matches||[];
   const saved=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());
   const profile=saved?matches.find(x=>x.id===saved):(matches.length===1?matches[0]:null);
-  if(profile?.image){img.src=profile.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";}
- }catch(_){/* Kein Profilbild verfügbar: Profil bleibt sauber ohne Platzhalter. */}
+  if(profile?.image){
+   localStorage.setItem(key,JSON.stringify(profile));
+   img.src=profile.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";
+  }
+ }catch(_){/* Das zuletzt gespeicherte Bild bleibt sichtbar, bis Spotify wieder erreichbar ist. */}
 }
 function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("favoriteArtist").onclick=()=>toggleFavoriteArtist(a);updateFavoriteControl(a);$("artistTitle").textContent=a;const bio=ARTIST_BIOS[a]||{text:"Zu diesem Artist liegen derzeit noch keine ausreichend verifizierten Hintergrundinformationen vor.",source:""};$("artistBio").innerHTML="<p>"+esc(bio.text)+"</p>"+(bio.source?'<a href="'+esc(bio.source)+'" target="_blank" rel="noopener">Quelle zur Biografie ↗</a>':'<small>Profiltext · wird bei neuen verifizierten Informationen ergänzt</small>');loadArtistProfileImage(a);const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");loadKworbLive(a);}
 async function chooseSpotifyProfile(a){
