@@ -80,7 +80,7 @@ header{margin-bottom:38px}.symbol{width:42px;height:42px;border-radius:13px;back
 .bubble.bot{background:#25282e;color:#f0f0ed;border-bottom-left-radius:5px}.bubble.user{background:#35402f;color:#f5f5f1;border-bottom-right-radius:5px}
 .bubble strong{font-weight:800;color:#fff}.bubble h3{font-size:16px;margin:10px 0 5px}.bubble p{font-size:14px;margin:6px 0 10px;color:inherit}.bubble ul{margin:5px 0 10px;padding-left:22px}.bubble li{margin:3px 0}
 .airow{display:flex;align-items:stretch;gap:10px}.airow textarea{display:block;min-width:0;flex:1;min-height:58px;max-height:180px;resize:vertical;border:1px solid #50555f;border-radius:13px;padding:14px 16px;font-family:inherit;font-size:14px;line-height:1.5;background:#111317;color:#f2f2ef;outline:none}.airow textarea:focus{border-color:#a7b58f;box-shadow:0 0 0 2px #a7b58f26}.airow button{border:0;background:#c0cba9;color:#171b16;border-radius:13px;padding:0 22px;font-size:14px;font-weight:800;min-width:104px}.chattools{margin-top:10px}.chattools button{font-size:12px;color:#b7bbc1;padding:7px 0}
-.artist-hero{display:flex;align-items:center;gap:18px;margin:0 0 15px}.artist-avatar{width:82px;height:82px;flex:0 0 82px;border-radius:50%;object-fit:cover;background:#2c3036;border:2px solid #51565e}.artist-identity{min-width:0}.artist-identity .sub{margin-bottom:3px}.artist-identity h1{font-size:34px;letter-spacing:-.05em;margin:0;line-height:1.1}
+.artist-hero{display:flex;align-items:center;gap:18px;margin:0 0 15px}.artist-avatar{width:82px;height:82px;flex:0 0 82px;border-radius:50%;object-fit:cover;background:#2c3036;border:2px solid #51565e}.artist-identity{min-width:0}.artist-identity .sub{margin-bottom:3px}.artist-identity h1{font-size:34px;letter-spacing:-.05em;margin:0;line-height:1.1}.artist-name-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.favorite-toggle{border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);padding:7px 10px;font-size:11px;font-weight:700}.favorite-toggle.is-favorite{border-color:var(--green);color:var(--green)}.favorite-status{display:block;color:var(--muted);font-size:10px;margin-top:5px}.artist-group-label{grid-column:1/-1;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.12em;margin:12px 0 0}.artist-group-label:first-child{margin-top:0}
 footer{border-color:#363941;color:#969ba3;font-size:11px}
 @media(max-width:680px){.wrap{padding:18px 15px 48px}.tiles{gap:10px}.tile{min-height:140px;padding:15px}.tile h2{font-size:17px}.tile p{font-size:11px}.artistgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.artist{min-height:62px;padding:13px 11px}.viewtitle{font-size:30px}.ai-panel{padding:16px;margin:22px 0}.chatlog{height:280px}.bubble{font-size:13px;padding:12px 13px}.bubble p{font-size:13px}.airow{align-items:stretch}.airow textarea{font-size:14px;min-height:60px}.airow button{min-width:78px;padding:0 13px}.artist-avatar{width:68px;height:68px;flex-basis:68px}.artist-identity h1{font-size:29px}}
 
@@ -117,7 +117,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 </main>
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Aktuelle Releases</h1><p class="hint">Songs für den nächsten Release-Freitag. Keine Alben.</p><div id="currentList" class="release-list"></div></section>
 <section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div class="artist-tools"><button class="pillbtn" id="syncKworbAll">Streams für verfügbare Artists aktualisieren</button><p class="stream-note" id="kworbBatchStatus">Noch keine automatische Sammelaktualisierung gestartet.</p></div><div id="artistGrid" class="artistgrid"></div></section>
-<section id="artist" class="view"><button class="back" data-backartists>← Artists</button><div class="artist-hero"><img class="artist-avatar" id="artistProfileImage" alt="" style="display:none"><div class="artist-identity"><div class="sub">ARTIST-PROFIL</div><h1 class="viewtitle" id="artistTitle"></h1></div></div><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
+<section id="artist" class="view"><button class="back" data-backartists>← Artists</button><div class="artist-hero"><img class="artist-avatar" id="artistProfileImage" alt="" style="display:none"><div class="artist-identity"><div class="sub">ARTIST-PROFIL</div><div class="artist-name-line"><h1 class="viewtitle" id="artistTitle"></h1><button class="favorite-toggle" id="favoriteArtist" type="button" aria-pressed="false">☆ Favorisieren</button></div><small class="favorite-status" id="favoriteArtistStatus" aria-live="polite"></small></div></div><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
 <section id="track" class="view"><button class="back" id="backTrack">← Zurück</button>
@@ -163,11 +163,41 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 let currentView="home";function show(id,push=true){document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");if(push&&id!==currentView){history.pushState({view:id},"");}currentView=id;window.scrollTo({top:0,behavior:"smooth"});}window.addEventListener("popstate",e=>{const id=e.state?.view||"home";document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");currentView=id;});history.replaceState({view:"home"},"");
 function list(items){return items.length?items.map(x=>`<div class="release"><div><b>${esc(x.title)}</b><small>${esc(x.artist)} · ${esc(x.date||"Termin offen")}</small></div><span class="status">${esc(x.status||"Bestätigt")}</span></div>`).join(""):'<div class="release"><div><b>Noch keine bestätigten Einträge</b><small>Neue Informationen erscheinen hier, sobald eine Quelle sie bestätigt.</small></div></div>'}
 
+const FAVORITES_KEY="rr-favorite-artists-v1";
+function getFavoriteArtists(){
+ try{return JSON.parse(localStorage.getItem(FAVORITES_KEY)||"[]").filter(name=>ARTISTS.some(x=>norm(x)===norm(name))).slice(0,6);}
+ catch(_){return [];}
+}
+function updateFavoriteControl(name,message=""){
+ const button=$("favoriteArtist"),status=$("favoriteArtistStatus");
+ if(!button)return;
+ const favorites=getFavoriteArtists(),active=favorites.some(x=>norm(x)===norm(name));
+ button.textContent=active?"★ Favorit":"☆ Favorisieren";
+ button.classList.toggle("is-favorite",active);
+ button.setAttribute("aria-pressed",active?"true":"false");
+ if(status)status.textContent=message||(active?favorites.length+"/6 Favoriten":"Noch "+(6-favorites.length)+" Favoritenplätze frei");
+}
+function toggleFavoriteArtist(name){
+ let favorites=getFavoriteArtists();
+ const existing=favorites.findIndex(x=>norm(x)===norm(name));
+ if(existing>=0)favorites.splice(existing,1);
+ else{
+  if(favorites.length>=6){updateFavoriteControl(name,"Maximal 6 Favoriten. Entferne zuerst einen anderen Artist.");return;}
+  favorites.push(name);
+ }
+ localStorage.setItem(FAVORITES_KEY,JSON.stringify(favorites));
+ updateFavoriteControl(name);
+ refreshArtistCardsFromStorage();
+}
 function renderArtistCards(items){
  const host=$("artistGrid");
- const order=["Jazeek","Reezy","Dardan","Billa Joe","Pajel","Faroon","Luciano","Amo","Aymen","Kane","Saliou","Milano","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","PaulK","Nimo","Boondawg","Benno!","Idolinjo","Marlo","Pepino","Sampagne","Summer Cem","Azet","Drake","Don Toliver","PARTYNEXTDOOR","CAVE"];
- const rank=new Map(order.map((name,index)=>[norm(name),index]));
- const sorted=items.slice().sort((a,b)=>(rank.get(norm(a.name))??999)-(rank.get(norm(b.name))??999)||a.name.localeCompare(b.name,"de"));
+ const favorites=getFavoriteArtists(),favoriteSet=new Set(favorites.map(norm));
+ const sorted=items.slice().sort((a,b)=>{
+  const af=favoriteSet.has(norm(a.name))?0:1,bf=favoriteSet.has(norm(b.name))?0:1;
+  return af-bf||a.name.localeCompare(b.name,"de",{sensitivity:"base"});
+ });
+ const favoriteItems=sorted.filter(x=>favoriteSet.has(norm(x.name)));
+ const otherItems=sorted.filter(x=>!favoriteSet.has(norm(x.name)));
  host.innerHTML=sorted.map(item=>{
   const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
   const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
@@ -176,6 +206,16 @@ function renderArtistCards(items){
   const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="" onerror="this.style.display=\'none\'">':"";
   return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
  }).join("");
+ const cardMarkup=list=>list.map(item=>{
+  const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
+  const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
+  const initials=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
+  const streamCache=readKworbCache(item.name); const streamLabel=streamCache?.total?fmtCompactStreams(streamCache.total)+" Streams · "+(streamCache.updated||"Kworb"):(profile?"Spotify-Profil zugeordnet":"Profil noch offen"); const sub=streamLabel+(profile&&Number.isFinite(profile.followers)&&profile.followers>0?" · "+profile.followers.toLocaleString("de-DE")+" Follower":"");
+  const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="" onerror="this.style.display=\\'none\\'">':"";
+  return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+(favoriteSet.has(norm(item.name))?'★ ':'')+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
+ }).join("");
+ host.innerHTML=(favoriteItems.length?'<div class="artist-group-label">FAVORITEN · '+favoriteItems.length+'/6</div>'+cardMarkup(favoriteItems):"")+
+  (otherItems.length?'<div class="artist-group-label">ALLE ARTISTS · A–Z</div>'+cardMarkup(otherItems):"");
  host.querySelectorAll("[data-artist]").forEach(button=>button.onclick=()=>openArtist(button.dataset.artist));
 }
 async function loadArtistDirectory(force=false){
@@ -407,7 +447,7 @@ async function loadArtistProfileImage(a){
   if(profile?.image){img.src=profile.image;img.alt=esc(a)+" Spotify-Profilbild";img.style.display="block";}
  }catch(_){/* Kein Profilbild verfügbar: Profil bleibt sauber ohne Platzhalter. */}
 }
-function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("artistTitle").textContent=a;loadArtistProfileImage(a);const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");loadKworbLive(a);}
+function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("favoriteArtist").onclick=()=>toggleFavoriteArtist(a);updateFavoriteControl(a);$("artistTitle").textContent=a;loadArtistProfileImage(a);const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");loadKworbLive(a);}
 async function chooseSpotifyProfile(a){
  $("artistUpcoming").style.display="none";$("artistStreams").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Suche Spotify-Profile für '+esc(a)+' …</div>';
