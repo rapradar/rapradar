@@ -30,7 +30,7 @@ header{display:flex;justify-content:space-between;align-items:center;margin-bott
 .airow input{min-height:40px}.airow input{min-width:0;flex:1;border:1px solid var(--line);border-radius:9px;padding:10px;font-size:11px;background:white}.airow button{border:0;background:var(--dark);color:white;border-radius:9px;padding:0 12px;font-size:11px}.answer{font-size:11px;white-space:pre-wrap;margin-top:9px;color:#4d5548}
  .iconbtn:disabled{opacity:.72;cursor:wait}.iconbtn.refreshing{background:var(--soft);border-color:#aab39f}
 footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:var(--muted);font-size:9px;display:flex;justify-content:space-between}
-@media(max-width:680px){.wrap{padding:18px 15px 40px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile{min-height:116px;padding:12px}.artistgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.mini-list{grid-template-columns:1fr}.intro{align-items:start}.date{max-width:90px}.albumtop{grid-template-columns:100px 1fr}.albumcover{width:100px}.trackhead,.track{grid-template-columns:20px 1fr 90px;padding:9px}.ai-fab{right:15px;bottom:15px}}
+.games-tile{grid-column:1/-1;min-height:94px!important;flex-direction:row;align-items:center;padding:15px 20px!important}.games-tile-main{display:flex;align-items:center;gap:16px}.games-tile-main .glyph{font-size:25px}.games-tile h2{margin:0 0 2px}.games-tile p{margin:0}.games-arrow{font-size:22px;color:var(--muted);padding:0 4px}@media(max-width:680px){.games-tile{min-height:82px!important;padding:12px 15px!important}.games-tile-main{gap:12px}.games-tile p{font-size:11px}}@media(max-width:680px){.wrap{padding:18px 15px 40px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tile{min-height:116px;padding:12px}.artistgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.mini-list{grid-template-columns:1fr}.intro{align-items:start}.date{max-width:90px}.albumtop{grid-template-columns:100px 1fr}.albumcover{width:100px}.trackhead,.track{grid-template-columns:20px 1fr 90px;padding:9px}.ai-fab{right:15px;bottom:15px}}
 
 .stream-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0}
 .stream-stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px}
@@ -111,7 +111,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style></head><body><div class="wrap">
-<header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" title="Prüft die Verbindungen von RAP RADAR. Kworb-Daten aktualisierst du separat im Artists-Bereich."><span class="refresh-icon">↻</span>Verbindung prüfen</button></div></header>
+<header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
 <div class="intro"><div><h1>Dein Rap. Dein Radar.</h1><p>Alles Wichtige. Ohne Umwege.</p></div><div class="date" id="today"></div></div>
 <div class="searchbox" id="mainSearchBox"><span class="search-glyph">⌕</span><textarea id="search" rows="1" placeholder="Artist, Song oder Album suchen …" autocomplete="off"></textarea><button id="aiModeToggle" type="button">KI fragen</button><button id="searchClose" type="button" hidden aria-label="KI schließen">×</button></div><div id="searchResults" class="search-results" hidden></div><section id="aiAnswerPanel" class="ai-answer-panel" hidden><div class="ai-answer-head"><b>RAP RADAR AI</b><button id="closeAI" type="button" aria-label="KI schließen">×</button></div><div class="chatlog" id="chatLog"><div class="bubble bot">Frag mich nach Artists, Songs, Releases, Features und verfügbaren Streams.</div></div><div class="chattools"><span id="chatStatus">Prüfe KI-Verbindung …</span><button id="clearChat">Chat leeren</button></div></section>
@@ -122,6 +122,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <button class="tile" data-open="concerts"><div class="glyph">⌁</div><div><h2>Konzerte</h2><p>Touren & Live-Termine</p><div class="num" id="concertCount">Termine</div></div></button>
 <button class="tile" data-open="charts"><div class="glyph">▤</div><div><h2>Charts</h2><p>Deutschland · Top 100</p><div class="num">Singles · Alben · Hip-Hop</div></div></button>
 <button class="tile" data-open="compare"><div class="glyph">⇄</div><div><h2>Vergleich</h2><p>Zwei Artists direkt gegenüberstellen</p><div class="num">Streams · Songs · Statistiken</div></div></button>
+<button class="tile games-tile" data-open="games"><div class="games-tile-main"><div class="glyph">▣</div><div><h2>Spiele</h2><p>Kleine Games rund um Musik, Artists und RAP RADAR</p></div></div><span class="games-arrow">↗</span></button>
 </div>
 <div class="section"><div class="sectionhead"><h3>Als Nächstes</h3><small>Nur bestätigte Song-Releases</small></div><div id="nextSongs" class="mini-list"></div></div>
 <footer class="site-credit">Directed by Laurin B.</footer>
@@ -145,6 +146,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <section id="charts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Charts</h1><p class="hint">Die wichtigsten deutschen Musikcharts – direkt zur Originalquelle.</p><div class="chart-link-grid"><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/single" target="_blank" rel="noopener"><span class="chart-link-icon">♫</span><b>Single-Charts</b><small>Offizielle Top 100 · Songs</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/album" target="_blank" rel="noopener"><span class="chart-link-icon">▣</span><b>Album-Charts</b><small>Offizielle Top 100 · Alben</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/" target="_blank" rel="noopener"><span class="chart-link-icon">♙</span><b>Interpreten</b><small>Künstler suchen und Chart-Historie ansehen</small><span class="chart-link-open">Website öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/hiphop" target="_blank" rel="noopener"><span class="chart-link-icon">⌁</span><b>Hip-Hop-Charts</b><small>Offizielle HipHop Top 20 · Alben</small><span class="chart-link-open">Charts öffnen ↗</span></a></div><p class="stream-note" style="margin-top:14px">Die Single- und Albumcharts zeigen jeweils die Top 100. Die offiziellen HipHop-Charts sind eine eigene Genre-Auswertung mit Top 20 für Alben. Eine separate offizielle Interpreten-Top-100 gibt es nicht; deshalb führt dieser Link zur Künstler- und Chart-Historien-Suche.</p></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 <section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
+<section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint" data-i18n="Hier entsteht dein Spielebereich. Das erste Spiel folgt nach deinem Entwurf.">Hier entsteht dein Spielebereich. Das erste Spiel folgt nach deinem Entwurf.</p></section>
 <footer><span>RAP RADAR · Spotify API / Kworb snapshots</span><span id="sourceStatus">Spotify-Backend noch nicht verbunden</span></footer>
 </div>
 
@@ -1046,36 +1048,7 @@ async function sendChat(){
  }
 }
 $("clearChat").onclick=()=>{chatHistory.length=0;$("chatLog").innerHTML="";addBubble("bot","Chat geleert. Was möchtest du wissen?");};
-$("refresh").onclick=async()=>{
- const button=$("refresh");
- if(button.disabled)return;
- button.disabled=true;
- button.classList.remove("refresh-success","refresh-error");
- button.classList.add("refreshing");
- button.innerHTML='<span class="refresh-icon">↻</span>Prüfe Verbindung …';
- $("sourceStatus").textContent="Prüfe Spotify-, KI- und Backend-Verbindung …";
- try{
-  render();
-  const status=await api("/api/health");
-  const parts=[];
-  parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify-Zugangsdaten fehlen");
-  parts.push(status.aiConfigured?"Workers AI verbunden":"Workers-AI-Binding fehlt");
- parts.push("Kworb: "+(status.kworbRegistered??"unbekannt")+" registriert · "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
- parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
-  parts.push("Kworb: "+(status.kworbRegistered??"unbekannt")+" registriert · "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
-  parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
-  $("sourceStatus").textContent="Zuletzt geprüft: "+new Date().toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})+" · "+parts.join(" · ");
-  if(currentView==="artists")await loadArtistDirectory(false);
-  button.classList.remove("refreshing");button.classList.add("refresh-success");
-  button.innerHTML='<span class="refresh-icon">✓</span>Verbindung OK';
- }catch(error){
-  $("sourceStatus").textContent="Verbindung fehlgeschlagen: "+(error.message||"Backend nicht erreichbar");
-  button.classList.remove("refreshing");button.classList.add("refresh-error");
-  button.innerHTML='<span class="refresh-icon">!</span>Nochmal versuchen';
- }finally{
-  window.setTimeout(()=>{button.classList.remove("refreshing","refresh-success","refresh-error");button.innerHTML='<span class="refresh-icon">↻</span>Verbindung prüfen';button.disabled=false;},2000);
- }
-};
+$("refresh").onclick=()=>{window.location.reload();};
 $("sourceStatus").textContent="Prüfe RAP-RADAR-Verbindungen …";
 api("/api/health").then(status=>{
  const parts=[];
@@ -1090,4 +1063,46 @@ api("/api/health").then(status=>{
 render();
 loadReleaseCalendar();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{scope:"./"}).catch(()=>{}));}
+
+/* RAP RADAR language switch */
+const RR_I18N={
+"Dein Rap. Dein Radar.":"Your Rap. Your Radar.","Alles Wichtige. Ohne Umwege.":"Everything that matters. No detours.",
+"Artist, Song oder Album suchen …":"Search artist, song or album …","KI fragen":"Ask AI",
+"Frag mich nach Artists, Songs, Releases, Features und verfügbaren Streams.":"Ask me about artists, songs, releases, features and available streams.",
+"Chat leeren":"Clear chat","Release-Kalender":"Release Calendar","Bestätigte kommende Releases deiner Artists":"Confirmed upcoming releases from your artists",
+"Lade …":"Loading …","Deine Künstler im Überblick":"Your artists at a glance","Sonderreleases":"Special Releases",
+"Alben, EPs & besondere Projekte":"Albums, EPs & special projects","Ankündigungen":"Announcements","Konzerte":"Concerts",
+"Touren & Live-Termine":"Tours & live dates","Termine":"Dates","Deutschland · Top 100":"Germany · Top 100",
+"Singles · Alben · Hip-Hop":"Singles · Albums · Hip-Hop","Vergleich":"Compare","Zwei Artists direkt gegenüberstellen":"Compare two artists side by side",
+"Streams · Songs · Statistiken":"Streams · Songs · Statistics","Spiele":"Games",
+"Kleine Games rund um Musik, Artists und RAP RADAR":"Mini-games about music, artists and RAP RADAR",
+"Hier entsteht dein Spielebereich. Das erste Spiel folgt nach deinem Entwurf.":"Your games area is taking shape. The first game will follow your concept.",
+"Als Nächstes":"Coming Up","Nur bestätigte Song-Releases":"Confirmed song releases only","Übersicht":"Overview",
+"Angekündigte Releases deiner Artists · nach Jahr, Monat und Release-Freitag sortiert.":"Announced releases from your artists · sorted by year, month and release Friday.",
+"Release-Quellen werden geladen …":"Loading release sources …","Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert":"Spotify profile pictures · full artist view · sorted alphabetically",
+"Artist-Liste wird vorbereitet …":"Preparing artist list …","Künstlervergleich":"Artist Comparison",
+"Vergleiche Spotify-Streams, Tageswerte, Songanzahl und gemeinsame Songs. Unterschiedliche Datenstände werden sichtbar markiert.":"Compare Spotify streams, daily figures, track counts and shared songs. Different data dates are clearly marked.",
+"Artist suchen …":"Search artist …","Auf Spotify öffnen ↗":"Open on Spotify ↗","Favorisieren":"Add to favorites",
+"Favorit":"Favorite","Anstehende Touren und Live-Termine deiner Artists.":"Upcoming tours and live dates from your artists.",
+"Aktualisieren":"Refresh","Verbindung prüfen":"Check connection","Prüfe Verbindung …":"Checking connection …",
+"Verbindung OK":"Connection OK","Nochmal versuchen":"Try again","Neue Releases werden überprüft":"Checking new releases",
+"Erledigt":"Done","Bestätigt":"Confirmed","Termin offen":"Date TBA","Noch keine bestätigten Einträge":"No confirmed entries yet",
+"Neue Informationen erscheinen hier, sobald eine Quelle sie bestätigt.":"New information will appear here once confirmed by a source."
+};
+const RR_LANG_KEY="rr-language";
+function rrApplyLanguage(lang){
+ document.documentElement.lang=lang;
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+ let node;
+ while((node=walker.nextNode())){
+  const raw=node.nodeValue,trimmed=raw.trim();if(!trimmed)continue;
+  const translated=lang==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
+  if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
+ }
+ const btn=$("languageToggle");if(btn){btn.textContent=lang.toUpperCase();btn.title=lang==="de"?"Switch to English":"Auf Deutsch wechseln";}
+}
+let rrLanguage=localStorage.getItem(RR_LANG_KEY)==="en"?"en":"de";
+$("languageToggle").onclick=()=>{rrLanguage=rrLanguage==="de"?"en":"de";localStorage.setItem(RR_LANG_KEY,rrLanguage);rrApplyLanguage(rrLanguage);};
+rrApplyLanguage(rrLanguage);
+
 </script></body></html>
