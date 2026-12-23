@@ -1582,8 +1582,14 @@ function rrRenderTrackSuggestions(){
 function rrTrackChallengeKey(task){return [task.album.id,task.mode,task.index].join(":");}
 function rrNextTrackTask(albums,mode,seen){
  const candidates=[];
- for(const album of albums)for(let index=0;index<album.tracks.length;index++){
-  const task={album,mode,index};if(!seen.includes(rrTrackChallengeKey(task)))candidates.push(task);
+ for(const album of albums){
+  if(mode==="wrong"){
+   const hasVerifiedDistractor=rrTrackCatalog.some(x=>x.artist===album.artist&&x.id&&!album.tracks.some(t=>t.id===x.id||rrNormalizeSong(t.name)===rrNormalizeSong(x.name)));
+   if(!hasVerifiedDistractor)continue;
+  }
+  for(let index=0;index<album.tracks.length;index++){
+   const task={album,mode,index};if(!seen.includes(rrTrackChallengeKey(task)))candidates.push(task);
+  }
  }
  return candidates[0]||null;
 }
