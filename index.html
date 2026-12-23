@@ -121,7 +121,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
 <section id="track" class="view"><button class="back" id="backTrack">← Zurück</button>
-<div class="song-hero"><div class="song-cover" id="songCover"></div><div class="song-info"><div class="sub">SONGPROFIL · SPOTIFY</div><h1 id="songTitle"></h1><p id="songArtists"></p><div class="stats" id="songMeta"></div></div></div>
+<div class="song-hero"><div class="song-cover" id="songCover"></div><div class="song-info"><div class="sub">SONGPROFIL · RAP RADAR</div><h1 id="songTitle"></h1><p id="songArtists"></p><div class="stats" id="songMeta"></div></div></div>
 <div class="section"><div class="sectionhead"><h3>Spotify-Streams</h3><small id="songStreamDate"></small></div><div class="song-stream" id="songStreams">Nicht verfügbar</div><p class="mutednote" id="songStreamNote">Streams werden nur angezeigt, wenn eine exakte Spotify-Track-ID in den Kworb-Daten gefunden wurde.</p><a id="songSpotifyLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Song auf Spotify öffnen ↗</a></div></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 <section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
@@ -198,14 +198,6 @@ function renderArtistCards(items){
  });
  const favoriteItems=sorted.filter(x=>favoriteSet.has(norm(x.name)));
  const otherItems=sorted.filter(x=>!favoriteSet.has(norm(x.name)));
- host.innerHTML=sorted.map(item=>{
-  const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
-  const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
-  const initials=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
-  const streamCache=readKworbCache(item.name); const streamLabel=streamCache?.total?fmtCompactStreams(streamCache.total)+" Streams · "+(streamCache.updated||"Kworb"):(profile?"Spotify-Profil zugeordnet":"Profil noch offen"); const sub=streamLabel+(profile&&Number.isFinite(profile.followers)&&profile.followers>0?" · "+profile.followers.toLocaleString("de-DE")+" Follower":"");
-  const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="" onerror="this.style.display=\'none\'">':"";
-  return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
- }).join("");
  const cardMarkup=list=>list.map(item=>{
   const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
   const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
@@ -404,6 +396,21 @@ async function syncAllKworb(){
   button.disabled=false;
  }
  function fmtStreams(n){return Number(n).toLocaleString("de-DE");}
+function bindKworbSongLinks(root,data){
+ root.querySelectorAll('a[href*="/track/"]').forEach(link=>{
+  const id=(link.href.match(/track\/([A-Za-z0-9]{22})/)||[])[1];
+  if(!id)return;
+  const row=(data.songs||[]).find(x=>(String(x.url||"").match(/track\/([A-Za-z0-9]{22})/)||[])[1]===id);
+  if(!row)return;
+  link.removeAttribute("target");
+  link.removeAttribute("rel");
+  link.textContent=row.title;
+  link.onclick=event=>{
+   event.preventDefault();
+   openTrack({id,name:row.title,artists:[],kworb:row,kworbArtist:artistNow});
+  };
+ });
+}
 function renderJazeekStreams(filter=""){
  const host=$("artistStreams");
  const d=KWORB_STREAMS[artistNow];
@@ -428,6 +435,7 @@ function renderJazeekStreams(filter=""){
  <div id="kworbRows">${d.rowsMissing?`<div class="release"><div><b>Einzelne Songzeilen fehlen noch</b><small>Die von dir gesendete Tabelle ist als Gesamtstand erfasst (${fmtStreams(d.tracks)} Tracks), aber die einzelnen Titel, Links und Streamwerte konnten aus dem früheren Chat-Ausschnitt nicht wiederhergestellt werden. Es werden deshalb keine Songs erfunden.</small></div></div>`:(songRows||'<div class="release">Kein Treffer in den erfassten Kworb-Einträgen.</div>')}</div>
  <p class="stream-note">Die Liste zeigt die von Kworb erfassten Spotify-Top-Songs, nicht automatisch die vollständige Diskografie. Nicht gelistete Titel erhalten bewusst keine erfundenen Streamzahlen.</p>
  <a href="https://kworb.net/spotify/" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb öffnen ↗</a>`;
+ bindKworbSongLinks(host,d);
  const input=$("kworbSearch");
  if(input)input.addEventListener("input",()=>{
   const query=norm(input.value);
@@ -435,6 +443,7 @@ function renderJazeekStreams(filter=""){
   const markup=filtered.map(x=>`<div class="stream-row"><div><b>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.title)} ↗</a>`:esc(x.title)}</b>${x.feature?'<span class="stream-tag">Feature</span>':''}<small>${x.feature?'Als Feature / Gastinterpret gelistet':'Als Hauptinterpret gelistet'}</small></div><div class="stream-count">${fmtStreams(x.streams)}<small>${x.daily==null?'Tageswert nicht angegeben':fmtStreams(x.daily)+' täglich'}</small></div></div>`).join("");
   const rows=$("kworbRows");
   if(rows)rows.innerHTML=d.rowsMissing?`<div class="release"><div><b>Einzelne Songzeilen fehlen noch</b><small>Die von dir gesendete Tabelle ist als Gesamtstand erfasst (${fmtStreams(d.tracks)} Tracks), aber die einzelnen Titel, Links und Streamwerte konnten aus dem früheren Chat-Ausschnitt nicht wiederhergestellt werden. Es werden deshalb keine Songs erfunden.</small></div></div>`:(markup||'<div class="release">Kein Treffer in den erfassten Kworb-Einträgen.</div>');
+  if(rows)bindKworbSongLinks(rows,d);
  });
 }
 async function loadArtistProfileImage(a){
@@ -513,11 +522,12 @@ async function loadAlbums(a,chosenArtistId=null){
 
 let trackReturn="album";
 async function openTrack(track){
- trackReturn=currentView==="album"?"album":"home";show("track");
+ trackReturn=currentView==="album"?"album":currentView==="artist"?"artist":"home";show("track");
  $("songTitle").textContent=track.name||"Song";$("songArtists").textContent=(track.artists||[]).map(x=>x.name).join(", ");
  $("songCover").innerHTML=track.album?.image?'<img src="'+esc(track.album.image)+'" alt="">':"";
  $("songMeta").innerHTML='<span>Release: '+esc(track.release_date||"Datum nicht verfügbar")+'</span>';
- $("songStreams").textContent="Lade Songdaten …";$("songStreamDate").textContent="";$("songStreamNote").textContent="";
+ $("songStreams").textContent=track.kworb?Number(track.kworb.streams).toLocaleString("de-DE"):"Lade Songdaten …";$("songStreamDate").textContent=track.kworb?"Kworb · "+(KWORB_STREAMS[track.kworbArtist]?.updated||"Snapshot"):"";$("songStreamNote").textContent=track.kworb?"Exakter Treffer aus der Kworb-Trackliste. RAP RADAR lädt Release- und Artist-Metadaten.":"";
+ $("songSpotifyLink").href="#";
  try{
   const d=await api("/api/track?id="+encodeURIComponent(track.id));
   $("songTitle").textContent=d.name;$("songArtists").textContent=(d.artists||[]).map(x=>x.name).join(", ");
@@ -529,7 +539,8 @@ async function openTrack(track){
    const found=(data.songs||[]).find(x=>String(x.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===d.id);
    if(found){hit=found;owner=artist;break;}
   }
-  if(hit){$("songStreams").textContent=Number(hit.streams).toLocaleString("de-DE");$("songStreamDate").textContent="Kworb · "+(KWORB_STREAMS[owner].updated||"Datenstand unbekannt");$("songStreamNote").textContent="Exakte Zuordnung über Spotify-Track-ID. Künstler-Datensatz: "+owner+(hit.daily!=null?" · "+Number(hit.daily).toLocaleString("de-DE")+" Streams täglich":"")+". Snapshot, kein Live-Wert.";}
+  if(!hit&&track.kworb){hit=track.kworb;owner=track.kworbArtist;}
+  if(hit){$("songStreams").textContent=Number(hit.streams).toLocaleString("de-DE");$("songStreamDate").textContent="Kworb · "+(KWORB_STREAMS[owner]?.updated||"Datenstand unbekannt");$("songStreamNote").textContent="Exakte Zuordnung über Spotify-Track-ID. Künstler-Datensatz: "+owner+(hit.daily!=null?" · "+Number(hit.daily).toLocaleString("de-DE")+" Streams täglich":"")+". Snapshot, kein Live-Wert.";}
   else{$("songStreams").textContent="Nicht verfügbar";$("songStreamDate").textContent="Kein passender Kworb-Eintrag";$("songStreamNote").textContent="Für diesen Song liegt in den eingebundenen Kworb-Daten keine passende Spotify-Track-ID vor. Es wird kein Wert geschätzt.";}
  }catch(e){$("songStreams").textContent="Nicht verfügbar";$("songStreamNote").textContent=e.message||"Songdaten konnten nicht geladen werden.";}
 }
