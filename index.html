@@ -924,6 +924,194 @@ async function runArtistCompare(){
 const kworbBatchButton=$("syncKworbAll");if(kworbBatchButton)kworbBatchButton.onclick=syncAllKworb;
 populateArtistCompare();$("runArtistCompare").onclick=runArtistCompare;$("resetArtistCompare").onclick=()=>{$("compareArtist1").value="";$("compareArtist2").value="";$("artistCompareResult").innerHTML='<div class="release">Wähle zwei unterschiedliche Artists aus und starte den Vergleich.</div>';$("compareArtist1").focus();};$("backCompare").onclick=()=>show("home");
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
+
+/* Higher or Lower — stream figures are only used when an exact Kworb Spotify track ID is available. */
+let hlMode="single",hlSelected=["Jazeek"],hlPool=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0;
+const hlTrackInfoCache=new Map();
+const hlBestKey=()=> "rr-higher-lower-best-v1:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();
+function hlSetScreen(screen){
+ $("gameHome").hidden=screen!=="home";
+ $("higherLowerSetup").hidden=screen!=="setup";
+ $("higherLowerPlay").hidden=screen!=="play";
+}
+function hlRenderArtistPicker(){
+ $("gameArtistPicker").innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de")).map(name=>'<button type="button" class="game-artist-chip'+(hlSelected.includes(name)?" selected":"")+'" data-hl-artist="'+esc(name)+'">'+esc(name)+'</button>').join("");
+ $("gameArtistCount").textContent=hlSelected.length+" / 5";
+ $("gameArtistPicker").querySelectorAll("[data-hl-artist]").forEach(btn=>btn.onclick=()=>{
+  const name=btn.dataset.hlArtist;
+  if(hlSelected.includes(name))hlSelected=hlSelected.filter(x=>x!==name);
+  else if(hlSelected.length<5)hlSelected.push(name);
+  else {$("gameSetupStatus").textContent="Maximal fünf Artists gleichzeitig.";return;}
+  $("gameSetupStatus").textContent="";
+  hlRenderArtistPicker();
+ });
+}
+function hlShuffle(items){
+ const out=items.slice();
+ for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
+ return out;
+}
+function hlKworbSources(){
+ const all={...KWORB_STREAMS};
+ try{Object.assign(all,JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}"));}catch(_){}
+ return all;
+}
+function hlTrackId(row){
+ const match=String(row.url||row.spotify_url||"").match(/track\/([A-Za-z0-9]+)/);
+ return match?match[1]:null;
+}
+function hlBuildSinglePool(){
+ const sources=hlKworbSources(),map=new Map();
+ for(const artist of hlSelected){
+  const source=sources[artist],rows=Array.isArray(source?.songs)?source.songs:[];
+  for(const row of rows){
+   const id=hlTrackId(row),streams=Number(row.streams);
+   if(!id||!Number.isFinite(streams)||streams<=0)continue;
+   if(!map.has(id))map.set(id,{id,title:row.title||row.name||"Unbekannter Song",artist,streams,cover:null,kind:"single",spotifyUrl:"https://open.spotify.com/track/"+id});
+  }
+ }
+ return [...map.values()];
+}
+async function hlLoadAlbumPool(){
+ const sources=hlKworbSources(),streamById=new Map();
+ for(const artist of hlSelected){
+  for(const row of (sources[artist]?.songs||[])){
+   const id=hlTrackId(row),streams=Number(row.streams);
+   if(id&&Number.isFinite(streams)&&streams>0)streamById.set(id,streams);
+  }
+ }
+ const pool=[],skipped=[];
+ for(const artist of hlSelected){
+  let catalog=SPOTIFY_CATALOG_CACHE[artist];
+  if(!Array.isArray(catalog)||!catalog.length){
+   try{catalog=JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(artist))||"[]");}catch(_){catalog=[];}
+  }
+  if(!catalog.length){
+   try{
+    const id=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
+    const path="/api/artist-releases?artist="+encodeURIComponent(artist)+(id?"&artistId="+encodeURIComponent(id):"");
+    const result=await api(path);
+    catalog=(result.items||[]).filter(x=>x.id&&x.name);
+    SPOTIFY_CATALOG_CACHE[artist]=catalog;
+    try{localStorage.setItem(spotifyCatalogStorageKey(artist),JSON.stringify(catalog));}catch(_){}
+    if(result.artist?.id)localStorage.setItem("rr-spotify-artist:"+artist.toLowerCase(),result.artist.id);
+   }catch(_){skipped.push(artist);continue;}
+  }
+  const albums=catalog.filter(x=>x.id&&Number(x.total_tracks)>1&&String(x.rr_type||x.album_type||"").toLowerCase()!=="single")
+   .sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||""))).slice(0,7);
+  for(const item of albums){
+   try{
+    const data=await api("/api/album?id="+encodeURIComponent(item.id));
+    const tracks=data.tracks||[];
+    if(tracks.length<2)continue;
+    let total=0,matched=0;
+    for(const track of tracks){if(streamById.has(track.id)){total+=streamById.get(track.id);matched++;}}
+    // Never present a partial track sum as the album's total.
+    if(matched!==tracks.length||total<=0)continue;
+    pool.push({id:item.id,title:data.name||item.name,artist,streams:total,cover:data.image||item.image||null,kind:"album",trackCount:tracks.length,spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)});
+   }catch(_){}
+  }
+ }
+ return {pool,skipped};
+}
+async function hlEnrichItem(item){
+ if(!item||item.cover||item.kind==="album"||hlTrackInfoCache.has(item.id))return item;
+ try{
+  const data=await api("/api/track?id="+encodeURIComponent(item.id));
+  item.cover=data.album?.image||null;
+  if(data.name)item.title=data.name;
+  if(data.artists?.length)item.artist=data.artists.map(x=>x.name).join(", ");
+  hlTrackInfoCache.set(item.id,item);
+ }catch(_){}
+ return item;
+}
+function hlDisplayNumber(n){return Number(n||0).toLocaleString("de-DE");}
+async function hlRenderCard(side,item){
+ const cover=$(side==="left"?"gameLeftCover":"gameRightCover");
+ const artist=$(side==="left"?"gameLeftArtist":"gameRightArtist");
+ const title=$(side==="left"?"gameLeftTitle":"gameRightTitle");
+ const streams=$(side==="left"?"gameLeftStreams":"gameRightStreams");
+ cover.innerHTML=item.cover?'<img src="'+esc(item.cover)+'" alt="'+esc(item.title)+' Cover">':'<span>RAP RADAR</span>';
+ artist.textContent=item.artist+(item.kind==="album"?" · Album":"");
+ title.textContent=item.title;
+ streams.textContent=side==="left"?hlDisplayNumber(item.streams):"?";
+ if(!item.cover&&item.kind==="single"){
+  await hlEnrichItem(item);
+  if(item.cover&&cover.isConnected)cover.innerHTML='<img src="'+esc(item.cover)+'" alt="'+esc(item.title)+' Cover">';
+  if(item.title)title.textContent=item.title;
+ }
+}
+async function hlShowPair(){
+ if(!hlLeft||!hlRight)return;
+ await Promise.all([hlRenderCard("left",hlLeft),hlRenderCard("right",hlRight)]);
+ $("gameStreak").textContent=String(hlStreak);
+ $("gameHighscore").textContent=String(hlBest);
+ $("gameRightStreams").textContent="?";
+ $("gameResult").hidden=true;
+ $("guessHigher").disabled=false;$("guessLower").disabled=false;
+ $("gameQuestion").textContent=hlMode==="single"?"Hat der rechte Song mehr oder weniger Streams?":"Hat das rechte Album mehr oder weniger Streams?";
+}
+function hlUpdateBest(){
+ if(hlStreak>hlBest){hlBest=hlStreak;try{localStorage.setItem(hlBestKey(),String(hlBest));}catch(_){}}
+ $("gameHighscore").textContent=String(hlBest);
+}
+function hlFinish(correctAnswer){
+ hlOver=true;
+ $("gameRightStreams").textContent=hlDisplayNumber(hlRight.streams);
+ $("gameResult").hidden=false;
+ $("gameResult").innerHTML='<b>Game Over · Richtige Antwort: '+(correctAnswer==="higher"?"HIGHER":"LOWER")+'</b>'+esc(hlRight.title)+' hatte '+hlDisplayNumber(hlRight.streams)+' Streams. Deine Streak: '+hlStreak+'.'+(hlBest>0?" Dein Highscore bleibt bei "+hlBest+".":"");
+ $("guessHigher").disabled=true;$("guessLower").disabled=true;
+ $("gameQuestion").textContent="Runde beendet.";
+}
+async function hlGuess(guess){
+ if(hlOver||!hlLeft||!hlRight)return;
+ const correct=hlRight.streams>hlLeft.streams?"higher":"lower";
+ if(guess!==correct){hlFinish(correct);return;}
+ hlStreak++;hlScore++;hlUpdateBest();
+ hlLeft=hlRight;
+ hlIndex++;
+ if(hlIndex>=hlPool.length){hlOver=true;$("gameResult").hidden=false;$("gameResult").innerHTML='<b>Alle verfügbaren Releases geschafft!</b> Du hast '+hlStreak+' richtige Antworten in Folge geschafft.';$("guessHigher").disabled=true;$("guessLower").disabled=true;return;}
+ hlRight=hlPool[hlIndex];
+ await hlShowPair();
+}
+async function startHigherLower(){
+ if(!hlSelected.length){$("gameSetupStatus").textContent="Wähle mindestens einen Artist aus.";return;}
+ const button=$("startHigherLower");button.disabled=true;button.textContent="Daten werden vorbereitet …";
+ $("gameSetupStatus").textContent=hlMode==="single"?"Suche exakte Song-Streamdaten …":"Prüfe Album-Tracklists und vollständige Streamzuordnung …";
+ try{
+  let pool;
+  if(hlMode==="single")pool=hlBuildSinglePool();
+  else{
+   const result=await hlLoadAlbumPool();pool=result.pool;
+   if(result.skipped.length)$("gameSetupStatus").textContent="Spotify-Daten für "+result.skipped.join(", ")+" konnten nicht geladen werden. Prüfe verfügbare gespeicherte Daten …";
+  }
+  if(pool.length<2){
+   $("gameSetupStatus").textContent=hlMode==="single"?"Für diese Auswahl sind noch nicht mindestens zwei Songs mit exakten Kworb-Track-IDs verfügbar.":"Für diese Auswahl sind noch nicht mindestens zwei Alben mit vollständig zugeordneten Track-Streams verfügbar. Es werden keine Teil-Summen als Album-Gesamtstreams ausgegeben.";
+   return;
+  }
+  hlPool=hlShuffle(pool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlStreak=0;hlScore=0;hlOver=false;
+  try{hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;}catch(_){hlBest=0;}
+  hlSetScreen("play");await hlShowPair();
+  $("gameSetupStatus").textContent="";
+ }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
+ finally{button.disabled=false;button.textContent="Spiel starten";}
+}
+function hlRestart(){if(hlPool.length<2)return;hlPool=hlShuffle(hlPool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;hlShowPair();}
+$("openHigherLower").onclick=()=>{hlSetScreen("setup");hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
+$("gameBackToList").onclick=()=>hlSetScreen("home");
+$("gameModeSwitch");
+document.querySelectorAll("[data-game-mode]").forEach(btn=>btn.onclick=()=>{
+ hlMode=btn.dataset.gameMode;
+ document.querySelectorAll("[data-game-mode]").forEach(x=>x.classList.toggle("active",x===btn));
+ $("gameSetupStatus").textContent="";
+});
+$("startHigherLower").onclick=startHigherLower;
+$("guessHigher").onclick=()=>hlGuess("higher");
+$("guessLower").onclick=()=>hlGuess("lower");
+$("restartHigherLower").onclick=hlRestart;
+$("changeGameSetup").onclick=()=>{hlSetScreen("setup");hlRenderArtistPicker();};
+hlRenderArtistPicker();
+
 const SEARCH_ALIASES={
  "mvp":{artist:"Jazeek",album:"Most Valuable Playa"},
  "mostvaluableplaya":{artist:"Jazeek",album:"Most Valuable Playa"},
