@@ -370,7 +370,14 @@ function renderJazeekStreams(filter=""){
  <div id="kworbRows">${d.rowsMissing?`<div class="release"><div><b>Einzelne Songzeilen fehlen noch</b><small>Die von dir gesendete Tabelle ist als Gesamtstand erfasst (${fmtStreams(d.tracks)} Tracks), aber die einzelnen Titel, Links und Streamwerte konnten aus dem früheren Chat-Ausschnitt nicht wiederhergestellt werden. Es werden deshalb keine Songs erfunden.</small></div></div>`:(songRows||'<div class="release">Kein Treffer in den erfassten Kworb-Einträgen.</div>')}</div>
  <p class="stream-note">Die Liste zeigt die von Kworb erfassten Spotify-Top-Songs, nicht automatisch die vollständige Diskografie. Nicht gelistete Titel erhalten bewusst keine erfundenen Streamzahlen.</p>
  <a href="https://kworb.net/spotify/" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb öffnen ↗</a>`;
- const input=$("kworbSearch");if(input)input.addEventListener("input",()=>renderJazeekStreams(input.value));
+ const input=$("kworbSearch");
+ if(input)input.addEventListener("input",()=>{
+  const query=norm(input.value);
+  const filtered=d.songs.filter(x=>!query||norm(x.title).includes(query));
+  const markup=filtered.map(x=>`<div class="stream-row"><div><b>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.title)} ↗</a>`:esc(x.title)}</b>${x.feature?'<span class="stream-tag">Feature</span>':''}<small>${x.feature?'Als Feature / Gastinterpret gelistet':'Als Hauptinterpret gelistet'}</small></div><div class="stream-count">${fmtStreams(x.streams)}<small>${x.daily==null?'Tageswert nicht angegeben':fmtStreams(x.daily)+' täglich'}</small></div></div>`).join("");
+  const rows=$("kworbRows");
+  if(rows)rows.innerHTML=d.rowsMissing?`<div class="release"><div><b>Einzelne Songzeilen fehlen noch</b><small>Die von dir gesendete Tabelle ist als Gesamtstand erfasst (${fmtStreams(d.tracks)} Tracks), aber die einzelnen Titel, Links und Streamwerte konnten aus dem früheren Chat-Ausschnitt nicht wiederhergestellt werden. Es werden deshalb keine Songs erfunden.</small></div></div>`:(markup||'<div class="release">Kein Treffer in den erfassten Kworb-Einträgen.</div>');
+ });
 }
 async function loadArtistProfileImage(a){
  const img=$("artistProfileImage");img.style.display="none";img.removeAttribute("src");
