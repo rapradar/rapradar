@@ -684,7 +684,7 @@ async function kworbArtistData(url, env) {
 }
 
 const KWORB_ARTIST_ALIASES = { "YC":"Yc (DEU)" };
-const RELEASE_ARTISTS = ["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR","CAVE","Dorian","Jamin","Ché Salah"];
+const RELEASE_ARTISTS = ["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR","CAVE","Dorian","Jamin","Ché Salah","Chris Brown"];
 function releaseText(html) {
   return String(html || "").replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#0?39;|&apos;/gi,"'").replace(/&uuml;/gi,"ü").replace(/&auml;/gi,"ä").replace(/&ouml;/gi,"ö").replace(/&Uuml;/gi,"Ü").replace(/&Auml;/gi,"Ä").replace(/&Ouml;/gi,"Ö").replace(/&szlig;/gi,"ß").replace(/\s+/g," ").trim();
 }
