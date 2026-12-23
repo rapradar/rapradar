@@ -661,10 +661,10 @@ async function kworbArtistData(url, env) {
 
 const RELEASE_ARTISTS = ["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR","CAVE","Dorian","Jamin","Ché Salah"];
 function releaseText(html) {
-  return String(html || "").replace(/<script[\\s\\S]*?<\\/script>/gi," ").replace(/<style[\\s\\S]*?<\\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#0?39;|&apos;/gi,"'").replace(/&uuml;/gi,"ü").replace(/&auml;/gi,"ä").replace(/&ouml;/gi,"ö").replace(/&Uuml;/gi,"Ü").replace(/&Auml;/gi,"Ä").replace(/&Ouml;/gi,"Ö").replace(/&szlig;/gi,"ß").replace(/\\s+/g," ").trim();
+  return String(html || "").replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#0?39;|&apos;/gi,"'").replace(/&uuml;/gi,"ü").replace(/&auml;/gi,"ä").replace(/&ouml;/gi,"ö").replace(/&Uuml;/gi,"Ü").replace(/&Auml;/gi,"Ä").replace(/&Ouml;/gi,"Ö").replace(/&szlig;/gi,"ß").replace(/\s+/g," ").trim();
 }
 function normalizeReleaseName(value) {
-  return String(value || "").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+  return String(value || "").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
 }
 async function fetchReleaseYear(year) {
   const url = "https://deutscherapper.net/deutschrap-releases-" + year;
@@ -672,16 +672,16 @@ async function fetchReleaseYear(year) {
   if (!response.ok) throw new Error("Deutscherapper " + year + " HTTP " + response.status);
   const html = await response.text();
   const items = [];
-  for (const match of html.matchAll(/<tr\\b[^>]*>([\\s\\S]*?)<\\/tr>/gi)) {
+  for (const match of html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
     const row = match[1];
-    const cells = [...row.matchAll(/<td\\b[^>]*>([\\s\\S]*?)<\\/td>/gi)].map(x=>x[1]);
+    const cells = [...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(x=>x[1]);
     if (cells.length < 2) continue;
-    const dateMatch = releaseText(cells.join(" ")).match(/(\\d{2})\\.(\\d{2})\\.(\\d{4})/);
+    const dateMatch = releaseText(cells.join(" ")).match(/(\d{2})\.(\d{2})\.(\d{4})/);
     if (!dateMatch) continue;
     const rowText = normalizeReleaseName(releaseText(row));
     const artist = RELEASE_ARTISTS.find(name=>rowText.includes(normalizeReleaseName(name)));
     if (!artist) continue;
-    const links = [...cells[1].matchAll(/<a\\b[^>]*href=["']([^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi)];
+    const links = [...cells[1].matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
     const title = links.length ? releaseText(links[0][2]) : releaseText(cells[1]).replace(new RegExp(artist,"i"),"").trim();
     const href = links[0]?.[1] || url;
     const releaseDate = dateMatch[3]+"-"+dateMatch[2]+"-"+dateMatch[1];
@@ -711,7 +711,7 @@ async function scheduledJobs(controller, env) {
     const last = Number(await env.KWORB_KV.get("kworb:last-full-check") || 0);
     if (Date.now()-last >= 48*60*60*1000) {
       const result = await scheduledKworbRefresh(env,controller);
-      if (result.failed === 0) await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
+      if (result.failed === 0 && result.checked > 0) await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
       else console.error("Kworb run incomplete; retrying on next daily 01:00 Berlin trigger.",result);
     }
   }
