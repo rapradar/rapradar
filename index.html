@@ -307,7 +307,7 @@ function renderArtistCards(items){
  host.innerHTML=(favoriteItems.length?'<div class="artist-group-label">FAVORITEN · '+favoriteItems.length+'/9</div>'+cardMarkup(favoriteItems):"")+
   (otherItems.length?'<div class="artist-group-label">ALLE ARTISTS · A–Z</div>'+cardMarkup(otherItems):"");
  host.querySelectorAll("[data-artist]").forEach(button=>button.onclick=()=>openArtist(button.dataset.artist));
- ["Amo","CAVE"].forEach(name=>ensureArtistCardProfileImage(name));
+ ["Amo","CAVE","Dorian","Jamin","Ché Salah","Chris Brown"].forEach(name=>ensureArtistCardProfileImage(name));
 }
 async function loadArtistDirectory(force=false){
  const status=$("artistDirectoryStatus"),cacheKey="rr-spotify-directory-v2",quotaKey="rr-spotify-quota-until";
