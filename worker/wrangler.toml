@@ -10,3 +10,11 @@ OPENAI_MODEL = "gpt-4.1-mini"
 OPENAI_RESEARCH_MODEL = "gpt-6.3-astra"
 OPENAI_WEB_SEARCH_ENABLED = "false"
 ALLOWED_ORIGIN = "https://rapradar.github.io"
+
+
+[[kv_namespaces]]
+binding = "KWORB_KV"
+id = "36c5a3e02779419baba08ca97aebfaea"
+
+[triggers]
+crons = ["0 3 * * *"]
