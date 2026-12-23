@@ -202,8 +202,8 @@ const ARTIST_BIOS={
 const SPECIAL=[
 {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"31.12.2026",status:"Angekündigt",info:"Posse-Track mit angekündigten 40 Rappern aus NRW · vollständige Featureliste noch nicht offiziell bestätigt."},
 {artist:"Boondawg",title:"GODSPEED",date:"Kein bestätigtes Datum",status:"Angekündigt",info:"Albumprojekt angekündigt · Datum noch offen"},
-{artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",status:"Angekündigt",info:"Release-Datum: 22. Januar 2027."},
-{artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",status:"Angekündigt",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
+{artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"Album",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Release-Datum: 22. Januar 2027."},
+{artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",type:"Album / Tape",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
 ];
 const SONGS=[];const CONCERTS=[];
 // Eindeutige Kworb-Profile (Spotify-Künstler-IDs), nicht anhand des Namens erraten.
@@ -415,7 +415,7 @@ async function loadReleaseCalendar(){
 }
 function render(){
  $("today").textContent=new Date().toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
- $("currentCount").textContent=(liveCalendarReleases.length+SPECIAL.filter(x=>x.date&&/^\\d{2}\\.\\d{2}\\.\\d{4}$/.test(x.date)).length)+" Releases";$("specialCount").textContent=SPECIAL.length+" Projekte";$("concertCount").textContent=CONCERTS.length+" Termine";
+ $("currentCount").textContent=(liveCalendarReleases.length+SPECIAL.filter(x=>x.date&&x.date!=="Kein bestätigtes Datum").length)+" Releases";$("specialCount").textContent=SPECIAL.length+" Projekte";$("concertCount").textContent=CONCERTS.length+" Termine";
  $("specialList").innerHTML=list(SPECIAL);$("concertList").innerHTML=list(CONCERTS);
  $("nextSongs").innerHTML=SONGS.length?SONGS.slice(0,4).map(x=>`<div class="mini"><div><strong>${esc(x.title)}</strong><br><span>${esc(x.artist)} · ${esc(x.date||"Freitag")}</span></div><span class="tag">Single</span></div>`).join(""):'<div class="mini"><div><strong>Aktuell keine bestätigten Singles</strong><br><span>Nur bestätigte Songs werden angezeigt.</span></div></div>';
  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"loading"})));\n renderReleaseCalendar();
