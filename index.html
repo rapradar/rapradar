@@ -1761,6 +1761,13 @@ async function answerCollaborationQuestion(question){
  answer+="\n\n_Hinweis: Das ist die Zahl der gefundenen Treffer, keine garantierte vollständige Zählung der gesamten Karriere._";
  return answer;
 }
+function rrHandleLocalAssistantCommand(question){
+ const q=String(question||"").toLowerCase();
+ if(/highscore|rekord/.test(q)&&/spiel|game|higher|tracklist|release/.test(q)){
+  return {answer:"Deine Rekorde: Higher or Lower Songs "+(localStorage.getItem("rr-higher-lower-best-v2:single")||"0")+", Higher or Lower Alben "+(localStorage.getItem("rr-higher-lower-best-v2:album")||"0")+", Release-Reihenfolge "+(localStorage.getItem("rr-release-order-best")||"0")+", Tracklist Detective "+(localStorage.getItem("rr-tracklist-best")||"0")+". Die Werte stammen aus diesem Gerät."};
+ }
+ return null;
+}
 async function sendChat(){
  const q=$("search").value.trim();if(!q)return;
  $("search").value="";$("search").style.height="auto";$("aiAnswerPanel").hidden=false;
