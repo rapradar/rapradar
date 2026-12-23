@@ -357,7 +357,7 @@ async function albumDetails(url, env) {
   let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=50";
   const tracks = [];
   let pages = 0;
-  while (next && pages++ < 10) {
+  while (next && pages++ < 20) {
     const page = await spotify(next, env);
     tracks.push(...(page.items || []));
     next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
