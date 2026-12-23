@@ -1058,13 +1058,11 @@ function hlLocalDay(){
 function hlReadRotation(){
  try{
   const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
-  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},lastPair:""};
-  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-3):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},lastPair:String(value.lastPair||"")};
- }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],lastPair:""};}
+  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair:""};
+  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-3):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+ }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
 }
-function hlWriteRotation(state){
- try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}
-}
+function hlWriteRotation(state){try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}}
 function hlPairKey(left,right){
  const ids=[String(left?.id||""),String(right?.id||"")].sort();
  return ids[0]&&ids[1]?ids[0]+"::"+ids[1]:"";
@@ -1074,44 +1072,62 @@ function hlRotationStats(){
  const state=hlReadRotation(),total=hlPairTotal(),played=Math.min(total,state.pairs.length);
  return {total,played,remaining:Math.max(0,total-played)};
 }
+function hlArtistPairKey(a,b){return [String(a?.artist||""),String(b?.artist||"")].sort((x,y)=>x.localeCompare(y,"de",{sensitivity:"base"})).join("::");}
 function hlMarkPairPlayed(left,right){
  const key=hlPairKey(left,right);if(!key)return;
  const state=hlReadRotation();
  if(!state.pairs.includes(key))state.pairs.push(key);
  state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-3);
  state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
- state.lastPair=key;
- hlWriteRotation(state);
+ state.artistPairCounts=state.artistPairCounts||{};
+ const group=hlArtistPairKey(left,right);state.artistPairCounts[group]=(Number(state.artistPairCounts[group])||0)+1;
+ state.lastPair=key;hlWriteRotation(state);
+}
+function hlChooseUnplayedPair(left){
+ const state=hlReadRotation(),played=new Set(state.pairs),recent=new Set(state.recentRight);
+ let pairs=[];
+ if(left?.id){
+  for(const item of hlAllSongs){
+   if(!item?.id||String(item.id)===String(left.id))continue;
+   const key=hlPairKey(left,item);if(!played.has(key))pairs.push([left,item,key]);
+  }
+ }
+ if(!pairs.length){
+  for(let i=0;i<hlAllSongs.length;i++)for(let j=i+1;j<hlAllSongs.length;j++){
+   const a=hlAllSongs[i],b=hlAllSongs[j],key=hlPairKey(a,b);
+   if(!played.has(key))pairs.push([a,b,key]);
+  }
+ }
+ if(!pairs.length)return null;
+ // Balance artist-pair categories so same-artist and cross-artist duels both enter rotation early.
+ const counts=state.artistPairCounts||{};
+ const minGroup=Math.min(...pairs.map(pair=>Number(counts[hlArtistPairKey(pair[0],pair[1])])||0));
+ pairs=pairs.filter(pair=>(Number(counts[hlArtistPairKey(pair[0],pair[1])])||0)===minGroup);
+ // Prefer a right-hand song outside the three-card cooldown, but never discard an unplayed pair.
+ const fresh=pairs.filter(pair=>!recent.has(String(pair[1].id)));
+ if(fresh.length)pairs=fresh;
+ else{
+  const reversed=pairs.map(([a,b,key])=>[b,a,key]).filter(pair=>!recent.has(String(pair[1].id)));
+  if(reversed.length)pairs=reversed;
+ }
+ const notLast=pairs.filter(pair=>pair[2]!==state.lastPair);
+ if(notLast.length)pairs=notLast;
+ // Within the least-used artist-pair group, balance the artist shown on the right.
+ const artistCounts=state.artistCounts||{};
+ const minRight=Math.min(...pairs.map(pair=>Number(artistCounts[pair[1].artist])||0));
+ const fair=pairs.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRight);
+ return hlShuffle(fair.length?fair:pairs)[0]||null;
 }
 function hlUnusedRightCandidates(left){
  if(!left?.id)return [];
- const state=hlReadRotation(),played=new Set(state.pairs),cooldown=new Set(state.recentRight);
- return hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(left.id)&&!cooldown.has(String(item.id))&&!played.has(hlPairKey(left,item)));
+ const state=hlReadRotation(),played=new Set(state.pairs);
+ return hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(left.id)&&!played.has(hlPairKey(left,item)));
 }
 function hlNextRight(){
- let candidates=hlUnusedRightCandidates(hlLeft);
- const state=hlReadRotation(),artistCounts=state.artistCounts||{};
- if(!candidates.length){
-  // Continue with a fresh unplayed pair when the current left song has no partners left.
-  const played=new Set(state.pairs),recent=new Set(state.recentRight),pairs=[];
-  for(let i=0;i<hlAllSongs.length;i++)for(let j=i+1;j<hlAllSongs.length;j++){
-   const a=hlAllSongs[i],b=hlAllSongs[j],key=hlPairKey(a,b);
-   if(played.has(key))continue;
-   if(!recent.has(String(b.id)))pairs.push([a,b]);
-   else if(!recent.has(String(a.id)))pairs.push([b,a]);
-  }
-  if(!pairs.length)return null;
-  const cross=pairs.filter(pair=>pair[0].artist!==pair[1].artist);
-  const pool=cross.length?cross:pairs;
-  const minRightCount=Math.min(...pool.map(pair=>Number(artistCounts[pair[1].artist])||0));
-  const fair=pool.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRightCount);
-  const chosen=hlShuffle(fair)[0]||pool[0];
-  hlLeft=chosen[0];
-  candidates=[chosen[1]];
- }
- const minCount=Math.min(...candidates.map(item=>Number(artistCounts[item.artist])||0));
- const fair=candidates.filter(item=>(Number(artistCounts[item.artist])||0)===minCount);
- return hlShuffle(fair)[0]||null;
+ const chosen=hlChooseUnplayedPair(hlLeft);
+ if(!chosen)return null;
+ hlLeft=chosen[0];
+ return chosen[1];
 }
 function hlPrepareSongRound(){
  if(hlAllSongs.length<2)return false;
@@ -1121,22 +1137,11 @@ function hlPrepareSongRound(){
  hlWriteRotation(state);
  if(state.pairs.length>=total){
   const lastPair=state.lastPair;
-  state={day:hlLocalDay(),pairs:[],recentRight:state.recentRight,artistCounts:state.artistCounts||{},lastPair};
+  state={day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair};
   hlWriteRotation(state);
  }
- const played=new Set(state.pairs),recent=new Set(state.recentRight);
- let pairs=[];
- for(let i=0;i<hlAllSongs.length;i++)for(let j=i+1;j<hlAllSongs.length;j++){
-  const a=hlAllSongs[i],b=hlAllSongs[j],key=hlPairKey(a,b);
-  if(played.has(key))continue;
-  if(!recent.has(String(b.id)))pairs.push([a,b,key]);
-  else if(!recent.has(String(a.id)))pairs.push([b,a,key]);
- }
- if(!pairs.length)return false;
- pairs=hlShuffle(pairs);
- let chosen=pairs.find(pair=>pair[2]!==state.lastPair)||pairs[0];
- const cross=pairs.filter(pair=>pair[0].artist!==pair[1].artist&&pair[2]!==state.lastPair);
- if(cross.length)chosen=hlShuffle(cross)[0];
+ const chosen=hlChooseUnplayedPair(null);
+ if(!chosen)return false;
  hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;
  hlMarkPairPlayed(hlLeft,hlRight);
  return true;
