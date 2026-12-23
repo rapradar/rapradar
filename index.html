@@ -265,12 +265,16 @@ function renderKworbCandidates(a){
 
 async function loadKworbLive(a){
  const host=$("artistStreams");
+ const cached=readKworbCache(a);
+ if(!KWORB_STREAMS[a]&&cached?.songs?.length)KWORB_STREAMS[a]={...cached,live:false};
  const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase())||KWORB[a]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
- if(!id){renderKworbCandidates(a);return;}
- host.innerHTML='<div class="release"><div><b>Aktuelle Kworb-Daten werden geladen …</b><small>Automatischer Abruf · maximal einmal innerhalb von 24 Stunden je Künstler.</small></div></div>';
+ if(!id){if(KWORB_STREAMS[a])renderJazeekStreams();else renderKworbCandidates(a);return;}
+ if(KWORB_STREAMS[a])renderJazeekStreams();
+ else host.innerHTML='<div class="release"><div><b>Aktuelle Kworb-Daten werden geladen …</b><small>Automatischer Abruf der verfügbaren Streamdaten.</small></div></div>';
  try{
   const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
   if(!data.songs?.length||!Number(data.total)||!data.updated)throw new Error("Kworb hat keine vollständigen Daten geliefert.");
+  writeKworbCache(a,{...data,artistId:id,live:true});
   KWORB_STREAMS[a]={...data,live:true};
   renderJazeekStreams();
  }catch(error){
