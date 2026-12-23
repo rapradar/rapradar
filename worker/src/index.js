@@ -314,24 +314,24 @@ async function artistReleases(url, env) {
   // Load the artist's own albums and singles first. Feature appearances
   // are intentionally excluded here because verifying each one requires
   // many extra Spotify requests and can trigger long rate limits.
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single&market=DE&limit=10";
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation,appears_on&market=DE&limit=10";
   const all = [];
   let pages = 0;
-  while (next && pages++ < 20) {
+  while (next && pages++ < 30) {
     const page = await spotify(next.replace("https://api.spotify.com/v1", ""), env);
     all.push(...(page.items || []));
     next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
   }
   const seen = new Set();
   const unique = all.filter(item => {
-    if (!item.id || seen.has(item.id) || !["album", "single"].includes(item.album_type)) return false;
+    if (!item.id || seen.has(item.id) || !["album", "single", "compilation"].includes(item.album_type)) return false;
     seen.add(item.id);
     return true;
   });
   const items = unique.map(item => {
     const count = Number(item.total_tracks || 0);
     const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);
-    const baseType = item.album_type === "album" ? "Album" : (count > 1 ? "EP / Single" : "Single");
+    const baseType = item.album_type === "album" ? "Album" : item.album_type === "compilation" ? "Compilation" : (count > 1 ? "EP / Single" : "Single");
     const type = isFeature ? "Feature · " + baseType : baseType;
     return {
       id: item.id,
