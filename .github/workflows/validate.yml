@@ -32,6 +32,8 @@ jobs:
         run: python scripts/qa_check.py
       - name: Exercise persisted song-pair rotation
         run: node tests/higher-lower-rotation.test.mjs
+      - name: Check Kworb parser summary rows
+        run: node tests/kworb-parser.test.mjs
       - name: Check Wrangler configuration
         run: |
           python - <<'PY'

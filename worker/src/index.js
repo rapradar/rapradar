@@ -489,12 +489,14 @@ function parseKworbPage(html) {
   for (const row of rows) {
     const cells = [...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(x => x[1]);
     if (!cells.length) continue;
+    // Track titles can collide with summary labels (e.g. Marlo's song "Daily").
+    // Only classify a row as a summary row when it has no Spotify track link.
+    const link = row.match(/<a\b[^>]*href=["']([^"']*open\.spotify\.com\/track\/([A-Za-z0-9]+)[^"']*)["'][^>]*>([\s\S]*?)<\/a>/i);
     const label = decodeKworbText(cells[0]).toLowerCase();
-    if (["streams", "daily", "tracks"].includes(label)) {
+    if (!link && ["streams", "daily", "tracks"].includes(label)) {
       summary[label] = cells.slice(1).map(kworbNumber);
       continue;
     }
-    const link = row.match(/<a\b[^>]*href=["']([^"']*open\.spotify\.com\/track\/([A-Za-z0-9]+)[^"']*)["'][^>]*>([\s\S]*?)<\/a>/i);
     if (!link || cells.length < 2) continue;
     const title = decodeKworbText(link[3]);
     const streams = kworbNumber(cells[1]);

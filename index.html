@@ -188,7 +188,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <button class="tile" data-open="current"><div class="glyph">♫</div><div><h2>Release-Kalender</h2><p>Bestätigte kommende Releases deiner Artists</p><div class="num" id="currentCount">Lade …</div></div></button>
 <button class="tile" data-open="artists"><div class="glyph">◫</div><div><h2>Artists</h2><p>Deine Künstler im Überblick</p><div class="num">39 Künstler</div></div></button>
 <button class="tile" data-open="special"><div class="glyph">✳</div><div><h2>Sonderreleases</h2><p>Alben, EPs & besondere Projekte</p><div class="num" id="specialCount">Ankündigungen</div></div></button>
-<button class="tile" data-open="concerts"><div class="glyph">⌁</div><div><h2>Konzerte</h2><p>Touren & Live-Termine</p><div class="num" id="concertCount">Termine</div></div></button>
+
 <button class="tile" data-open="charts"><div class="glyph">▤</div><div><h2>Charts</h2><p>Deutschland · Top 100</p><div class="num">Singles · Alben · Hip-Hop</div></div></button>
 <button class="tile" data-open="compare"><div class="glyph">⇄</div><div><h2>Vergleich</h2><p>Zwei Artists direkt gegenüberstellen</p><div class="num">Streams · Songs · Statistiken</div></div></button>
 <button class="tile games-tile" data-open="games"><div class="games-tile-main"><div class="glyph">▣</div><div><h2>Spiele</h2><p>Kleine Games rund um Musik, Artists und RAP RADAR</p></div></div><span class="games-arrow">↗</span></button>
@@ -213,7 +213,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <div class="section"><div class="sectionhead"><h3>Spotify-Streams</h3><small id="songStreamDate"></small></div><div class="song-stream" id="songStreams">Nicht verfügbar</div><p class="mutednote" id="songStreamNote">Streams werden nur angezeigt, wenn eine exakte Spotify-Track-ID in den Kworb-Daten gefunden wurde.</p><a id="songSpotifyLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Song auf Spotify öffnen ↗</a></div></section>
 <section id="charts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Charts</h1><p class="hint">Die wichtigsten deutschen Musikcharts – direkt zur Originalquelle.</p><div class="chart-link-grid"><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/single" target="_blank" rel="noopener"><span class="chart-link-icon">♫</span><b>Single-Charts</b><small>Offizielle Top 100 · aktuelle Woche</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/images/Top10Jahrescharts2025.pdf#page=1" target="_blank" rel="noopener"><span class="chart-link-icon">↗</span><b>Single-Jahrescharts</b><small>Top 10 · Deutschland 2025</small><span class="chart-link-open">Jahrescharts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/album" target="_blank" rel="noopener"><span class="chart-link-icon">▣</span><b>Album-Charts</b><small>Offizielle Top 100 · aktuelle Woche</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/images/Top10Jahrescharts2025.pdf#page=1" target="_blank" rel="noopener"><span class="chart-link-icon">▤</span><b>Album-Jahrescharts</b><small>Top 10 · Deutschland 2025</small><span class="chart-link-open">Jahrescharts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/hiphop" target="_blank" rel="noopener"><span class="chart-link-icon">⌁</span><b>Hip-Hop-Charts</b><small>Offizielle HipHop-Charts · Alben</small><span class="chart-link-open">Charts öffnen ↗</span></a></div><p class="stream-note" style="margin-top:14px">Die Jahrescharts verlinken auf die offizielle Top-10-Jahresauswertung 2025. Single- und Album-Übersicht stehen getrennt im selben PDF.</p></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
-<section id="concerts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Anstehende Touren und Live-Termine deiner Artists.</p><div id="concertList" class="release-list"></div></section>
+
 <section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div></section>
 <footer><span>RAP RADAR · Spotify API / Kworb snapshots</span><span id="sourceStatus">Spotify-Backend noch nicht verbunden</span></footer>
 </div>
@@ -282,7 +282,7 @@ const SPECIAL=[
 {artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"EP",status:"Angekündigt",source:"PURE.HONEST.MUSIC",sourceUrl:"https://purehonestmusic.com/concerts/idolinjo-2027-01-22",info:"EP mit sieben Tracks; Vorstellung am 22. Januar 2027."},
 {artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",type:"Album / Tape",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
 ];
-const SONGS=[];const CONCERTS=[];
+const SONGS=[];
 // Eindeutige Kworb-Profile (Spotify-Künstler-IDs), nicht anhand des Namens erraten.
 const KWORB={
   "Jazeek":"https://kworb.net/spotify/artist/1E8mXBWN7AXZCOPYbOky4J_songs.html",
@@ -494,8 +494,8 @@ async function loadReleaseCalendar(){
 }
 function render(){
  $("today").textContent=new Date().toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
-$("specialCount").textContent=SPECIAL.length+" Projekte";$("concertCount").textContent=CONCERTS.length+" Termine";
- $("specialList").innerHTML=list(SPECIAL);$("concertList").innerHTML=list(CONCERTS);
+$("specialCount").textContent=SPECIAL.length+" Projekte";
+ $("specialList").innerHTML=list(SPECIAL);
  $("nextSongs").innerHTML=SONGS.length?SONGS.slice(0,4).map(x=>`<div class="mini"><div><strong>${esc(x.title)}</strong><br><span>${esc(x.artist)} · ${esc(x.date||"Freitag")}</span></div><span class="tag">Single</span></div>`).join(""):'<div class="mini"><div><strong>Aktuell keine bestätigten Singles</strong><br><span>Nur bestätigte Songs werden angezeigt.</span></div></div>';
  renderArtistCards(ARTISTS.map(name=>({name,matches:[],status:"loading"})));
  renderReleaseCalendar();
@@ -1089,9 +1089,26 @@ function hlUnusedRightCandidates(left){
  return hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(left.id)&&!cooldown.has(String(item.id))&&!played.has(hlPairKey(left,item)));
 }
 function hlNextRight(){
- const candidates=hlUnusedRightCandidates(hlLeft);
- if(!candidates.length)return null;
+ let candidates=hlUnusedRightCandidates(hlLeft);
  const state=hlReadRotation(),artistCounts=state.artistCounts||{};
+ if(!candidates.length){
+  // Continue with a fresh unplayed pair when the current left song has no partners left.
+  const played=new Set(state.pairs),recent=new Set(state.recentRight),pairs=[];
+  for(let i=0;i<hlAllSongs.length;i++)for(let j=i+1;j<hlAllSongs.length;j++){
+   const a=hlAllSongs[i],b=hlAllSongs[j],key=hlPairKey(a,b);
+   if(played.has(key))continue;
+   if(!recent.has(String(b.id)))pairs.push([a,b]);
+   else if(!recent.has(String(a.id)))pairs.push([b,a]);
+  }
+  if(!pairs.length)return null;
+  const cross=pairs.filter(pair=>pair[0].artist!==pair[1].artist);
+  const pool=cross.length?cross:pairs;
+  const minRightCount=Math.min(...pool.map(pair=>Number(artistCounts[pair[1].artist])||0));
+  const fair=pool.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRightCount);
+  const chosen=hlShuffle(fair)[0]||pool[0];
+  hlLeft=chosen[0];
+  candidates=[chosen[1]];
+ }
  const minCount=Math.min(...candidates.map(item=>Number(artistCounts[item.artist])||0));
  const fair=candidates.filter(item=>(Number(artistCounts[item.artist])||0)===minCount);
  return hlShuffle(fair)[0]||null;
