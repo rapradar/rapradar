@@ -726,15 +726,19 @@ async function fetchReleaseYear(year) {
 async function refreshReleaseCalendar(env) {
   if (!env.KWORB_KV) throw new Error("KWORB_KV-Binding fehlt.");
   const now = new Date();
-  const years = [...new Set([now.getUTCFullYear(),now.getUTCFullYear()+1])];
+  const berlinParts = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);
+  const berlinYear = Number(berlinParts.find(x=>x.type==="year").value);
+  const berlinToday = berlinYear+"-"+berlinParts.find(x=>x.type==="month").value+"-"+berlinParts.find(x=>x.type==="day").value;
+  const years = [berlinYear,berlinYear+1];
   const results = await Promise.allSettled(years.map(fetchReleaseYear));
   const items = results.flatMap(result=>result.status==="fulfilled"?result.value:[]);
   const successful = results.filter(result=>result.status==="fulfilled").length;
   if (!successful) throw new Error("Keine Release-Quelle erreichbar.");
   const previous = await env.KWORB_KV.get("releases:calendar","json");
-  const merged = new Map((previous?.items||[]).map(item=>[item.id,item]));
-  for (const item of items) merged.set(item.id,{...merged.get(item.id),...item});
-  const data = {items:[...merged.values()].sort((a,b)=>a.date.localeCompare(b.date)),checkedAt:now.toISOString(),sources:results.map((r,i)=>({name:"Deutscherapper.net "+years[i],ok:r.status==="fulfilled",count:r.status==="fulfilled"?r.value.length:0}))};
+  const merged = new Map((previous?.items||[]).filter(item=>item?.id&&item?.date>=berlinToday).map(item=>[item.id,item]));
+  for (const item of items) if(item?.id&&item?.date>=berlinToday) merged.set(item.id,{...merged.get(item.id),...item});
+  const sourceStatus = results.map((r,i)=>({name:"Deutscherapper.net "+years[i],ok:r.status==="fulfilled",count:r.status==="fulfilled"?r.value.length:0}));
+  const data = {items:[...merged.values()].sort((a,b)=>a.date.localeCompare(b.date)),checkedAt:now.toISOString(),sources:sourceStatus};
   await env.KWORB_KV.put("releases:calendar",JSON.stringify(data),{expirationTtl:31536000});
   return data;
 }
