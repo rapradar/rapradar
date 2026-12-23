@@ -529,7 +529,7 @@ function kworbSnapshotHasGaps(data) {
     data.daily == null || data.leadDaily == null || data.soloDaily == null ||
     data.featureDaily == null || data.leadTracks == null || data.soloTracks == null ||
     data.featureTracks == null || !Array.isArray(data.songs) ||
-    data.songs.length < Number(data.tracks || 0) || !Array.isArray(data.albums);
+    data.songs.length < Number(data.tracks || 0) || !Array.isArray(data.albums) || data.albums.length === 0;
 }
 async function fetchKworbById(artistId, previous = null) {
   const target = "https://kworb.net/spotify/artist/" + artistId + "_songs.html";
@@ -562,6 +562,7 @@ async function fetchKworbById(artistId, previous = null) {
       if (merged[field] == null && data[field] != null) merged[field] = data[field];
     }
     if (!Array.isArray(merged.songs) || merged.songs.length < Number(merged.tracks || 0)) merged.songs = data.songs;
+    if (!Array.isArray(merged.albums) || !merged.albums.length) merged.albums = data.albums || [];
     return { ...merged, artistId, kworbUrl: target, unchanged: true, gapFilled: true, source: "Kworb" };
   }
   return data;
