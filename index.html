@@ -1028,23 +1028,17 @@ function hlShuffle(items){
  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
  return out;
 }
-function hlRecentKey(){return "rr-hl-recent-round-v4:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();}
-function hlReadRecent(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"{}");return value&&typeof value==="object"&&!Array.isArray(value)?value:{};}catch(_){return {};}}
-function hlRecordRecent(item){if(!item?.id)return;const recent=hlReadRecent(),artist=String(item.artist||"");const ids=(recent[artist]||[]).map(String).filter(id=>id!==String(item.id));recent[artist]=[String(item.id),...ids].slice(0,3);try{localStorage.setItem(hlRecentKey(),JSON.stringify(recent));}catch(_){}}
-function hlRecordOpeningPair(){hlRecordRecent(hlLeft);hlRecordRecent(hlRight);}
+function hlRecentKey(){return "rr-hl-recent-round-v5:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();}
+function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(Array.isArray).slice(-3):[];}catch(_){return [];}}
+function hlRecordRound(left,right){const ids=[left?.id,right?.id].filter(Boolean).map(String);if(!ids.length)return;const rounds=hlReadRecentRounds();rounds.push(ids);try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-3)));}catch(_){}}
+function hlRecordOpeningPair(){hlRecordRound(hlLeft,hlRight);}
 function hlFreshRoundOrder(items){
- const recentByArtist=hlReadRecent(),groups=new Map();
- for(const item of items){const artist=String(item.artist||"");if(!groups.has(artist))groups.set(artist,[]);groups.get(artist).push(item);}
- const queues=[...groups.entries()].map(([artist,list])=>{
-  const recent=new Set((recentByArtist[artist]||[]).map(String));
-  const fresh=hlShuffle(list.filter(x=>!recent.has(String(x.id))));
-  const deferred=hlShuffle(list.filter(x=>recent.has(String(x.id))));
-  return {artist,items:fresh.length?fresh:deferred};
- });
- // One song per artist per pass. The three most recently shown tracks are held back.
- const order=[];
- while(queues.some(q=>q.items.length))for(const q of hlShuffle(queues.filter(q=>q.items.length)))order.push(q.items.shift());
- return order;
+ const recentIds=new Set(hlReadRecentRounds().flat().map(String));
+ const fresh=hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
+ const deferred=hlShuffle(items.filter(item=>recentIds.has(String(item.id))));
+ // All tracks seen in the last three duels are held back. If the pool is too small,
+ // older tracks are used only after every fresh track has been exhausted.
+ return fresh.length?fresh.concat(deferred):deferred;
 }
 function hlBuildAlbumPairs(items){
  const pairs=[];
@@ -1291,7 +1285,7 @@ async function hlGuess(guess){
   grid.classList.remove("hl-shift");
   hlIndex++;
   if(hlIndex>=hlPool.length){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML='<b>Alle verfügbaren Songs geschafft!</b> Du hast '+hlStreak+' richtige Antworten in Folge geschafft.';$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}
-  hlRight=hlPool[hlIndex];hlRecordRecent(hlRight);
+  hlRight=hlPool[hlIndex];hlRecordRound(hlLeft,hlRight);
  }else{
   hlIndex++;
   if(hlIndex>=hlPairs.length){
