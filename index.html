@@ -12,7 +12,7 @@ header{display:flex;justify-content:space-between;align-items:center;margin-bott
 .search-result:last-child{border-bottom:0}.search-result:hover{background:#25282e}
 .search-result img{width:44px;height:44px;object-fit:cover;border-radius:7px;background:#30343b;flex:0 0 44px}
 .search-result b{display:block;font-size:13px}.search-result small{display:block;color:#aeb2b8;font-size:11px}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.tile{min-height:145px;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:14px;text-align:left;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;transition:.16s}.tile:hover{transform:translateY(-2px);border-color:#aeb5a5;box-shadow:0 8px 22px #4442}.tile .glyph{font-size:20px;color:var(--green)}.tile h2{font-size:15px;margin:9px 0 2px;letter-spacing:-.03em}.tile p{font-size:10px;color:var(--muted);margin:0}.tile .num{font-size:10px;color:var(--green);font-weight:750;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.tile{min-height:145px;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:14px;text-align:left;color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;transition:.16s}.tile:hover{transform:translateY(-2px);border-color:#aeb5a5;box-shadow:0 8px 22px #4442}.tile .glyph{font-size:20px;color:var(--green)}.tile h2{font-size:15px;margin:9px 0 2px;letter-spacing:-.03em}.tile p{font-size:10px;color:var(--muted);margin:0}.tile .num{font-size:10px;color:var(--green);font-weight:750;margin-top:8px}
 .section{margin-top:27px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:11px}.sectionhead h3{font-size:16px;margin:0;letter-spacing:-.035em}.sectionhead small{color:var(--muted);font-size:10px}.mini-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;display:flex;justify-content:space-between;align-items:center;gap:10px}.mini strong{font-size:12px}.mini span{font-size:10px;color:var(--muted)}.tag{font-size:9px!important;background:var(--soft);color:#53634b!important;border-radius:99px;padding:5px 8px;white-space:nowrap}
 .view{display:none}.view.on{display:block}.back{border:0;background:transparent;color:var(--muted);padding:0 0 18px;font-size:12px}.viewtitle{font-size:28px;letter-spacing:-.05em;margin:0 0 4px}.hint{font-size:11px;color:var(--muted);margin:0 0 18px}
 .artistgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.artist{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:11px 9px;text-align:left;color:var(--ink);font-size:12px;font-weight:700;min-height:54px}.artist:hover{border-color:#aab39f;background:#fbfaf6}
@@ -103,7 +103,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 @keyframes rr-spin{to{transform:rotate(360deg)}}
 @media(max-width:680px){.artistgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.artist-card{border-radius:15px}.artist-card-info{padding:9px 7px 11px;text-align:center}.artist-card-info b{font-size:12px}.artist-card-info small{display:none}.artist-card-art{border-radius:13px}.searchbox{padding-left:34px}.searchbox textarea{font-size:12px}.searchbox button{padding:8px 9px}}
 .artist-bio{margin:10px 0 16px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink)}.artist-bio p{font-size:14px;line-height:1.6;margin:0 0 7px}.artist-bio a,.artist-bio small{font-size:11px;color:var(--muted);text-decoration:none}.chart-current{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 15px;background:var(--card);border:1px solid var(--line);border-radius:13px}.chart-current b,.chart-current small{display:block}.chart-current b{font-size:14px}.chart-current small{font-size:11px;color:var(--muted);margin-top:3px}.chart-current a{flex-shrink:0;color:var(--green);font-weight:800;text-decoration:none;font-size:12px}.chart-link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:18px}.chart-link-card{min-height:145px;padding:15px;background:var(--card);border:1px solid var(--line);border-radius:15px;color:var(--ink);text-decoration:none;display:flex;flex-direction:column;align-items:flex-start;gap:7px}.chart-link-icon{font-size:23px;color:var(--green);line-height:1}.chart-link-card b{font-size:14px}.chart-link-card small{font-size:11px;line-height:1.45;color:var(--muted)}.chart-link-open{margin-top:auto;padding-top:5px;font-size:11px;font-weight:800;color:var(--green)}@media(max-width:420px){.chart-link-grid{gap:8px}.chart-link-card{min-height:138px;padding:12px}}.feature-collab-album{width:100%;text-align:left;background:transparent;border:0;color:inherit;cursor:pointer;font:inherit;}
-</style></head><body><div class="wrap">
+.compare-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 18px}.compare-controls label{display:grid;gap:6px;color:var(--muted);font-size:12px}.compare-controls button{grid-column:1/-1;justify-self:start}.compare-pick-title{grid-column:1/-1;color:var(--muted);font-size:11px;margin-top:3px}.compare-suggestions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow:auto;padding:2px}.compare-suggestion{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 9px;font-size:10px}.compare-suggestion:active,.compare-suggestion.selected{border-color:var(--green);background:var(--soft)}.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.compare-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;min-width:0}.compare-card.compare-a{border-color:#86c9ff;background:radial-gradient(ellipse at 50% 0%,#8bcaff18 0%,transparent 72%),linear-gradient(135deg,#83c8ff12,#1b1d22 72%);box-shadow:inset 0 0 0 1px #78c4ff24,0 0 18px #65baff12}.compare-card.compare-b{border-color:#c5f34b;background:radial-gradient(ellipse at 50% 0%,#c9f34a18 0%,transparent 72%),linear-gradient(135deg,#c9f34a12,#1b1d22 72%);box-shadow:inset 0 0 0 1px #c5f34b24,0 0 18px #c5f34b12}.compare-card h3{margin:0 0 12px;font-size:16px}.compare-metric{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px}.compare-metric:last-of-type{border-bottom:0}.compare-metric span{color:var(--muted)}.compare-shared{margin-top:20px}.compare-shared a{color:inherit;text-decoration:none}.compare-note{color:var(--muted);font-size:11px;line-height:1.5;margin:10px 0}.compare-chart{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:14px}.compare-legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:10px;margin:8px 0 16px}.compare-legend span{display:flex;align-items:center;gap:6px}.compare-legend i{display:inline-block;width:10px;height:10px;border-radius:3px}.legend-a{background:#83c8ff}.legend-b{background:#c9f34a}.compare-chart-row{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);align-items:center}.compare-chart-row>b{font-size:11px}.compare-bar-wrap{display:grid;gap:7px}.compare-bar-line{display:grid;grid-template-columns:minmax(30px,1fr) auto;gap:8px;align-items:center}.compare-bar{display:block;height:10px;border-radius:99px;min-width:2px}.compare-bar.a{background:#83c8ff;box-shadow:0 0 10px #83c8ff44}.compare-bar.b{background:#c9f34a;box-shadow:0 0 10px #c9f34a44}.compare-bar-line small{font-size:9px;color:var(--muted);font-variant-numeric:tabular-nums}.compare-chart-empty{font-size:10px;color:var(--muted)}@media(max-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.compare-grid{grid-template-columns:1fr}.compare-controls{grid-template-columns:1fr}.compare-chart-row{grid-template-columns:1fr;gap:6px}}</style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" title="Prüft die Verbindungen von RAP RADAR. Kworb-Daten aktualisierst du separat im Artists-Bereich."><span class="refresh-icon">↻</span>Verbindung prüfen</button></div></header>
 <main id="home" class="view on">
 <div class="intro"><div><h1>Dein Rap. Dein Radar.</h1><p>Alles Wichtige. Ohne Umwege.</p></div><div class="date" id="today"></div></div>
@@ -114,13 +114,20 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <button class="tile" data-open="special"><div class="glyph">✳</div><div><h2>Sonderreleases</h2><p>Alben, EPs & besondere Projekte</p><div class="num" id="specialCount">Ankündigungen</div></div></button>
 <button class="tile" data-open="concerts"><div class="glyph">⌁</div><div><h2>Konzerte</h2><p>Touren & Live-Termine</p><div class="num" id="concertCount">Termine</div></div></button>
 <button class="tile" data-open="charts"><div class="glyph">▤</div><div><h2>Charts</h2><p>Deutschland · Top 100</p><div class="num">Singles · Alben · Hip-Hop</div></div></button>
+<button class="tile" data-open="compare"><div class="glyph">⇄</div><div><h2>Vergleich</h2><p>Zwei Artists direkt gegenüberstellen</p><div class="num">Streams · Songs · Statistiken</div></div></button>
 </div>
 <div class="section"><div class="sectionhead"><h3>Als Nächstes</h3><small>Nur bestätigte Song-Releases</small></div><div id="nextSongs" class="mini-list"></div></div>
 
 </main>
 <section id="current" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Release-Kalender</h1><p class="hint">Bestätigte Singles, EPs und Alben deiner Artists. Jeder Eintrag soll Quelle und Datenstand zeigen.</p><div id="currentList" class="release-list"></div></section>
-<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div class="artist-tools"><button class="pillbtn" id="syncKworbAll">Kworb-Streams & Profile aktualisieren</button><p class="stream-note">Aktualisiert die Kworb-Daten zugeordneten Artists und sucht Profile für die übrigen. Die Spotify-Diskografie wird davon nicht neu geladen.</p><p class="stream-note" id="kworbBatchStatus">Noch keine automatische Sammelaktualisierung gestartet.</p><button class="pillbtn" id="openArtistCompare">Künstler vergleichen</button></div><div id="artistGrid" class="artistgrid"></div></section>
-<section id="compare" class="view"><button class="back" id="backCompare">← Artists</button><h1 class="viewtitle">Künstlervergleich</h1><p class="hint">Vergleiche Spotify-Streams, Tageswerte, Songanzahl und gemeinsame Songs. Unterschiedliche Datenstände werden sichtbar markiert.</p><div class="compare-controls"><label>Artist 1<select id="compareArtist1" class="stream-search"></select></label><label>Artist 2<select id="compareArtist2" class="stream-search"></select></label><button class="pillbtn" id="runArtistCompare">Vergleich starten</button></div><div id="artistCompareResult" class="release-list"><div class="release">Wähle zwei Artists aus und starte den Vergleich.</div></div></section>
+<section id="artists" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Artists</h1><p class="hint">Spotify-Profilbilder · vollständige Artist-Ansicht · alphabetisch sortiert</p><p class="artist-directory-status" id="artistDirectoryStatus">Artist-Liste wird vorbereitet …</p><div class="artist-tools"><button class="pillbtn" id="syncKworbAll">Kworb-Streams & Profile aktualisieren</button><p class="stream-note">Aktualisiert die Kworb-Daten zugeordneten Artists und sucht Profile für die übrigen. Die Spotify-Diskografie wird davon nicht neu geladen.</p><p class="stream-note" id="kworbBatchStatus">Noch keine automatische Sammelaktualisierung gestartet.</p></div><div id="artistGrid" class="artistgrid"></div></section>
+<section id="compare" class="view"><button class="back" id="backCompare">← Übersicht</button><h1 class="viewtitle">Künstlervergleich</h1><p class="hint">Vergleiche Spotify-Streams, Tageswerte, Songanzahl und gemeinsame Songs. Unterschiedliche Datenstände werden sichtbar markiert.</p><div class="compare-controls">
+<label>Artist 1<input id="compareArtist1" class="stream-search" list="compareArtistOptions" placeholder="Artist suchen …" autocomplete="off"></label>
+<label>Artist 2<input id="compareArtist2" class="stream-search" list="compareArtistOptions" placeholder="Artist suchen …" autocomplete="off"></label>
+<datalist id="compareArtistOptions"></datalist>
+<div class="compare-pick-title">Oder direkt einen Artist antippen</div><div id="compareArtistSuggestions" class="compare-suggestions"></div>
+<button class="pillbtn" id="runArtistCompare">Vergleich starten</button></div>
+<div id="artistCompareResult"><div class="release">Wähle zwei unterschiedliche Artists aus und starte den Vergleich.</div></div></section>
 <section id="artist" class="view"><button class="back" data-backartists>← Artists</button><div class="artist-hero"><img class="artist-avatar" id="artistProfileImage" alt="" style="display:none"><div class="artist-identity"><div class="sub">ARTIST-PROFIL</div><div class="artist-name-line"><h1 class="viewtitle" id="artistTitle"></h1><button class="favorite-toggle" id="favoriteArtist" type="button" aria-pressed="false">☆ Favorisieren</button></div><small class="favorite-status" id="favoriteArtistStatus" aria-live="polite"></small></div></div><div class="artist-bio" id="artistBio"></div><p class="hint">Spotify-Diskografie · offizielle Alben, EPs und Singles · <a id="kworbLink" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb-Statistiken ↗</a></p><div style="margin:12px 0 16px"><button class="pillbtn" id="chooseSpotifyProfile">Spotify-Profil auswählen / ändern</button></div><div class="pills"><button class="pillbtn active" data-tab="upcoming">Kommend</button><button class="pillbtn" data-tab="albums">Diskografie</button><button class="pillbtn" data-tab="streams">Streams</button><button class="pillbtn" data-tab="features">Features</button></div><div id="artistUpcoming"></div><div id="artistAlbums" class="cards" style="display:none"></div><div id="artistStreams" style="display:none"></div><div id="artistFeatures" style="display:none"></div></section>
 <section id="album" class="view"><button class="back" id="backAlbum">← Zurück</button><div class="albumtop"><div class="albumcover" id="albumCover">ALBUM</div><div><div class="sub">Release-Übersicht</div><h1 id="albumTitle"></h1><p id="albumMeta"></p><div class="stats" id="albumStats"></div></div></div><div class="sectionhead"><h3>Tracklist</h3><small id="streamDate"></small></div><div class="tracktable"><div class="trackhead"><span>#</span><span>Song</span><span style="text-align:right">Streams</span></div><div id="trackRows"></div><div class="total"><span>ALBUM GESAMT</span><span id="albumTotal">Nicht verfügbar</span></div></div><p class="mutednote" id="streamNote"></p></section>
 
@@ -215,7 +222,7 @@ function list(items){return items.length?items.map(x=>`<div class="release"><div
 
 const FAVORITES_KEY="rr-favorite-artists-v1";
 function getFavoriteArtists(){
- try{return JSON.parse(localStorage.getItem(FAVORITES_KEY)||"[]").filter(name=>ARTISTS.some(x=>norm(x)===norm(name))).slice(0,6);}
+ try{return JSON.parse(localStorage.getItem(FAVORITES_KEY)||"[]").filter(name=>ARTISTS.some(x=>norm(x)===norm(name))).slice(0,9);}
  catch(_){return [];}
 }
 function updateFavoriteControl(name,message=""){
@@ -225,14 +232,15 @@ function updateFavoriteControl(name,message=""){
  button.textContent=active?"★ Favorit":"☆ Favorisieren";
  button.classList.toggle("is-favorite",active);
  button.setAttribute("aria-pressed",active?"true":"false");
- if(status)status.textContent=message||(active?favorites.length+"/6 Favoriten":"Noch "+(6-favorites.length)+" Favoritenplätze frei");
+ if(status)status.textContent="Spotify-Follower";
+ button.title=message||"Artist zu deinen Favoriten hinzufügen oder entfernen";
 }
 function toggleFavoriteArtist(name){
  let favorites=getFavoriteArtists();
  const existing=favorites.findIndex(x=>norm(x)===norm(name));
  if(existing>=0)favorites.splice(existing,1);
  else{
-  if(favorites.length>=6){updateFavoriteControl(name,"Maximal 6 Favoriten. Entferne zuerst einen anderen Artist.");return;}
+  if(favorites.length>=9){updateFavoriteControl(name,"Maximal 9 Favoriten. Entferne zuerst einen anderen Artist.");return;}
   favorites.push(name);
  }
  localStorage.setItem(FAVORITES_KEY,JSON.stringify(favorites));
@@ -257,7 +265,7 @@ function renderArtistCards(items){
   const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="">':"";
   return '<button class="artist-card" data-artist="'+esc(item.name)+'"><div class="artist-card-art"><span>'+esc(initials)+'</span>'+photo+'</div><div class="artist-card-info"><b>'+(favoriteSet.has(norm(item.name))?'★ ':'')+esc(item.name)+'</b><small>'+esc(sub)+'</small></div></button>';
  }).join("");
- host.innerHTML=(favoriteItems.length?'<div class="artist-group-label">FAVORITEN · '+favoriteItems.length+'/6</div>'+cardMarkup(favoriteItems):"")+
+ host.innerHTML=(favoriteItems.length?'<div class="artist-group-label">FAVORITEN · '+favoriteItems.length+'/9</div>'+cardMarkup(favoriteItems):"")+
   (otherItems.length?'<div class="artist-group-label">ALLE ARTISTS · A–Z</div>'+cardMarkup(otherItems):"");
  host.querySelectorAll("[data-artist]").forEach(button=>button.onclick=()=>openArtist(button.dataset.artist));
 }
@@ -673,40 +681,76 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{
  else if(b.dataset.tab==="features"){loadArtistFeatures(artistNow);}
  else $("artistUpcoming").style.display="block";
 });
+let compareActiveInput="compareArtist1";
 function populateArtistCompare(){
- const options=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).map(name=>'<option value="'+esc(name)+'">'+esc(name)+'</option>').join("");
- $("compareArtist1").innerHTML=options;$("compareArtist2").innerHTML=options;
- $("compareArtist1").value=ARTISTS.includes("Jazeek")?"Jazeek":ARTISTS[0];
- $("compareArtist2").value=ARTISTS.includes("Reezy")?"Reezy":ARTISTS[1];
+ const sorted=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"}));
+ $("compareArtistOptions").innerHTML=sorted.map(name=>'<option value="'+esc(name)+'"></option>').join("");
+ $("compareArtistSuggestions").innerHTML=sorted.map(name=>'<button type="button" class="compare-suggestion" data-compare-pick="'+esc(name)+'">'+esc(name)+'</button>').join("");
+ $("compareArtist1").value=ARTISTS.includes("Jazeek")?"Jazeek":sorted[0];
+ $("compareArtist2").value=ARTISTS.includes("Reezy")?"Reezy":sorted[1];
+ ["compareArtist1","compareArtist2"].forEach(id=>$(id).addEventListener("focus",()=>{compareActiveInput=id;}));
+ $("compareArtistSuggestions").querySelectorAll("[data-compare-pick]").forEach(button=>button.onclick=()=>{
+  $(compareActiveInput).value=button.dataset.comparePick;
+  $("compareArtistSuggestions").querySelectorAll(".compare-suggestion").forEach(x=>x.classList.toggle("selected",x.dataset.comparePick===button.dataset.comparePick));
+ });
 }
 function artistSpotifyId(name){
  return localStorage.getItem("rr-spotify-artist:"+name.toLowerCase())||KWORB[name]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
 }
+function compareNumber(value){
+ return value==null||!Number.isFinite(Number(value))?null:Number(value);
+}
+function compareDisplay(value){
+ return value==null?"—":Number(value).toLocaleString("de-DE");
+}
 async function runArtistCompare(){
- const a=$("compareArtist1").value,b=$("compareArtist2").value,host=$("artistCompareResult");
- if(!a||!b||norm(a)===norm(b)){host.innerHTML='<div class="release">Bitte zwei unterschiedliche Artists auswählen.</div>';return;}
+ const rawA=$("compareArtist1").value.trim(),rawB=$("compareArtist2").value.trim();
+ const a=ARTISTS.find(x=>norm(x)===norm(rawA)),b=ARTISTS.find(x=>norm(x)===norm(rawB)),host=$("artistCompareResult");
+ if(!a||!b||norm(a)===norm(b)){
+  host.innerHTML='<div class="release">Bitte zwei unterschiedliche Artists aus der Liste auswählen oder eingeben.</div>';return;
+ }
  host.innerHTML='<div class="release">Lade Vergleichsdaten …</div>';
  const ids=[artistSpotifyId(a),artistSpotifyId(b)];
  const names=[a,b],data=[KWORB_STREAMS[a]||readKworbCache(a),KWORB_STREAMS[b]||readKworbCache(b)];
  for(let i=0;i<2;i++){
-  if(!data[i]?.songs?.length&&ids[i]){
+  if((!data[i]||data[i].total==null)&&ids[i]){
    try{
     const fetched=await api("/api/kworb?artistId="+encodeURIComponent(ids[i]));
-    if(fetched.songs?.length&&fetched.total){data[i]=fetched;KWORB_STREAMS[names[i]]=fetched;writeKworbCache(names[i],{...fetched,artistId:ids[i],live:!fetched.refreshError});}
+    if(fetched.songs?.length&&fetched.total!=null){data[i]=fetched;KWORB_STREAMS[names[i]]=fetched;writeKworbCache(names[i],{...fetched,artistId:ids[i],live:!fetched.refreshError});}
    }catch(_){}
   }
  }
+ const metrics=[
+  {key:"total",label:"Gesamtstreams"},
+  {key:"lead",label:"Als Lead"},
+  {key:"solo",label:"Solo"},
+  {key:"featureTotal",label:"Als Feature"},
+  {key:"daily",label:"Tägliche Streams"},
+  {key:"tracks",label:"Erfasste Songs"}
+ ];
  const fmt=n=>n==null?"—":fmtCompactStreams(n);
- const card=(name,d)=>'<div class="compare-card"><h3>'+esc(name)+'</h3><div class="compare-metric"><span>Streams gesamt</span><b>'+fmt(d?.total)+'</b></div><div class="compare-metric"><span>Als Lead</span><b>'+fmt(d?.lead)+'</b></div><div class="compare-metric"><span>Solo</span><b>'+fmt(d?.solo)+'</b></div><div class="compare-metric"><span>Als Feature</span><b>'+fmt(d?.featureTotal)+'</b></div><div class="compare-metric"><span>Täglich</span><b>'+fmt(d?.daily)+'</b></div><div class="compare-metric"><span>Erfasste Songs</span><b>'+(d?.tracks??"—")+'</b></div><div class="compare-note">'+(d?.updated?"Datenstand: "+esc(d.updated):"Keine Kworb-Daten verfügbar")+'</div></div>';
- let html='<div class="compare-grid">'+card(a,data[0])+card(b,data[1])+'</div>';
+ const card=(name,d,cls)=>'<div class="compare-card '+cls+'"><h3>'+esc(name)+'</h3>'+
+  '<div class="compare-metric"><span>Streams gesamt</span><b>'+fmt(d?.total)+'</b></div>'+
+  '<div class="compare-metric"><span>Als Lead</span><b>'+fmt(d?.lead)+'</b></div>'+
+  '<div class="compare-metric"><span>Solo</span><b>'+fmt(d?.solo)+'</b></div>'+
+  '<div class="compare-metric"><span>Als Feature</span><b>'+fmt(d?.featureTotal)+'</b></div>'+
+  '<div class="compare-metric"><span>Täglich</span><b>'+fmt(d?.daily)+'</b></div>'+
+  '<div class="compare-metric"><span>Erfasste Songs</span><b>'+compareDisplay(d?.tracks)+'</b></div>'+
+  '<div class="compare-note">'+(d?.updated?"Datenstand: "+esc(d.updated):"Keine Kworb-Daten verfügbar")+(d?._rr_cache?.stale?" · Gespeicherter älterer Stand":"")+'</div></div>';
+ let html='<div class="compare-grid">'+card(a,data[0],"compare-a")+card(b,data[1],"compare-b")+'</div>';
+ const chartRows=metrics.map(metric=>{
+  const va=compareNumber(data[0]?.[metric.key]),vb=compareNumber(data[1]?.[metric.key]),max=Math.max(va||0,vb||0);
+  if(max<=0)return '<div class="compare-chart-row"><b>'+metric.label+'</b><div class="compare-chart-empty">Keine vergleichbaren Daten</div></div>';
+  const wa=va==null?0:Math.max(1,va/max*100),wb=vb==null?0:Math.max(1,vb/max*100);
+  return '<div class="compare-chart-row"><b>'+metric.label+'</b><div class="compare-bar-wrap"><div class="compare-bar-line"><span class="compare-bar a" style="width:'+wa+'%"></span><small>'+fmt(va)+'</small></div><div class="compare-bar-line"><span class="compare-bar b" style="width:'+wb+'%"></span><small>'+fmt(vb)+'</small></div></div></div>';
+ }).join("");
+ html+='<div class="compare-chart"><div class="sectionhead"><h3>Statistiken im Vergleich</h3><small>Balken je Kategorie</small></div><div class="compare-legend"><span><i class="legend-a"></i>'+esc(a)+'</span><span><i class="legend-b"></i>'+esc(b)+'</span></div>'+chartRows+'</div>';
  if(data[0]?.updated&&data[1]?.updated){
   const gap=Math.abs(kworbDateStamp(data[0].updated)-kworbDateStamp(data[1].updated))/86400000;
-  if(gap>30)html+='<p class="compare-note">Achtung: Die Datenstände liegen '+Math.round(gap)+' Tage auseinander. Der Streamvergleich ist deshalb nur eingeschränkt fair.</p>';
+  if(gap>30)html+='<p class="compare-note">Achtung: Die Datenstände liegen '+Math.round(gap)+' Tage auseinander. Der Vergleich ist deshalb nur eingeschränkt fair.</p>';
  }
- if(data[0]?.total!=null&&data[1]?.total!=null){
-  const delta=Math.abs(Number(data[0].total)-Number(data[1].total));
-  html+='<p class="compare-note">Abstand beim Gesamtwert: '+fmt(delta)+' Streams. Die Zahlen beziehen sich auf die jeweils ausgewiesenen Kworb-Datenstände.</p>';
- }
+ const delta=data[0]?.total!=null&&data[1]?.total!=null?Math.abs(Number(data[0].total)-Number(data[1].total)):null;
+ if(delta!=null)html+='<p class="compare-note">Abstand beim Gesamtwert: '+fmt(delta)+' Streams.</p>';
  host.innerHTML=html+'<div class="compare-shared"><h3>Gemeinsame Songs</h3><div class="compare-note">Spotify-Suchtreffer; die Liste ist nicht garantiert vollständig.</div><div id="compareSharedSongs" class="release-list"><div class="release">Suche gemeinsame Songs …</div></div></div>';
  if(ids[0]&&ids[1]){
   try{
@@ -714,10 +758,10 @@ async function runArtistCompare(){
    const rows=result.tracks||[];
    $("compareSharedSongs").innerHTML=rows.length?rows.map(t=>'<div class="release"><div><b>'+esc(t.name)+'</b><small>'+esc((t.artists||[]).map(x=>x.name).join(", "))+' · '+esc(t.release_date||"Datum unbekannt")+'</small></div><a href="'+esc(t.spotify_url||("https://open.spotify.com/track/"+t.id))+'" target="_blank" rel="noopener">Spotify ↗</a></div>').join(""):'<div class="release">Keine gemeinsamen Songs in den geprüften Spotify-Suchtreffern gefunden.</div>';
   }catch(e){$("compareSharedSongs").innerHTML='<div class="release">'+esc(e.message||"Gemeinsame Songs konnten nicht geladen werden.")+'</div>';}
- }else $("compareSharedSongs").innerHTML='<div class="release">Für mindestens einen Artist ist noch kein eindeutiges Spotify-Profil gespeichert. Wähle das Profil zuerst im Künstlerprofil aus.</div>';
+ }else $("compareSharedSongs").innerHTML='<div class="release">Für mindestens einen Artist ist noch kein eindeutiges Spotify-Profil gespeichert. Gemeinsame Songs sind deshalb nicht abrufbar.</div>';
 }
 const kworbBatchButton=$("syncKworbAll");if(kworbBatchButton)kworbBatchButton.onclick=syncAllKworb;
-populateArtistCompare();$("openArtistCompare").onclick=()=>show("compare");$("runArtistCompare").onclick=runArtistCompare;$("backCompare").onclick=()=>show("artists");
+populateArtistCompare();$("runArtistCompare").onclick=runArtistCompare;$("backCompare").onclick=()=>show("home");
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 const SEARCH_ALIASES={
  "mvp":{artist:"Jazeek",album:"Most Valuable Playa"},
