@@ -202,7 +202,7 @@ const ARTIST_BIOS={
 const SPECIAL=[
 {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"31.12.2026",status:"Angekündigt",info:"Posse-Track mit angekündigten 40 Rappern aus NRW · vollständige Featureliste noch nicht offiziell bestätigt."},
 {artist:"Boondawg",title:"GODSPEED",date:"Kein bestätigtes Datum",status:"Angekündigt",info:"Albumprojekt angekündigt · Datum noch offen"},
-{artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"Album",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Release-Datum: 22. Januar 2027."},
+{artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"EP",status:"Angekündigt",source:"PURE.HONEST.MUSIC",sourceUrl:"https://purehonestmusic.com/concerts/idolinjo-2027-01-22",info:"EP mit sieben Tracks; Vorstellung am 22. Januar 2027."},
 {artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",type:"Album / Tape",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
 ];
 const SONGS=[];const CONCERTS=[];
@@ -372,7 +372,8 @@ function calendarSourceLink(item){return item.sourceUrl||item.source_url||"";}
 function renderReleaseCalendar(){
  const host=$("releaseCalendar");if(!host)return;
  const now=new Date(),startYear=now.getFullYear(),endYear=startYear+1;
- const localItems=[...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).map(x=>{const [d,m,y]=x.date.split(".");return {artist:x.artist,title:x.title,date:y+"-"+m+"-"+d,type:/single/i.test(x.type||"")?"Single":"Album",status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),...liveCalendarReleases];
+ const sourceSeeds=[{artist:"Marlo",title:"Give Him Flowers",date:"2027-01-28",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},{artist:"Kalim",title:"Waisenhaus",date:"2027-02-05",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"}];
+ const localItems=[...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).map(x=>{const [d,m,y]=x.date.split(".");return {artist:x.artist,title:x.title,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),...sourceSeeds,...liveCalendarReleases];
  const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc"));
  const unique=[...new Map(filtered.map(x=>[norm(x.artist)+"|"+norm(x.title)+"|"+x.date,x])).values()];
  let html="";
