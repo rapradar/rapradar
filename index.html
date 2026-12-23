@@ -144,6 +144,11 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <script>
 const SPOTIFY_CATALOG_CACHE={};
 const ARTISTS=["CAVE","Ché Salah","Dorian","Jamin","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
+const ARTIST_LABELS={
+"Dorian":"GOLD LEAGUE",
+"Jamin":"Hypnotize Entertainment · frühere Releases: Good Kid Records",
+"Ché Salah":"Epic · Moonboys Entertainment"
+};
 const ARTIST_BIOS={
 "Ché Salah":{text:"Ché Salah ist ein deutscher Rapper aus dem Umfeld von Nimo und Moonboys Entertainment. Seine Veröffentlichungen erscheinen bei Epic; Sony Music führt Epic als Label.",source:"https://www.sonymusic.de/artist/che-salah/"},
 "Dorian":{text:"Dorian ist ein deutscher Rapper. Sony Music führt ihn bei GOLD LEAGUE; Veröffentlichungen wie „Gold & Eis“ erschienen unter Lizenz von RCA und GOLD LEAGUE.",source:"https://www.sonymusic.de/artist/dorian/"},
@@ -571,7 +576,7 @@ async function loadArtistProfileImage(a){
   }
  }catch(_){/* Das zuletzt gespeicherte Bild bleibt sichtbar, bis Spotify wieder erreichbar ist. */}
 }
-function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("favoriteArtist").onclick=()=>toggleFavoriteArtist(a);updateFavoriteControl(a);$("artistTitle").textContent=a;const bio=ARTIST_BIOS[a]||{text:"Zu diesem Artist liegen derzeit noch keine ausreichend verifizierten Hintergrundinformationen vor.",source:""};$("artistBio").innerHTML="<p>"+esc(bio.text)+"</p>"+(bio.source?'<a href="'+esc(bio.source)+'" target="_blank" rel="noopener">Quelle zur Biografie ↗</a>':'<small>Profiltext · wird bei neuen verifizierten Informationen ergänzt</small>');loadArtistProfileImage(a);const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");loadKworbLive(a);}
+function openArtist(a){artistNow=a;$("chooseSpotifyProfile").onclick=()=>chooseSpotifyProfile(a);$("favoriteArtist").onclick=()=>toggleFavoriteArtist(a);updateFavoriteControl(a);$("artistTitle").textContent=a;const bio=ARTIST_BIOS[a]||{text:"Zu diesem Artist liegen derzeit noch keine ausreichend verifizierten Hintergrundinformationen vor.",source:""};const artistLabel=ARTIST_LABELS[a];$("artistBio").innerHTML="<p>"+esc(bio.text)+"</p>"+(artistLabel?'<p class="artist-label"><b>Label / Umfeld:</b> '+esc(artistLabel)+'</p>':"")+(bio.source?'<a href="'+esc(bio.source)+'" target="_blank" rel="noopener">Quelle zur Biografie ↗</a>':'<small>Profiltext · wird bei neuen verifizierten Informationen ergänzt</small>');loadArtistProfileImage(a);const kw=KWORB[a];$("kworbLink").href=kw||"https://kworb.net/spotify/";$("kworbLink").textContent=kw?"Kworb-Statistiken ↗":"Kworb-Profil suchen ↗";$("artistUpcoming").innerHTML=list(SPECIAL.filter(x=>x.artist===a).concat(SONGS.filter(x=>x.artist===a)));$("artistAlbums").style.display="none";$("artistStreams").style.display="none";$("artistFeatures").style.display="none";$("artistUpcoming").style.display="block";document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x.dataset.tab==="upcoming"));show("artist");loadKworbLive(a);}
 async function chooseSpotifyProfile(a){
  $("artistUpcoming").style.display="none";$("artistStreams").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Suche Spotify-Profile für '+esc(a)+' …</div>';
