@@ -179,6 +179,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .compare-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
 .compare-actions button{width:100%;min-width:0;min-height:48px;box-sizing:border-box}
 @media(max-width:420px){.compare-slot-row{gap:8px}.compare-slot{min-height:62px;padding:9px}.compare-actions{gap:8px}}
+
+.game-instructions{margin:14px 0;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#eeede7;color:var(--ink);font-size:11px;line-height:1.55}.game-instructions ol{margin:7px 0;padding-left:19px}.game-instructions li{margin:3px 0}.game-instructions small{display:block;color:var(--muted);margin-top:7px}.game-native-select{width:100%;min-height:43px;border:1px solid var(--line);border-radius:10px;background:#fffefa;color:var(--ink);padding:10px 12px;font:inherit;font-size:12px}.game-score-strip{display:flex;justify-content:space-between;gap:7px;margin:14px 0;padding:10px;border:1px solid var(--line);border-radius:11px;background:#eeede7;font-size:9px;color:var(--muted)}.game-score-strip b{display:block;color:var(--ink);font-size:16px}.order-list{display:grid;gap:8px;margin:14px 0}.order-row{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid var(--line);border-radius:11px;background:#fffefa}.order-row .order-pos{width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:#eeede7;font-weight:800;font-size:10px}.order-row .order-meta{flex:1;min-width:0}.order-row b,.order-row small{display:block}.order-row b{font-size:12px}.order-row small{font-size:10px;color:var(--muted)}.order-row button{border:1px solid var(--line);border-radius:7px;background:#f8f7f2;color:var(--ink);width:32px;height:32px;font-size:15px}.tracklist-game-list{display:grid;gap:6px;margin:12px 0}.tracklist-row{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fffefa;color:var(--ink);font-size:11px;text-align:left;width:100%}.tracklist-row .track-no{color:var(--muted);width:20px}.tracklist-row.selected{border:2px solid #b65b48;background:#f7e9e4}.tracklist-row.correct{border-color:#5f8c56;background:#edf3e9}.tracklist-search-area{margin-top:12px}.tracklist-suggestions{display:grid;gap:5px;margin-top:7px}.tracklist-suggestion{border:1px solid var(--line);border-radius:8px;background:#fffefa;color:var(--ink);padding:9px;text-align:left;font-size:11px}.tracklist-suggestion small{display:block;color:var(--muted);font-size:9px}.tracklist-suggestion.active{border-color:var(--green);background:var(--soft)}@media(max-width:420px){.game-score-strip{font-size:8px}.game-score-strip b{font-size:14px}.order-row{gap:6px;padding:8px}.order-row button{width:30px;height:30px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -214,7 +216,42 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 <section id="charts" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Charts</h1><p class="hint">Die wichtigsten deutschen Musikcharts – direkt zur Originalquelle.</p><div class="chart-link-grid"><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/single" target="_blank" rel="noopener"><span class="chart-link-icon">♫</span><b>Single-Charts</b><small>Offizielle Top 100 · aktuelle Woche</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/images/Top10Jahrescharts2025.pdf#page=1" target="_blank" rel="noopener"><span class="chart-link-icon">↗</span><b>Single-Jahrescharts</b><small>Top 10 · Deutschland 2025</small><span class="chart-link-open">Jahrescharts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/album" target="_blank" rel="noopener"><span class="chart-link-icon">▣</span><b>Album-Charts</b><small>Offizielle Top 100 · aktuelle Woche</small><span class="chart-link-open">Charts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/images/Top10Jahrescharts2025.pdf#page=1" target="_blank" rel="noopener"><span class="chart-link-icon">▤</span><b>Album-Jahrescharts</b><small>Top 10 · Deutschland 2025</small><span class="chart-link-open">Jahrescharts öffnen ↗</span></a><a class="chart-link-card" href="https://www.offiziellecharts.de/charts/hiphop" target="_blank" rel="noopener"><span class="chart-link-icon">⌁</span><b>Hip-Hop-Charts</b><small>Offizielle HipHop-Charts · Alben</small><span class="chart-link-open">Charts öffnen ↗</span></a></div><p class="stream-note" style="margin-top:14px">Die Jahrescharts verlinken auf die offizielle Top-10-Jahresauswertung 2025. Single- und Album-Übersicht stehen getrennt im selben PDF.</p></section>
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 
-<section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div></section>
+<section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div>
+<div class="game-home" id="newGameHome">
+ <button class="game-choice" id="openReleaseOrder"><span class="game-choice-mark">R ↕</span><span><b>Release-Reihenfolge</b><small>Bringe echte Veröffentlichungen chronologisch in die richtige Reihenfolge.</small></span><span class="games-arrow">↗</span></button>
+ <button class="game-choice" id="openTracklistDetective"><span class="game-choice-mark">T ?</span><span><b>Tracklist Detective</b><small>Finde den fehlenden Song oder korrigiere einen falschen Eintrag.</small></span><span class="games-arrow">↗</span></button>
+</div>
+<section class="game-panel" id="releaseOrderSetup" hidden>
+ <div class="game-panel-head"><div><h2>Release-Reihenfolge</h2><p>Sortiere echte Releases nach ihrem Veröffentlichungsdatum.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
+ <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist aus.</li><li>Du bekommst vier Releases ohne chronologische Sortierung.</li><li>Verschiebe sie mit ↑ und ↓ vom ältesten zum neuesten.</li><li>Tippe auf „Reihenfolge prüfen“, um deine Punkte zu sehen.</li></ol><small>Es zählen nur Releases mit bekanntem Veröffentlichungsdatum. Die Aufgaben laufen den verfügbaren Katalog der Reihe nach durch.</small></div>
+ <label class="game-select-label" for="releaseOrderArtist">Artist auswählen</label><select class="game-native-select" id="releaseOrderArtist"></select>
+ <button class="game-primary" id="startReleaseOrder">Aufgabe laden</button><p class="game-status" id="releaseOrderStatus"></p>
+</section>
+<section class="game-panel" id="releaseOrderPlay" hidden>
+ <div class="game-panel-head"><div><h2>Bringe die Releases in Reihenfolge</h2><p>Ältester Release zuerst, neuester zuletzt.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
+ <div class="game-score-strip"><span>RUNDE <b id="releaseOrderRound">1</b></span><span>PUNKTE <b id="releaseOrderScore">0</b></span><span>REKORD <b id="releaseOrderBest">0</b></span></div>
+ <div id="releaseOrderItems" class="order-list"></div>
+ <button class="game-primary" id="checkReleaseOrder">Reihenfolge prüfen</button><div class="game-result" id="releaseOrderResult" hidden></div>
+ <button class="game-text-btn" id="nextReleaseOrder" hidden>Nächste Aufgabe</button>
+</section>
+<section class="game-panel" id="tracklistSetup" hidden>
+ <div class="game-panel-head"><div><h2>Tracklist Detective</h2><p>Entlarve Fehler in echten Album-Tracklists.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
+ <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist und einen Spielmodus.</li><li><b>Song fehlt:</b> Ein Albumtrack fehlt. Suche ihn unten und wähle den richtigen Treffer.</li><li><b>Song ist falsch:</b> Tippe zuerst den falschen Track in der Liste an. Suche danach den Song, der dort wirklich hingehört.</li><li>Für jede richtige Korrektur bekommst du einen Punkt. Deine Bestleistung wird gespeichert.</li></ol><small>Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal. Bei gleichnamigen Songs helfen Artist- und Albumangaben.</small></div>
+ <label class="game-select-label" for="tracklistArtist">Artist auswählen</label><select class="game-native-select" id="tracklistArtist"></select>
+ <div class="game-mode-switch"><button type="button" class="game-mode active" data-track-mode="missing">Song fehlt</button><button type="button" class="game-mode" data-track-mode="wrong">Song ist falsch</button></div>
+ <button class="game-primary" id="startTracklist">Spiel starten</button><p class="game-status" id="tracklistSetupStatus"></p>
+</section>
+<section class="game-panel" id="tracklistPlay" hidden>
+ <div class="game-panel-head"><div><h2 id="tracklistAlbumTitle">Album</h2><p id="tracklistArtistName"></p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
+ <div class="game-score-strip"><span>PUNKTE <b id="tracklistScore">0</b></span><span>REKORD <b id="tracklistBest">0</b></span><span>AUFGABE <b id="tracklistRound">1</b></span></div>
+ <p class="game-footnote" id="tracklistInstruction">Finde den fehlenden Song.</p>
+ <div class="tracklist-game-list" id="tracklistGameList"></div>
+ <div id="tracklistSearchArea" class="tracklist-search-area"><label class="game-select-label" for="tracklistSearch">Welcher Song gehört hierher?</label><input id="tracklistSearch" class="game-native-select" type="search" placeholder="Songtitel eingeben …" autocomplete="off"><div id="tracklistSuggestions" class="tracklist-suggestions"></div></div>
+ <button class="game-primary" id="submitTracklist" disabled>Antwort prüfen</button>
+ <div class="game-result" id="tracklistResult" hidden></div>
+ <button class="game-text-btn" id="nextTracklist" hidden>Nächste Aufgabe</button>
+</section>
+</section>
 <footer><span>RAP RADAR · Spotify API / Kworb snapshots</span><span id="sourceStatus">Spotify-Backend noch nicht verbunden</span></footer>
 </div>
 
@@ -1450,6 +1487,157 @@ $("guessLower").onclick=()=>hlGuess("lower");
 $("restartHigherLower").onclick=hlRestart;
 $("changeGameSetup").onclick=()=>{if(!hlOver)return;history.back();};
 hlRenderArtistPicker();
+
+const RR_GAME_CACHE_KEY="rr-game-catalog-v1";
+const RR_GAME_PLAYED_KEY="rr-game-played-v1";
+let rrReleaseOrderItems=[],rrReleaseOrderRound=1,rrReleaseOrderScore=0,rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="missing",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
+function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
+function rrShowNewGame(screen){
+ ["gameHome","higherLowerSetup","higherLowerPlay","newGameHome","releaseOrderSetup","releaseOrderPlay","tracklistSetup","tracklistPlay"].forEach(id=>{const el=$(id);if(el)el.hidden=true;});
+ const el=$(screen);if(el)el.hidden=false;
+}
+function rrBackToGames(){history.pushState({view:"games"}, "");rrShowNewGame("gameHome");}
+function rrPopulateGameArtists(){
+ ["releaseOrderArtist","tracklistArtist"].forEach(id=>{const select=$(id);if(!select)return;select.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de")).map(name=>'<option value="'+esc(name)+'">'+esc(name)+'</option>').join("");});
+}
+async function rrLoadArtistGameCatalog(artist){
+ const key=RR_GAME_CACHE_KEY+":"+artist.toLowerCase();let cached=null;
+ try{cached=JSON.parse(localStorage.getItem(key)||"null");}catch(_){}
+ if(cached?.albums?.length&&Date.now()-cached.savedAt<7*86400000)return cached.albums;
+ const id=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
+ const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(id?"&artistId="+encodeURIComponent(id):""));
+ const eligible=(data.items||[]).filter(item=>{
+  const type=String(item.album_type||"").toLowerCase(),tracks=Number(item.total_tracks)||0;
+  return type==="album"||(type==="single"&&tracks>=4&&/ep/i.test(String(item.rr_type||"")));
+ });
+ const albums=[];
+ for(let i=0;i<eligible.length;i+=3){
+  const batch=await Promise.all(eligible.slice(i,i+3).map(async item=>{
+   const album=await api("/api/album?id="+encodeURIComponent(item.id));
+   const tracks=(album.tracks||[]).filter(track=>track.id&&track.name);
+   if(tracks.length<4||tracks.length!==Number(album.total_tracks||tracks.length))return null;
+   return {id:item.id,name:item.name,artist,release_date:item.release_date||album.release_date||"",image:item.image||album.image||"",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||album.artists||[],album:item.name}))};
+  }));
+  albums.push(...batch.filter(Boolean));
+ }
+ albums.sort((a,b)=>String(a.release_date).localeCompare(String(b.release_date))||a.name.localeCompare(b.name));
+ try{localStorage.setItem(key,JSON.stringify({savedAt:Date.now(),albums}));}catch(_){}
+ return albums;
+}
+function rrMoveOrder(index,delta){
+ const next=index+delta;if(next<0||next>=rrReleaseOrderItems.length)return;
+ [rrReleaseOrderItems[index],rrReleaseOrderItems[next]]=[rrReleaseOrderItems[next],rrReleaseOrderItems[index]];
+ rrRenderReleaseOrder();
+}
+function rrRenderReleaseOrder(){
+ $("releaseOrderItems").innerHTML=rrReleaseOrderItems.map((item,index)=>'<div class="order-row"><span class="order-pos">'+(index+1)+'</span><span class="order-meta"><b>'+esc(item.name)+'</b><small>'+esc(item.artist)+' · '+esc(item.type||"Release")+'</small></span><button type="button" aria-label="Nach oben" data-order-up="'+index+'" '+(index===0?"disabled":"")+'>↑</button><button type="button" aria-label="Nach unten" data-order-down="'+index+'" '+(index===rrReleaseOrderItems.length-1?"disabled":"")+'>↓</button></div>').join("");
+ $("releaseOrderItems").querySelectorAll("[data-order-up]").forEach(btn=>btn.onclick=()=>rrMoveOrder(Number(btn.dataset.orderUp),-1));
+ $("releaseOrderItems").querySelectorAll("[data-order-down]").forEach(btn=>btn.onclick=()=>rrMoveOrder(Number(btn.dataset.orderDown),1));
+}
+async function rrStartReleaseOrder(){
+ const artist=$("releaseOrderArtist").value,button=$("startReleaseOrder");button.disabled=true;$("releaseOrderStatus").textContent=rrGameLang("Lade bestätigte Veröffentlichungsdaten …","Loading verified release dates …");
+ try{
+  const catalog=await rrLoadArtistGameCatalog(artist);
+  const items=catalog.filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.release_date));
+  if(items.length<4){$("releaseOrderStatus").textContent=rrGameLang("Für diesen Artist sind weniger als vier vollständige Release-Daten verfügbar.","Fewer than four complete release dates are available for this artist.");return;}
+  const key="rr-release-order-index:"+artist.toLowerCase(),offset=Number(localStorage.getItem(key)||0)||0;
+  const start=offset%Math.max(1,items.length-3),batch=items.slice(start,start+4);
+  if(batch.length<4)batch.push(...items.slice(0,4-batch.length));
+  localStorage.setItem(key,String((start+4)%items.length));
+  rrReleaseOrderItems=batch.map((item,index)=>({...item,type:item.tracks.length>6?"Album":"EP"}));
+  const order=rrReleaseOrderItems.slice().sort((a,b)=>a.release_date.localeCompare(b.release_date));
+  // Stable task rotation; only the order shown to the player is rearranged.
+  rrReleaseOrderItems=rrReleaseOrderItems.map((_,i)=>rrReleaseOrderItems[(i+1)%rrReleaseOrderItems.length]);
+  if(rrReleaseOrderItems.every((x,i)=>x.id===order[i].id))rrReleaseOrderItems.reverse();
+  $("releaseOrderRound").textContent=String(rrReleaseOrderRound);$("releaseOrderScore").textContent=String(rrReleaseOrderScore);$("releaseOrderBest").textContent=localStorage.getItem("rr-release-order-best")||"0";
+  $("releaseOrderResult").hidden=true;$("nextReleaseOrder").hidden=true;$("checkReleaseOrder").hidden=false;
+  rrRenderReleaseOrder();rrShowNewGame("releaseOrderPlay");
+ }catch(error){$("releaseOrderStatus").textContent=error.message||rrGameLang("Releases konnten nicht geladen werden.","Could not load releases.");}
+ finally{button.disabled=false;}
+}
+function rrCheckReleaseOrder(){
+ const correct=rrReleaseOrderItems.slice().sort((a,b)=>a.release_date.localeCompare(b.release_date));
+ const exact=rrReleaseOrderItems.reduce((sum,item,index)=>sum+(item.id===correct[index].id?1:0),0);
+ rrReleaseOrderScore+=exact;$("releaseOrderScore").textContent=String(rrReleaseOrderScore);
+ const best=Math.max(Number(localStorage.getItem("rr-release-order-best")||0),rrReleaseOrderScore);localStorage.setItem("rr-release-order-best",String(best));$("releaseOrderBest").textContent=String(best);
+ $("releaseOrderResult").hidden=false;$("releaseOrderResult").innerHTML='<b>'+exact+'/'+correct.length+' Positionen richtig</b>'+correct.map((item,index)=>'<div>'+(index+1)+'. '+esc(item.name)+' · '+esc(item.release_date)+'</div>').join("");
+ $("checkReleaseOrder").hidden=true;$("nextReleaseOrder").hidden=false;rrReleaseOrderRound++;
+}
+function rrNormalizeSong(value){return String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]/g,"");}
+function rrEditDistance(a,b){
+ const row=Array.from({length:b.length+1},(_,i)=>i);
+ for(let i=1;i<=a.length;i++){let prev=row[0];row[0]=i;for(let j=1;j<=b.length;j++){const old=row[j];row[j]=Math.min(row[j]+1,row[j-1]+1,prev+(a[i-1]===b[j-1]?0:1));prev=old;}}
+ return row[b.length];
+}
+function rrTrackMatches(query){
+ const q=rrNormalizeSong(query);if(!q)return [];
+ return rrTrackCatalog.map(track=>({track,score:(()=>{const title=rrNormalizeSong(track.name);if(title===q)return 0;if(title.startsWith(q)||q.startsWith(title))return 1;return rrEditDistance(q,title)/Math.max(q.length,title.length);})()})).filter(x=>x.score<=.34).sort((a,b)=>a.score-b.score||a.track.name.localeCompare(b.track.name)).slice(0,7).map(x=>x.track);
+}
+function rrRenderTrackSuggestions(){
+ const query=$("tracklistSearch").value.trim(),matches=rrTrackMatches(query);
+ $("tracklistSuggestions").innerHTML=matches.map((track,index)=>'<button type="button" class="tracklist-suggestion'+(rrTrackSelectedAnswer?.id===track.id?" active":"")+'" data-track-suggestion="'+index+'">'+esc(track.name)+'<small>'+esc((track.artists||[]).map(x=>x.name).join(", ")||track.artist)+' · '+esc(track.album||"Album unbekannt")+'</small></button>').join("");
+ $("tracklistSuggestions").querySelectorAll("[data-track-suggestion]").forEach(btn=>btn.onclick=()=>{rrTrackSelectedAnswer=matches[Number(btn.dataset.trackSuggestion)];$("tracklistSearch").value=rrTrackSelectedAnswer.name;$("submitTracklist").disabled=rrTrackMode==="wrong"&&!rrTrackSelectedWrong;rrRenderTrackSuggestions();});
+}
+function rrTrackChallengeKey(task){return [task.album.id,task.mode,task.index].join(":");}
+function rrNextTrackTask(albums,mode,seen){
+ const candidates=[];
+ for(const album of albums)for(let index=0;index<album.tracks.length;index++){
+  const task={album,mode,index};if(!seen.includes(rrTrackChallengeKey(task)))candidates.push(task);
+ }
+ return candidates[0]||null;
+}
+function rrRenderTrackTask(){
+ const task=rrTrackTask;if(!task)return;
+ $("tracklistAlbumTitle").textContent=task.album.name;$("tracklistArtistName").textContent=task.album.artist+" · "+task.album.release_date;
+ $("tracklistInstruction").textContent=rrTrackMode==="missing"?rrGameLang("Ein Song fehlt. Suche den fehlenden Albumtrack unten.","One song is missing. Search for the missing album track below."):"Ein Song gehört nicht auf dieses Album. Tippe den falschen Eintrag an und ersetze ihn.";
+ let rows=task.album.tracks.slice(),correct=rows[task.index];
+ if(rrTrackMode==="missing")rows.splice(task.index,1);
+ else{
+  const alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id));
+  const wrong=alternatives[(task.index+task.album.tracks.length)%Math.max(1,alternatives.length)];
+  if(!wrong){$("tracklistSetupStatus").textContent=rrGameLang("Für dieses Album fehlt ein sicherer Ersatzsong aus einem anderen Release.","No verified replacement song from another release is available for this album.");return;}
+  task.wrong=wrong;rows[task.index]=wrong;
+ }
+ $("tracklistGameList").innerHTML=rows.map((track,index)=>rrTrackMode==="missing"?'<div class="tracklist-row"><span class="track-no">'+(index+1)+'.</span><span>'+esc(track.name)+'</span></div>':'<button type="button" class="tracklist-row'+(rrTrackSelectedWrong?.id===track.id?" selected":"")+'" data-wrong-track="'+esc(track.id)+'"><span class="track-no">'+(index+1)+'.</span><span>'+esc(track.name)+'</span></button>').join("");
+ $("tracklistGameList").querySelectorAll("[data-wrong-track]").forEach(btn=>btn.onclick=()=>{rrTrackSelectedWrong=task.wrong&&btn.dataset.wrongTrack===task.wrong.id?task.wrong:task.album.tracks.find(x=>x.id===btn.dataset.wrongTrack);$("tracklistGameList").querySelectorAll(".tracklist-row").forEach(x=>x.classList.toggle("selected",x===btn));$("submitTracklist").disabled=!rrTrackSelectedWrong||!rrTrackSelectedAnswer;});
+ $("tracklistSearch").value="";rrTrackSelectedAnswer=null;rrTrackSelectedWrong=null;$("submitTracklist").disabled=true;$("tracklistResult").hidden=true;$("nextTracklist").hidden=true;$("submitTracklist").hidden=false;rrRenderTrackSuggestions();
+ $("tracklistRound").textContent=String(rrTrackRound);$("tracklistScore").textContent=String(rrTrackScore);$("tracklistBest").textContent=localStorage.getItem("rr-tracklist-best")||"0";
+}
+async function rrStartTracklist(){
+ const artist=$("tracklistArtist").value; $("tracklistSetupStatus").textContent=rrGameLang("Lade Album-Tracklists …","Loading album tracklists …");
+ try{
+  const albums=await rrLoadArtistGameCatalog(artist);
+  if(albums.length<1)throw Error(rrGameLang("Keine verifizierbaren Album-Tracklists verfügbar. Prüfe später erneut oder wähle einen anderen Artist.","No verifiable album tracklists available. Try again later or choose another artist."));
+  rrTrackCatalog=albums.flatMap(album=>album.tracks.map(track=>({...track,artist:album.artist,album:album.name})));
+  rrTrackMode=rrTrackMode||"missing";rrTrackScore=0;rrTrackRound=1;
+  rrTrackTask=rrNextTrackTask(albums,rrTrackMode,[]);
+  if(!rrTrackTask)throw Error(rrGameLang("Keine Aufgaben verfügbar.","No challenges available."));
+  rrTrackTask.albums=albums;rrRenderTrackTask();rrShowNewGame("tracklistPlay");
+ }catch(error){$("tracklistSetupStatus").textContent=error.message||"Tracklists konnten nicht geladen werden.";}
+}
+function rrSubmitTracklist(){
+ if(!rrTrackTask||!rrTrackSelectedAnswer)return;
+ const correct=rrTrackTask.album.tracks[rrTrackTask.index],isCorrect=rrTrackSelectedAnswer.id===correct.id&&(rrTrackMode==="missing"||rrTrackSelectedWrong?.id===rrTrackTask.wrong?.id);
+ if(isCorrect)rrTrackScore++;
+ const best=Math.max(Number(localStorage.getItem("rr-tracklist-best")||0),rrTrackScore);localStorage.setItem("rr-tracklist-best",String(best));
+ $("tracklistScore").textContent=String(rrTrackScore);$("tracklistBest").textContent=String(best);
+ $("tracklistResult").hidden=false;$("tracklistResult").innerHTML='<b>'+(isCorrect?rrGameLang("Richtig!","Correct!"):rrGameLang("Noch nicht ganz.","Not quite."))+'</b>'+rrGameLang("Gesucht war: ","The correct song was: ")+esc(correct.name)+'.'+(rrTrackMode==="wrong"?" "+rrGameLang("Falscher Eintrag: ","Incorrect entry: ")+esc(rrTrackTask.wrong?.name||"")+"." : "");
+ $("submitTracklist").hidden=true;$("nextTracklist").hidden=false;
+ const playedKey=RR_GAME_PLAYED_KEY+":"+rrTrackTask.album.artist.toLowerCase()+":"+rrTrackMode;let seen=[];try{seen=JSON.parse(localStorage.getItem(playedKey)||"[]");}catch(_){}seen.push(rrTrackChallengeKey(rrTrackTask));localStorage.setItem(playedKey,JSON.stringify(seen));
+}
+async function rrNextTracklist(){
+ const albums=rrTrackTask.albums||await rrLoadArtistGameCatalog(rrTrackTask.album.artist),key=RR_GAME_PLAYED_KEY+":"+rrTrackTask.album.artist.toLowerCase()+":"+rrTrackMode;let seen=[];try{seen=JSON.parse(localStorage.getItem(key)||"[]");}catch(_){}
+ rrTrackTask=rrNextTrackTask(albums,rrTrackMode,seen);if(!rrTrackTask){$("tracklistResult").innerHTML+='<p>'+rrGameLang("Alle verfügbaren Aufgaben dieses Modus wurden gespielt. Wähle einen anderen Modus oder Artist.","All available challenges in this mode have been played. Choose another mode or artist.")+'</p>';$("nextTracklist").hidden=true;return;}
+ rrTrackTask.albums=albums;rrTrackRound++;rrRenderTrackTask();
+}
+$("openReleaseOrder").onclick=()=>{rrShowNewGame("releaseOrderSetup");};
+$("openTracklistDetective").onclick=()=>{rrShowNewGame("tracklistSetup");};
+$("startReleaseOrder").onclick=rrStartReleaseOrder;$("checkReleaseOrder").onclick=rrCheckReleaseOrder;$("nextReleaseOrder").onclick=rrStartReleaseOrder;
+$("startTracklist").onclick=rrStartTracklist;$("submitTracklist").onclick=rrSubmitTracklist;$("nextTracklist").onclick=rrNextTracklist;
+$("tracklistSearch").addEventListener("input",()=>{rrTrackSelectedAnswer=null;$("submitTracklist").disabled=true;rrRenderTrackSuggestions();});
+document.querySelectorAll("[data-track-mode]").forEach(btn=>btn.onclick=()=>{rrTrackMode=btn.dataset.trackMode;document.querySelectorAll("[data-track-mode]").forEach(x=>x.classList.toggle("active",x===btn));});
+document.querySelectorAll("[data-newgame-back]").forEach(btn=>btn.onclick=()=>rrShowNewGame("gameHome"));
+rrPopulateGameArtists();
 
 const SEARCH_ALIASES={
  "mvp":{artist:"Jazeek",album:"Most Valuable Playa"},
