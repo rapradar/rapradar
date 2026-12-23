@@ -1029,11 +1029,11 @@ function hlShuffle(items){
  return out;
 }
 function hlRecentKey(){return "rr-hl-recent-round-v6:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();}
-function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"||typeof x==="number").map(String).slice(-3):[];}catch(_){return [];}}
-function hlRecordRound(left,right){if(!right?.id)return;const rounds=hlReadRecentRounds();rounds.push(String(right.id));try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-3)));}catch(_){}}
+function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"||typeof x==="number").map(String).slice(-12):[];}catch(_){return [];}}
+function hlRecordRound(left,right){if(!right?.id)return;const rounds=hlReadRecentRounds();rounds.push(String(right.id));try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-12)));}catch(_){}}
 function hlRecordOpeningPair(){hlRecordRound(hlLeft,hlRight);}
 function hlFreshRoundOrder(items){
- const recentIds=new Set(hlReadRecentRounds());
+ const recentIds=new Set(hlReadRecentRounds().slice(-3));
  return hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
 }
 function hlNextRight(){
@@ -1041,10 +1041,13 @@ function hlNextRight(){
  const candidates=hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(hlLeft?.id)&&!recentIds.has(String(item.id)));
  if(!candidates.length)return null;
  const history=hlReadRecentRounds();
+ const cooldownIds=new Set(history.slice(-3));
  const artistCounts=new Map();
  for(const id of history){const seen=hlAllSongs.find(item=>String(item.id)===id);if(seen?.artist)artistCounts.set(seen.artist,(artistCounts.get(seen.artist)||0)+1);}
- const minCount=Math.min(...candidates.map(item=>artistCounts.get(item.artist)||0));
- const fair=candidates.filter(item=>(artistCounts.get(item.artist)||0)===minCount);
+ const eligible=candidates.filter(item=>!cooldownIds.has(String(item.id)));
+ if(!eligible.length)return null;
+ const minCount=Math.min(...eligible.map(item=>artistCounts.get(item.artist)||0));
+ const fair=eligible.filter(item=>(artistCounts.get(item.artist)||0)===minCount);
  return hlShuffle(fair)[0]||null;
 }
 function hlPrepareSongRound(){
@@ -1181,7 +1184,7 @@ async function hlLoadAlbumPool(){
   const items=eligible.filter(item=>{if(seen.has(String(item.id)))return false;seen.add(String(item.id));audit.checked++;return true;});
   let cursor=0;
   const results=new Array(items.length);
-  const workers=Array.from({length:Math.min(4,items.length)},async()=>{
+  const workers=Array.from({length:Math.min(2,items.length)},async()=>{
    while(cursor<items.length){
     const index=cursor++,item=items[index];
     try{
@@ -1254,7 +1257,7 @@ async function hlRenderCard(side,item){
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
- if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const s=hlSongAudit;audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+s.unique+" eindeutige Songs · "+s.rows+" Kworb-Zeilen geprüft · "+s.excluded+" ausgeschlossen (keine ID: "+s.missingId+", ungültige Streams: "+s.invalidStreams+", Duplikate: "+s.duplicates+") · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
+ if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const s=hlSongAudit;audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+hlAllSongs.length+" eindeutige Songs · "+s.rows+" Kworb-Zeilen geprüft · "+s.excluded+" ausgeschlossen (keine ID: "+s.missingId+", ungültige Streams: "+s.invalidStreams+", Duplikate: "+s.duplicates+") · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
  const missing=$("gameLeftMissing");
  if(hlLeft.kind==="album"&&hlLeft.missingTracks?.length){
   missing.innerHTML='<b>Nicht gelistet ('+hlLeft.missingTracks.length+'/'+hlLeft.trackCount+')</b>'+hlLeft.missingTracks.map(name=>'<span>'+esc(name)+'</span>').join("");
@@ -1266,7 +1269,7 @@ async function hlShowPair(){
  $("gameRightStreams").textContent="?";
  $("gameResult").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
- $("gameQuestion").textContent=hlMode==="single"?"Song-Duell "+hlIndex.toLocaleString("de-DE")+" von "+Math.max(1,hlPool.length-1).toLocaleString("de-DE")+" · Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
+ $("gameQuestion").textContent=hlMode==="single"?"Song-Duell · Runde "+hlIndex.toLocaleString("de-DE")+" · Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
 }
 function hlUpdateBest(){
  if(hlStreak>hlBest)hlBest=hlStreak;
@@ -1298,8 +1301,7 @@ async function hlGuess(guess){
   hlLeft=hlRight;
   grid.classList.remove("hl-shift");
   hlIndex++;
-  if(hlIndex>=hlPool.length){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML='<b>Alle verfügbaren Songs geschafft!</b> Du hast '+hlStreak+' richtige Antworten in Folge geschafft.';$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}
-  hlRight=hlNextRight();if(!hlRight){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Alle ausreichend frischen Songs gespielt.</b> "+hlStreak+" richtige Antworten. Die letzten drei rechten Karten bleiben bis zur nächsten Session gesperrt.";$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}hlRecordRound(hlLeft,hlRight);
+  hlRight=hlNextRight();if(!hlRight){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ausreichend frische Songauswahl mehr.</b> "+hlStreak+" richtige Antworten. Die letzten drei rechten Karten bleiben gesperrt.";$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}hlRecordRound(hlLeft,hlRight);
  }else{
   hlIndex++;
   if(hlIndex>=hlPairs.length){
