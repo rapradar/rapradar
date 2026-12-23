@@ -314,14 +314,16 @@ async function artistReleases(url, env) {
   // Load only releases where Spotify credits this artist as a primary album artist.
   // Collaborative albums remain included when the artist is one of the credited album artists;
   // appears_on is intentionally omitted so a guest verse cannot turn another artist's album into this artist's own release.
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation&market=DE&limit=50";
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation&market=DE&limit=10";
   const all = [];
   let pages = 0;
-  while (next && pages++ < 20) {
+  while (next && pages < 100) {
     const page = await spotify(next.replace("https://api.spotify.com/v1", ""), env);
+    pages++;
     all.push(...(page.items || []));
     next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
   }
+  const catalogComplete = !next;
   const seen = new Set();
   const unique = all.filter(item => {
     if (!item.id || seen.has(item.id) || !["album", "single", "compilation"].includes(item.album_type)) return false;
@@ -347,7 +349,7 @@ async function artistReleases(url, env) {
       spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
     };
   }).sort((a, b) => String(b.release_date).localeCompare(String(a.release_date)));
-  return json({ artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify, image: artist.images?.[0]?.url || null, followers: Number(artist.followers?.total) || null, popularity: Number(artist.popularity) || 0, genres: artist.genres || [] }, items, note: "Schnellansicht: eigene Alben und Singles. Feature-Auftritte werden separat geladen, damit die Diskografie nicht durch viele Zusatzanfragen ausgebremst wird.", source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
+  return json({ artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify, image: artist.images?.[0]?.url || null, followers: Number(artist.followers?.total) || null, popularity: Number(artist.popularity) || 0, genres: artist.genres || [] }, items, catalog_complete: catalogComplete, catalog_pages: pages, note: "Eigene Alben, EPs und mehrspurige Singles; Gastauftritte werden nicht als eigene Releases gezählt.", source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
 }
 
 async function albumDetails(url, env) {
