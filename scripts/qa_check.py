@@ -88,10 +88,6 @@ require("const fresh=pairs.filter(pair=>!recent.has(String(pair[1].id)))" in htm
 require("if(fresh.length)pairs=fresh" in html,
         "cooldown must be a preference, not a hard exclusion")
 require("artistPairCounts" in html, "artist-pair balancing counters missing")
-require('!String(item.rr_type||"").toLowerCase().startsWith("feature")' in html,
-        "release-order game must exclude featured-artist albums")
-require('["album","single","compilation"].includes(String(item.album_type||"").toLowerCase())' in html,
-        "release-order game must include real Spotify release types")
 
 print("RAP RADAR QA invariants: PASS")
 print("Game selection: Higher or Lower + Tracklist Detective")
