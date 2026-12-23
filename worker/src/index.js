@@ -46,35 +46,73 @@ async function spotify(path, env) {
   const cached = spotifyResponseCache.get(key);
   if (cached && Date.now() < cached.expiresAt) return cached.data;
   if (spotifyRequestsInFlight.has(key)) return await spotifyRequestsInFlight.get(key);
-
-  const requestPromise = (async () => {
-    const token = await spotifyToken(env);
-    const response = await fetch("https://api.spotify.com/v1" + path, {
-      headers: { "Authorization": "Bearer " + token }
-    });
-    const data = await response.json();
-    if (!response.ok) {
-      if (response.status === 429) {
-        const retryAfter = Math.max(0, Number(response.headers.get("Retry-After") || 0));
-        const reason = data.error?.reason || null;
-        const error = new Error(reason === "QUOTA_EXCEEDED"
-          ? "Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Bereits geladene Künstlerprofile bleiben erhalten."
-          : "Spotify begrenzt gerade die Anfragerate. Bereits geladene Künstlerprofile bleiben erhalten.");
-        error.code = reason || "RATE_LIMITED";
-        error.retryAfter = retryAfter;
-        throw error;
-      }
-      throw new Error("Spotify-API: " + (data.error?.message || response.status));
-    }
-    spotifyResponseCache.set(key, { data, expiresAt: Date.now() + SPOTIFY_CACHE_TTL });
+  const persistentKey = await spotifyCacheKey(key);
+  let persistent = null;
+  if (env.KWORB_KV) { try { persistent = await env.KWORB_KV.get(persistentKey, "json"); } catch (_) {} }
+  const now = Date.now();
+  if (persistent?.data && now - Number(persistent.cachedAt || 0) < SPOTIFY_CACHE_TTL) {
+    const data = { ...persistent.data, _rr_cache: { cached: true, stale: false, cachedAt: persistent.cachedAt } };
+    spotifyResponseCache.set(key, { data, expiresAt: now + SPOTIFY_CACHE_TTL });
     return data;
+  }
+  const requestPromise = (async () => {
+    try {
+      const token = await spotifyToken(env);
+      const response = await fetch("https://api.spotify.com/v1" + path, { headers: { "Authorization": "Bearer " + token } });
+      const data = await response.json();
+      if (!response.ok) {
+        if (response.status === 429) {
+          const retryAfter = Math.max(0, Number(response.headers.get("Retry-After") || 0));
+          const reason = data.error?.reason || null;
+          const error = new Error(reason === "QUOTA_EXCEEDED"
+            ? "Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+            : "Spotify begrenzt gerade die Anfragerate. Gespeicherte Spotify-Daten werden verwendet.");
+          error.code = reason || "RATE_LIMITED"; error.retryAfter = retryAfter; throw error;
+        }
+        throw new Error("Spotify-API: " + (data.error?.message || response.status));
+      }
+      spotifyResponseCache.set(key, { data, expiresAt: Date.now() + SPOTIFY_CACHE_TTL });
+      if (env.KWORB_KV) { try { await env.KWORB_KV.put(persistentKey, JSON.stringify({ data, cachedAt: Date.now() }), { expirationTtl: 7776000 }); } catch (_) {} }
+      return data;
+    } catch (error) {
+      if (persistent?.data && now - Number(persistent.cachedAt || 0) < 7776000 * 1000) {
+        const stale = { ...persistent.data, _rr_cache: { cached: true, stale: true, cachedAt: persistent.cachedAt, reason: error.code || "upstream_unavailable" } };
+        spotifyResponseCache.set(key, { data: stale, expiresAt: Date.now() + 300000 });
+        return stale;
+      }
+      throw error;
+    }
   })();
-
   spotifyRequestsInFlight.set(key, requestPromise);
+  try { return await requestPromise; } finally { spotifyRequestsInFlight.delete(key); }
+}
+
+async function spotifyCacheKey(path) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(path)));
+  const hex = [...new Uint8Array(digest)].map(value => value.toString(16).padStart(2, "0")).join("");
+  return "spotify-response:v1:" + hex;
+}
+
+async function cachedSpotifyEndpoint(url, env, scope, handler, ttlMs) {
+  if (!env.KWORB_KV) return await handler();
+  const raw = url.pathname + "?" + [...url.searchParams.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(([k,v])=>encodeURIComponent(k)+"="+encodeURIComponent(v)).join("&");
+  const key = await spotifyCacheKey(scope + ":" + raw);
+  let cached = null; try { cached = await env.KWORB_KV.get(key, "json"); } catch (_) {}
+  const now = Date.now();
+  if (cached?.data && now - Number(cached.cachedAt || 0) < ttlMs) {
+    return json({ ...cached.data, _rr_cache: { cached: true, stale: false, cachedAt: cached.cachedAt } }, 200, env);
+  }
   try {
-    return await requestPromise;
-  } finally {
-    spotifyRequestsInFlight.delete(key);
+    const response = await handler();
+    if (response.status === 200) {
+      try { await env.KWORB_KV.put(key, JSON.stringify({ data: await response.clone().json(), cachedAt: Date.now() }), { expirationTtl: 7776000 }); } catch (_) {}
+    }
+    return response;
+  } catch (error) {
+    if (cached?.data && now - Number(cached.cachedAt || 0) < 7776000 * 1000) {
+      return json({ ...cached.data, _rr_cache: { cached: true, stale: true, cachedAt: cached.cachedAt, reason: error.code || "upstream_unavailable" } }, 200, env);
+    }
+    throw error;
   }
 }
 
@@ -818,7 +856,7 @@ export default {
     const url = new URL(request.url);
     try {
       if (url.pathname === "/api/health") return json({ ok: true, spotifyConfigured: !!(env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET), aiConfigured: !!env.AI, aiProvider: env.AI ? "Cloudflare Workers AI" : null }, 200, env);
-      if (url.pathname === "/api/search" && request.method === "GET") return await searchCatalog(url, env);
+      if (url.pathname === "/api/search" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "catalog-search", () => searchCatalog(url, env), 6 * 60 * 60 * 1000);
       if (url.pathname === "/api/kworb" && request.method === "GET") return await kworbArtistData(url, env);
       if (url.pathname === "/api/kworb-search" && request.method === "GET") {
         const name = String(url.searchParams.get("artist") || "").trim();
@@ -826,29 +864,26 @@ export default {
         return json(await searchKworbArtistProfiles(name, env), 200, env);
       }
       if (url.pathname === "/api/artist-profile" && request.method === "GET") {
-        const artistId = String(url.searchParams.get("artistId") || "");
-        if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
-        const artist = await spotify("/artists/" + encodeURIComponent(artistId), env);
-        return json({
-          id: artist.id, name: artist.name,
-          image: artist.images?.[0]?.url || null,
-          followers: Number(artist.followers?.total) || null,
-          popularity: Number(artist.popularity) || 0,
-          genres: artist.genres || [],
-          spotify_url: artist.external_urls?.spotify || ("https://open.spotify.com/artist/" + artist.id)
-        }, 200, env);
+        return await cachedSpotifyEndpoint(url, env, "artist-profile", async () => {
+          const artistId = String(url.searchParams.get("artistId") || "");
+          if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
+          const artist = await spotify("/artists/" + encodeURIComponent(artistId), env);
+          return json({ id: artist.id, name: artist.name, image: artist.images?.[0]?.url || null, followers: Number(artist.followers?.total) || null, popularity: Number(artist.popularity) || 0, genres: artist.genres || [], spotify_url: artist.external_urls?.spotify || ("https://open.spotify.com/artist/" + artist.id) }, 200, env);
+        }, 7 * 24 * 60 * 60 * 1000);
       }
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
-        const name = url.searchParams.get("artist");
-        if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
-        return json({ artist: name, matches: await searchArtists(name, env) }, 200, env);
+        return await cachedSpotifyEndpoint(url, env, "artist-search", async () => {
+          const name = url.searchParams.get("artist");
+          if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
+          return json({ artist: name, matches: await searchArtists(name, env) }, 200, env);
+        }, 24 * 60 * 60 * 1000);
       }
       if (url.pathname === "/api/artist-directory" && request.method === "GET") {
         return await artistDirectory(url, env);
       }
-      if (url.pathname === "/api/artist-releases" && request.method === "GET") return await artistReleases(url, env);
+      if (url.pathname === "/api/artist-releases" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-releases", () => artistReleases(url, env), 12 * 60 * 60 * 1000);
       if (url.pathname === "/api/collaborations" && request.method === "GET") return await artistCollaborations(url, env);
-      if (url.pathname === "/api/artist-features" && request.method === "GET") return await artistFeatures(url, env);
+      if (url.pathname === "/api/artist-features" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-features", () => artistFeatures(url, env), 6 * 60 * 60 * 1000);
       if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
       if (url.pathname === "/api/track" && request.method === "GET") return await trackDetails(url, env);
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
