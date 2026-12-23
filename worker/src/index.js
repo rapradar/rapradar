@@ -654,10 +654,13 @@ async function kworbArtistData(url, env) {
     }
     const data = await fetchKworbById(artistId, previous);
     if (env.KWORB_KV) await env.KWORB_KV.put(checkedKey,String(Date.now()));
-    if (data.unchanged) return json({ ...data, persistence: "unchanged_date", cache: "kworb_date_checked" }, 200, env);
-    const saved = await saveKworbSnapshot(env, data);
-    const responseData = saved.saved ? data : (saved.previous || data);
-    return json({ ...responseData, persistence: saved.saved ? "updated" : "kept_newer_snapshot", cache: "bypassed" }, 200, env);
+    if (data.unchanged && !data.gapFilled) return json({ ...data, persistence: "unchanged_date", cache: "kworb_date_checked" }, 200, env);
+    const snapshot = { ...data };
+    delete snapshot.unchanged;
+    delete snapshot.gapFilled;
+    const saved = await saveKworbSnapshot(env, snapshot);
+    const responseData = saved.saved ? snapshot : (saved.previous || snapshot);
+    return json({ ...responseData, persistence: data.gapFilled ? "gaps_filled_same_date" : (saved.saved ? "updated" : "kept_newer_snapshot"), cache: "bypassed" }, 200, env);
   } catch (error) {
     const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json").catch(() => null) : null;
     if (previous) return json({ ...previous, persistence: "previous_snapshot_kept", refreshError: error.message }, 200, env);
@@ -745,7 +748,13 @@ async function scheduledKworbRefresh(env, controller) {
       const previous = await env.KWORB_KV.get("artist:" + artistId, "json");
       const data = await fetchKworbById(artistId, previous);
       await env.KWORB_KV.put(checkedKey,String(Date.now()));
-      if (!data.unchanged) { await saveKworbSnapshot(env, data); changed++; }
+      if (!data.unchanged || data.gapFilled) {
+        const snapshot = { ...data };
+        delete snapshot.unchanged;
+        delete snapshot.gapFilled;
+        await saveKworbSnapshot(env, snapshot);
+        changed++;
+      }
     } catch (error) {
       failed++;
       console.error("Kworb refresh failed for " + artistId + ": " + (error?.message || error));
