@@ -440,11 +440,11 @@ function renderJazeekStreams(filter=""){
  </div>
  <div class="stream-note">${d.source?'<b>MANUELL ÜBERNOMMENE SPOTIFY-DATEN.</b> · ':d.outdated?'<b>AKTUELLERE DATEN SIND NICHT VERFÜGBAR (STAND 2025).</b> · ':''}${d.source?esc(d.source):'Spotify-Streams laut Kworb'} · Datenstand ${esc(d.updated)}. ${d.source?'Nicht übermittelte Einzelwerte werden nicht geschätzt.':'Tageswerte sind Momentaufnahmen und nicht live.'}</div>
  <div class="stream-note">${sourceIsOld?'<b>HINWEIS: Der Kworb-Datenstand ist älter als 120 Tage. Neuere Veröffentlichungen können fehlen; die Songliste ist nicht vollständig.</b>':''}</div>
- <div class="stream-summary">
+ ${d.source?"":`<div class="stream-summary">
   <div class="stream-stat"><b>${fmtB(d.lead)}</b><small>Als Lead</small></div>
   <div class="stream-stat"><b>${fmtB(d.solo)}</b><small>Solo</small></div>
   <div class="stream-stat"><b>${fmtB(d.featureTotal)}</b><small>Als Feature</small></div>
- </div>
+ </div>`}
  <input class="stream-search" id="kworbSearch" type="search" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Songs nach Titel durchsuchen" placeholder="Songtitel, Zahlen oder Sonderzeichen suchen …" value="${esc(filter)}" />
  <div id="kworbRows">${d.rowsMissing?`<div class="release"><div><b>Einzelne Songzeilen fehlen noch</b><small>Die von dir gesendete Tabelle ist als Gesamtstand erfasst (${fmtStreams(d.tracks)} Tracks), aber die einzelnen Titel, Links und Streamwerte konnten aus dem früheren Chat-Ausschnitt nicht wiederhergestellt werden. Es werden deshalb keine Songs erfunden.</small></div></div>`:(songRows||'<div class="release">Kein Treffer in den erfassten Kworb-Einträgen.</div>')}</div>
  <p class="stream-note">Die Liste zeigt die von Kworb erfassten Spotify-Top-Songs, nicht automatisch die vollständige Diskografie. Nicht gelistete Titel erhalten bewusst keine erfundenen Streamzahlen.</p>
