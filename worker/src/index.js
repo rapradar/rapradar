@@ -354,7 +354,7 @@ async function albumDetails(url, env) {
   const id = url.searchParams.get("id");
   if (!id || !/^[A-Za-z0-9]+$/.test(id)) return json({ error: "Ungültige Spotify-Album-ID." }, 400, env);
   const album = await spotify("/albums/" + encodeURIComponent(id) + "?market=DE", env);
-  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=10";
+  let next = "/albums/" + encodeURIComponent(id) + "/tracks?market=DE&limit=50";
   const tracks = [];
   let pages = 0;
   while (next && pages++ < 10) {
