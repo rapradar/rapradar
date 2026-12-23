@@ -1251,7 +1251,7 @@ async function hlRenderCard(side,item){
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
- if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.stale?"*":"")).join(" · ");}else{audit.hidden=true;audit.innerHTML="";}
+ if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.stale?"*":"")).join(" · ");}else{audit.hidden=true;audit.innerHTML="";}
  const missing=$("gameLeftMissing");
  if(hlLeft.kind==="album"&&hlLeft.missingTracks?.length){
   missing.innerHTML='<b>Nicht gelistet ('+hlLeft.missingTracks.length+'/'+hlLeft.trackCount+')</b>'+hlLeft.missingTracks.map(name=>'<span>'+esc(name)+'</span>').join("");
