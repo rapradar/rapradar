@@ -825,11 +825,11 @@ async function runArtistCompare(){
   try{
    const result=await api("/api/collaborations?artist1="+encodeURIComponent(a)+"&artist2="+encodeURIComponent(b)+"&artistId1="+encodeURIComponent(ids[0])+"&artistId2="+encodeURIComponent(ids[1]));
    const unique=new Map();
-   (result.tracks||[]).forEach(t=>{if(t?.id&&!unique.has(t.id))unique.set(t.id,t);});
+   (result.tracks||[]).forEach(t=>{const key=t?.id||((norm(t?.name)+"|"+(t?.artists||[]).map(x=>x.id||norm(x.name)).sort().join(",")));const canonical=norm(t?.name)+"|"+(t?.artists||[]).map(x=>x.id||norm(x.name)).sort().join(",");if(t?.id&&!unique.has(t.id)&&![...unique.values()].some(x=>norm(x.name)+"|"+(x.artists||[]).map(y=>y.id||norm(y.name)).sort().join(",")===canonical))unique.set(t.id,t);});
    const rows=[...unique.values()];
    const albumMap=new Map();
    rows.forEach(t=>{if(t.album_id){if(!albumMap.has(t.album_id))albumMap.set(t.album_id,{id:t.album_id,name:t.album||"Unbekanntes Album",image:t.album_image||null,release_date:t.release_date,artists:t.album_artists||t.artists||[],spotify_url:t.album_spotify_url||("https://open.spotify.com/album/"+t.album_id),tracks:[]});albumMap.get(t.album_id).tracks.push(t);}});
-   const albums=[...albumMap.values()].filter(x=>x.tracks.length>1);
+   const albums=[...albumMap.values()].filter(x=>{const credits=x.artists||[];return credits.some(z=>z.id===ids[0])&&credits.some(z=>z.id===ids[1]);});
    const albumTrackIds=new Set(albums.flatMap(x=>x.tracks.map(t=>t.id)));
    $("compareSharedAlbums").innerHTML=albums.length?albums.map((album,i)=>'<button type="button" class="compare-shared-album" data-shared-album="'+i+'">'+(album.image?'<img src="'+esc(album.image)+'" alt="">':'<span class="compare-album-placeholder">ALBUM</span>')+'<span><b>'+esc(album.name)+'</b><small>'+album.tracks.length+' gemeinsame Songs · '+esc(album.release_date||"Datum unbekannt")+'</small></span><span class="compare-album-arrow">›</span></button>').join(""):'<div class="release">Keine gemeinsamen Alben in den gefundenen Treffern.</div>';
    [...$("compareSharedAlbums").querySelectorAll("[data-shared-album]")].forEach(btn=>{const album=albums[Number(btn.dataset.sharedAlbum)];if(album)btn.onclick=()=>openAlbum({id:album.id,name:album.name,image:album.image,release_date:album.release_date,artists:album.artists,spotify_url:album.spotify_url,rr_type:"Gemeinsames Album",sharedTrackIds:album.tracks.map(t=>t.id)});});
