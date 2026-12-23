@@ -1775,7 +1775,11 @@ async function sendChat(){
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
   const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
-  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles};
+  let releaseCalendar=null;try{releaseCalendar=await api("/api/releases");}catch(_){}
+  const gameStats={higherLowerSingles:Number(localStorage.getItem("rr-higher-lower-best-v2:single")||0),higherLowerAlbums:Number(localStorage.getItem("rr-higher-lower-best-v2:album")||0),releaseOrder:Number(localStorage.getItem("rr-release-order-best")||0),tracklistDetective:Number(localStorage.getItem("rr-tracklist-best")||0)};
+  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles,gameStats,releaseCalendar};
+  const localCommand=rrHandleLocalAssistantCommand(q);
+  if(localCommand){chatHistory.push({role:"assistant",text:localCommand.answer});addBubble("bot",localCommand.answer);$("chatStatus").textContent="RAP RADAR AI · Aktion ausgeführt";return;}
   const collaborationAnswer=await answerCollaborationQuestion(q);
   if(collaborationAnswer){
    chatHistory.push({role:"assistant",text:collaborationAnswer});addBubble("bot",collaborationAnswer);
