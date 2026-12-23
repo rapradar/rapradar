@@ -314,10 +314,10 @@ async function artistReleases(url, env) {
   // Load the artist's own albums and singles first. Feature appearances
   // are intentionally excluded here because verifying each one requires
   // many extra Spotify requests and can trigger long rate limits.
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation,appears_on&market=DE&limit=10";
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation,appears_on&market=DE&limit=50";
   const all = [];
   let pages = 0;
-  while (next && pages++ < 30) {
+  while (next && pages++ < 20) {
     const page = await spotify(next.replace("https://api.spotify.com/v1", ""), env);
     all.push(...(page.items || []));
     next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
