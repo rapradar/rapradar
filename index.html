@@ -144,6 +144,7 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <script src="./config.js"></script>
 <script>
 const SPOTIFY_CATALOG_CACHE={};
+const spotifyCatalogStorageKey=name=>"rr-spotify-catalog-v2:"+name.toLowerCase();
 const ARTISTS=["CAVE","Ché Salah","Chris Brown","Dorian","Jamin","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
 const ARTIST_LABELS={
 "Dorian":"GOLD LEAGUE",
@@ -624,6 +625,13 @@ async function loadArtistFeatures(a){
   [...$("artistFeatures").querySelectorAll("[data-feature-track]")].forEach(btn=>{const t=merged.flatMap(x=>x.tracks||[]).find(x=>x.id===btn.dataset.featureTrack);if(t)btn.onclick=()=>openTrack({id:t.id,name:t.name,artists:t.artists||[],release_date:t.release_date,album:{name:"Gastauftritt"}});});
   [...$("artistFeatures").querySelectorAll("[data-feature-album]")].forEach(btn=>{const album=merged[Number(btn.dataset.featureAlbum)];if(album)btn.onclick=()=>openAlbum(album);});
  }catch(e){
+  const saved=SPOTIFY_CATALOG_CACHE[a]||(()=>{try{return JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(a))||"[]");}catch(_){return [];}})();
+  if(saved.length&&!e.data?.ambiguous){
+   SPOTIFY_CATALOG_CACHE[a]=saved;
+   $("artistAlbums").innerHTML='<div class="release">Spotify gerade nicht erreichbar · gespeicherte Diskografie ('+saved.length+' Releases). Nächste Aktualisierung beim erneuten Öffnen.</div>'+saved.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks'+(x.label?' · Label: '+esc(x.label):'')+'</small></button>').join("");
+   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(saved[i]));
+   return;
+  }
   const matches=e.data?.matches||[];
   $("artistFeatures").innerHTML='<div class="release">'+(e.data?.ambiguous?"Mehrere Spotify-Profile gefunden. Bitte zuerst „Spotify-Profil auswählen / ändern“ verwenden.":esc(e.message||"Gastauftritte konnten nicht geladen werden."))+'</div>';
  }
@@ -636,8 +644,13 @@ async function loadAlbums(a,chosenArtistId=null){
   let path="/api/artist-releases?artist="+encodeURIComponent(a);
   if(savedId)path+="&artistId="+encodeURIComponent(savedId);
   const catalog=await api(path);
-  const unique=(catalog.items||[]).filter(x=>x.id&&x.name);
+  const fresh=(catalog.items||[]).filter(x=>x.id&&x.name);
+  const previous=SPOTIFY_CATALOG_CACHE[a]||(()=>{try{return JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(a))||"[]");}catch(_){return [];}})();
+  const byId=new Map();
+  [...previous,...fresh].forEach(item=>{if(item?.id)byId.set(item.id,item);});
+  const unique=[...byId.values()].sort((x,y)=>String(y.release_date||"").localeCompare(String(x.release_date||"")));
   SPOTIFY_CATALOG_CACHE[a]=unique;
+  try{localStorage.setItem(spotifyCatalogStorageKey(a),JSON.stringify(unique));}catch(_){};
   if(catalog.artist?.id){
    localStorage.setItem("rr-spotify-artist:"+a.toLowerCase(),catalog.artist.id);
    localStorage.setItem("rr-spotify-profile:"+a.toLowerCase(),JSON.stringify(catalog.artist));
@@ -781,6 +794,7 @@ async function runArtistCompare(){
   {key:"daily",label:"Tägliche Streams"},
   {key:"solo",label:"Solo"},
   {key:"featureTotal",label:"Als Feature"},
+  {key:"tracks",label:"Erfasste Songs"},
   {key:"mostStreamed",label:"Meistgestreamter Song · Streams"}
  ];
  const fmt=n=>n==null?"—":fmtCompactStreams(n);
@@ -789,6 +803,7 @@ async function runArtistCompare(){
   '<div class="compare-metric"><span>Tägliche Streams</span><b>'+fmt(d?.daily)+'</b></div>'+
   '<div class="compare-metric"><span>Solo</span><b>'+fmt(d?.solo)+'</b></div>'+
   '<div class="compare-metric"><span>Als Feature</span><b>'+fmt(d?.featureTotal)+'</b></div>'+
+  '<div class="compare-metric"><span>Erfasste Songs</span><b>'+compareDisplay(d?.tracks)+'</b></div>'+
   '<div class="compare-metric compare-most"><span>Meistgestreamter Song'+(mostStreamed[names.indexOf(name)]?.feature?' · Feature':'')+'</span><b>'+esc(mostStreamed[names.indexOf(name)]?.title||"—")+'</b><small>'+fmt(mostStreamed[names.indexOf(name)]?.streams)+'</small></div>'+
   '<div class="compare-note">'+(d?.updated?"Datenstand: "+esc(d.updated):"Keine Kworb-Daten verfügbar")+(d?._rr_cache?.stale?" · Gespeicherter älterer Stand":"")+'</div></div>';
  let html='<div class="compare-grid">'+card(a,data[0],"compare-a")+card(b,data[1],"compare-b")+'</div>';
