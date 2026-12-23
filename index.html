@@ -1538,18 +1538,18 @@ function rrRenderReleaseOrder(){
 async function rrStartReleaseOrder(){
  const artist=$("releaseOrderArtist").value,button=$("startReleaseOrder");button.disabled=true;$("releaseOrderStatus").textContent=rrGameLang("Lade bestätigte Veröffentlichungsdaten …","Loading verified release dates …");
  try{
-  const catalog=await rrLoadArtistGameCatalog(artist);
-  const items=catalog.filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.release_date));
-  if(items.length<4){$("releaseOrderStatus").textContent=rrGameLang("Für diesen Artist sind weniger als vier vollständige Release-Daten verfügbar.","Fewer than four complete release dates are available for this artist.");return;}
+  const id=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
+  const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(id?"&artistId="+encodeURIComponent(id):""));
+  const items=(data.items||[]).filter(item=>item.id&&item.name&&/^\\d{4}-\\d{2}-\\d{2}$/.test(String(item.release_date||""))&&["album","single","compilation"].includes(String(item.album_type||"").toLowerCase()));
+  if(items.length<4){$("releaseOrderStatus").textContent=rrGameLang("Für diesen Artist sind weniger als vier Veröffentlichungen mit vollständigem Datum verfügbar.","Fewer than four releases with complete dates are available for this artist.");return;}
   const key="rr-release-order-index:"+artist.toLowerCase(),offset=Number(localStorage.getItem(key)||0)||0;
-  const start=offset%Math.max(1,items.length-3),batch=items.slice(start,start+4);
-  if(batch.length<4)batch.push(...items.slice(0,4-batch.length));
-  localStorage.setItem(key,String((start+4)%items.length));
-  rrReleaseOrderItems=batch.map((item,index)=>({...item,type:item.tracks.length>6?"Album":"EP"}));
-  const order=rrReleaseOrderItems.slice().sort((a,b)=>a.release_date.localeCompare(b.release_date));
-  // Stable task rotation; only the order shown to the player is rearranged.
-  rrReleaseOrderItems=rrReleaseOrderItems.map((_,i)=>rrReleaseOrderItems[(i+1)%rrReleaseOrderItems.length]);
-  if(rrReleaseOrderItems.every((x,i)=>x.id===order[i].id))rrReleaseOrderItems.reverse();
+  const startIndex=offset%items.length,batch=[];
+  for(let n=0;n<items.length&&batch.length<4;n++)batch.push(items[(startIndex+n)%items.length]);
+  if(batch.length<4)throw Error(rrGameLang("Es konnten keine vier unterschiedlichen Releases zusammengestellt werden.","Could not assemble four distinct releases."));
+  localStorage.setItem(key,String((startIndex+4)%items.length));
+  rrReleaseOrderItems=batch.map(item=>({id:item.id,name:item.name,artist,release_date:item.release_date,type:item.rr_type||item.album_type}));
+  const rotated=rrReleaseOrderItems.slice();
+  rrReleaseOrderItems=rotated.slice(1).concat(rotated.slice(0,1));
   $("releaseOrderRound").textContent=String(rrReleaseOrderRound);$("releaseOrderScore").textContent=String(rrReleaseOrderScore);$("releaseOrderBest").textContent=localStorage.getItem("rr-release-order-best")||"0";
   $("releaseOrderResult").hidden=true;$("nextReleaseOrder").hidden=true;$("checkReleaseOrder").hidden=false;
   rrRenderReleaseOrder();rrShowNewGame("releaseOrderPlay");
@@ -1594,7 +1594,7 @@ function rrRenderTrackTask(){
  let rows=task.album.tracks.slice(),correct=rows[task.index];
  if(rrTrackMode==="missing")rows.splice(task.index,1);
  else{
-  const alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id));
+  const alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id||rrNormalizeSong(t.name)===rrNormalizeSong(x.name)));
   const wrong=alternatives[(task.index+task.album.tracks.length)%Math.max(1,alternatives.length)];
   if(!wrong){$("tracklistSetupStatus").textContent=rrGameLang("Für dieses Album fehlt ein sicherer Ersatzsong aus einem anderen Release.","No verified replacement song from another release is available for this album.");return;}
   task.wrong=wrong;rows[task.index]=wrong;
