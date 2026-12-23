@@ -15,6 +15,8 @@ assert.match(html,/\$\("gameBackToList"\)\.onclick=\(\)=>rrBackToGames\(\)/);
 assert.ok(html.includes('document.querySelectorAll("[data-newgame-back]").forEach(btn=>btn.onclick=()=>rrBackToGames());'));
 assert.match(html,/rrShowNewGame\("higherLowerPlay",true\)/);
 assert.match(html,/rrShowNewGame\("tracklistPlay",true\)/);
+assert.match(html,/id="gamePlayBackToList"/);
+assert.ok(html.includes('$("gamePlayBackToList").onclick=()=>rrBackToGames();'));
 assert.match(html,/grid-auto-rows:148px/);
 assert.match(html,/\.game-instructions,\.game-instructions \*\{color:#20231f!important\}/);
 assert.match(html,/@media\(min-width:1100px\)/);
