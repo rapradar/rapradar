@@ -621,7 +621,14 @@ async function searchKworbArtistProfiles(name, env, exactOnly = false) {
       delete snapshot.gapFilled;
       saved = await saveKworbSnapshot(env, snapshot);
     }
-    if (env.KWORB_KV) await env.KWORB_KV.put("kworb:checked:" + data.artistId,String(Date.now()));
+    if (env.KWORB_KV) {
+      await env.KWORB_KV.put("kworb:checked:" + data.artistId,String(Date.now()));
+      const registry = await env.KWORB_KV.get("registry:artist_ids","json") || [];
+      if (!registry.includes(data.artistId)) {
+        registry.push(data.artistId);
+        await env.KWORB_KV.put("registry:artist_ids",JSON.stringify(registry));
+      }
+    }
     const responseData = data.unchanged && !data.gapFilled ? (previous || data) : (saved.saved ? { ...data, unchanged:undefined, gapFilled:undefined } : (saved.previous || data));
     return { artist:name, exact:true, data:{ ...responseData, persistence:data.gapFilled ? "gaps_filled_same_date" : (data.unchanged ? "unchanged_date" : (saved.saved ? "updated" : "kept_newer_snapshot")) }, candidates:[] };
   }
@@ -758,6 +765,7 @@ async function scheduledKworbRefresh(env, controller) {
       failed++;
       resolution[name] = {status:"error",error:error?.message||String(error),checkedAt:new Date().toISOString()};
       console.error("Kworb artist discovery failed for "+name+": "+(error?.message||error));
+      if (String(error?.message||"").includes("Kworb-Künstlerverzeichnis")) break;
     }
     await new Promise(resolve=>setTimeout(resolve,1200));
   }
@@ -1004,8 +1012,10 @@ export default {
     try {
       if (url.pathname === "/api/health") {
         const ids = env.KWORB_KV ? (await env.KWORB_KV.get("registry:artist_ids","json") || []) : [];
+        const resolution = env.KWORB_KV ? (await env.KWORB_KV.get("registry:artist_resolution","json") || {}) : {};
+        const resolutionRows = Object.values(resolution);
         const releaseData = env.KWORB_KV ? await env.KWORB_KV.get("releases:calendar","json") : null;
-        return json({ ok:true, spotifyConfigured:!!(env.SPOTIFY_CLIENT_ID&&env.SPOTIFY_CLIENT_SECRET), aiConfigured:!!env.AI, aiProvider:env.AI?"Cloudflare Workers AI":null, kworbRegistered:ids.length, kworbLastFullCheck:env.KWORB_KV?await env.KWORB_KV.get("kworb:last-full-check"):null, releaseCount:releaseData?.items?.length||0, releaseCheckedAt:releaseData?.checkedAt||null },200,env);
+        return json({ ok:true, spotifyConfigured:!!(env.SPOTIFY_CLIENT_ID&&env.SPOTIFY_CLIENT_SECRET), aiConfigured:!!env.AI, aiProvider:env.AI?"Cloudflare Workers AI":null, kworbRegistered:ids.length, kworbExactMatches:resolutionRows.filter(x=>x.status==="exact").length, kworbNeedsReview:resolutionRows.filter(x=>["ambiguous","exact_unavailable","error"].includes(x.status)).length, kworbNoProfile:resolutionRows.filter(x=>x.status==="not_found").length, kworbLastFullCheck:env.KWORB_KV?await env.KWORB_KV.get("kworb:last-full-check"):null, releaseCount:releaseData?.items?.length||0, releaseCheckedAt:releaseData?.checkedAt||null },200,env);
       }
       if (url.pathname === "/api/releases" && request.method === "GET") {
         const data = env.KWORB_KV ? await env.KWORB_KV.get("releases:calendar","json") : null;
