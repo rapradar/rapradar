@@ -343,6 +343,7 @@ async function artistReleases(url, env) {
       total_tracks: count,
       artists: (item.artists || []).map(x => ({ id: x.id, name: x.name })),
       image: item.images?.[0]?.url || null,
+      label: item.label || null,
       spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
     };
   }).sort((a, b) => String(b.release_date).localeCompare(String(a.release_date)));
@@ -369,6 +370,7 @@ async function albumDetails(url, env) {
     rr_type: album.album_type === "album" ? "Album" : (album.total_tracks > 1 ? "EP / Single" : "Single"),
     artists: (album.artists || []).map(x => ({ id: x.id, name: x.name })),
     image: album.images?.[0]?.url || null,
+    label: album.label || null,
     spotify_url: album.external_urls?.spotify || ("https://open.spotify.com/album/" + album.id),
     tracks: tracks.map(track => ({
       id: track.id,
@@ -884,7 +886,7 @@ export default {
       if (url.pathname === "/api/artist-releases" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-releases", () => artistReleases(url, env), 12 * 60 * 60 * 1000);
       if (url.pathname === "/api/collaborations" && request.method === "GET") return await artistCollaborations(url, env);
       if (url.pathname === "/api/artist-features" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "artist-features", () => artistFeatures(url, env), 6 * 60 * 60 * 1000);
-      if (url.pathname === "/api/album" && request.method === "GET") return await albumDetails(url, env);
+      if (url.pathname === "/api/album" && request.method === "GET") return await cachedSpotifyEndpoint(url, env, "album-details", () => albumDetails(url, env), 90 * 24 * 60 * 60 * 1000);
       if (url.pathname === "/api/track" && request.method === "GET") return await trackDetails(url, env);
       if (url.pathname === "/api/chat" && request.method === "POST") return await aiChat(request, env);
       return json({ error: "Route nicht gefunden." }, 404, env);
