@@ -307,7 +307,7 @@ async function syncAllKworb(){
   const knownNames=new Set(jobs.map(x=>x.name));
   const unresolved=ARTISTS.filter(name=>!knownNames.has(name));
   let done=0,ok=0,failed=0,ambiguous=0,notFound=0;
-  const ambiguousNames=[],notFoundNames=[],matchedNames=[];
+  const ambiguousNames=[],notFoundNames=[],matchedNames=[],failedNames=[];
   status.textContent="Aktualisiere "+jobs.length+" bekannte Profile und suche automatisch nach "+unresolved.length+" weiteren Künstlern …";
   for(const job of jobs){
    status.textContent="Kworb-Aktualisierung "+(done+1)+"/"+(jobs.length+unresolved.length)+" · "+job.name+" …";
@@ -334,15 +334,15 @@ async function syncAllKworb(){
      localStorage.setItem("rr-kworb-candidates:"+name.toLowerCase(),JSON.stringify(result.candidates));
      ambiguous++;ambiguousNames.push(name);
     }else {notFound++;notFoundNames.push(name);}
-   }catch(error){failed++;if(cache[name])writeKworbCache(name,cache[name]);}
+   }catch(error){failed++;failedNames.push(name);if(cache[name])writeKworbCache(name,cache[name]);}
    done++;refreshArtistCardsFromStorage();
    if(done<jobs.length+unresolved.length)await new Promise(resolve=>setTimeout(resolve,900));
   }
-  localStorage.setItem("rr-kworb-last-sync-details",JSON.stringify({checkedAt:new Date().toISOString(),matchedNames,ambiguousNames,notFoundNames,failed}));
+  localStorage.setItem("rr-kworb-last-sync-details",JSON.stringify({checkedAt:new Date().toISOString(),matchedNames,ambiguousNames,notFoundNames,failedNames,failed}));
   status.textContent="Fertig: "+ok+" Artists mit Kworb-Daten · "+failed+" Abrufe fehlgeschlagen · "+ambiguous+" Profile unter Streams zur Auswahl · "+notFound+" ohne Treffer im Kworb-Verzeichnis. Vorhandene ältere Daten bleiben erhalten."
    +(notFoundNames.length?"\n\nOHNE TREFFER: "+notFoundNames.join(", "):"")
    +(ambiguousNames.length?"\n\nMEHRERE PROFILE – unter Streams auswählen: "+ambiguousNames.join(", "):"")
-   +(failed?"\n\nABRUFE FEHLGESCHLAGEN: "+failed:"");
+   +(failedNames.length?"\n\nABRUFE FEHLGESCHLAGEN: "+failedNames.join(", "):"");
   button.disabled=false;
  }
  function fmtStreams(n){return Number(n).toLocaleString("de-DE");}
