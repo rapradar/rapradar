@@ -553,6 +553,14 @@ async function fetchKworbById(artistId, previous = null) {
   data.artistId = artistId;
   data.kworbUrl = target;
   data.unchanged = unchanged;
+  if (unchanged && previous) {
+    const merged = { ...previous };
+    for (const field of ["total","lead","solo","featureTotal","daily","leadDaily","soloDaily","featureDaily","tracks","leadTracks","soloTracks","featureTracks"]) {
+      if (merged[field] == null && data[field] != null) merged[field] = data[field];
+    }
+    if (!Array.isArray(merged.songs) || merged.songs.length < Number(merged.tracks || 0)) merged.songs = data.songs;
+    return { ...merged, artistId, kworbUrl: target, unchanged: true, gapFilled: true, source: "Kworb" };
+  }
   return data;
 }
 
