@@ -1028,14 +1028,19 @@ function hlShuffle(items){
  return out;
 }
 function hlFreshRoundOrder(items){
- const key="rr-hl-last-round-v1:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();
- let last=[];
- try{last=JSON.parse(localStorage.getItem(key)||"[]");}catch(_){}
- let order=hlShuffle(items);
- if(order.length>2&&last.length>=2){
-  for(let tries=0;tries<24&&order[0]?.id===last[0]&&order[1]?.id===last[1];tries++)order=hlShuffle(items);
+ const key="rr-hl-recent-round-v2:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();
+ let recent=[];
+ try{recent=JSON.parse(localStorage.getItem(key)||"[]");if(!Array.isArray(recent))recent=[];}catch(_){}
+ const recentSet=new Set(recent.map(String));
+ const fresh=hlShuffle(items.filter(x=>!recentSet.has(String(x.id))));
+ const older=hlShuffle(items.filter(x=>recentSet.has(String(x.id))));
+ // Start with releases that have not appeared in the previous round's opening stretch.
+ // Every eligible album remains in the deck, and each appears at most once per round.
+ let order=fresh.length>=2?[...fresh,...older]:hlShuffle(items);
+ if(order.length>2&&recent.length>=2&&order[0]?.id===recent[0]&&order[1]?.id===recent[1]){
+  order=hlShuffle(order);
  }
- try{localStorage.setItem(key,JSON.stringify(order.slice(0,2).map(x=>x.id)));}catch(_){}
+ try{localStorage.setItem(key,JSON.stringify(order.slice(0,10).map(x=>String(x.id))));}catch(_){}
  return order;
 }
 function hlScreenFeedback(correct){
@@ -1122,7 +1127,7 @@ async function hlLoadAlbumPool(){
    const credit=String(x.rr_type||"").toLowerCase();
    return x.id&&type==="album"&&!credit.startsWith("feature")&&
     (Array.isArray(x.artists)?x.artists.some(a=>String(a.name||"").toLowerCase()===artist.toLowerCase()):true);
-  }).sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||""))).slice(0,5);
+  }).sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||"")));
   for(const item of albums){
    try{
     const data=await api("/api/album?id="+encodeURIComponent(item.id));
