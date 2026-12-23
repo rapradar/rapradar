@@ -12,7 +12,7 @@ assert.match(html,/data-open="concerts"/);
 assert.match(html,/function rrGoBack\(/);
 assert.match(html,/rrBackToGames\(\)\{rrShowNewGame\("gameHome",true\);\}/);
 assert.match(html,/\$\("gameBackToList"\)\.onclick=\(\)=>rrBackToGames\(\)/);
-assert.match(html,/data-newgame-back\]\)\.forEach\(btn=>btn\.onclick=\(\)=>rrBackToGames\(\)\)/);
+assert.match(html,/querySelectorAll\("\\[data-newgame-back\\]"\)\.forEach\(btn=>btn\.onclick=\(\)=>rrBackToGames\(\)\)/);
 assert.match(html,/rrShowNewGame\("higherLowerPlay",true\)/);
 assert.match(html,/rrShowNewGame\("tracklistPlay",true\)/);
 assert.match(html,/grid-auto-rows:148px/);
