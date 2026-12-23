@@ -449,34 +449,70 @@ function parseKworbPage(html) {
     rowsMissing: false
   };
 }
-async function kworbArtistData(url, env) {
-  const artistId = String(url.searchParams.get("artistId") || "");
-  if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
+async function fetchKworbById(artistId) {
   const target = "https://kworb.net/spotify/artist/" + artistId + "_songs.html";
-  const cacheKey = new Request(new URL("/__kworb_cache/" + artistId, url.origin).toString());
-  try {
-    const cached = await caches.default.match(cacheKey);
-    if (cached) {
-      const data = await cached.json();
-      return json({ ...data, cache: "24h" }, 200, env);
-    }
-  } catch (_) {}
   const response = await fetch(target, {
     headers: { "User-Agent": "RAP-RADAR/1.0 (artist statistics; contact via website)", "Accept": "text/html" }
   });
-  if (!response.ok) return json({ error: "Kworb ist gerade nicht erreichbar (HTTP " + response.status + "). Der bisherige Datenstand bleibt erhalten." }, 502, env);
+  if (!response.ok) throw new Error("Kworb HTTP " + response.status);
   const html = await response.text();
-  let data;
-  try { data = parseKworbPage(html); }
-  catch (error) { return json({ error: error.message || "Kworb-Daten konnten nicht gelesen werden." }, 502, env); }
+  const data = parseKworbPage(html);
   data.artistId = artistId;
   data.kworbUrl = target;
+  return data;
+}
+
+async function saveKworbSnapshot(env, data) {
+  if (!env.KWORB_KV) throw new Error("KWORB_KV-Binding fehlt.");
+  const key = "artist:" + data.artistId;
+  const previous = await env.KWORB_KV.get(key, "json");
+  // Never replace a newer snapshot with an older source page.
+  const toDate = value => {
+    const m = String(value || "").match(/^(\\d{2})\\.(\\d{2})\\.(\\d{4})$/);
+    return m ? Date.UTC(Number(m[3]), Number(m[2]) - 1, Number(m[1])) : 0;
+  };
+  if (previous?.updated && toDate(previous.updated) > toDate(data.updated)) return { saved: false, reason: "older_source", previous };
+  await env.KWORB_KV.put(key, JSON.stringify(data));
+  const registry = await env.KWORB_KV.get("registry:artist_ids", "json") || [];
+  if (!registry.includes(data.artistId)) {
+    registry.push(data.artistId);
+    await env.KWORB_KV.put("registry:artist_ids", JSON.stringify(registry));
+  }
+  return { saved: true, previous: previous || null };
+}
+
+async function kworbArtistData(url, env) {
+  const artistId = String(url.searchParams.get("artistId") || "");
+  if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
   try {
-    await caches.default.put(cacheKey, new Response(JSON.stringify(data), {
-      headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=86400" }
-    }));
-  } catch (_) {}
-  return json({ ...data, cache: "fresh" }, 200, env);
+    const data = await fetchKworbById(artistId);
+    const saved = await saveKworbSnapshot(env, data);
+    return json({ ...data, persistence: saved.saved ? "saved" : "kept_newer_snapshot", cache: "bypassed" }, 200, env);
+  } catch (error) {
+    const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json").catch(() => null) : null;
+    if (previous) return json({ ...previous, persistence: "previous_snapshot_kept", refreshError: error.message }, 200, env);
+    return json({ error: error.message || "Kworb-Daten konnten nicht geladen werden." }, 502, env);
+  }
+}
+
+async function scheduledKworbRefresh(env, controller) {
+  if (!env.KWORB_KV) {
+    console.error("KWORB_KV-Binding fehlt; geplanter Abruf übersprungen.");
+    return;
+  }
+  const ids = await env.KWORB_KV.get("registry:artist_ids", "json") || [];
+  for (const artistId of ids) {
+    if (!/^[A-Za-z0-9]{22}$/.test(artistId)) continue;
+    try {
+      const data = await fetchKworbById(artistId);
+      await saveKworbSnapshot(env, data);
+    } catch (error) {
+      console.error("Kworb refresh failed for " + artistId + ": " + (error?.message || error));
+      // Keep the last known-good KV snapshot untouched.
+    }
+    // Be polite to the public source and avoid burst requests.
+    await new Promise(resolve => setTimeout(resolve, 1200));
+  }
 }
 
 function findKworbTrack(trackId, kworbData) {
@@ -677,6 +713,9 @@ async function aiChat(request, env) {
 }
 
 export default {
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil(scheduledKworbRefresh(env, controller));
+  },
   async fetch(request, env) {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(env) });
     const url = new URL(request.url);
