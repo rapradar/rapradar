@@ -542,7 +542,7 @@ async function fetchKworbById(artistId, previous = null) {
   });
   if (!response.ok) throw new Error("Kworb HTTP " + response.status);
   const html = await response.text();
-  const dateMatch = html.match(/Last updated:\\s*(\\d{4})\\/(\\d{2})\\/(\\d{2})/i);
+  const dateMatch = html.match(/Last updated:\s*(\d{4})\/(\d{2})\/(\d{2})/i);
   if (!dateMatch) throw new Error("Kworb-Datum wurde nicht erkannt.");
   const sourceDate = dateMatch[3] + "." + dateMatch[2] + "." + dateMatch[1];
   const unchanged = previous?.updated === sourceDate;
@@ -660,8 +660,9 @@ async function scheduledKworbRefresh(env, controller) {
   for (const artistId of ids) {
     if (!/^[A-Za-z0-9]{22}$/.test(artistId)) continue;
     try {
-      const data = await fetchKworbById(artistId);
-      await saveKworbSnapshot(env, data);
+      const previous = await env.KWORB_KV.get("artist:" + artistId, "json");
+      const data = await fetchKworbById(artistId, previous);
+      if (!data.unchanged) await saveKworbSnapshot(env, data);
     } catch (error) {
       console.error("Kworb refresh failed for " + artistId + ": " + (error?.message || error));
       // Keep the last known-good KV snapshot untouched.
