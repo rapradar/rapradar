@@ -215,6 +215,31 @@ async function artistFeatures(url, env) {
     (track.artists || []).some(credit => credit.id === artist.id) &&
     !(track.album_artists || []).some(credit => credit.id === artist.id)
   );
+
+  // Jointly credited albums belong in Features as one album entry, not as
+  // dozens of individual guest tracks. The album page supplies its tracklist.
+  let albumNext = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album&market=DE&limit=10";
+  const ownAlbums = [];
+  let albumPages = 0;
+  while (albumNext && albumPages++ < 10) {
+    const page = await spotify(albumNext.replace("https://api.spotify.com/v1", ""), env);
+    ownAlbums.push(...(page.items || []));
+    albumNext = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+  }
+  const collaborationAlbums = [...new Map(ownAlbums
+    .filter(item => item.id && item.album_type === "album" &&
+      (item.artists || []).some(credit => credit.id === artist.id) &&
+      (item.artists || []).length >= 2 && (item.artists || []).length <= 3)
+    .map(item => [item.id, {
+      id: item.id, name: item.name, album_type: item.album_type,
+      rr_type: "Kollabo-Album", release_date: item.release_date,
+      release_date_precision: item.release_date_precision,
+      total_tracks: Number(item.total_tracks || 0),
+      artists: (item.artists || []).map(x => ({ id: x.id, name: x.name })),
+      image: item.images?.[0]?.url || null,
+      spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
+    }])).values()]
+    .sort((a, b) => String(b.release_date || "").localeCompare(String(a.release_date || "")));
   const albums = new Map();
   for (const track of guestTracks) {
     const key = track.album_id || track.id;
@@ -233,7 +258,8 @@ async function artistFeatures(url, env) {
     checked_tracks: tracks.length,
     found_tracks: guestTracks.length,
     albums: [...albums.values()].sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||""))),
-    note: "Gefundene Gastauftritte aus bis zu 50 Spotify-Suchtreffern. Nicht garantiert vollständig."
+    collaboration_albums: collaborationAlbums,
+    note: "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig."
   }, 200, env);
 }
 
