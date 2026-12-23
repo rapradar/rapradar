@@ -1246,7 +1246,7 @@ async function hlRenderCard(side,item){
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
- if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else{audit.hidden=true;audit.innerHTML="";}
+ if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const sources=hlKworbSources(),rows=hlSelected.reduce((sum,name)=>sum+(Array.isArray(sources[name]?.songs)?sources[name].songs.length:0),0);audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+hlPool.length+" spielbare Songs · "+rows+" Kworb-Zeilen geprüft · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
  const missing=$("gameLeftMissing");
  if(hlLeft.kind==="album"&&hlLeft.missingTracks?.length){
   missing.innerHTML='<b>Nicht gelistet ('+hlLeft.missingTracks.length+'/'+hlLeft.trackCount+')</b>'+hlLeft.missingTracks.map(name=>'<span>'+esc(name)+'</span>').join("");
@@ -1258,7 +1258,7 @@ async function hlShowPair(){
  $("gameRightStreams").textContent="?";
  $("gameResult").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
- $("gameQuestion").textContent=hlMode==="single"?"Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
+ $("gameQuestion").textContent=hlMode==="single"?"Song-Duell "+hlIndex.toLocaleString("de-DE")+" von "+Math.max(1,hlPool.length-1).toLocaleString("de-DE")+" · Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
 }
 function hlUpdateBest(){
  if(hlStreak>hlBest)hlBest=hlStreak;
