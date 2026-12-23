@@ -152,7 +152,15 @@ const KWORB={
   "Don Toliver":"https://kworb.net/spotify/artist/4Gso3d4CscCijv0lmajZWs_songs.html",
   "Drake":"https://kworb.net/spotify/artist/3TVXtAsR1Inumwj472S9r4_songs.html",
   "PARTYNEXTDOOR":"https://kworb.net/spotify/artist/2HPaUgqeutzr3jx5a9WyDV_songs.html",
-  "Benno!":"https://kworb.net/spotify/artist/1EZIni3W4CmC2bTy75Q053_songs.html"
+  "Benno!":"https://kworb.net/spotify/artist/1EZIni3W4CmC2bTy75Q053_songs.html",
+  "Kalim":"https://kworb.net/spotify/artist/2NJWI8byqTSqDaJRnqJY2z_songs.html",
+  "Amo":"https://kworb.net/spotify/artist/3F2BUPEkX9IDaRYAeJN0Gh_songs.html",
+  "Lolito":"https://kworb.net/spotify/artist/76LT1zhDz5oUDEwc8RQmBm_songs.html",
+  "Boondawg":"https://kworb.net/spotify/artist/46RrxZVxLkgEbraenPAmbz_songs.html",
+  "Marlo":"https://kworb.net/spotify/artist/6ioU7VVUMpOhlsD1b9A4xP_songs.html",
+  "Pepino":"https://kworb.net/spotify/artist/0lE1by0S3JE5W2BrEopkUh.html",
+  "Idolinjo":"https://kworb.net/spotify/artist/7slJ8mgbVwvyPEzQMJ5qYO.html",
+  "Sampagne":"https://kworb.net/spotify/artist/7vohy1W7YNLxHynG44UFjS_songs.html"
 };
 let artistNow="",albumNow=null,albumReturn="artist";
 // Spotify und KI werden sicher ueber einen separaten Backend-Endpunkt bereitgestellt.
@@ -416,6 +424,9 @@ function renderJazeekStreams(filter=""){
  const d=KWORB_STREAMS[artistNow];
  if(!d){renderKworbCandidates(artistNow);return;}
  const q=norm(filter);
+ const updatedMatch=String(d.updated||'').match(/^(\d{4})[/-](\d{2})[/-](\d{2})$/);
+ const updatedAgeDays=updatedMatch?Math.floor((Date.now()-Date.UTC(Number(updatedMatch[1]),Number(updatedMatch[2])-1,Number(updatedMatch[3])))/86400000):0;
+ const sourceIsOld=updatedAgeDays>120;
  const rows=d.songs.filter(x=>!q||norm(x.title).includes(q));
  const fmtB=n=>n==null?'—':(n>=1000000000?(n/1000000000).toFixed(3).replace('.',',')+' Mrd.':n>=1000000?(n/1000000).toFixed(1).replace('.',',')+' Mio.':fmtStreams(n));
  const songRows=rows.map((x,i)=>`<div class="stream-row"><div><b>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.title)} ↗</a>`:esc(x.title)}</b>${x.feature?'<span class="stream-tag">Feature</span>':''}<small>${x.feature?'Als Feature / Gastinterpret gelistet':'Als Hauptinterpret gelistet'}</small></div><div class="stream-count">${fmtStreams(x.streams)}<small>${x.daily==null?'Tageswert nicht angegeben':fmtStreams(x.daily)+' täglich'}</small></div></div>`).join("");
@@ -426,6 +437,7 @@ function renderJazeekStreams(filter=""){
   <div class="stream-stat"><b class="kworb-date">${esc(d.updated).replace(/^(\d{2}\.\d{2}\.)(\d{4})$/, "$1<span>$2</span>")}</b><small>Letztes Update</small></div>
  </div>
  <div class="stream-note">${d.outdated?'<b>AKTUELLERE DATEN SIND NICHT VERFÜGBAR (STAND 2025).</b> · ':''}Spotify-Streams laut Kworb · ${d.live?'automatisch geladen':'Snapshot'} vom ${esc(d.updated)}. Tageswerte sind Momentaufnahmen und nicht live.</div>
+ <div class="stream-note">${sourceIsOld?'<b>HINWEIS: Der Kworb-Datenstand ist älter als 120 Tage. Neuere Veröffentlichungen können fehlen; die Songliste ist nicht vollständig.</b>':''}</div>
  <div class="stream-summary">
   <div class="stream-stat"><b>${fmtB(d.lead)}</b><small>Als Lead</small></div>
   <div class="stream-stat"><b>${fmtB(d.solo)}</b><small>Solo</small></div>
