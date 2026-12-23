@@ -960,6 +960,21 @@ function hlTrackId(row){
  const match=String(row.url||row.spotify_url||"").match(/track\/([A-Za-z0-9]+)/);
  return match?match[1]:null;
 }
+async function hlEnsureSelectedKworbSources(){
+ for(const artist of hlSelected){
+  const current=hlKworbSources()[artist];
+  if(current?.songs?.some(row=>hlTrackId(row)&&Number(row.streams)>0))continue;
+  const id=artistSpotifyId(artist);
+  if(!id)continue;
+  try{
+   const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
+   if(Array.isArray(data.songs)&&data.songs.length){
+    KWORB_STREAMS[artist]=data;
+    writeKworbCache(artist,{...data,artistId:id,live:!data.refreshError});
+   }
+  }catch(_){}
+ }
+}
 function hlBuildSinglePool(){
  const sources=hlKworbSources(),map=new Map();
  for(const artist of hlSelected){
@@ -1079,6 +1094,7 @@ async function startHigherLower(){
  const button=$("startHigherLower");button.disabled=true;button.textContent="Daten werden vorbereitet …";
  $("gameSetupStatus").textContent=hlMode==="single"?"Suche exakte Song-Streamdaten …":"Prüfe Album-Tracklists und vollständige Streamzuordnung …";
  try{
+  await hlEnsureSelectedKworbSources();
   let pool;
   if(hlMode==="single")pool=hlBuildSinglePool();
   else{
