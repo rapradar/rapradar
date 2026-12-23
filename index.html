@@ -776,10 +776,13 @@ async function runArtistCompare(){
  const ids=[artistSpotifyId(a),artistSpotifyId(b)];
  const names=[a,b],data=[KWORB_STREAMS[a]||readKworbCache(a),KWORB_STREAMS[b]||readKworbCache(b)];
  for(let i=0;i<2;i++){
-  if((!data[i]||data[i].total==null)&&ids[i]){
+  if(ids[i]){
    try{
     const fetched=await api("/api/kworb?artistId="+encodeURIComponent(ids[i]));
-    if(fetched.songs?.length&&fetched.total!=null){data[i]=fetched;KWORB_STREAMS[names[i]]=fetched;writeKworbCache(names[i],{...fetched,artistId:ids[i],live:!fetched.refreshError});}
+    if(fetched.songs?.length&&fetched.total!=null){
+     data[i]=fetched;KWORB_STREAMS[names[i]]=fetched;
+     writeKworbCache(names[i],{...fetched,artistId:ids[i],live:!fetched.refreshError});
+    }
    }catch(_){}
   }
  }
