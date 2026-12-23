@@ -647,7 +647,13 @@ async function kworbArtistData(url, env) {
   if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
   try {
     const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json") : null;
+    const checkedKey = "kworb:checked:" + artistId;
+    const lastChecked = env.KWORB_KV ? Number(await env.KWORB_KV.get(checkedKey) || 0) : 0;
+    if (previous && lastChecked && Date.now() - lastChecked < 48 * 60 * 60 * 1000) {
+      return json({ ...previous, persistence: "cached_within_48h", cache: "scheduled_check_window" }, 200, env);
+    }
     const data = await fetchKworbById(artistId, previous);
+    if (env.KWORB_KV) await env.KWORB_KV.put(checkedKey,String(Date.now()));
     if (data.unchanged) return json({ ...data, persistence: "unchanged_date", cache: "kworb_date_checked" }, 200, env);
     const saved = await saveKworbSnapshot(env, data);
     const responseData = saved.saved ? data : (saved.previous || data);
@@ -713,7 +719,7 @@ async function scheduledJobs(controller, env) {
     const last = Number(await env.KWORB_KV.get("kworb:last-full-check") || 0);
     if (Date.now()-last >= 48*60*60*1000) {
       const result = await scheduledKworbRefresh(env,controller);
-      if (result.failed === 0 && result.checked > 0) await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
+      if (result.failed === 0 && result.total > 0) await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
       else console.error("Kworb run incomplete; retrying on next daily 01:00 Berlin trigger.",result);
     }
   }
@@ -731,10 +737,14 @@ async function scheduledKworbRefresh(env, controller) {
   let failed = 0, checked = 0, changed = 0;
   for (const artistId of ids) {
     if (!/^[A-Za-z0-9]{22}$/.test(artistId)) { failed++; continue; }
+    const checkedKey = "kworb:checked:" + artistId;
+    const lastChecked = Number(await env.KWORB_KV.get(checkedKey) || 0);
+    if (lastChecked && Date.now()-lastChecked < 48*60*60*1000) continue;
     checked++;
     try {
       const previous = await env.KWORB_KV.get("artist:" + artistId, "json");
       const data = await fetchKworbById(artistId, previous);
+      await env.KWORB_KV.put(checkedKey,String(Date.now()));
       if (!data.unchanged) { await saveKworbSnapshot(env, data); changed++; }
     } catch (error) {
       failed++;
