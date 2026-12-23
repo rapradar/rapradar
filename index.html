@@ -1142,7 +1142,7 @@ async function hlLoadAlbumPool(){
    const path="/api/artist-releases?artist="+encodeURIComponent(artist)+(artistId?"&artistId="+encodeURIComponent(artistId):"")+"&catalogVersion=5";
    const result=await api(path);
    if(Array.isArray(result.items)&&result.items.length){
-    catalog=result.items.filter(x=>x.id&&x.name);catalogFresh=true;
+    catalog=result.items.filter(x=>x.id&&x.name);catalogFresh=result.catalog_complete!==false;
     if(result.artist?.id){artistId=result.artist.id;localStorage.setItem("rr-spotify-artist:"+artist.toLowerCase(),artistId);}
     SPOTIFY_CATALOG_CACHE[artist]=catalog;
     try{localStorage.setItem(spotifyCatalogStorageKey(artist),JSON.stringify(catalog));}catch(_){}
@@ -1163,14 +1163,14 @@ async function hlLoadAlbumPool(){
    ):!credit.startsWith("feature");
    return x.id&&albumOrEP&&isPrimary&&!credit.startsWith("feature");
   });
-  const seen=new Set(),artistAudit={artist,checked:0,playable:0,missing:0,missingTitles:[],stale:!catalogFresh};
+  const seen=new Set(),artistAudit={artist,checked:0,playable:0,missing:0,missingTitles:[],stale:!catalogFresh,incomplete:!catalogFresh};
   for(const item of eligible){
    if(seen.has(String(item.id)))continue;seen.add(String(item.id));artistAudit.checked++;
    try{
     // Always inspect the actual album tracklist, even when Kworb has an album total.
     const data=await api("/api/album?id="+encodeURIComponent(item.id));
     const tracks=Array.isArray(data.tracks)?data.tracks:[];
-    const expected=tracks.length||Number(item.total_tracks)||0;
+    const expected=Number(data.total_tracks)||tracks.length||Number(item.total_tracks)||0;
     if(!expected){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (Trackliste fehlt)");continue;}
     const albumArtists=Array.isArray(data.artists)?data.artists:[];
     if(albumArtists.length&&!albumArtists.some(a=>
@@ -1189,6 +1189,7 @@ async function hlLoadAlbumPool(){
      else missing.push(track.name||"Unbekannter Song");
     }
     const coverage=expected?matched/expected:0;
+    if(tracks.length<expected)missing.push((expected-tracks.length)+" weitere Tracks konnten von Spotify nicht geladen werden");
     if(coverage<MIN_COVERAGE){
      artistAudit.missing++;
      artistAudit.missingTitles.push(item.name+" ("+matched+"/"+expected+" Songs, "+Math.round(coverage*100)+"%)");
@@ -1251,7 +1252,7 @@ async function hlRenderCard(side,item){
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
- if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.stale?"*":"")).join(" · ");}else{audit.hidden=true;audit.innerHTML="";}
+ if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else{audit.hidden=true;audit.innerHTML="";}
  const missing=$("gameLeftMissing");
  if(hlLeft.kind==="album"&&hlLeft.missingTracks?.length){
   missing.innerHTML='<b>Nicht gelistet ('+hlLeft.missingTracks.length+'/'+hlLeft.trackCount+')</b>'+hlLeft.missingTracks.map(name=>'<span>'+esc(name)+'</span>').join("");
@@ -1330,7 +1331,7 @@ async function startHigherLower(){
    hlPairs=hlBuildAlbumPairs(hlPool);
    if(!hlPairs.length){$("gameSetupStatus").textContent="Es konnten keine Album-Paarungen gebildet werden.";return;}
    hlIndex=0;[hlLeft,hlRight]=hlPairs[0];
-   const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.stale?" (gespeicherte Diskografie)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
+   const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
   }else{
    hlPool=hlFreshRoundOrder(hlPool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;
   }
