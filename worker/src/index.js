@@ -568,7 +568,7 @@ function normalizeKworbArtistName(value) {
   return decodeKworbText(value).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 
-async function searchKworbArtistProfiles(name, env) {
+async function searchKworbArtistProfiles(name, env, exactOnly = false) {
   const query = normalizeKworbArtistName(name);
   if (!query) throw new Error("Künstlername fehlt.");
   let directory = env.KWORB_KV ? await env.KWORB_KV.get("directory:kworb-artists", "json") : null;
@@ -589,6 +589,7 @@ async function searchKworbArtistProfiles(name, env) {
     if (env.KWORB_KV) await env.KWORB_KV.put("directory:kworb-artists", JSON.stringify(directory), { expirationTtl: 86400 });
   }
   const exact = directory.artists.filter(item => normalizeKworbArtistName(item.name) === query);
+  if (exactOnly && exact.length !== 1) return { artist:name, exact:false, resolution:exact.length ? "ambiguous" : "not_found", candidates:[] };
   const pool = exact.length ? exact : (query.length >= 4 ? directory.artists
     .map(item => ({ ...item, score: normalizeKworbArtistName(item.name).includes(query) ? 1 : 0 }))
     .filter(item => item.score)
@@ -613,9 +614,16 @@ async function searchKworbArtistProfiles(name, env) {
   if (exact.length === 1 && candidates[0]?.data) {
     const data = candidates[0].data;
     const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + data.artistId, "json") : null;
-    const saved = data.unchanged ? { saved: false, previous } : await saveKworbSnapshot(env, data);
-    const responseData = data.unchanged ? data : (saved.saved ? data : (saved.previous || data));
-    return { artist: name, exact: true, data: { ...responseData, persistence: data.unchanged ? "unchanged_date" : (saved.saved ? "updated" : "kept_newer_snapshot") }, candidates: [] };
+    let saved = { saved:false, previous };
+    if (!data.unchanged || data.gapFilled) {
+      const snapshot = { ...data };
+      delete snapshot.unchanged;
+      delete snapshot.gapFilled;
+      saved = await saveKworbSnapshot(env, snapshot);
+    }
+    if (env.KWORB_KV) await env.KWORB_KV.put("kworb:checked:" + data.artistId,String(Date.now()));
+    const responseData = data.unchanged && !data.gapFilled ? (previous || data) : (saved.saved ? { ...data, unchanged:undefined, gapFilled:undefined } : (saved.previous || data));
+    return { artist:name, exact:true, data:{ ...responseData, persistence:data.gapFilled ? "gaps_filled_same_date" : (data.unchanged ? "unchanged_date" : (saved.saved ? "updated" : "kept_newer_snapshot")) }, candidates:[] };
   }
   return { artist: name, exact: exact.length > 0, candidates: candidates.map(({ data, ...candidate }) => candidate) };
 }
@@ -668,6 +676,7 @@ async function kworbArtistData(url, env) {
   }
 }
 
+const KWORB_ARTIST_ALIASES = { "YC":"Yc (DEU)" };
 const RELEASE_ARTISTS = ["Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR","CAVE","Dorian","Jamin","Ché Salah"];
 function releaseText(html) {
   return String(html || "").replace(/<script[\s\S]*?<\/script>/gi," ").replace(/<style[\s\S]*?<\/style>/gi," ").replace(/<[^>]+>/g," ").replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/&quot;/gi,'"').replace(/&#0?39;|&apos;/gi,"'").replace(/&uuml;/gi,"ü").replace(/&auml;/gi,"ä").replace(/&ouml;/gi,"ö").replace(/&Uuml;/gi,"Ü").replace(/&Auml;/gi,"Ä").replace(/&Ouml;/gi,"Ö").replace(/&szlig;/gi,"ß").replace(/\s+/g," ").trim();
@@ -734,10 +743,26 @@ async function scheduledJobs(controller, env) {
 async function scheduledKworbRefresh(env, controller) {
   if (!env.KWORB_KV) {
     console.error("KWORB_KV-Binding fehlt; geplanter Abruf übersprungen.");
-    return;
+    return {checked:0,failed:1,changed:0,total:0};
   }
-  const ids = await env.KWORB_KV.get("registry:artist_ids", "json") || [];
   let failed = 0, checked = 0, changed = 0;
+  const resolution = await env.KWORB_KV.get("registry:artist_resolution","json") || {};
+  for (const name of RELEASE_ARTISTS) {
+    try {
+      const lookupName = KWORB_ARTIST_ALIASES[name] || name;
+      const result = await searchKworbArtistProfiles(lookupName,env,true);
+      resolution[name] = result.exact && result.data
+        ? {status:"exact",artistId:result.data.artistId,kworbName:lookupName,updated:result.data.updated||null,checkedAt:new Date().toISOString()}
+        : {status:result.resolution||"exact_unavailable",checkedAt:new Date().toISOString()};
+    } catch (error) {
+      failed++;
+      resolution[name] = {status:"error",error:error?.message||String(error),checkedAt:new Date().toISOString()};
+      console.error("Kworb artist discovery failed for "+name+": "+(error?.message||error));
+    }
+    await new Promise(resolve=>setTimeout(resolve,1200));
+  }
+  await env.KWORB_KV.put("registry:artist_resolution",JSON.stringify(resolution));
+  const ids = await env.KWORB_KV.get("registry:artist_ids", "json") || [];
   for (const artistId of ids) {
     if (!/^[A-Za-z0-9]{22}$/.test(artistId)) { failed++; continue; }
     const checkedKey = "kworb:checked:" + artistId;
