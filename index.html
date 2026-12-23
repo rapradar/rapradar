@@ -268,7 +268,7 @@ function renderKworbCandidates(a){
 async function loadKworbLive(a){
  const host=$("artistStreams");
  const cached=readKworbCache(a);
- if(!KWORB_STREAMS[a]&&cached?.songs?.length)KWORB_STREAMS[a]={...cached,live:false};
+ if(cached?.songs?.length&&(!KWORB_STREAMS[a]||kworbDateStamp(cached.updated)>=kworbDateStamp(KWORB_STREAMS[a].updated)))KWORB_STREAMS[a]={...cached,live:false};
  const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase())||KWORB[a]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
  if(!id){if(KWORB_STREAMS[a])renderJazeekStreams();else renderKworbCandidates(a);return;}
  if(KWORB_STREAMS[a])renderJazeekStreams();
@@ -293,6 +293,13 @@ async function loadKworbLive(a){
 }
 const KWORB_CACHE_KEY="rr-kworb-stats-v1";
 function readKworbCache(name){try{return JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}")[name]||null;}catch(_){return null;}}
+function kworbDateStamp(value){
+ const text=String(value||"");
+ let m=text.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
+ if(m)return Date.UTC(Number(m[3]),Number(m[2])-1,Number(m[1]));
+ m=text.match(/^(\d{4})[/-](\d{2})[/-](\d{2})$/);
+ return m?Date.UTC(Number(m[1]),Number(m[2])-1,Number(m[3])):0;
+}
 function refreshArtistCardsFromStorage(){
  let rows=[];try{rows=JSON.parse(localStorage.getItem("rr-spotify-directory-v2")||"[]");}catch(_){}
  const byName=new Map(rows.map(x=>[norm(x.name),x]));
