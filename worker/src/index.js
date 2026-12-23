@@ -229,7 +229,7 @@ async function artistFeatures(url, env) {
   const collaborationAlbums = [...new Map(ownAlbums
     .filter(item => item.id && item.album_type === "album" &&
       (item.artists || []).some(credit => credit.id === artist.id) &&
-      (item.artists || []).length >= 2 && (item.artists || []).length <= 3)
+      (item.artists || []).length >= 2 && (item.artists || []).length <= 4)
     .map(item => [item.id, {
       id: item.id, name: item.name, album_type: item.album_type,
       rr_type: "Kollabo-Album", release_date: item.release_date,
