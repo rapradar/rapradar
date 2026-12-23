@@ -477,7 +477,7 @@ async function searchKworbArtistProfiles(name, env) {
     if (!response.ok) throw new Error("Kworb-Künstlerverzeichnis HTTP " + response.status);
     const html = await response.text();
     const artists = [];
-    const pattern = /<a\b[^>]*href=["'](?:https?:\/\/kworb\.net)?\/spotify\/artist\/([A-Za-z0-9]{22})(?:_songs)?\.html[^"']*["'][^>]*>([\s\S]*?)<\/a>/gi;
+    const pattern = /<a\b[^>]*href=["'](?:https?:\/\/(?:www\.)?kworb\.net)?\/?(?:spotify\/)?artist\/([A-Za-z0-9]{22})(?:_songs)?\.html[^"']*["'][^>]*>([\s\S]*?)<\/a>/gi;
     for (const match of html.matchAll(pattern)) {
       const artistName = decodeKworbText(match[2]);
       if (artistName) artists.push({ id: match[1], name: artistName });
