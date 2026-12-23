@@ -1,0 +1,18 @@
+{
+  "name": "RAP RADAR",
+  "short_name": "RAP RADAR",
+  "description": "Dein persönlicher Deutschrap Release- und Artist-Radar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9e7df",
+  "theme_color": "#30382f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
