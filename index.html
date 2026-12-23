@@ -1540,7 +1540,7 @@ async function rrStartReleaseOrder(){
  try{
   const id=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
   const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(id?"&artistId="+encodeURIComponent(id):""));
-  const items=(data.items||[]).filter(item=>item.id&&item.name&&/^\\d{4}-\\d{2}-\\d{2}$/.test(String(item.release_date||""))&&["album","single","compilation"].includes(String(item.album_type||"").toLowerCase()));
+  const items=(data.items||[]).filter(item=>item.id&&item.name&&!String(item.rr_type||"").toLowerCase().startsWith("feature")&&/^\\d{4}-\\d{2}-\\d{2}$/.test(String(item.release_date||""))&&["album","single","compilation"].includes(String(item.album_type||"").toLowerCase()));
   if(items.length<4){$("releaseOrderStatus").textContent=rrGameLang("Für diesen Artist sind weniger als vier Veröffentlichungen mit vollständigem Datum verfügbar.","Fewer than four releases with complete dates are available for this artist.");return;}
   const key="rr-release-order-index:"+artist.toLowerCase(),offset=Number(localStorage.getItem(key)||0)||0;
   const startIndex=offset%items.length,batch=[];
