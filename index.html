@@ -143,8 +143,11 @@ footer{border-color:#363941;color:#969ba3;font-size:11px}
 <script src="./config.js"></script>
 <script>
 const SPOTIFY_CATALOG_CACHE={};
-const ARTISTS=["CAVE","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
+const ARTISTS=["CAVE","Ché Salah","Dorian","Jamin","Jazeek","Kane","Milano","Saliou","Shindy","Kalim","Lolito","Sean OK","Pashanim","Noe Jr","Sosa La M","YC","Thizzy52","Luciano","Reezy","PaulK","Amo","Aymen","Nimo","Boondawg","Benno!","Pajel","Pepino","Marlo","Idolinjo","Billa Joe","Faroon","Summer Cem","Sampagne","Dardan","Azet","Drake","Don Toliver","PARTYNEXTDOOR"];
 const ARTIST_BIOS={
+"Ché Salah":{text:"Ché Salah ist ein deutscher Rapper aus dem Umfeld von Nimo und Moonboys Entertainment. Seine Veröffentlichungen erscheinen bei Epic; Sony Music führt Epic als Label.",source:"https://www.sonymusic.de/artist/che-salah/"},
+"Dorian":{text:"Dorian ist ein deutscher Rapper. Sony Music führt ihn bei GOLD LEAGUE; Veröffentlichungen wie „Gold & Eis“ erschienen unter Lizenz von RCA und GOLD LEAGUE.",source:"https://www.sonymusic.de/artist/dorian/"},
+"Jamin":{text:"Jamin verbindet Deutschrap und melodischen R&B. Er gehört zum Künstlerumfeld von Hypnotize Entertainment; frühere Veröffentlichungen erschienen auch bei Good Kid Records.",source:"https://hypnotize-entertainment.de/"},
 "CAVE":{text:"CAVE gehört zu den neueren Namen in deiner RAP-RADAR-Auswahl. Das Profil bündelt seine Musik und Veröffentlichungen; belastbare öffentliche Angaben zu Karrierebeginn und Durchbruch sind derzeit noch knapp.",source:""},
 "Jazeek":{text:"Jazeek heißt mit bürgerlichem Namen Jacek Obren Savic und wurde in Aachen geboren. Sein Sound verbindet melodischen Rap und Pop mit Contemporary R&B, Trap, Dancehall und Afrobeats; prägend sind seine weiche, markante Stimme und die eingängigen Hooks. 2021 gelang ihm mit „Blunt für dich“ der Durchbruch, später folgten die Nummer-eins-Alben „Ninetynine“ und „Most Valuable Playa“.",source:"https://www1.wdr.de/kultur/stars/jazeek-aachen-rapper-100.amp"},
 "Kane":{text:"Der Berliner Rapper aus Kreuzberg verbindet raue Straßenrap-Themen mit einer auffällig melodischen, sanften Stimme. Sein Sound lebt vom Kontrast zwischen harten Alltagserzählungen, dunklen Trap-Produktionen und emotionalen, fast gesungenen Passagen.",source:"https://www.fourmusic.com/artists/kane"},
@@ -197,6 +200,9 @@ const KWORB={
   "Sean OK":"https://kworb.net/spotify/artist/1bsrTaW6CckCpXMVCVRD2y_songs.html",
   "Thizzy52":"https://kworb.net/spotify/artist/1dVKBw8iMPpS1almxwIVI3_songs.html",
   "CAVE":"https://kworb.net/spotify/artist/2LAMcjEMXfL8mWohcAkCF9_songs.html",
+  "Dorian":"https://kworb.net/spotify/artist/3Wxidvy1joh0HaRNyvpIdb_songs.html",
+  "Jamin":"https://kworb.net/spotify/artist/742hF8NzfLAfwg7pwSh1x9_songs.html",
+  "Ché Salah":"https://kworb.net/spotify/artist/6WOkXoxrbPnZXLHVcNqJCT_songs.html",
   "Luciano":"https://kworb.net/spotify/artist/3CJKkU0XuElRT1z8rEtIYg_songs.html",
   "Don Toliver":"https://kworb.net/spotify/artist/4Gso3d4CscCijv0lmajZWs_songs.html",
   "Drake":"https://kworb.net/spotify/artist/3TVXtAsR1Inumwj472S9r4_songs.html",
@@ -669,7 +675,7 @@ async function openAlbum(a){
  $("albumTotal").textContent="Nicht verfügbar";$("streamDate").textContent="";$("streamNote").textContent="";show("album");
  try{
   const d=await api("/api/album?id="+encodeURIComponent(a.id));
-  Object.assign(a,{name:d.name||a.name,artists:d.artists||a.artists||[],release_date:d.release_date||a.release_date,total_tracks:d.total_tracks||a.total_tracks,rr_type:d.rr_type||a.rr_type,image:d.image||a.image,spotify_url:d.spotify_url||a.spotify_url});
+  Object.assign(a,{name:d.name||a.name,artists:d.artists||a.artists||[],release_date:d.release_date||a.release_date,total_tracks:d.total_tracks||a.total_tracks,rr_type:d.rr_type||a.rr_type,image:d.image||a.image,spotify_url:d.spotify_url||a.spotify_url,label:d.label||a.label||null});
   $("albumTitle").textContent=a.name||"Release";
   $("albumMeta").textContent=(a.artists||[]).map(x=>x.name).join(", ")+" · "+(a.release_date||"Datum nicht verfügbar");
   $("albumCover").innerHTML=a.image?'<img src="'+esc(a.image)+'" alt="">':"";
