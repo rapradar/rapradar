@@ -183,11 +183,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .game-instructions{margin:14px 0;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#eeede7;color:var(--ink);font-size:11px;line-height:1.55}.game-instructions ol{margin:7px 0;padding-left:19px}.game-instructions li{margin:3px 0}.game-instructions small{display:block;color:var(--muted);margin-top:7px}.game-native-select{width:100%;min-height:43px;border:1px solid var(--line);border-radius:10px;background:#fffefa;color:var(--ink);padding:10px 12px;font:inherit;font-size:12px}.game-score-strip{display:flex;justify-content:space-between;gap:7px;margin:14px 0;padding:10px;border:1px solid var(--line);border-radius:11px;background:#eeede7;font-size:9px;color:var(--muted)}.game-score-strip b{display:block;color:var(--ink);font-size:16px}.order-list{display:grid;gap:8px;margin:14px 0}.order-row{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid var(--line);border-radius:11px;background:#fffefa}.order-row .order-pos{width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:#eeede7;font-weight:800;font-size:10px}.order-row .order-meta{flex:1;min-width:0}.order-row b,.order-row small{display:block}.order-row b{font-size:12px}.order-row small{font-size:10px;color:var(--muted)}.order-row button{border:1px solid var(--line);border-radius:7px;background:#f8f7f2;color:var(--ink);width:32px;height:32px;font-size:15px}.tracklist-game-list{display:grid;gap:6px;margin:12px 0}.tracklist-row{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid var(--line);border-radius:9px;background:#fffefa;color:var(--ink);font-size:11px;text-align:left;width:100%}.tracklist-row .track-no{color:var(--muted);width:20px}.tracklist-row.selected{border:2px solid #b65b48;background:#f7e9e4}.tracklist-row.correct{border-color:#5f8c56;background:#edf3e9}.tracklist-search-area{margin-top:12px}.tracklist-suggestions{display:grid;gap:5px;margin-top:7px}.tracklist-suggestion{border:1px solid var(--line);border-radius:8px;background:#fffefa;color:var(--ink);padding:9px;text-align:left;font-size:11px}.tracklist-suggestion small{display:block;color:var(--muted);font-size:9px}.tracklist-suggestion.active{border-color:var(--green);background:var(--soft)}@media(max-width:420px){.game-score-strip{font-size:8px}.game-score-strip b{font-size:14px}.order-row{gap:6px;padding:8px}.order-row button{width:30px;height:30px}}
 
 /* Stable dimensions across language changes and responsive laptop layout. */
-.tiles{grid-auto-rows:minmax(148px,auto);align-items:stretch}
-.tile{height:100%;min-height:148px;min-width:0;overflow-wrap:anywhere}
+.tiles{grid-auto-rows:148px;align-items:stretch}
+.tile{height:148px;min-height:148px;min-width:0;overflow-wrap:anywhere}
 .tile h2{line-height:1.2;min-height:1.2em}
 .tile p{line-height:1.35;min-height:2.7em}
-.games-tile{min-height:94px!important;height:94px!important}
+.games-tile{min-height:148px!important;height:148px!important}
 header .right{flex-wrap:nowrap;gap:8px}
 #languageToggle,#refresh{width:42px;height:38px;min-width:42px;min-height:38px;flex:0 0 42px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:0}
 .game-instructions{background:#f2f1e9!important;color:#20231f!important;border-color:#cbc9be!important}
@@ -198,7 +198,7 @@ header .right{flex-wrap:nowrap;gap:8px}
  .wrap{max-width:1320px;padding:34px 42px 64px}
  .tiles{gap:15px;grid-template-columns:repeat(3,minmax(0,1fr))}
  .tile{min-height:158px;padding:18px}
- .games-tile{min-height:94px!important;height:94px!important;padding:15px 20px!important}
+ .games-tile{min-height:148px!important;height:148px!important;padding:15px 20px!important}
  .artistgrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:11px}
  .cards{grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:14px}
  .game-panel{max-width:960px;margin-left:auto;margin-right:auto;padding:22px}
@@ -216,10 +216,10 @@ header .right{flex-wrap:nowrap;gap:8px}
  .game-panel{max-width:900px;margin-left:auto;margin-right:auto}
 }
 @media(max-width:680px){
- .tiles{grid-auto-rows:minmax(122px,auto)}
- .tile{min-height:122px}
+ .tiles{grid-auto-rows:122px}
+ .tile{height:122px;min-height:122px}
  .tile p{min-height:2.7em}
- .games-tile{height:82px!important;min-height:82px!important}
+ .games-tile{height:122px!important;min-height:122px!important}
  header .right{gap:6px}
  #languageToggle,#refresh{width:40px;height:38px;min-width:40px;flex-basis:40px}
 }
