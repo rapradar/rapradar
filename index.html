@@ -247,6 +247,24 @@ function toggleFavoriteArtist(name){
  updateFavoriteControl(name);
  refreshArtistCardsFromStorage();
 }
+async function ensureArtistCardProfileImage(name){
+ if(!["Amo","CAVE"].includes(name))return;
+ const key="rr-spotify-profile:"+name.toLowerCase();
+ let cached=null;try{cached=JSON.parse(localStorage.getItem(key)||"null");}catch(_){}
+ if(cached?.image)return;
+ const id=localStorage.getItem("rr-spotify-artist:"+name.toLowerCase())||KWORB[name]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1];
+ if(!id)return;
+ try{
+  const profile=await api("/api/artist-profile?artistId="+encodeURIComponent(id));
+  if(!profile?.image)return;
+  localStorage.setItem(key,JSON.stringify(profile));
+  const card=[...$("artistGrid").querySelectorAll("[data-artist]")].find(x=>norm(x.dataset.artist)===norm(name));
+  if(card){
+   const art=card.querySelector(".artist-card-art");
+   if(art&&!art.querySelector("img")){const img=document.createElement("img");img.loading="lazy";img.src=profile.image;img.alt=name+" Spotify-Profilbild";art.appendChild(img);}
+  }
+ }catch(_){}
+}
 function renderArtistCards(items){
  const host=$("artistGrid");
  const favorites=getFavoriteArtists(),favoriteSet=new Set(favorites.map(norm));
@@ -268,6 +286,7 @@ function renderArtistCards(items){
  host.innerHTML=(favoriteItems.length?'<div class="artist-group-label">FAVORITEN · '+favoriteItems.length+'/9</div>'+cardMarkup(favoriteItems):"")+
   (otherItems.length?'<div class="artist-group-label">ALLE ARTISTS · A–Z</div>'+cardMarkup(otherItems):"");
  host.querySelectorAll("[data-artist]").forEach(button=>button.onclick=()=>openArtist(button.dataset.artist));
+ ["Amo","CAVE"].forEach(name=>ensureArtistCardProfileImage(name));
 }
 async function loadArtistDirectory(force=false){
  const status=$("artistDirectoryStatus"),cacheKey="rr-spotify-directory-v2",quotaKey="rr-spotify-quota-until";
