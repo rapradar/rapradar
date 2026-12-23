@@ -749,10 +749,10 @@ async function scheduledJobs(controller, env) {
   const berlinHour = Number(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Berlin",hour:"2-digit",hourCycle:"h23"}).format(new Date(controller.scheduledTime)));
   if (berlinHour === 1 && env.KWORB_KV) {
     const last = Number(await env.KWORB_KV.get("kworb:last-full-check") || 0);
-    if (Date.now()-last >= 48*60*60*1000) {
+    if (Date.now()-last >= 24*60*60*1000) {
       const result = await scheduledKworbRefresh(env,controller);
       if (result.failed === 0 && result.total > 0) await env.KWORB_KV.put("kworb:last-full-check",String(Date.now()));
-      else console.error("Kworb run incomplete; retrying on next daily 01:00 Berlin trigger.",result);
+      else console.error("Kworb run incomplete; retrying on the next scheduled Berlin-night trigger.",result);
     }
   }
   if (berlinHour === 3) {
@@ -788,7 +788,7 @@ async function scheduledKworbRefresh(env, controller) {
     if (!/^[A-Za-z0-9]{22}$/.test(artistId)) { failed++; continue; }
     const checkedKey = "kworb:checked:" + artistId;
     const lastChecked = Number(await env.KWORB_KV.get(checkedKey) || 0);
-    if (lastChecked && Date.now()-lastChecked < 48*60*60*1000) continue;
+    if (lastChecked && Date.now()-lastChecked < 24*60*60*1000) continue;
     checked++;
     try {
       const previous = await env.KWORB_KV.get("artist:" + artistId, "json");
