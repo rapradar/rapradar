@@ -1,0 +1,40 @@
+name: Validate RAP RADAR
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check Cloudflare Worker syntax
+        run: node --check worker/src/index.js
+      - name: Check frontend inline JavaScript
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = [x for x in re.findall(r"<script\\b[^>]*>([\\s\\S]*?)</script>", html) if x.strip()]
+          if not scripts:
+              raise SystemExit("No inline JavaScript found")
+          Path("/tmp/rap-radar-inline.js").write_text("\\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/rap-radar-inline.js
+      - name: Check Wrangler configuration
+        run: |
+          python - <<'PY'
+          import tomllib
+          with open("worker/wrangler.toml", "rb") as f:
+              config = tomllib.load(f)
+          crons = config.get("triggers", {}).get("crons", [])
+          assert len(crons) == 4, crons
+          print("Wrangler TOML OK:", crons)
+          PY
