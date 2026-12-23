@@ -28,6 +28,8 @@ jobs:
           Path("/tmp/rap-radar-inline.js").write_text("\n".join(scripts), encoding="utf-8")
           PY
           node --check /tmp/rap-radar-inline.js
+      - name: Check RAP RADAR regression invariants
+        run: python scripts/qa_check.py
       - name: Check Wrangler configuration
         run: |
           python - <<'PY'
