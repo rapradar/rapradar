@@ -1100,7 +1100,7 @@ function rrApplyLanguage(lang){
   const translated=lang==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
   if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
  }
- const btn=$("languageToggle");if(btn){btn.textContent=lang.toUpperCase();btn.title=lang==="de"?"Switch to English":"Auf Deutsch wechseln";}
+ const btn=$("languageToggle");if(btn){btn.textContent=lang.toUpperCase();btn.title=lang==="de"?"Switch to English":"Auf Deutsch wechseln";}const refresh=$("refresh");if(refresh){refresh.title=lang==="de"?"Gesamte Website neu laden":"Reload the entire website";refresh.setAttribute("aria-label",refresh.title);}
 }
 let rrLanguage=localStorage.getItem(RR_LANG_KEY)==="en"?"en":"de";
 $("languageToggle").onclick=()=>{rrLanguage=rrLanguage==="de"?"en":"de";localStorage.setItem(RR_LANG_KEY,rrLanguage);rrApplyLanguage(rrLanguage);};
