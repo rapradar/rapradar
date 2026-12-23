@@ -408,7 +408,8 @@ async function loadReleaseCalendar(){
   const data=await api("/api/releases");
   liveCalendarReleases=Array.isArray(data.items)?data.items:[];
   renderReleaseCalendar();
-  status.textContent="Quellencheck: "+(data.checkedAt?new Date(data.checkedAt).toLocaleString("de-DE"):"noch nicht gelaufen")+" · "+liveCalendarReleases.length+" gefundene Einträge";
+  const sourceSummary=(data.sources||[]).map(x=>x.name+(x.ok?" ✓":" · nicht erreichbar")).join(" · ");
+  status.textContent="Letzter Check: "+(data.checkedAt?new Date(data.checkedAt).toLocaleString("de-DE"):"noch nicht gelaufen")+" · "+liveCalendarReleases.length+" Quelleinträge"+(sourceSummary?" · "+sourceSummary:"");
  }catch(error){
   liveCalendarReleases=[];renderReleaseCalendar();
   status.textContent="Live-Quelle gerade nicht erreichbar · gespeicherte Ankündigungen bleiben sichtbar.";
