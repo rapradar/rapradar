@@ -311,10 +311,10 @@ async function artistReleases(url, env) {
     if (error.ambiguous) return json({ error: error.message, ambiguous: true, matches: error.matches }, 409, env);
     throw error;
   }
-  // Load the artist's own albums and singles first. Feature appearances
-  // are intentionally excluded here because verifying each one requires
-  // many extra Spotify requests and can trigger long rate limits.
-  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation,appears_on&market=DE&limit=50";
+  // Load only releases where Spotify credits this artist as a primary album artist.
+  // Collaborative albums remain included when the artist is one of the credited album artists;
+  // appears_on is intentionally omitted so a guest verse cannot turn another artist's album into this artist's own release.
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation&market=DE&limit=50";
   const all = [];
   let pages = 0;
   while (next && pages++ < 20) {
