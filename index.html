@@ -165,6 +165,20 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 .compare-suggestion.selected{background:#dce9f8;color:#285d91;border-color:#79a9d8}
 .compare-suggestion.selected.slot-two{background:#dcebdc;color:#205d35;border-color:#6fa77a}
 @media(max-width:600px){.compare-slot-row{grid-template-columns:1fr 1fr}.compare-suggestions{gap:6px}}
+
+/* RAP RADAR QA: stable, high-contrast artist comparison controls */
+.compare-slot-row{align-items:stretch}
+.compare-slot{width:100%;min-width:0;min-height:66px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:4px;box-sizing:border-box;overflow:hidden}
+.compare-slot b{width:100%;min-width:0;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.compare-slot.filled#compareSlot1{background:#e5f0fb;border-color:#76a9db;color:#18324b}
+.compare-slot.filled#compareSlot1 b{color:#18324b}
+.compare-slot.filled#compareSlot2{background:#e6f2e7;border-color:#65a875;color:#17251a}
+.compare-slot.filled#compareSlot2 b{color:#17251a}
+.compare-suggestion.selected{background:#dce9f8;color:#285d91;border-color:#79a9d8}
+.compare-suggestion.selected.slot-two{background:#dcebdc;color:#205d35;border-color:#6fa77a}
+.compare-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.compare-actions button{width:100%;min-width:0;min-height:48px;box-sizing:border-box}
+@media(max-width:420px){.compare-slot-row{gap:8px}.compare-slot{min-height:62px;padding:9px}.compare-actions{gap:8px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -1034,38 +1048,81 @@ function hlShuffle(items){
  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
  return out;
 }
-function hlRecentKey(){return "rr-hl-recent-round-v7:"+hlMode;}
-function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"||typeof x==="number").map(String).slice(-12):[];}catch(_){return [];}}
-function hlRecordRound(left,right){if(!right?.id)return;const rounds=hlReadRecentRounds();rounds.push(String(right.id));try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-12)));}catch(_){}}
-function hlRecordOpeningPair(){hlRecordRound(hlLeft,hlRight);}
-function hlFreshRoundOrder(items){
- const recentIds=new Set(hlReadRecentRounds().slice(-3));
- return hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
+function hlRotationKey(){
+ const artists=hlSelected.slice().map(String).sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).join("|");
+ return "rr-hl-pairs-v8:"+hlMode+":"+encodeURIComponent(artists);
+}
+function hlLocalDay(){
+ const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+function hlReadRotation(){
+ try{
+  const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
+  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},lastPair:""};
+  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-3):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},lastPair:String(value.lastPair||"")};
+ }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],lastPair:""};}
+}
+function hlWriteRotation(state){
+ try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}
+}
+function hlPairKey(left,right){
+ const ids=[String(left?.id||""),String(right?.id||"")].sort();
+ return ids[0]&&ids[1]?ids[0]+"::"+ids[1]:"";
+}
+function hlPairTotal(){return Math.max(0,hlAllSongs.length*(hlAllSongs.length-1)/2);}
+function hlRotationStats(){
+ const state=hlReadRotation(),total=hlPairTotal(),played=Math.min(total,state.pairs.length);
+ return {total,played,remaining:Math.max(0,total-played)};
+}
+function hlMarkPairPlayed(left,right){
+ const key=hlPairKey(left,right);if(!key)return;
+ const state=hlReadRotation();
+ if(!state.pairs.includes(key))state.pairs.push(key);
+ state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-3);
+ state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
+ state.lastPair=key;
+ hlWriteRotation(state);
+}
+function hlUnusedRightCandidates(left){
+ if(!left?.id)return [];
+ const state=hlReadRotation(),played=new Set(state.pairs),cooldown=new Set(state.recentRight);
+ return hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(left.id)&&!cooldown.has(String(item.id))&&!played.has(hlPairKey(left,item)));
 }
 function hlNextRight(){
- const recentIds=new Set(hlReadRecentRounds().slice(-3));
- const candidates=hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(hlLeft?.id)&&!recentIds.has(String(item.id)));
+ const candidates=hlUnusedRightCandidates(hlLeft);
  if(!candidates.length)return null;
- const history=hlReadRecentRounds();
- const cooldownIds=new Set(history.slice(-3));
- const artistCounts=new Map();
- for(const id of history){const seen=hlAllSongs.find(item=>String(item.id)===id);if(seen?.artist)artistCounts.set(seen.artist,(artistCounts.get(seen.artist)||0)+1);}
- const eligible=candidates.filter(item=>!cooldownIds.has(String(item.id)));
- if(!eligible.length)return null;
- const minCount=Math.min(...eligible.map(item=>artistCounts.get(item.artist)||0));
- const fair=eligible.filter(item=>(artistCounts.get(item.artist)||0)===minCount);
+ const state=hlReadRotation(),artistCounts=state.artistCounts||{};
+ const minCount=Math.min(...candidates.map(item=>Number(artistCounts[item.artist])||0));
+ const fair=candidates.filter(item=>(Number(artistCounts[item.artist])||0)===minCount);
  return hlShuffle(fair)[0]||null;
 }
 function hlPrepareSongRound(){
- hlPool=hlFreshRoundOrder(hlAllSongs);
- if(hlPool.length<2)return false;
- hlLeft=hlPool[0];
- const alternatives=hlPool.slice(1);
- const differentArtist=alternatives.filter(item=>item.artist!==hlLeft.artist);
- hlRight=hlShuffle(differentArtist.length?differentArtist:alternatives)[0];
- hlIndex=1;
- hlRecordOpeningPair();
- return !!hlRight;
+ if(hlAllSongs.length<2)return false;
+ let state=hlReadRotation(),total=hlPairTotal();
+ const validIds=new Set(hlAllSongs.map(item=>String(item.id)));
+ state.pairs=state.pairs.filter(key=>{const ids=key.split("::");return ids.length===2&&validIds.has(ids[0])&&validIds.has(ids[1]);});
+ hlWriteRotation(state);
+ if(state.pairs.length>=total){
+  const lastPair=state.lastPair;
+  state={day:hlLocalDay(),pairs:[],recentRight:state.recentRight,artistCounts:state.artistCounts||{},lastPair};
+  hlWriteRotation(state);
+ }
+ const played=new Set(state.pairs),recent=new Set(state.recentRight);
+ let pairs=[];
+ for(let i=0;i<hlAllSongs.length;i++)for(let j=i+1;j<hlAllSongs.length;j++){
+  const a=hlAllSongs[i],b=hlAllSongs[j],key=hlPairKey(a,b);
+  if(played.has(key))continue;
+  if(!recent.has(String(b.id)))pairs.push([a,b,key]);
+  else if(!recent.has(String(a.id)))pairs.push([b,a,key]);
+ }
+ if(!pairs.length)return false;
+ pairs=hlShuffle(pairs);
+ let chosen=pairs.find(pair=>pair[2]!==state.lastPair)||pairs[0];
+ const cross=pairs.filter(pair=>pair[0].artist!==pair[1].artist&&pair[2]!==state.lastPair);
+ if(cross.length)chosen=hlShuffle(cross)[0];
+ hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;
+ hlMarkPairPlayed(hlLeft,hlRight);
+ return true;
 }
 function hlBuildAlbumPairs(items){
  const pairs=[];
@@ -1263,7 +1320,7 @@ async function hlRenderCard(side,item){
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
- if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const s=hlSongAudit;audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+hlAllSongs.length+" eindeutige Songs · "+s.rows+" Kworb-Zeilen geprüft · "+s.excluded+" ausgeschlossen (keine ID: "+s.missingId+", ungültige Streams: "+s.invalidStreams+", Duplikate: "+s.duplicates+") · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
+ if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const s=hlSongAudit,r=hlRotationStats();audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+hlAllSongs.length+" eindeutige Songs · "+r.played.toLocaleString("de-DE")+"/"+r.total.toLocaleString("de-DE")+" Duelle heute gespielt · "+s.rows+" Kworb-Zeilen geprüft · "+s.excluded+" ausgeschlossen (keine ID: "+s.missingId+", ungültige Streams: "+s.invalidStreams+", Duplikate: "+s.duplicates+") · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
  const missing=$("gameLeftMissing");
  if(hlLeft.kind==="album"&&hlLeft.missingTracks?.length){
   missing.innerHTML='<b>Nicht gelistet ('+hlLeft.missingTracks.length+'/'+hlLeft.trackCount+')</b>'+hlLeft.missingTracks.map(name=>'<span>'+esc(name)+'</span>').join("");
@@ -1307,7 +1364,7 @@ async function hlGuess(guess){
   hlLeft=hlRight;
   grid.classList.remove("hl-shift");
   hlIndex++;
-  hlRight=hlNextRight();if(!hlRight){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ausreichend frische Songauswahl mehr.</b> "+hlStreak+" richtige Antworten. Die letzten drei rechten Karten bleiben gesperrt.";$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}hlRecordRound(hlLeft,hlRight);
+  hlRight=hlNextRight();if(!hlRight){hlOver=true;hlSaveBest();const stats=hlRotationStats();$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Für diese linke Karte gibt es keine ungespielte Kombination mehr.</b> "+hlStreak+" richtige Antworten. Noch "+stats.remaining.toLocaleString("de-DE")+" von "+stats.total.toLocaleString("de-DE")+" Duellen im heutigen Pool offen. Starte eine neue Runde, um mit einer anderen frischen Kombination fortzufahren.";$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}hlMarkPairPlayed(hlLeft,hlRight);
  }else{
   hlIndex++;
   if(hlIndex>=hlPairs.length){
@@ -1356,7 +1413,7 @@ async function startHigherLower(){
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
  finally{button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");}
 }
-function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Zu wenige frische Songs.</b> Die letzten drei rechten Karten sind noch gesperrt. Wähle weitere Artists oder starte später erneut.";return;}}hlShowPair();}
+function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen rechten Songs verfügbar.</b> Der heutige Song-Pool bleibt erhalten. Du kannst später oder am nächsten Tag weiterspielen."; $("restartHigherLower").hidden=false;return;}}hlShowPair();}
 $("openHigherLower").onclick=()=>{history.pushState({view:"games",gameScreen:"setup"},"");hlSetScreen("setup");hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
 $("gameBackToList").onclick=()=>history.back();
 $("gameModeSwitch");
@@ -1522,8 +1579,9 @@ api("/api/health").then(status=>{
  const parts=[];
  parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify nicht konfiguriert");
  parts.push(status.aiConfigured?"Workers AI verbunden":"Workers-AI-Binding fehlt");
- parts.push("Kworb: "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
- parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
+ const lang=localStorage.getItem(RR_LANG_KEY)==="en"?"en":"de";
+ parts.push(lang==="en"?"Kworb: "+(status.kworbExactMatches??0)+" exact · "+(status.kworbNeedsReview??0)+" review · "+(status.kworbNoProfile??0)+" no profile":"Kworb: "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
+ parts.push(lang==="en"?"Release source: "+(status.releaseCount??0)+" saved entries":"Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
  $("sourceStatus").textContent=parts.join(" · ");
  $("chatStatus").textContent=status.aiConfigured?"RAP RADAR AI · verbunden":"RAP RADAR AI · nicht verbunden";
 }).catch(()=>{$("sourceStatus").textContent="Backend gerade nicht erreichbar · Kworb-Snapshots: Jazeek, Amo, Aymen, Nimo, Reezy, Pajel, Dardan";$("chatStatus").textContent="RAP RADAR AI · Backend nicht erreichbar";});
