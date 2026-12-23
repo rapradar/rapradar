@@ -1058,8 +1058,8 @@ function hlLocalDay(){
 function hlReadRotation(){
  try{
   const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
-  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],lastPair:""};
-  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-3):[],lastPair:String(value.lastPair||"")};
+  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},lastPair:""};
+  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-3):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},lastPair:String(value.lastPair||"")};
  }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],lastPair:""};}
 }
 function hlWriteRotation(state){
@@ -1079,6 +1079,7 @@ function hlMarkPairPlayed(left,right){
  const state=hlReadRotation();
  if(!state.pairs.includes(key))state.pairs.push(key);
  state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-3);
+ state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
  state.lastPair=key;
  hlWriteRotation(state);
 }
@@ -1090,10 +1091,9 @@ function hlUnusedRightCandidates(left){
 function hlNextRight(){
  const candidates=hlUnusedRightCandidates(hlLeft);
  if(!candidates.length)return null;
- const state=hlReadRotation(),artistCounts=new Map();
- for(const id of state.recentRight){const seen=hlAllSongs.find(item=>String(item.id)===id);if(seen?.artist)artistCounts.set(seen.artist,(artistCounts.get(seen.artist)||0)+1);}
- const minCount=Math.min(...candidates.map(item=>artistCounts.get(item.artist)||0));
- const fair=candidates.filter(item=>(artistCounts.get(item.artist)||0)===minCount);
+ const state=hlReadRotation(),artistCounts=state.artistCounts||{};
+ const minCount=Math.min(...candidates.map(item=>Number(artistCounts[item.artist])||0));
+ const fair=candidates.filter(item=>(Number(artistCounts[item.artist])||0)===minCount);
  return hlShuffle(fair)[0]||null;
 }
 function hlPrepareSongRound(){
@@ -1104,7 +1104,7 @@ function hlPrepareSongRound(){
  hlWriteRotation(state);
  if(state.pairs.length>=total){
   const lastPair=state.lastPair;
-  state={day:hlLocalDay(),pairs:[],recentRight:state.recentRight,lastPair};
+  state={day:hlLocalDay(),pairs:[],recentRight:state.recentRight,artistCounts:state.artistCounts||{},lastPair};
   hlWriteRotation(state);
  }
  const played=new Set(state.pairs),recent=new Set(state.recentRight);
