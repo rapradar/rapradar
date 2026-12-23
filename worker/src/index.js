@@ -229,7 +229,7 @@ async function artistCollaborations(url, env) {
     completeness: "Spotify-Suchtreffer, keine garantierte vollständige Diskografie-Zählung",
     tracks: matches.map(track => ({
       id: track.id, name: track.name, artists: track.artists,
-      album: track.album, release_date: track.release_date,
+      album: track.album, album_id: track.album_id, album_image: track.album_image, album_artists: track.album_artists, album_spotify_url: track.album_spotify_url, release_date: track.release_date,
       release_date_precision: track.release_date_precision,
       spotify_url: track.spotify_url
     })),
