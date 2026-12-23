@@ -564,61 +564,67 @@ function refreshArtistCardsFromStorage(){
 function writeKworbCache(name,data){try{const all=JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}");all[name]=data;localStorage.setItem(KWORB_CACHE_KEY,JSON.stringify(all));}catch(_){}}
 function fmtCompactStreams(n){n=Number(n)||0;return n>=1e9?(n/1e9).toFixed(2).replace(".",",")+" Mrd.":n>=1e6?(n/1e6).toFixed(1).replace(".",",")+" Mio.":n.toLocaleString("de-DE");}
 async function syncAllKworb(){
-  const button=$("syncKworbAll"),status=$("kworbBatchStatus");
-  if(button.disabled)return;
-  button.disabled=true;
-  const cache=(()=>{try{return JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}");}catch(_){return {};}})();
-  const jobs=[];
-  for(const name of ARTISTS){
-   let id=localStorage.getItem("rr-spotify-artist:"+name.toLowerCase());
-   if(!id&&KWORB[name])id=KWORB[name].match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
-   if(id)jobs.push({name,id});
-  }
-  const knownNames=new Set(jobs.map(x=>x.name));
-  const unresolved=ARTISTS.filter(name=>!knownNames.has(name));
-  let done=0,ok=0,failed=0,ambiguous=0,notFound=0;
-  const ambiguousNames=[],notFoundNames=[],matchedNames=[],failedNames=[],staleNames=[];
-  status.textContent="Aktualisiere "+jobs.length+" bekannte Profile und suche automatisch nach "+unresolved.length+" weiteren Künstlern …";
-  for(const job of jobs){
-   status.textContent="Kworb-Aktualisierung "+(done+1)+"/"+(jobs.length+unresolved.length)+" · "+job.name+" …";
-   try{
-    const data=await api("/api/kworb?artistId="+encodeURIComponent(job.id));
-    if(!data.songs?.length||!Number(data.total)||!data.updated)throw new Error("unvollständige Quelle");
-    localStorage.setItem("rr-spotify-artist:"+job.name.toLowerCase(),job.id);
-    const fresh=!data.refreshError&&data.persistence!=="kept_newer_snapshot";
-    writeKworbCache(job.name,{...data,artistId:job.id,live:fresh});
-    KWORB_STREAMS[job.name]={...data,live:fresh};ok++;matchedNames.push(job.name);if(!fresh)staleNames.push(job.name);
-   }catch(error){failed++;failedNames.push(job.name);if(cache[job.name])writeKworbCache(job.name,cache[job.name]);}
-   done++;refreshArtistCardsFromStorage();
-   if(done<jobs.length+unresolved.length)await new Promise(resolve=>setTimeout(resolve,900));
-  }
-  for(const name of unresolved){
-   status.textContent="Suche Kworb-Profil "+(done+1)+"/"+(jobs.length+unresolved.length)+" · "+name+" …";
-   try{
-    const result=await api("/api/kworb-search?artist="+encodeURIComponent(name));
-    if(result.data?.artistId&&result.data.songs?.length){
-     const data=result.data,id=data.artistId;
-     localStorage.setItem("rr-spotify-artist:"+name.toLowerCase(),id);
-     KWORB[name]=data.kworbUrl||("https://kworb.net/spotify/artist/"+id+"_songs.html");
-     const fresh=!data.refreshError&&data.persistence!=="kept_newer_snapshot";
-     writeKworbCache(name,{...data,live:fresh});KWORB_STREAMS[name]={...data,live:fresh};ok++;matchedNames.push(name);if(!fresh)staleNames.push(name);
-    }else if(result.candidates?.length){
-     localStorage.setItem("rr-kworb-candidates:"+name.toLowerCase(),JSON.stringify(result.candidates));
-     ambiguous++;ambiguousNames.push(name);
-    }else {notFound++;notFoundNames.push(name);}
-   }catch(error){failed++;failedNames.push(name);if(cache[name])writeKworbCache(name,cache[name]);}
-   done++;refreshArtistCardsFromStorage();
-   if(done<jobs.length+unresolved.length)await new Promise(resolve=>setTimeout(resolve,900));
-  }
-  localStorage.setItem("rr-kworb-last-sync-details",JSON.stringify({checkedAt:new Date().toISOString(),matchedNames,ambiguousNames,notFoundNames,failedNames,failed}));
-  status.textContent="Fertig: "+ok+" Artists mit Kworb-Daten · "+failed+" Abrufe fehlgeschlagen · "+ambiguous+" Profile unter Streams zur Auswahl · "+notFound+" ohne Treffer im Kworb-Verzeichnis. Vorhandene ältere Daten bleiben erhalten."
-   +(notFoundNames.length?"\n\nOHNE TREFFER: "+notFoundNames.join(", "):"")
-   +(ambiguousNames.length?"\n\nMEHRERE PROFILE – unter Streams auswählen: "+ambiguousNames.join(", "):"")
-   +(failedNames.length?"\n\nABRUFE FEHLGESCHLAGEN: "+failedNames.join(", "):"")
-   +(staleNames.length?"\n\nLETZTER DATENSTAND BEIBEHALTEN: "+staleNames.join(", "):"");
-  button.disabled=false;
+ const button=$("syncKworbAll"),status=$("kworbBatchStatus");
+ if(button.disabled)return;
+ button.disabled=true;
+ const cache=(()=>{try{return JSON.parse(localStorage.getItem(KWORB_CACHE_KEY)||"{}");}catch(_){return {};}})();
+ const jobs=[],knownNames=new Set();
+ for(const name of ARTISTS){
+  let id=localStorage.getItem("rr-spotify-artist:"+name.toLowerCase());
+  if(!id&&KWORB[name])id=KWORB[name].match(/artist\/([A-Za-z0-9]{22})/)?.[1]||null;
+  if(id){jobs.push({name,id,type:"known"});knownNames.add(name);}
  }
- function fmtStreams(n){return Number(n).toLocaleString("de-DE");}
+ for(const name of ARTISTS)if(!knownNames.has(name))jobs.push({name,type:"discover"});
+ let done=0,ok=0,failed=0,ambiguous=0,notFound=0;
+ const ambiguousNames=[],notFoundNames=[],matchedNames=[],failedNames=[],staleNames=[];
+ status.textContent="Prüfe "+jobs.length+" Artists parallel (maximal 3 gleichzeitige Kworb-Abfragen) …";
+ let cursor=0;
+ const workers=Array.from({length:Math.min(3,jobs.length)},async()=>{
+  while(cursor<jobs.length){
+   const job=jobs[cursor++];
+   status.textContent="Kworb-Prüfung "+(done+1)+"/"+jobs.length+" · "+job.name+" …";
+   try{
+    if(job.type==="known"){
+     const data=await api("/api/kworb?artistId="+encodeURIComponent(job.id));
+     if(!data.songs?.length||!Number(data.total)||!data.updated)throw new Error("unvollständige Quelle");
+     localStorage.setItem("rr-spotify-artist:"+job.name.toLowerCase(),job.id);
+     const fresh=!data.refreshError&&data.persistence!=="kept_newer_snapshot";
+     writeKworbCache(job.name,{...data,artistId:job.id,live:fresh});
+     KWORB_STREAMS[job.name]={...data,live:fresh};
+     ok++;matchedNames.push(job.name);if(!fresh)staleNames.push(job.name);
+    }else{
+     const result=await api("/api/kworb-search?artist="+encodeURIComponent(job.name));
+     if(result?.exact===true&&result.data?.artistId&&result.data.songs?.length){
+      const data=result.data,id=data.artistId;
+      localStorage.setItem("rr-spotify-artist:"+job.name.toLowerCase(),id);
+      KWORB[job.name]=data.kworbUrl||("https://kworb.net/spotify/artist/"+id+"_songs.html");
+      const fresh=!data.refreshError&&data.persistence!=="kept_newer_snapshot";
+      writeKworbCache(job.name,{...data,artistId:id,live:fresh});
+      KWORB_STREAMS[job.name]={...data,artistId:id,live:fresh};
+      ok++;matchedNames.push(job.name);if(!fresh)staleNames.push(job.name);
+     }else if(result?.candidates?.length||result?.resolution==="ambiguous"){
+      localStorage.setItem("rr-kworb-candidates:"+job.name.toLowerCase(),JSON.stringify(result.candidates||[]));
+      ambiguous++;ambiguousNames.push(job.name);
+     }else{notFound++;notFoundNames.push(job.name);}
+    }
+   }catch(error){
+    failed++;failedNames.push(job.name);
+    if(cache[job.name])writeKworbCache(job.name,cache[job.name]);
+   }finally{
+    done++;refreshArtistCardsFromStorage();
+   }
+  }
+ });
+ await Promise.all(workers);
+ localStorage.setItem("rr-kworb-last-sync-details",JSON.stringify({checkedAt:new Date().toISOString(),matchedNames,ambiguousNames,notFoundNames,failedNames,failed}));
+ status.textContent="Fertig: "+ok+" Artists mit Kworb-Daten · "+failed+" Abrufe fehlgeschlagen · "+ambiguous+" mehrdeutige Profile · "+notFound+" ohne exakten Treffer."
+  +(notFoundNames.length?"\n\nOHNE EXAKTEN TREFFER: "+notFoundNames.join(", "):"")
+  +(ambiguousNames.length?"\n\nMEHRDEUTIG – bitte manuell auswählen: "+ambiguousNames.join(", "):"")
+  +(failedNames.length?"\n\nABRUFE FEHLGESCHLAGEN: "+failedNames.join(", "):"")
+  +(staleNames.length?"\n\nÄLTERER DATENSTAND BEIBEHALTEN: "+staleNames.join(", "):"");
+ button.disabled=false;
+}
+function fmtStreams(n){return Number(n).toLocaleString("de-DE");}
 function bindKworbSongLinks(root,data){
  root.querySelectorAll('a[href*="/track/"]').forEach(link=>{
   const id=(link.href.match(/track\/([A-Za-z0-9]{22})/)||[])[1];
@@ -1516,7 +1522,7 @@ api("/api/health").then(status=>{
  const parts=[];
  parts.push(status.spotifyConfigured?"Spotify verbunden":"Spotify nicht konfiguriert");
  parts.push(status.aiConfigured?"Workers AI verbunden":"Workers-AI-Binding fehlt");
- parts.push("Kworb-Profile: "+(status.kworbRegistered??"unbekannt"));
+ parts.push("Kworb: "+(status.kworbExactMatches??0)+" exakt · "+(status.kworbNeedsReview??0)+" prüfen · "+(status.kworbNoProfile??0)+" ohne Profil");
  parts.push("Release-Quelle: "+(status.releaseCount??0)+" gespeicherte Einträge");
  $("sourceStatus").textContent=parts.join(" · ");
  $("chatStatus").textContent=status.aiConfigured?"RAP RADAR AI · verbunden":"RAP RADAR AI · nicht verbunden";
