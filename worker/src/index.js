@@ -499,41 +499,37 @@ function parseKworbPage(html) {
     const daily = cells.length > 2 ? kworbNumber(cells[2]) : null;
     if (!title || streams == null) continue;
     const firstCellText = decodeKworbText(cells[0]);
-    songs.push({
-      title, streams, daily,
-      feature: /^\*/.test(firstCellText) || /^\s*\*/.test(row.replace(/<[^>]*>/g, "")),
-      url: "https://open.spotify.com/track/" + link[2]
-    });
+    songs.push({title,streams,daily,feature:/^\*/.test(firstCellText)||/^\s*\*/.test(row.replace(/<[^>]*>/g,"")),url:"https://open.spotify.com/track/"+link[2]});
   }
-  if (!summary.streams?.[0] || !summary.tracks?.[0] || !songs.length) {
-    throw new Error("Kworb-Seite enthält keine vollständig erkennbaren Streamtabellen. Der bisherige Datenstand bleibt erhalten.");
-  }
+  if (!summary.streams?.[0] || !summary.tracks?.[0] || !songs.length) throw new Error("Kworb-Seite enthält keine vollständig erkennbaren Streamtabellen. Der bisherige Datenstand bleibt erhalten.");
   return {
-    updated,
-    total: summary.streams[0],
-    lead: summary.streams[1] ?? null,
-    solo: summary.streams[2] ?? null,
-    featureTotal: summary.streams[3] ?? null,
-    daily: summary.daily?.[0] ?? null,
-    leadDaily: summary.daily?.[1] ?? null,
-    soloDaily: summary.daily?.[2] ?? null,
-    featureDaily: summary.daily?.[3] ?? null,
-    tracks: summary.tracks[0],
-    leadTracks: summary.tracks?.[1] ?? null,
-    soloTracks: summary.tracks?.[2] ?? null,
-    featureTracks: summary.tracks?.[3] ?? null,
-    songs,
-    source: "Kworb",
-    retrieved_at: new Date().toISOString(),
-    rowsMissing: false
+    updated,total:summary.streams[0],lead:summary.streams[1]??null,solo:summary.streams[2]??null,featureTotal:summary.streams[3]??null,
+    daily:summary.daily?.[0]??null,leadDaily:summary.daily?.[1]??null,soloDaily:summary.daily?.[2]??null,featureDaily:summary.daily?.[3]??null,
+    tracks:summary.tracks[0],leadTracks:summary.tracks?.[1]??null,soloTracks:summary.tracks?.[2]??null,featureTracks:summary.tracks?.[3]??null,
+    songs,source:"Kworb",retrieved_at:new Date().toISOString(),rowsMissing:false
   };
+}
+function parseKworbAlbumPage(html) {
+  const rows=[...String(html||"").matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map(x=>x[1]);
+  const albums=[];
+  for(const row of rows){
+    const cells=[...row.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(x=>x[1]);
+    if(cells.length<2)continue;
+    const link=row.match(/<a\b[^>]*href=["']([^"']*open\.spotify\.com\/album\/([A-Za-z0-9]+)[^"']*)["'][^>]*>([\s\S]*?)<\/a>/i);
+    if(!link)continue;
+    const title=decodeKworbText(link[3]);
+    const streams=kworbNumber(cells[1]);
+    if(!title||streams==null||streams<=0)continue;
+    albums.push({id:link[2],title,streams,url:"https://open.spotify.com/album/"+link[2]});
+  }
+  return [...new Map(albums.map(x=>[x.id,x])).values()];
 }
 function kworbSnapshotHasGaps(data) {
   return !data || data.lead == null || data.solo == null || data.featureTotal == null ||
     data.daily == null || data.leadDaily == null || data.soloDaily == null ||
     data.featureDaily == null || data.leadTracks == null || data.soloTracks == null ||
     data.featureTracks == null || !Array.isArray(data.songs) ||
-    data.songs.length < Number(data.tracks || 0);
+    data.songs.length < Number(data.tracks || 0) || !Array.isArray(data.albums);
 }
 async function fetchKworbById(artistId, previous = null) {
   const target = "https://kworb.net/spotify/artist/" + artistId + "_songs.html";
@@ -550,6 +546,13 @@ async function fetchKworbById(artistId, previous = null) {
     return { ...previous, artistId, kworbUrl: target, unchanged: true, source: "Kworb" };
   }
   const data = parseKworbPage(html);
+  // Kworb's dedicated album ranking is the preferred source for album totals.
+  // Keep the song table as a fallback when the album page is unavailable or has a different layout.
+  try {
+    const albumResponse=await fetch("https://kworb.net/spotify/artist/"+artistId+"_albums.html",{headers:{"User-Agent":"RAP-RADAR/1.0 (artist statistics; contact via website)","Accept":"text/html"}});
+    if(albumResponse.ok)data.albums=parseKworbAlbumPage(await albumResponse.text());
+  } catch (_) {}
+  if(!Array.isArray(data.albums))data.albums=[];
   data.artistId = artistId;
   data.kworbUrl = target;
   data.unchanged = unchanged;
