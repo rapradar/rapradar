@@ -1155,7 +1155,7 @@ async function hlLoadAlbumPool(){
   const eligible=catalog.filter(x=>{
    const type=String(x.album_type||"").toLowerCase(),tracks=Number(x.total_tracks)||0;
    const credit=String(x.rr_type||"").toLowerCase();
-   const albumOrEP=type==="album"||type==="compilation"||(type==="single"&&tracks>1);
+   const albumOrEP=type==="album"||type==="compilation"||(type==="single"&&tracks>=3);
    const artists=Array.isArray(x.artists)?x.artists:[];
    const isPrimary=artists.length?artists.some(a=>
     (artistId&&String(a.id||"")===String(artistId))||
@@ -1207,6 +1207,7 @@ async function hlLoadAlbumPool(){
      id:item.id,title:data.name||item.name,artist,streams:total,
      cover:data.image||item.image||null,kind:"album",
      trackCount:expected,matchedTracks:matched,missingTracks:missing,
+     releaseType:String(item.album_type||"").toLowerCase()==="single"?"EP":"Album",
      coveragePercent:Math.round(coverage*100),partial:matched<expected,
      streamSource:useAlbumTotal?"kworb_album":"track_sum",
      spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)
@@ -1240,7 +1241,7 @@ async function hlRenderCard(side,item){
  const title=$(side==="left"?"gameLeftTitle":"gameRightTitle");
  const streams=$(side==="left"?"gameLeftStreams":"gameRightStreams");
  cover.innerHTML=item.cover?'<img src="'+esc(item.cover)+'" alt="'+esc(item.title)+' Cover">':'<span>RAP RADAR</span>';
- artist.textContent=item.artist+(item.kind==="album"?" · Album":"");
+ artist.textContent=item.artist+(item.kind==="album"?" · "+(item.releaseType||"Album"):"");
  title.textContent=item.title;
  streams.textContent=side==="left"?hlDisplayNumber(item.streams)+(item.kind==="album"&&item.partial?"*":""):"?";
  if(!item.cover&&item.kind==="single"){
