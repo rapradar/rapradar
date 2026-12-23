@@ -510,7 +510,8 @@ async function searchKworbArtistProfiles(name, env) {
   if (exact.length === 1 && candidates[0]?.data) {
     const data = candidates[0].data;
     const saved = await saveKworbSnapshot(env, data);
-    return { artist: name, exact: true, data: { ...data, persistence: saved.saved ? "saved" : "kept_newer_snapshot" }, candidates: [] };
+    const responseData = saved.saved ? data : (saved.previous || data);
+    return { artist: name, exact: true, data: { ...responseData, persistence: saved.saved ? "saved" : "kept_newer_snapshot" }, candidates: [] };
   }
   return { artist: name, exact: exact.length > 0, candidates: candidates.map(({ data, ...candidate }) => candidate) };
 }
@@ -540,7 +541,8 @@ async function kworbArtistData(url, env) {
   try {
     const data = await fetchKworbById(artistId);
     const saved = await saveKworbSnapshot(env, data);
-    return json({ ...data, persistence: saved.saved ? "saved" : "kept_newer_snapshot", cache: "bypassed" }, 200, env);
+    const responseData = saved.saved ? data : (saved.previous || data);
+    return json({ ...responseData, persistence: saved.saved ? "saved" : "kept_newer_snapshot", cache: "bypassed" }, 200, env);
   } catch (error) {
     const previous = env.KWORB_KV ? await env.KWORB_KV.get("artist:" + artistId, "json").catch(() => null) : null;
     if (previous) return json({ ...previous, persistence: "previous_snapshot_kept", refreshError: error.message }, 200, env);
