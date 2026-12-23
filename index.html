@@ -995,7 +995,7 @@ populateArtistCompare();$("runArtistCompare").onclick=runArtistCompare;$("resetA
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 
 /* Higher or Lower — stream figures are only used when an exact Kworb Spotify track ID is available. */
-let hlMode="single",hlSelected=[],hlPool=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[];
+let hlMode="single",hlSelected=[],hlPool=[],hlAllSongs=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[];
 const hlTrackInfoCache=new Map();
 const hlBestKey=()=> "rr-higher-lower-best-v2:"+hlMode;
 function hlSetScreen(screen){
@@ -1005,7 +1005,7 @@ function hlSetScreen(screen){
  rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
 }
 function hlDiscardRound(){
- hlPool=[];hlPairs=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
+ hlPool=[];hlAllSongs=[];hlPairs=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
  $("higherLowerPlay").classList.remove("game-lost");
  $("restartHigherLower").hidden=true;$("changeGameSetup").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
@@ -1035,10 +1035,8 @@ function hlRecordOpeningPair(){hlRecordRound(hlLeft,hlRight);}
 function hlFreshRoundOrder(items){
  const recentIds=new Set(hlReadRecentRounds().flat().map(String));
  const fresh=hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
- const deferred=hlShuffle(items.filter(item=>recentIds.has(String(item.id))));
- // All tracks seen in the last three duels are held back. If the pool is too small,
- // older tracks are used only after every fresh track has been exhausted.
- return fresh.length?fresh.concat(deferred):deferred;
+ // Strict cooldown: songs from the last three duels are not reintroduced as new cards.
+ return fresh;
 }
 function hlBuildAlbumPairs(items){
  const pairs=[];
@@ -1317,14 +1315,14 @@ async function startHigherLower(){
    }else $("gameSetupStatus").textContent="Nur "+pool.length+" Songs mit exakten Kworb-Track-IDs gefunden; mindestens zwei werden benötigt.";
    return;
   }
-  hlDiscardRound();hlPool=pool.slice();hlStreak=0;hlScore=0;hlOver=false;
+  hlDiscardRound();hlAllSongs=pool.slice();hlPool=pool.slice();hlStreak=0;hlScore=0;hlOver=false;
   if(hlMode==="album"){
    hlPairs=hlBuildAlbumPairs(hlPool);
    if(!hlPairs.length){$("gameSetupStatus").textContent="Es konnten keine Album-Paarungen gebildet werden.";return;}
    hlIndex=0;[hlLeft,hlRight]=hlPairs[0];
    const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
   }else{
-   hlPool=hlFreshRoundOrder(hlPool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlRecordOpeningPair();
+   hlPool=hlFreshRoundOrder(hlAllSongs);if(hlPool.length<2){$("gameSetupStatus").textContent="Die Drei-Runden-Sperre lässt gerade nur "+hlPool.length+" neue Songs übrig. Wähle weitere Artists oder starte später erneut.";return;}hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlRecordOpeningPair();
   }
   try{hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;}catch(_){hlBest=0;}
   history.pushState({view:"games",gameScreen:"play"},"");
@@ -1334,7 +1332,7 @@ async function startHigherLower(){
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
  finally{button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");}
 }
-function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{hlPool=hlFreshRoundOrder(hlPool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlRecordOpeningPair();}hlShowPair();}
+function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{hlPool=hlFreshRoundOrder(hlAllSongs);if(hlPool.length<2){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Zu wenige frische Songs.</b> Die letzten drei Duellrunden sind noch gesperrt. Wähle weitere Artists oder starte später erneut.";return;}hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlRecordOpeningPair();}hlShowPair();}
 $("openHigherLower").onclick=()=>{history.pushState({view:"games",gameScreen:"setup"},"");hlSetScreen("setup");hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
 $("gameBackToList").onclick=()=>history.back();
 $("gameModeSwitch");
