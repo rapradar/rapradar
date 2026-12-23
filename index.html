@@ -995,7 +995,7 @@ populateArtistCompare();$("runArtistCompare").onclick=runArtistCompare;$("resetA
 $("backAlbum").onclick=()=>show(albumReturn||"home");$("backTrack").onclick=()=>show(trackReturn);
 
 /* Higher or Lower — stream figures are only used when an exact Kworb Spotify track ID is available. */
-let hlMode="single",hlSelected=[],hlPool=[],hlAllSongs=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[];
+let hlMode="single",hlSelected=[],hlPool=[],hlAllSongs=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[],hlSongAudit={rows:0,unique:0,excluded:0,missingId:0,invalidStreams:0,duplicates:0};
 const hlTrackInfoCache=new Map();
 const hlBestKey=()=> "rr-higher-lower-best-v2:"+hlMode;
 function hlSetScreen(screen){
@@ -1028,15 +1028,35 @@ function hlShuffle(items){
  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
  return out;
 }
-function hlRecentKey(){return "rr-hl-recent-round-v5:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();}
-function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(Array.isArray).slice(-3):[];}catch(_){return [];}}
-function hlRecordRound(left,right){const ids=[left?.id,right?.id].filter(Boolean).map(String);if(!ids.length)return;const rounds=hlReadRecentRounds();rounds.push(ids);try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-3)));}catch(_){}}
+function hlRecentKey(){return "rr-hl-recent-round-v6:"+hlMode+":"+hlSelected.slice().sort((a,b)=>a.localeCompare(b)).join("|").toLowerCase();}
+function hlReadRecentRounds(){try{const value=JSON.parse(localStorage.getItem(hlRecentKey())||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"||typeof x==="number").map(String).slice(-3):[];}catch(_){return [];}}
+function hlRecordRound(left,right){if(!right?.id)return;const rounds=hlReadRecentRounds();rounds.push(String(right.id));try{localStorage.setItem(hlRecentKey(),JSON.stringify(rounds.slice(-3)));}catch(_){}}
 function hlRecordOpeningPair(){hlRecordRound(hlLeft,hlRight);}
 function hlFreshRoundOrder(items){
- const recentIds=new Set(hlReadRecentRounds().flat().map(String));
- const fresh=hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
- // Strict cooldown: songs from the last three duels are not reintroduced as new cards.
- return fresh;
+ const recentIds=new Set(hlReadRecentRounds());
+ return hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
+}
+function hlNextRight(){
+ const recentIds=new Set(hlReadRecentRounds());
+ const candidates=hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(hlLeft?.id)&&!recentIds.has(String(item.id)));
+ if(!candidates.length)return null;
+ const history=hlReadRecentRounds();
+ const artistCounts=new Map();
+ for(const id of history){const seen=hlAllSongs.find(item=>String(item.id)===id);if(seen?.artist)artistCounts.set(seen.artist,(artistCounts.get(seen.artist)||0)+1);}
+ const minCount=Math.min(...candidates.map(item=>artistCounts.get(item.artist)||0));
+ const fair=candidates.filter(item=>(artistCounts.get(item.artist)||0)===minCount);
+ return hlShuffle(fair)[0]||null;
+}
+function hlPrepareSongRound(){
+ hlPool=hlFreshRoundOrder(hlAllSongs);
+ if(hlPool.length<2)return false;
+ hlLeft=hlPool[0];
+ const alternatives=hlPool.slice(1);
+ const differentArtist=alternatives.filter(item=>item.artist!==hlLeft.artist);
+ hlRight=hlShuffle(differentArtist.length?differentArtist:alternatives)[0];
+ hlIndex=1;
+ hlRecordOpeningPair();
+ return !!hlRight;
 }
 function hlBuildAlbumPairs(items){
  const pairs=[];
@@ -1063,29 +1083,46 @@ function hlTrackId(row){
  return match?match[1]:null;
 }
 async function hlEnsureSelectedKworbSources(){
- for(const artist of hlSelected){
-  const id=artistSpotifyId(artist);
-  if(!id)continue;
+ const jobs=hlSelected.map(async artist=>{
+  let id=artistSpotifyId(artist)||"";
   try{
-   // The backend applies its own refresh window; always ask so missing album snapshots can be backfilled.
-   const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
-   if(Array.isArray(data.songs)&&data.songs.length){
-    KWORB_STREAMS[artist]=data;
-    writeKworbCache(artist,{...data,artistId:id,live:!data.refreshError});
+   if(id){
+    const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
+    if(Array.isArray(data.songs)&&data.songs.length){KWORB_STREAMS[artist]=data;writeKworbCache(artist,{...data,artistId:id,live:!data.refreshError});return;}
    }
   }catch(_){}
- }
+  // Discover missing IDs only from an exact Kworb directory match; never select a fuzzy candidate.
+  try{
+   const found=await api("/api/kworb-search?artist="+encodeURIComponent(artist));
+   if(found?.exact===true&&found.data?.artistId&&Array.isArray(found.data.songs)&&found.data.songs.length){
+    id=found.data.artistId;
+    localStorage.setItem("rr-spotify-artist:"+artist.toLowerCase(),id);
+    KWORB_STREAMS[artist]=found.data;
+    writeKworbCache(artist,{...found.data,artistId:id,live:true});
+   }
+  }catch(_){}
+ });
+ let cursor=0;
+ const workers=Array.from({length:Math.min(3,jobs.length)},async()=>{while(cursor<jobs.length){const job=jobs[cursor++];await job;}});
+ await Promise.all(workers);
 }
 function hlBuildSinglePool(){
  const sources=hlKworbSources(),map=new Map();
+ const audit={rows:0,unique:0,excluded:0,missingId:0,invalidStreams:0,duplicates:0};
  for(const artist of hlSelected){
   const source=sources[artist],rows=Array.isArray(source?.songs)?source.songs:[];
+  audit.rows+=rows.length;
   for(const row of rows){
    const id=hlTrackId(row),streams=Number(row.streams);
-   if(!id||!Number.isFinite(streams)||streams<=0)continue;
-   if(!map.has(id))map.set(id,{id,title:row.title||row.name||"Unbekannter Song",artist,streams,cover:null,kind:"single",spotifyUrl:"https://open.spotify.com/track/"+id});
+   if(!id){audit.missingId++;continue;}
+   if(!Number.isFinite(streams)||streams<=0){audit.invalidStreams++;continue;}
+   if(map.has(id)){audit.duplicates++;continue;}
+   map.set(id,{id,title:row.title||row.name||"Unbekannter Song",artist,streams,cover:null,kind:"single",spotifyUrl:"https://open.spotify.com/track/"+id});
   }
  }
+ audit.unique=map.size;
+ audit.excluded=audit.missingId+audit.invalidStreams+audit.duplicates;
+ hlSongAudit=audit;
  return [...map.values()];
 }
 function hlNormalizeTrackTitle(value){
@@ -1097,12 +1134,9 @@ function hlNormalizeAlbumTitle(value){
   .replace(/\(.*?\)|\[.*?\]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 }
 async function hlLoadAlbumPool(){
- const sources=hlKworbSources(),pool=[],skipped=[],audit=[];
- const MIN_COVERAGE=0.75;
- for(const artist of hlSelected){
-  const source=sources[artist]||{};
-  const songRows=Array.isArray(source.songs)?source.songs:[];
-  const albumRows=Array.isArray(source.albums)?source.albums:[];
+ const sources=hlKworbSources(),MIN_COVERAGE=.75;
+ const artistResults=await Promise.all(hlSelected.map(async artist=>{
+  const source=sources[artist]||{},songRows=Array.isArray(source.songs)?source.songs:[],albumRows=Array.isArray(source.albums)?source.albums:[];
   const streamById=new Map(),streamByTitle=new Map();
   for(const row of songRows){
    const id=hlTrackId(row),streams=Number(row.streams);
@@ -1123,7 +1157,7 @@ async function hlLoadAlbumPool(){
   }
   let catalog=[],catalogFresh=false,artistId=artistSpotifyId(artist)||"";
   try{
-   const path="/api/artist-releases?artist="+encodeURIComponent(artist)+(artistId?"&artistId="+encodeURIComponent(artistId):"")+"&catalogVersion=5";
+   const path="/api/artist-releases?artist="+encodeURIComponent(artist)+(artistId?"&artistId="+encodeURIComponent(artistId):"")+"&catalogVersion=6";
    const result=await api(path);
    if(Array.isArray(result.items)&&result.items.length){
     catalog=result.items.filter(x=>x.id&&x.name);catalogFresh=result.catalog_complete!==false;
@@ -1134,77 +1168,59 @@ async function hlLoadAlbumPool(){
   }catch(error){
    try{catalog=JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(artist))||"[]");}catch(_){catalog=[];}
    if(!catalog.length&&Array.isArray(SPOTIFY_CATALOG_CACHE[artist]))catalog=SPOTIFY_CATALOG_CACHE[artist];
-   if(!catalog.length){skipped.push(artist);audit.push({artist,checked:0,playable:0,missing:0,missingTitles:[],error:error.message||"Diskografie nicht verfügbar"});continue;}
+   if(!catalog.length)return {artist,pool:[],skipped:true,audit:{artist,checked:0,playable:0,missing:0,missingTitles:[],error:error.message||"Diskografie nicht verfügbar",incomplete:true}};
   }
   const eligible=catalog.filter(x=>{
-   const type=String(x.album_type||"").toLowerCase(),tracks=Number(x.total_tracks)||0;
-   const credit=String(x.rr_type||"").toLowerCase();
+   const type=String(x.album_type||"").toLowerCase(),tracks=Number(x.total_tracks)||0,credit=String(x.rr_type||"").toLowerCase();
    const albumOrEP=type==="album"||type==="compilation"||(type==="single"&&tracks>=2);
    const artists=Array.isArray(x.artists)?x.artists:[];
-   const isPrimary=artists.length?artists.some(a=>
-    (artistId&&String(a.id||"")===String(artistId))||
-    String(a.name||"").trim().toLowerCase()===artist.toLowerCase()
-   ):!credit.startsWith("feature");
+   const isPrimary=artists.length?artists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()):!credit.startsWith("feature");
    return x.id&&albumOrEP&&isPrimary&&!credit.startsWith("feature");
   });
-  const seen=new Set(),artistAudit={artist,checked:0,playable:0,missing:0,missingTitles:[],stale:!catalogFresh,incomplete:!catalogFresh};
-  for(const item of eligible){
-   if(seen.has(String(item.id)))continue;seen.add(String(item.id));artistAudit.checked++;
-   try{
-    // Always inspect the actual album tracklist, even when Kworb has an album total.
-    const data=await api("/api/album?id="+encodeURIComponent(item.id));
-    const tracks=Array.isArray(data.tracks)?data.tracks:[];
-    const expected=Number(data.total_tracks)||tracks.length||Number(item.total_tracks)||0;
-    if(!expected){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (Trackliste fehlt)");continue;}
-    const albumArtists=Array.isArray(data.artists)?data.artists:[];
-    if(albumArtists.length&&!albumArtists.some(a=>
-     (artistId&&String(a.id||"")===String(artistId))||
-     String(a.name||"").trim().toLowerCase()===artist.toLowerCase()
-    ))continue;
-    let matched=0,trackSum=0,missing=[];
-    for(const track of tracks){
-     let streams=streamById.get(track.id);
-     if(!streams){
-      const candidates=streamByTitle.get(hlNormalizeTrackTitle(track.name))||[];
-      const unique=[...new Map(candidates.map(x=>[x.id,x])).values()];
-      if(unique.length===1)streams=unique[0].streams;
+  const seen=new Set(),audit={artist,checked:0,playable:0,missing:0,missingTitles:[],stale:!catalogFresh,incomplete:!catalogFresh};
+  const items=eligible.filter(item=>{if(seen.has(String(item.id)))return false;seen.add(String(item.id));audit.checked++;return true;});
+  let cursor=0;
+  const results=new Array(items.length);
+  const workers=Array.from({length:Math.min(4,items.length)},async()=>{
+   while(cursor<items.length){
+    const index=cursor++,item=items[index];
+    try{
+     const data=await api("/api/album?id="+encodeURIComponent(item.id));
+     const tracks=Array.isArray(data.tracks)?data.tracks:[];
+     const expected=Number(data.total_tracks)||tracks.length||Number(item.total_tracks)||0;
+     if(!expected){audit.missing++;audit.missingTitles.push(item.name+" (Trackliste fehlt)");continue;}
+     const albumArtists=Array.isArray(data.artists)?data.artists:[];
+     if(albumArtists.length&&!albumArtists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()))continue;
+     let matched=0,trackSum=0,missing=[];
+     for(const track of tracks){
+      let streams=streamById.get(track.id);
+      if(!streams){
+       const candidates=streamByTitle.get(hlNormalizeTrackTitle(track.name))||[];
+       const unique=[...new Map(candidates.map(x=>[x.id,x])).values()];
+       if(unique.length===1)streams=unique[0].streams;
+      }
+      if(Number.isFinite(streams)&&streams>0){matched++;trackSum+=streams;}
+      else missing.push(track.name||"Unbekannter Song");
      }
-     if(Number.isFinite(streams)&&streams>0){matched++;trackSum+=streams;}
-     else missing.push(track.name||"Unbekannter Song");
-    }
-    const coverage=expected?matched/expected:0;
-    if(tracks.length<expected)missing.push((expected-tracks.length)+" weitere Tracks konnten von Spotify nicht geladen werden");
-    if(coverage<MIN_COVERAGE){
-     artistAudit.missing++;
-     artistAudit.missingTitles.push(item.name+" ("+matched+"/"+expected+" Songs, "+Math.round(coverage*100)+"%)");
-     continue;
-    }
-    let direct=albumById.get(String(item.id))||null;
-    if(!direct){
-     const matches=albumTitles.get(hlNormalizeAlbumTitle(item.name))||[];
-     if(matches.length===1)direct=matches[0];
-    }
-    const useAlbumTotal=!!direct;
-    const total=useAlbumTotal?direct.streams:trackSum;
-    if(!Number.isFinite(total)||total<=0){artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (kein gültiger Streamwert)");continue;}
-    pool.push({
-     id:item.id,title:data.name||item.name,artist,streams:total,
-     releaseDate:data.release_date||item.release_date||null,
-     cover:data.image||item.image||null,kind:"album",
-     trackCount:expected,matchedTracks:matched,missingTracks:missing,
-     releaseType:String(item.album_type||"").toLowerCase()==="single"?"EP":"Album",
-     coveragePercent:Math.round(coverage*100),partial:matched<expected,
-     streamSource:useAlbumTotal?"kworb_album":"track_sum",
-     spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)
-    });
-    artistAudit.playable++;
-    if(matched<expected)artistAudit.missingTitles.push(item.name+" (spielbar mit "+matched+"/"+expected+" Songs)");
-   }catch(error){
-    artistAudit.missing++;artistAudit.missingTitles.push(item.name+" (Trackliste/Streams nicht ladbar)");
+     const coverage=expected?matched/expected:0;
+     if(tracks.length<expected)missing.push((expected-tracks.length)+" weitere Tracks konnten von Spotify nicht geladen werden");
+     if(coverage<MIN_COVERAGE){audit.missing++;audit.missingTitles.push(item.name+" ("+matched+"/"+expected+" Songs, "+Math.round(coverage*100)+"%)");continue;}
+     let direct=albumById.get(String(item.id))||null;
+     if(!direct){const matches=albumTitles.get(hlNormalizeAlbumTitle(item.name))||[];if(matches.length===1)direct=matches[0];}
+     const total=direct?direct.streams:trackSum;
+     if(!Number.isFinite(total)||total<=0){audit.missing++;audit.missingTitles.push(item.name+" (kein gültiger Streamwert)");continue;}
+     results[index]={id:item.id,title:data.name||item.name,artist,streams:total,releaseDate:data.release_date||item.release_date||null,cover:data.image||item.image||null,kind:"album",trackCount:expected,matchedTracks:matched,missingTracks:missing,releaseType:String(item.album_type||"").toLowerCase()==="single"?"EP":"Album",coveragePercent:Math.round(coverage*100),partial:matched<expected,streamSource:direct?"kworb_album":"track_sum",spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)};
+     audit.playable++;
+     if(matched<expected)audit.missingTitles.push(item.name+" (spielbar mit "+matched+"/"+expected+" Songs)");
+    }catch(error){audit.missing++;audit.missingTitles.push(item.name+" (Trackliste/Streams nicht ladbar: "+(error.message||"Fehler")+")");}
    }
-  }
-  audit.push(artistAudit);
- }
+  });
+  await Promise.all(workers);
+  return {artist,pool:results.filter(Boolean),audit,skipped:false};
+ }));
+ const pool=artistResults.flatMap(x=>x.pool||[]);
+ const audit=artistResults.map(x=>x.audit);
+ const skipped=artistResults.filter(x=>x.skipped).map(x=>x.artist);
  const uniquePool=[...new Map(pool.map(item=>[String(item.id),item])).values()];
  return {pool:uniquePool,skipped,audit};
 }
@@ -1238,7 +1254,7 @@ async function hlRenderCard(side,item){
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
- if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const sources=hlKworbSources(),rows=hlSelected.reduce((sum,name)=>sum+(Array.isArray(sources[name]?.songs)?sources[name].songs.length:0),0);audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+hlPool.length+" spielbare Songs · "+rows+" Kworb-Zeilen geprüft · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
+ if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const s=hlSongAudit;audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+s.unique+" eindeutige Songs · "+s.rows+" Kworb-Zeilen geprüft · "+s.excluded+" ausgeschlossen (keine ID: "+s.missingId+", ungültige Streams: "+s.invalidStreams+", Duplikate: "+s.duplicates+") · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
  const missing=$("gameLeftMissing");
  if(hlLeft.kind==="album"&&hlLeft.missingTracks?.length){
   missing.innerHTML='<b>Nicht gelistet ('+hlLeft.missingTracks.length+'/'+hlLeft.trackCount+')</b>'+hlLeft.missingTracks.map(name=>'<span>'+esc(name)+'</span>').join("");
@@ -1283,7 +1299,7 @@ async function hlGuess(guess){
   grid.classList.remove("hl-shift");
   hlIndex++;
   if(hlIndex>=hlPool.length){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML='<b>Alle verfügbaren Songs geschafft!</b> Du hast '+hlStreak+' richtige Antworten in Folge geschafft.';$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}
-  hlRight=hlPool[hlIndex];hlRecordRound(hlLeft,hlRight);
+  hlRight=hlNextRight();if(!hlRight){hlOver=true;hlSaveBest();$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Alle ausreichend frischen Songs gespielt.</b> "+hlStreak+" richtige Antworten. Die letzten drei rechten Karten bleiben bis zur nächsten Session gesperrt.";$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}hlRecordRound(hlLeft,hlRight);
  }else{
   hlIndex++;
   if(hlIndex>=hlPairs.length){
@@ -1322,7 +1338,7 @@ async function startHigherLower(){
    hlIndex=0;[hlLeft,hlRight]=hlPairs[0];
    const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
   }else{
-   hlPool=hlFreshRoundOrder(hlAllSongs);if(hlPool.length<2){$("gameSetupStatus").textContent="Die Drei-Runden-Sperre lässt gerade nur "+hlPool.length+" neue Songs übrig. Wähle weitere Artists oder starte später erneut.";return;}hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlRecordOpeningPair();
+   if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Die letzten drei rechten Karten sind noch gesperrt oder es sind zu wenige frische Songs vorhanden. Wähle weitere Artists oder starte später erneut.";return;}
   }
   try{hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;}catch(_){hlBest=0;}
   history.pushState({view:"games",gameScreen:"play"},"");
@@ -1332,7 +1348,7 @@ async function startHigherLower(){
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
  finally{button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");}
 }
-function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{hlPool=hlFreshRoundOrder(hlAllSongs);if(hlPool.length<2){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Zu wenige frische Songs.</b> Die letzten drei Duellrunden sind noch gesperrt. Wähle weitere Artists oder starte später erneut.";return;}hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlRecordOpeningPair();}hlShowPair();}
+function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Zu wenige frische Songs.</b> Die letzten drei rechten Karten sind noch gesperrt. Wähle weitere Artists oder starte später erneut.";return;}}hlShowPair();}
 $("openHigherLower").onclick=()=>{history.pushState({view:"games",gameScreen:"setup"},"");hlSetScreen("setup");hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
 $("gameBackToList").onclick=()=>history.back();
 $("gameModeSwitch");
