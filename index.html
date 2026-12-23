@@ -1037,7 +1037,7 @@ function hlFreshRoundOrder(items){
  return hlShuffle(items.filter(item=>!recentIds.has(String(item.id))));
 }
 function hlNextRight(){
- const recentIds=new Set(hlReadRecentRounds());
+ const recentIds=new Set(hlReadRecentRounds().slice(-3));
  const candidates=hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(hlLeft?.id)&&!recentIds.has(String(item.id)));
  if(!candidates.length)return null;
  const history=hlReadRecentRounds();
