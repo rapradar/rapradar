@@ -1258,7 +1258,7 @@ async function hlGuess(guess){
 async function startHigherLower(){
  if(!hlSelected.length){$("gameSetupStatus").textContent="Wähle mindestens einen Artist aus.";return;}
  const button=$("startHigherLower");button.disabled=true;button.textContent="Daten werden vorbereitet …";
- $("gameSetupStatus").textContent=hlMode==="single"?"Suche exakte Song-Streamdaten …":"Prüfe Album-Tracklists und vollständige Streamzuordnung …";
+ $("gameSetupStatus").textContent=hlMode==="single"?"Suche exakte Song-Streamdaten …":"Lade Kworb-Albumstreams und gleiche Spotify-Releases ab …";
  try{
   await hlEnsureSelectedKworbSources();
   let pool;
@@ -1268,7 +1268,7 @@ async function startHigherLower(){
    if(result.skipped.length)$("gameSetupStatus").textContent="Spotify-Daten für "+result.skipped.join(", ")+" konnten nicht geladen werden. Prüfe verfügbare gespeicherte Daten …";
   }
   if(pool.length<2){
-   $("gameSetupStatus").textContent=hlMode==="single"?"Für diese Auswahl sind noch nicht mindestens zwei Songs mit exakten Kworb-Track-IDs verfügbar.":"Für diese Auswahl sind noch nicht mindestens zwei Alben mit verfügbaren Track-Streams vorhanden.";
+   $("gameSetupStatus").textContent=hlMode==="single"?"Für diese Auswahl sind noch nicht mindestens zwei Songs mit exakten Kworb-Track-IDs verfügbar.":"Für diese Auswahl sind noch nicht mindestens zwei Alben mit Kworb- oder zugeordneten Track-Streams vorhanden.";
    return;
   }
   hlDiscardRound();hlPool=hlFreshRoundOrder(pool);hlLeft=hlPool[0];hlRight=hlPool[1];hlIndex=1;hlStreak=0;hlScore=0;hlOver=false;
