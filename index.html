@@ -35,7 +35,7 @@ footer{border-top:1px solid var(--line);margin-top:36px;padding-top:13px;color:v
 .stream-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0}
 .stream-stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px}
 .stream-stat b{display:block;font-size:17px;letter-spacing:-.03em;overflow-wrap:normal;word-break:keep-all;line-height:1.2;font-variant-numeric:tabular-nums}.stream-stat .kworb-date{display:block;white-space:normal}.stream-stat .kworb-date span{display:inline-block;white-space:nowrap}.stream-stat small{color:var(--muted);font-size:10px}
-.stream-note{font-size:11px;color:var(--muted);margin:10px 0 14px}
+.stream-note{font-size:11px;color:var(--muted);margin:10px 0 14px}#kworbBatchStatus{white-space:pre-line;overflow-wrap:anywhere;line-height:1.55}
 .stream-search{width:100%;border:1px solid var(--line);background:var(--card);border-radius:11px;padding:11px 12px;margin:4px 0 10px;color:var(--ink)}
 .stream-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;padding:11px 12px;border-bottom:1px solid var(--line);background:var(--card)}
 .stream-row:first-child{border-radius:12px 12px 0 0}.stream-row:last-child{border-radius:0 0 12px 12px;border-bottom:0}
@@ -316,8 +316,8 @@ async function syncAllKworb(){
     if(!data.songs?.length||!Number(data.total)||!data.updated)throw new Error("unvollständige Quelle");
     localStorage.setItem("rr-spotify-artist:"+job.name.toLowerCase(),job.id);
     writeKworbCache(job.name,{...data,artistId:job.id,live:true});
-    KWORB_STREAMS[job.name]={...data,live:true};ok++;
-   }catch(error){failed++;if(cache[job.name])writeKworbCache(job.name,cache[job.name]);}
+    KWORB_STREAMS[job.name]={...data,live:true};ok++;matchedNames.push(job.name);
+   }catch(error){failed++;failedNames.push(job.name);if(cache[job.name])writeKworbCache(job.name,cache[job.name]);}
    done++;refreshArtistCardsFromStorage();
    if(done<jobs.length+unresolved.length)await new Promise(resolve=>setTimeout(resolve,900));
   }
