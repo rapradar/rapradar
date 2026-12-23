@@ -628,7 +628,7 @@ async function loadAlbums(a,chosenArtistId=null){
    localStorage.setItem("rr-spotify-profile:"+a.toLowerCase(),JSON.stringify(catalog.artist));
   }
   unique.sort((x,y)=>new Date(y.release_date)-new Date(x.release_date));
-  $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
+  $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks'+(x.label?' · Label: '+esc(x.label):'')+'</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(unique[i]));
  }catch(e){
   const matches=e.data?.matches||[];
@@ -682,7 +682,7 @@ async function openAlbum(a){
   const tracks=d.tracks||[],kworbEntries=Object.entries(KWORB_STREAMS);
   const findKworbTrack=id=>{for(const [artist,source] of kworbEntries){const match=(source.songs||[]).find(row=>String(row.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===id);if(match)return {artist,source,match};}return null;};
   let matched=0,total=0;const hitRows=[];
-  $("albumStats").innerHTML='<span>'+a.total_tracks+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+esc(a.release_date||"—")+'</span><span><a href="'+esc(a.spotify_url||"#")+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
+  $("albumStats").innerHTML='<span>'+a.total_tracks+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+esc(a.release_date||"—")+'</span>'+(a.label?'<span>Label: '+esc(a.label)+'</span>':'')+'<span><a href="'+esc(a.spotify_url||"#")+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
   $("trackRows").innerHTML=tracks.map((t,i)=>{
    const found=findKworbTrack(t.id),hit=found?.match;
    if(hit){matched++;total+=Number(hit.streams)||0;hitRows.push(found);}
