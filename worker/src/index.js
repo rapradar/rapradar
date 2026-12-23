@@ -685,7 +685,7 @@ async function fetchReleaseYear(year) {
     const title = links.length ? releaseText(links[0][2]) : releaseText(cells[1]).replace(new RegExp(artist,"i"),"").trim();
     const href = links[0]?.[1] || url;
     const releaseDate = dateMatch[3]+"-"+dateMatch[2]+"-"+dateMatch[1];
-    if (!title) continue;
+    if (!title || releaseDate < todayBerlin) continue;
     items.push({id:normalizeReleaseName(artist+"-"+title+"-"+releaseDate),artist,title,date:releaseDate,type:"Album / EP",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:new URL(href,url).href});
   }
   return items;
