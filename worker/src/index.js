@@ -529,8 +529,11 @@ async function saveKworbSnapshot(env, data) {
   const previous = await env.KWORB_KV.get(key, "json");
   // Never replace a newer snapshot with an older source page.
   const toDate = value => {
-    const m = String(value || "").match(/^(\\d{2})\\.(\\d{2})\\.(\\d{4})$/);
-    return m ? Date.UTC(Number(m[3]), Number(m[2]) - 1, Number(m[1])) : 0;
+    const text = String(value || "");
+    let m = text.match(/^(\d{2})\.(\d{2})\.(\d{4})$/);
+    if (m) return Date.UTC(Number(m[3]), Number(m[2]) - 1, Number(m[1]));
+    m = text.match(/^(\d{4})[/-](\d{2})[/-](\d{2})$/);
+    return m ? Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : 0;
   };
   if (previous?.updated && toDate(previous.updated) > toDate(data.updated)) return { saved: false, reason: "older_source", previous };
   await env.KWORB_KV.put(key, JSON.stringify(data));
@@ -795,6 +798,19 @@ export default {
         const name = String(url.searchParams.get("artist") || "").trim();
         if (!name) return json({ error: "Artist-Name fehlt." }, 400, env);
         return json(await searchKworbArtistProfiles(name, env), 200, env);
+      }
+      if (url.pathname === "/api/artist-profile" && request.method === "GET") {
+        const artistId = String(url.searchParams.get("artistId") || "");
+        if (!/^[A-Za-z0-9]{22}$/.test(artistId)) return json({ error: "Ungültige Spotify-Künstler-ID." }, 400, env);
+        const artist = await spotify("/artists/" + encodeURIComponent(artistId), env);
+        return json({
+          id: artist.id, name: artist.name,
+          image: artist.images?.[0]?.url || null,
+          followers: Number(artist.followers?.total) || null,
+          popularity: Number(artist.popularity) || 0,
+          genres: artist.genres || [],
+          spotify_url: artist.external_urls?.spotify || ("https://open.spotify.com/artist/" + artist.id)
+        }, 200, env);
       }
       if (url.pathname === "/api/artist-search" && request.method === "GET") {
         const name = url.searchParams.get("artist");
