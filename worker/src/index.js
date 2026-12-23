@@ -119,12 +119,19 @@ async function artistDirectory(url, env) {
 }
 
 async function findArtist(name, env, requestedId) {
-  const matches = await searchArtists(name, env);
+  // A previously confirmed profile ID is authoritative. Fetch it directly
+  // instead of spending another Spotify search request on every page visit.
   if (requestedId) {
-    const chosen = matches.find(item => item.id === requestedId);
-    if (!chosen) throw new Error("Das ausgewählte Spotify-Profil passt nicht exakt zum Künstlernamen. Bitte erneut auswählen.");
+    if (!/^[A-Za-z0-9]{22}$/.test(requestedId)) {
+      throw new Error("Die gespeicherte Spotify-Profil-ID ist ungültig. Bitte Profil neu auswählen.");
+    }
+    const chosen = await spotify("/artists/" + encodeURIComponent(requestedId), env);
+    if (norm(chosen.name) !== norm(name)) {
+      throw new Error("Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.");
+    }
     return chosen;
   }
+  const matches = await searchArtists(name, env);
   if (matches.length > 1) {
     const error = new Error("Mehrere gleichnamige Spotify-Profile gefunden.");
     error.ambiguous = true;
