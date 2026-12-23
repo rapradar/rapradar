@@ -366,7 +366,7 @@ function renderJazeekStreams(filter=""){
   <div class="stream-stat"><b>${fmtB(d.solo)}</b><small>Solo</small></div>
   <div class="stream-stat"><b>${fmtB(d.featureTotal)}</b><small>Als Feature</small></div>
  </div>
- <input class="stream-search" id="kworbSearch" placeholder="Song suchen …" value="${esc(filter)}" />
+ <input class="stream-search" id="kworbSearch" type="search" inputmode="text" autocomplete="off" spellcheck="false" aria-label="Songs nach Titel durchsuchen" placeholder="Songtitel, Zahlen oder Sonderzeichen suchen …" value="${esc(filter)}" />
  <div id="kworbRows">${d.rowsMissing?`<div class="release"><div><b>Einzelne Songzeilen fehlen noch</b><small>Die von dir gesendete Tabelle ist als Gesamtstand erfasst (${fmtStreams(d.tracks)} Tracks), aber die einzelnen Titel, Links und Streamwerte konnten aus dem früheren Chat-Ausschnitt nicht wiederhergestellt werden. Es werden deshalb keine Songs erfunden.</small></div></div>`:(songRows||'<div class="release">Kein Treffer in den erfassten Kworb-Einträgen.</div>')}</div>
  <p class="stream-note">Die Liste zeigt die von Kworb erfassten Spotify-Top-Songs, nicht automatisch die vollständige Diskografie. Nicht gelistete Titel erhalten bewusst keine erfundenen Streamzahlen.</p>
  <a href="https://kworb.net/spotify/" target="_blank" rel="noopener" style="color:var(--green);font-weight:700">Kworb öffnen ↗</a>`;
@@ -508,7 +508,7 @@ async function openAlbum(a){
   }
  }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar.</div>';$("streamNote").textContent=esc(e.message||"Spotify-Backend nicht erreichbar.");}
 }
-function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");}
+function norm(s){return String(s||"").normalize("NFKC").toLocaleLowerCase("de").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^\p{L}\p{N}]/gu,"");}
 document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>{show(b.dataset.open);if(b.dataset.open==="artists")loadArtistDirectory();});
 document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>show("home"));
 document.querySelector("[data-backartists]").onclick=()=>show("artists");
