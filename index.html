@@ -220,6 +220,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 let currentView="home";function show(id,push=true){document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");if(push&&id!==currentView){history.pushState({view:id},"");}currentView=id;window.scrollTo({top:0,behavior:"smooth"});}window.addEventListener("popstate",e=>{const id=e.state?.view||"home";document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");currentView=id;});history.replaceState({view:"home"},"");
 function list(items){return items.length?items.map(x=>`<div class="release"><div><b>${esc(x.title)}</b><small>${esc(x.artist)} · ${esc(x.date||"Termin offen")}</small></div><span class="status">${esc(x.status||"Bestätigt")}</span></div>`).join(""):'<div class="release"><div><b>Noch keine bestätigten Einträge</b><small>Neue Informationen erscheinen hier, sobald eine Quelle sie bestätigt.</small></div></div>'}
 
+const ARTIST_PROFILE_IMAGE_FALLBACKS={Amo:"https://i.scdn.co/image/ab6761610000e5ebc56b53bd3a01881626d621fe",CAVE:"https://i.scdn.co/image/ab6761610000e5ebaf6f545ea73282bbe1edcf40"};
 const FAVORITES_KEY="rr-favorite-artists-v1";
 function getFavoriteArtists(){
  try{return JSON.parse(localStorage.getItem(FAVORITES_KEY)||"[]").filter(name=>ARTISTS.some(x=>norm(x)===norm(name))).slice(0,9);}
@@ -252,6 +253,14 @@ async function ensureArtistCardProfileImage(name){
  const key="rr-spotify-profile:"+name.toLowerCase();
  let cached=null;try{cached=JSON.parse(localStorage.getItem(key)||"null");}catch(_){}
  if(cached?.image)return;
+ const fallback=ARTIST_PROFILE_IMAGE_FALLBACKS[name];
+ if(fallback){
+  cached={name,image:fallback};
+  localStorage.setItem(key,JSON.stringify(cached));
+  const card=[...$("artistGrid").querySelectorAll("[data-artist]")].find(x=>norm(x.dataset.artist)===norm(name));
+  const art=card?.querySelector(".artist-card-art");
+  if(art&&!art.querySelector("img")){const img=document.createElement("img");img.loading="lazy";img.src=fallback;img.alt=name+" Spotify-Profilbild";art.appendChild(img);}
+ }
  const id=localStorage.getItem("rr-spotify-artist:"+name.toLowerCase())||KWORB[name]?.match(/artist\/([A-Za-z0-9]{22})/)?.[1];
  if(!id)return;
  try{
