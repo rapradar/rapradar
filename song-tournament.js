@@ -132,18 +132,53 @@ function initSongTournament(core){
   });
   await Promise.all(workers);return output;
  }
- async function stLoadAlbumsForArtists(artists,statusId){
-  const results=await stMapLimit(artists,3,artist=>rrLoadArtistGameCatalog(artist),(done,total)=>stSetStatus(statusId,lang("Lade Artist-Kataloge … ","Loading artist catalogs … ")+done+"/"+total));
+ async function stLoadArtistTournamentCatalog(artist,includeSingles){
+  const cacheKey="rr-song-tournament-catalog-v1:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
+  try{
+   const cached=JSON.parse(localStorage.getItem(cacheKey)||"null");
+   if(cached?.albums?.length&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:cached.complete!==false};
+  }catch(_){}
+  const artistIdStored=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
+  const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(artistIdStored?"&artistId="+encodeURIComponent(artistIdStored):""));
+  const artistId=String(data.artist?.id||artistIdStored||"");
+  const eligible=(data.items||[]).filter(item=>{
+   const type=String(item.album_type||"").toLowerCase(),credit=String(item.rr_type||"").toLowerCase();
+   const credits=Array.isArray(item.artists)?item.artists:[];
+   const primary=credits.length?credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()):!credit.startsWith("feature");
+   return Boolean(item.id&&primary&&!credit.startsWith("feature")&&(type==="album"||(includeSingles&&type==="single")));
+  });
+  const albums=[];
+  for(let i=0;i<eligible.length;i+=3){
+   const batch=await Promise.all(eligible.slice(i,i+3).map(async item=>{
+    const album=await api("/api/album?id="+encodeURIComponent(item.id));
+    const credits=Array.isArray(album.artists)?album.artists:[];
+    const isPrimary=credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase());
+    if(!isPrimary)return null;
+    const tracks=(album.tracks||[]).filter(track=>track.id&&track.name);
+    if(!tracks.length||tracks.length!==Number(album.total_tracks||tracks.length))return null;
+    return {id:item.id,name:item.name,artist:artist,release_date:item.release_date||album.release_date||"",image:item.image||album.image||"",album_type:item.album_type,rr_type:item.rr_type||album.rr_type||"Release",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||credits,album:item.name}))};
+   }));
+   albums.push(...batch.filter(Boolean));
+  }
+  albums.sort((a,b)=>String(b.release_date).localeCompare(String(a.release_date))||a.name.localeCompare(b.name));
+  const complete=data.catalog_complete!==false;
+  try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:complete,albums:albums}));}catch(_){}
+  return {albums:albums,complete:complete};
+ }
+ async function stLoadAlbumsForArtists(artists,statusId,includeSingles){
+  const results=await stMapLimit(artists,3,artist=>stLoadArtistTournamentCatalog(artist,includeSingles),(done,total)=>stSetStatus(statusId,lang("Lade Artist-Kataloge … ","Loading artist catalogs … ")+done+"/"+total));
   const failed=results.filter(item=>item&&item.__error);
-  const albums=results.filter(item=>Array.isArray(item)).flat();
-  return {albums:albums,failed:failed.length};
+  const usable=results.filter(item=>item&&Array.isArray(item.albums));
+  const albums=usable.flatMap(item=>item.albums);
+  const incomplete=usable.filter(item=>item.complete===false).length;
+  return {albums:albums,failed:failed.length,incomplete:incomplete};
  }
  async function stLoadAlbumChoices(){
   if(!stSelectedArtists.size){stSetStatus("stSetupStatus",lang("Bitte wähle zuerst mindestens einen Artist aus.","Choose at least one artist first."),true);return;}
   if(stLoading)return;
   stLoading=true;$("stLoadAlbums").disabled=true;stUpdateRandomButton();stSetStatus("stSetupStatus",lang("Lade verifizierte Alben …","Loading verified albums …"));
   try{
-   const result=await stLoadAlbumsForArtists(Array.from(stSelectedArtists),"stSetupStatus");
+   const result=await stLoadAlbumsForArtists(Array.from(stSelectedArtists),"stSetupStatus",false);
    stAvailableAlbums=result.albums;stSelectedAlbums.clear();
    stRenderAlbums();
    if(!stAvailableAlbums.length)throw new Error(lang("Für die ausgewählten Artists wurden keine verifizierten Alben gefunden.","No verified albums were found for the selected artists."));
@@ -171,7 +206,7 @@ function initSongTournament(core){
    sourceLabel=albums.length===1?albums[0].name:albums.length+" "+lang("Alben","albums");
   }else{
    const artists=stScope==="all"?ARTISTS.slice():Array.from(stSelectedArtists);
-   const result=await stLoadAlbumsForArtists(artists,"stSetupStatus");albums=result.albums;failed=result.failed;
+   const result=await stLoadAlbumsForArtists(artists,"stSetupStatus",true);albums=result.albums;failed=result.failed;
    sourceLabel=stScope==="all"?lang("Gesamter RAP-RADAR-Katalog","Entire RAP RADAR catalog"):artists.join(", ");
   }
   const pool=core.uniqueSongs(albums.flatMap(album=>(album.tracks||[]).map(track=>stTrackFromAlbum(track,album))).filter(song=>song.name));
@@ -187,7 +222,7 @@ function initSongTournament(core){
    const chosen=stPickVariedSongs(result.albums,stRandomSize);
    if(chosen.length!==stRandomSize)throw new Error(lang("Es konnten nicht genügend unterschiedliche Songs zusammengestellt werden.","Not enough unique songs could be selected."));
    stStartTournament(chosen,"random",result.sourceLabel);
-   if(result.failed)stSetStatus("stPlayNotice",lang("Hinweis: Einige Artist-Kataloge konnten nicht geladen werden; das Turnier nutzt die verfügbaren verifizierten Songs.","Note: Some artist catalogs could not be loaded; this tournament uses the available verified songs."));
+   if(result.failed||result.incomplete)stSetStatus("stPlayNotice",lang("Hinweis: Einige Artist-Kataloge waren nicht vollständig verfügbar; das Turnier nutzt die geladenen verifizierten Songs.","Note: Some artist catalogs were not fully available; this tournament uses the verified songs that loaded."));
   }catch(error){stSetStatus("stSetupStatus",error.message||lang("Das Turnier konnte nicht vorbereitet werden.","The tournament could not be prepared."),true);}
   finally{stLoading=false;$("stStartRandom").textContent=lang("Turnier starten","Start tournament");stUpdateRandomButton();}
  }
