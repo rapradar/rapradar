@@ -81,5 +81,5 @@ assert.ok(tournament.includes('$("stArtistCount").textContent=stSelectedArtists.
 assert.ok(html.includes("data-st-size=\\\"64\\\"") && tournament.includes("VALID_SIZES=[4,8,16,32,64]"), "64-song full-catalog tournament must be available");
 assert.ok(html.includes("#songTournamentSetup .game-footnote"), "Song Battle setup contrast must be explicit");
 assert.ok(html.includes('id="stSizeAvailability"') && html.includes("st-size-unavailable"), "Song Battle must show unavailable sizes and an explanation");
-assert.ok(tournament.includes('button.disabled=Boolean(impossible||pending)') && tournament.includes('(size-available)+" fehlen."'), "Unavailable sizes must be disabled and show the song shortfall");
+assert.ok(tournament.includes('button.disabled=Boolean(unavailable||pending)') && tournament.includes('(size-available)+" fehlen."'), "Unavailable sizes must be disabled and show the song shortfall");
 console.log("Song Battle available tournament sizes and artist counts: PASS");
