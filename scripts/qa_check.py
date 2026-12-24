@@ -84,7 +84,7 @@ require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastCh
         "Kworb snapshot refresh is not configured for daily eligibility")
 
 # Tracklist Detective must validate primary album ownership and avoid stale feature catalogs.
-require('const RR_GAME_CACHE_KEY="rr-game-catalog-v4"' in html, "tracklist catalog cache must be invalidated")
+require('const RR_GAME_CACHE_KEY="rr-game-catalog-v5"' in html, "tracklist catalog cache must be invalidated")
 require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Tracklist Detective must exclude feature-only releases")
 require('if(!albumIsPrimary)return null;' in html, "album detail must verify primary album artist credit")
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist chips missing")
@@ -110,3 +110,6 @@ require("recentSongs" in html and "slice(-8)" in html, "four-round song cooldown
 
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
+
+require("rrTrackRecentIndexes.slice(-3)" in html, "Tracklist tasks need position variety")
+require("#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}" in html, "Tracklist highscore needs dark text")
