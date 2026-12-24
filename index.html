@@ -1308,14 +1308,14 @@ function hlChooseUnplayedPair(){
  for(let cooldown=3;cooldown>=0;cooldown--){
   const recentSongs=new Set(cooldown===0?[]:(state.recentSongs||[]).slice(-cooldown*2));
   candidates=[];
-  const attempts=Math.min(1800,Math.max(240,n*5));
+  const attempts=Math.min(1800,Math.max(240,n*5)),sampled=new Set();
   for(let k=0;k<attempts;k++){
    let i=Math.floor(Math.random()*n),j=Math.floor(Math.random()*(n-1));
    if(j>=i)j++;
    const a=songs[i],b=songs[j],aid=String(a.id),bid=String(b.id);
    if(recentSongs.has(aid)||recentSongs.has(bid))continue;
    const key=hlPairKey(a,b);
-   if(key&&!played.has(key))candidates.push([a,b,key]);
+   if(key&&!played.has(key)&&!sampled.has(key)){sampled.add(key);candidates.push([a,b,key]);}
   }
   if(candidates.length)break;
   // A complete pass is reserved for rare endgame situations or tiny pools.
@@ -1347,6 +1347,7 @@ function hlPrepareSongRound(){
  let state=hlReadRotation(),total=hlPairTotal();
  const validIds=new Set(hlAllSongs.map(item=>String(item.id)));
  state.pairs=state.pairs.filter(key=>{const ids=key.split("::");return ids.length===2&&validIds.has(ids[0])&&validIds.has(ids[1]);});
+ hlPlayedPairCache.delete(hlRotationKey());
  hlWriteRotation(state);
  if(state.pairs.length>=total){const lastPair=state.lastPair;hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair});}
  const chosen=hlChooseUnplayedPair();if(!chosen)return false;
