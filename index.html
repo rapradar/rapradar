@@ -310,6 +310,15 @@ header .right{flex-wrap:nowrap;gap:8px}
 #tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span{color:#30362f!important}
 #tracklistPlay .game-score-strip b{color:#17212b!important}
 #tracklistSetup #tracklistArtist{background:#fffefa!important;color:#17212b!important;-webkit-text-fill-color:#17212b!important}
+
+/* Tracklist Detective final polish: visible chip picker and readable score strip. */
+#tracklistSetup .tracklist-artist-picker{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important;max-height:300px;overflow-y:auto;padding:2px 2px 8px}
+#tracklistSetup .tracklist-artist-chip{display:block!important;min-width:0!important;min-height:42px!important;white-space:normal!important;text-align:center!important}
+#tracklistSetup #tracklistArtist{display:none!important}
+#tracklistPlay .game-score-strip{background:#eeede7!important;color:#20231f!important}
+#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}
+#tracklistPlay .game-score-strip b{font-size:16px!important;font-weight:800!important}
+@media(min-width:520px){#tracklistSetup .tracklist-artist-picker{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -475,7 +484,11 @@ function show(id,push=true){
  document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(target).classList.add("on");
  if(push&&target!==currentView){history.pushState(target==="games"?{view:target,gameScreen:"gameHome"}:{view:target},"");}
  currentView=target;window.scrollTo({top:0,behavior:"smooth"});
- if(target==="games")rrShowNewGame(history.state?.gameScreen||"gameHome",false);
+ if(target==="games"){
+  // The generic view router only opens the game hub; individual game screens
+  // are switched exclusively through rrShowNewGame(). This keeps navigation one-way.
+  ["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"].forEach(gameId=>{const panel=$(gameId);if(panel)panel.hidden=gameId!=="gameHome";});
+ }
 }
 function rrGoBack(fallback="home"){
  if(history.state?.view&&history.length>1){history.back();return;}
@@ -1523,7 +1536,7 @@ async function hlShowPair(){
  $("gameRightStreams").textContent="?";
  $("gameResult").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
- $("gameQuestion").textContent=hlMode==="single"?"Song-Duell · Runde "+hlIndex.toLocaleString("de-DE")+" · Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
+ $("gameQuestion").textContent=hlMode==="single"?"Song-Duell · Runde "+hlIndex.toLocaleString("de-DE")+" · Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";
 }
 function hlUpdateBest(){
  if(hlStreak>hlBest)hlBest=hlStreak;
@@ -1620,7 +1633,7 @@ $("restartHigherLower").onclick=hlRestart;
 $("changeGameSetup").onclick=()=>{if(!hlOver)return;rrShowNewGame("higherLowerSetup",true);};
 hlRenderArtistPicker();
 
-const RR_GAME_CACHE_KEY="rr-game-catalog-v4";
+const RR_GAME_CACHE_KEY="rr-game-catalog-v5";
 const RR_GAME_PLAYED_KEY="rr-game-played-v1";
 let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
 function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
@@ -1643,11 +1656,12 @@ function rrShowNewGame(screen,push=true){
  currentView="games";
  ["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"].forEach(id=>{const el=$(id);if(el)el.hidden=true;});
  const target=screens.includes(screen)?screen:"gameHome",el=$(target);if(el)el.hidden=false;
- rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
+ // Language is applied once at startup and when the user changes it; avoid a full-document walk on every game transition.
  }finally{rrGameNavigationBusy=false;}
 }
 function rrBackToGames(){rrShowNewGame("gameHome",true);}
 let rrTrackSelectedArtist="";
+let rrTrackRecentIndexes=[],rrTrackRecentAlbums=[];
 function rrPopulateGameArtists(){
  const host=$("tracklistArtistPicker");
  if(!host)return;
@@ -1719,7 +1733,18 @@ function rrNextTrackTask(albums,mode,seen){
    const task={album,mode,index};if(!seen.includes(rrTrackChallengeKey(task)))candidates.push(task);
   }
  }
- return candidates.length?hlShuffle(candidates)[0]:null;
+ if(!candidates.length)return null;
+ // Avoid a visible position pattern (1st, 2nd, 3rd ...) and avoid repeating
+ // the same album in adjacent rounds whenever alternatives exist.
+ const recentPositions=new Set(rrTrackRecentIndexes.slice(-3));
+ let varied=candidates.filter(task=>!recentPositions.has(task.index));
+ if(!varied.length)varied=candidates;
+ const recentAlbums=new Set(rrTrackRecentAlbums.slice(-2));
+ const otherAlbums=varied.filter(task=>!recentAlbums.has(String(task.album.id)));
+ if(otherAlbums.length)varied=otherAlbums;
+ const chosen=hlShuffle(varied)[0]||null;
+ if(chosen){rrTrackRecentIndexes.push(chosen.index);rrTrackRecentIndexes=rrTrackRecentIndexes.slice(-3);rrTrackRecentAlbums.push(String(chosen.album.id));rrTrackRecentAlbums=rrTrackRecentAlbums.slice(-2);}
+ return chosen;
 }
 function rrRenderTrackTask(){
  const task=rrTrackTask;if(!task)return;
@@ -1744,7 +1769,7 @@ async function rrStartTracklist(){
   const albums=await rrLoadArtistGameCatalog(artist);
   if(albums.length<1)throw Error(rrGameLang("Keine verifizierbaren Album-Tracklists verfügbar. Prüfe später erneut oder wähle einen anderen Artist.","No verifiable album tracklists available. Try again later or choose another artist."));
   rrTrackCatalog=albums.flatMap(album=>album.tracks.map(track=>({...track,artist:album.artist,album:album.name})));
-  rrTrackMode="wrong";rrTrackScore=0;rrTrackRound=1;
+  rrTrackMode="wrong";rrTrackScore=0;rrTrackRound=1;rrTrackRecentIndexes=[];rrTrackRecentAlbums=[];
   rrTrackTask=rrNextTrackTask(albums,rrTrackMode,[]);
   if(!rrTrackTask)throw Error(rrGameLang("Keine Aufgaben verfügbar.","No challenges available."));
   rrTrackTask.albums=albums;rrRenderTrackTask();rrShowNewGame("tracklistPlay",true);
