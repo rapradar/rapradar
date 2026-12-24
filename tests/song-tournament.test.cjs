@@ -62,6 +62,11 @@ assert.equal(core.isValidSize(4), true);
 assert.equal(core.isValidSize("16"), true);
 assert.equal(core.isValidSize(6), false);
 
+const rotationSongs = ["fresh-a", "fresh-b", "recent-a", "fresh-c", "recent-b", "fresh-d"].map(id => ({ id, name: id }));
+const rotatedSongs = core.rotateSongs(rotationSongs, ["recent-a", "recent-b"], () => 0.37);
+assert.deepEqual(rotatedSongs.slice(0, 4).map(song => song.id).sort(), ["fresh-a", "fresh-b", "fresh-c", "fresh-d"], "songs from recent battles must be postponed while fresh songs remain");
+assert.deepEqual(rotatedSongs.slice(4).map(song => song.id).sort(), ["recent-a", "recent-b"], "recent songs must remain eligible as a fallback");
+
 const locked = core.createTournament(
   Array.from({ length: 4 }, (_, i) => ({ id: "lock-" + i, name: "Lock " + i })),
   "random",
