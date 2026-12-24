@@ -123,6 +123,7 @@ for marker in (
     'function chooseWinner(state,duelIndex,side)',
     'function roundNames(size)',
     'stLoadArtistTournamentCatalog(artist,includeSingles)',
+    'api("/api/artist-features?artist="+encodeURIComponent(artist))',
     'api("/api/search?q="+encodeURIComponent(query))',
     'stPickVariedSongs(result.albums,stRandomSize)',
     'stRenderBracket()',
