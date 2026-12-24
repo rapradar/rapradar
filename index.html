@@ -1279,7 +1279,7 @@ function hlChooseUnplayedPair(){
  // never reused until every valid unordered pair in this pool has been seen.
  let candidates=[];
  for(let cooldown=3;cooldown>=0;cooldown--){
-  const recentSongs=new Set((state.recentSongs||[]).slice(-cooldown*2||undefined));
+  const recentSongs=new Set(cooldown===0?[]:(state.recentSongs||[]).slice(-cooldown*2));
   candidates=[];
   for(let i=0;i<songs.length;i++){
    const a=songs[i],aid=String(a.id);if(recentSongs.has(aid))continue;
