@@ -1536,7 +1536,7 @@ async function hlShowPair(){
  $("gameRightStreams").textContent="?";
  $("gameResult").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
- $("gameQuestion").textContent=hlMode==="single"?"Song-Duell · Runde "+hlIndex.toLocaleString("de-DE")+" · Hat der rechte Song mehr oder weniger Streams?":"Album-Duell "+(hlIndex+1).toLocaleString("de-DE")+" von "+hlPairs.length.toLocaleString("de-DE")+" · Hat das rechte Album mehr oder weniger Streams?";
+ const stats=hlRotationStats();$("gameQuestion").textContent=(hlMode==="single"?"Song-Duell":"Album-Duell")+" · Runde "+hlIndex.toLocaleString("de-DE")+" · "+stats.played.toLocaleString("de-DE")+"/"+stats.total.toLocaleString("de-DE")+" mögliche Duelle · Hat der rechte Eintrag mehr oder weniger Streams?";
 }
 function hlUpdateBest(){
  if(hlStreak>hlBest)hlBest=hlStreak;
@@ -1565,23 +1565,17 @@ async function hlGuess(guess){
  if(guess!==correct){hlScreenFeedback(false);hlFinish(correct);return;}
  hlScreenFeedback(true);
  hlStreak++;hlScore++;hlUpdateBest();
- if(hlMode==="single"){
-  const grid=$("gameVersusGrid");
-  grid.classList.add("hl-shift");
-  await new Promise(resolve=>setTimeout(resolve,170));
-  hlLeft=hlRight;
-  grid.classList.remove("hl-shift");
-  hlIndex++;
-  hlRight=hlNextRight();if(!hlRight){hlOver=true;hlSaveBest();const stats=hlRotationStats();$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Für diese linke Karte gibt es keine ungespielte Kombination mehr.</b> "+hlStreak+" richtige Antworten. Noch "+stats.remaining.toLocaleString("de-DE")+" von "+stats.total.toLocaleString("de-DE")+" Duellen im heutigen Pool offen. Starte eine neue Runde, um mit einer anderen frischen Kombination fortzufahren.";$("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;}hlMarkPairPlayed(hlLeft,hlRight);
- }else{
-  hlIndex++;
-  if(hlIndex>=hlPairs.length){
-   hlOver=true;hlSaveBest();$("gameResult").hidden=false;
+ hlIndex++;
+ if(!hlNextRight()){
+  hlOver=true;hlSaveBest();$("gameResult").hidden=false;
+  const stats=hlRotationStats();
+  if(hlMode==="album"){
    const auditLines=hlAlbumAudit.map(x=>'<div>'+esc(x.artist)+': '+x.playable+'/'+x.checked+' Alben spielbar'+(x.missingTitles.length?' · Nicht vollständig: '+esc(x.missingTitles.slice(0,8).join(', '))+(x.missingTitles.length>8?' …':''):'')+'</div>').join('');
-   $("gameResult").innerHTML='<b>Alle Album-Paarungen geschafft!</b> Du hast alle '+hlPairs.length.toLocaleString("de-DE")+' möglichen Duelle aus '+hlPool.length+' Alben richtig beantwortet. Glückwunsch!'+(auditLines?'<div class="game-audit"><b>Diskografie-Prüfung</b>'+auditLines+'</div>':'');
-   $("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;
+   $("gameResult").innerHTML='<b>Keine weitere Paarung mit ausreichend frischen Alben verfügbar.</b> '+stats.played.toLocaleString("de-DE")+' von '+stats.total.toLocaleString("de-DE")+' möglichen Duellen gespielt.'+(auditLines?'<div class="game-audit"><b>Diskografie-Prüfung</b>'+auditLines+'</div>':'');
+  }else{
+   $("gameResult").innerHTML='<b>Keine weitere Paarung mit ausreichend frischen Songs verfügbar.</b> '+stats.played.toLocaleString("de-DE")+' von '+stats.total.toLocaleString("de-DE")+' möglichen Duellen gespielt.';
   }
-  [hlLeft,hlRight]=hlPairs[hlIndex];
+  $("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;
  }
  await hlShowPair();
  }finally{
@@ -1612,14 +1606,11 @@ async function startHigherLower(){
    return;
   }
   hlDiscardRound();hlAllSongs=pool.slice();hlPool=pool.slice();hlStreak=0;hlScore=0;hlOver=false;
+  if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Nicht genügend Songs/Alben außerhalb der letzten drei Runden für ein neues Duell.";return;}
   if(hlMode==="album"){
-   hlPairs=hlBuildAlbumPairs(hlPool);
-   if(!hlPairs.length){$("gameSetupStatus").textContent="Es konnten keine Album-Paarungen gebildet werden.";return;}
-   hlIndex=0;[hlLeft,hlRight]=hlPairs[0];
-   const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");$("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairs.length.toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
-  }else{
-   if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Die letzten drei rechten Karten sind noch gesperrt oder es sind zu wenige frische Songs vorhanden. Wähle weitere Artists oder starte später erneut.";return;}
-  }
+   const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");
+   $("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairCount(hlPool.length).toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
+  }else{$("gameSetupStatus").textContent=hlAllSongs.length+" Songs · "+hlPairTotal().toLocaleString("de-DE")+" mögliche Duelle."}
   try{hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;}catch(_){hlBest=0;}
   $("restartHigherLower").hidden=true;$("changeGameSetup").hidden=true;
   rrShowNewGame("higherLowerPlay",true);await hlShowPair();
@@ -1627,7 +1618,7 @@ async function startHigherLower(){
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
  finally{hlStartInProgress=false;button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);}
 }
-function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen rechten Songs verfügbar.</b> Der heutige Song-Pool bleibt erhalten. Du kannst später oder am nächsten Tag weiterspielen."; $("restartHigherLower").hidden=false;return;}}hlShowPair();}
+function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen rechten Songs verfügbar.</b> Der heutige Song-Pool bleibt erhalten. Du kannst später oder am nächsten Tag weiterspielen."; $("restartHigherLower").hidden=false;return;}}hlShowPair();}
 $("openHigherLower").onclick=()=>{rrShowNewGame("higherLowerSetup",true);hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
 $("gameBackToList").onclick=()=>rrBackToGames();
 $("gamePlayBackToList").onclick=()=>rrBackToGames();
