@@ -62,7 +62,7 @@
 function initSongTournament(core){
  const $=id=>document.getElementById(id);
  if(!$("songTournamentSetup")||typeof api!=="function"||typeof rrShowNewGame!=="function")return;
- let stMode="random",stScope="all",stRandomSize=16,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stCustomSongs=[],stSearchResults=[],stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
+ let stMode="random",stScope="all",stRandomSize=16,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stAlbumCatalogIncomplete=false,stCustomSongs=[],stSearchResults=[],stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
  const validCount=n=>core.isValidSize(n);
  const lang=(de,en)=>typeof rrGameLang==="function"?rrGameLang(de,en):de;
  const escapeText=value=>typeof esc==="function"?esc(value):String(value??"");
@@ -98,7 +98,7 @@ function initSongTournament(core){
    const name=button.dataset.stArtist;
    if(stSelectedArtists.has(name))stSelectedArtists.delete(name);else stSelectedArtists.add(name);
    button.classList.toggle("selected",stSelectedArtists.has(name));button.setAttribute("aria-pressed",stSelectedArtists.has(name)?"true":"false");
-   if(stScope==="albums"){stAvailableAlbums=[];stSelectedAlbums.clear();$("stAlbumList").innerHTML="";$("stLoadAlbums").disabled=stSelectedArtists.size===0;}
+   if(stScope==="albums"){stAvailableAlbums=[];stAlbumCatalogIncomplete=false;stSelectedAlbums.clear();$("stAlbumList").innerHTML="";$("stLoadAlbums").disabled=stSelectedArtists.size===0;}
    stUpdateRandomButton();
   }));
   $("stArtistCount").textContent=stSelectedArtists.size+" "+lang("ausgewählt","selected");
@@ -197,7 +197,7 @@ function initSongTournament(core){
   try{
    const result=await stLoadAlbumsForArtists(Array.from(stSelectedArtists),"stSetupStatus",false);
    if(token!==stLoadToken)return;
-   stAvailableAlbums=result.albums;stSelectedAlbums.clear();
+   stAvailableAlbums=result.albums;stAlbumCatalogIncomplete=Boolean(result.failed||result.incomplete);stSelectedAlbums.clear();
    stRenderAlbums();
    if(!stAvailableAlbums.length)throw new Error(lang("Für die ausgewählten Artists wurden keine verifizierten Alben gefunden.","No verified albums were found for the selected artists."));
    stSetStatus("stSetupStatus",result.failed||result.incomplete?lang("Einige Artist-Kataloge waren nicht vollständig verfügbar. Die geladenen Alben werden angezeigt.","Some artist catalogs were not fully available. Loaded albums are shown."):lang("Alben geladen. Du kannst mehrere Releases auswählen.","Albums loaded. You can select multiple releases."));
@@ -218,17 +218,17 @@ function initSongTournament(core){
   return selected;
  }
  async function stBuildRandomPool(){
-  let albums=[],failed=0,sourceLabel="";
+  let albums=[],failed=0,incomplete=0,sourceLabel="";
   if(stScope==="albums"){
-   albums=stAvailableAlbums.filter(album=>stSelectedAlbums.has(String(album.id)));
+   albums=stAvailableAlbums.filter(album=>stSelectedAlbums.has(String(album.id)));incomplete=stAlbumCatalogIncomplete?1:0;
    sourceLabel=albums.length===1?albums[0].name:albums.length+" "+lang("Alben","albums");
   }else{
    const artists=stScope==="all"?ARTISTS.slice():Array.from(stSelectedArtists);
-   const result=await stLoadAlbumsForArtists(artists,"stSetupStatus",true);albums=result.albums;failed=result.failed;
+   const result=await stLoadAlbumsForArtists(artists,"stSetupStatus",true);albums=result.albums;failed=result.failed;incomplete=result.incomplete;
    sourceLabel=stScope==="all"?lang("Gesamter RAP-RADAR-Katalog","Entire RAP RADAR catalog"):artists.join(", ");
   }
   const pool=core.uniqueSongs(albums.flatMap(album=>(album.tracks||[]).map(track=>stTrackFromAlbum(track,album))).filter(song=>song.name));
-  return {albums:albums,pool:pool,failed:failed,sourceLabel:sourceLabel};
+  return {albums:albums,pool:pool,failed:failed,incomplete:incomplete,sourceLabel:sourceLabel};
  }
  async function stStartRandom(){
   if(stLoading||$("stStartRandom").disabled)return;
