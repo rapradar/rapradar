@@ -127,6 +127,10 @@ for marker in (
     'api("/api/artist-features?artist="+encodeURIComponent(artist)',
     'api("/api/search?q="+encodeURIComponent(query))',
     'stPickVariedSongs(result.albums,targetSize,stScope==="all")',
+    'artistMap.forEach((buckets,artist)=>artistMap.set(artist,core.shuffle(buckets)))',
+    'type==="compilation"',
+    'rr-song-tournament-catalog-v2:',
+    'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'incomplete=result.incomplete',
     'return {albums:albums,pool:pool,failed:failed,incomplete:incomplete,sourceLabel:sourceLabel}',
     'stRenderBracket()',
@@ -193,4 +197,7 @@ require('#songTournamentSetup .game-footnote' in html, "Song Battle setup contra
 require('stSizeAvailability' in html and 'st-size-unavailable' in html, "Song Battle must explain and mark unavailable tournament sizes")
 require('available+" Songs verfügbar' in song_tournament and '(size-available)+" fehlen.' in song_tournament, "Song Battle unavailable sizes must show the exact shortfall")
 require('button.disabled=Boolean(unavailable||pending)' in song_tournament, "Song Battle must prevent choosing unavailable sizes")
-require('rap-radar-shell-v28' in sw, "Song Battle size validation must invalidate the app shell cache")
+require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
+require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
+require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
+require('rap-radar-shell-v29' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
