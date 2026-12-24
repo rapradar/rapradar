@@ -46,13 +46,13 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v22"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v23"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
 require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
 
-# Current game selection: Higher or Lower + Tracklist Detective only.
+# Current game selection: Higher or Lower + Missing Track only.
 for marker in (
     'id="openHigherLower"', 'id="openTracklistDetective"', 'id="tracklistSetup"',
     'function rrStartTracklist()', 'function rrSubmitTracklist()', 'function rrNormalizeSong(',
@@ -87,12 +87,12 @@ require('@media(min-width:1100px)' in html and '.wrap{max-width:1320px' in html,
 require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastChecked < 24*60*60*1000' in worker,
         "Kworb snapshot refresh is not configured for daily eligibility")
 
-# Tracklist Detective must validate primary album ownership and avoid stale feature catalogs.
+# Missing Track must validate primary album ownership and avoid stale feature catalogs.
 require('const RR_GAME_CACHE_KEY="rr-game-catalog-v6"' in html, "tracklist catalog cache must be invalidated")
-require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Tracklist Detective must exclude feature-only releases")
+require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Missing Track must exclude feature-only releases")
 require('if(!albumIsPrimary)return null;' in html, "album detail must verify primary album artist credit")
-require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist chips missing")
-require('#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip *{color:#20231f!important' in html, "Tracklist Detective score strip needs dark text")
+require('id="tracklistArtistPicker"' in html, "Missing Track artist chips missing")
+require('#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip *{color:#20231f!important' in html, "Missing Track score strip needs dark text")
 require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must support forced refresh for undersized game pools")
 require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
 
@@ -106,14 +106,14 @@ require("for(let cooldown=3;cooldown>=0;cooldown--)" in html and "if(candidates.
         "rotation must relax freshness only when no three-round-safe pair remains")
 require("artistPairCounts" in html, "artist-pair balancing counters missing")
 require("let hlGuessInProgress=false;" in html and "if(hlGuessInProgress||hlOver" in html, "Higher or Lower guesses must be single-flight")
-require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Tracklist Detective must prevent duplicate async actions")
+require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Missing Track must prevent duplicate async actions")
 require("rrTrackRecentAlbums.slice(-3)" in html and "rrTrackRecentWrongIds.includes(String(x.id))" in html, "Tracklist tasks need album and distractor variety")
-require("rrTrackFeedbackTimer=setTimeout" in html and "rrNextTracklist();" in html, "Tracklist Detective must advance automatically after answer feedback")
-require("tracklist-new-tag" in html and "tracklist-row-song" in html and "hlScreenFeedback(isCorrect)" in html, "Tracklist Detective must show inline replacement and full-screen feedback")
-require("#startTracklist.game-primary{background:#a9d68e!important" in html and "grid-auto-rows:minmax(48px,auto)" in html, "Tracklist Detective start button and artist picker must have stable styling")
+require("rrTrackFeedbackTimer=setTimeout" in html and "rrNextTracklist();" in html, "Missing Track must advance automatically after answer feedback")
+require("tracklist-new-tag" in html and "tracklist-row-song" in html and "hlScreenFeedback(isCorrect)" in html, "Missing Track must show inline replacement and full-screen feedback")
+require("#startTracklist.game-primary{background:#a9d68e!important" in html and "grid-auto-rows:minmax(48px,auto)" in html, "Missing Track start button and artist picker must have stable styling")
 
 print("RAP RADAR QA invariants: PASS")
-print("Game selection: Higher or Lower + Tracklist Detective")
+print("Game selection: Higher or Lower + Missing Track")
 print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
@@ -124,8 +124,8 @@ require("const HL_QUEUE_TARGET=100,HL_QUEUE_LOW_WATER=60" in html, "Higher or Lo
 require("for(const queued of hlPreparedQueue)" in html and "hlQueueBuildToken" in html, "background queue refills must preserve live cooldown history and cancel stale builds")
 require("hlResetRotationIfExhausted()" in html and "recentSongs:(state.recentSongs||[]).slice(-6)" in html, "full-pool reset must preserve the three-round song cooldown")
 
-require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
-require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
+require('id="tracklistArtistPicker"' in html, "Missing Track artist picker missing")
+require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Missing Track score strip contrast missing")
 
 require("rrTrackRecentIndexes.slice(-3)" in html, "Tracklist tasks need position variety")
 require("#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}" in html, "Tracklist highscore needs dark text")
