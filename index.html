@@ -300,6 +300,9 @@ header .right{flex-wrap:nowrap;gap:8px}
 #tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}
 #tracklistPlay .tracklist-suggestion small{color:#475569!important}
 #tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important;-webkit-text-fill-color:#17212b!important}
+#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span{color:#30362f!important}
+#tracklistPlay .game-score-strip b{color:#17212b!important}
+#tracklistSetup #tracklistArtist{background:#fffefa!important;color:#17212b!important;-webkit-text-fill-color:#17212b!important}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -341,7 +344,7 @@ header .right{flex-wrap:nowrap;gap:8px}
 <section class="game-panel" id="tracklistSetup" hidden>
  <div class="game-panel-head"><div><h2>Tracklist Detective</h2><p>Entlarve Fehler in echten Album-Tracklists.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
  <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist.</li><li>In einer echten Album-Tracklist ist genau ein Song falsch. Tippe den falschen Eintrag an.</li><li>Suche den Albumtrack, der an seine Stelle gehört, und wähle den richtigen Treffer.</li><li>Prüfe deine Antwort. Für jede richtige Korrektur bekommst du einen Punkt.</li></ol><small>Es geht ausschließlich um die Tracklist des Albums – nicht um Streams. Auch Songs ohne verfügbare Streamzahlen können die richtige Lösung sein. Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal.</small></div>
- <label class="game-select-label" for="tracklistArtistSearch">Artist suchen</label><input class="game-native-select" id="tracklistArtistSearch" type="search" placeholder="Artist eingeben …" autocomplete="off"><label class="game-select-label" for="tracklistArtist">Artist auswählen</label><select class="game-native-select" id="tracklistArtist"></select>
+ <label class="game-select-label" for="tracklistArtistSearch">Artist suchen</label><input class="game-native-select" id="tracklistArtistSearch" type="search" placeholder="Artist eingeben …" autocomplete="off"><label class="game-select-label" for="tracklistArtist">Artist suchen und auswählen</label><input class="game-native-select" id="tracklistArtist" type="search" list="tracklistArtistOptions" placeholder="Artist eingeben …" autocomplete="off"><datalist id="tracklistArtistOptions"></datalist>
  <p class="game-footnote">Ein falscher Song muss durch den tatsächlich fehlenden Albumtrack ersetzt werden.</p>
  <button class="game-primary" id="startTracklist">Spiel starten</button><p class="game-status" id="tracklistSetupStatus"></p>
 </section>
@@ -1216,9 +1219,9 @@ function hlLocalDay(){
 function hlReadRotation(){
  try{
   const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
-  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair:""};
-  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
- }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
+  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};
+  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-8):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+ }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
 }
 function hlWriteRotation(state){try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}}
 function hlPairKey(left,right){
@@ -1235,14 +1238,14 @@ function hlMarkPairPlayed(left,right){
  const key=hlPairKey(left,right);if(!key)return;
  const state=hlReadRotation();
  if(!state.pairs.includes(key))state.pairs.push(key);
- state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);
+ state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);state.recentSongs=Array.isArray(state.recentSongs)?state.recentSongs:[];state.recentSongs.push(String(left.id),String(right.id));state.recentSongs=state.recentSongs.slice(-8);
  state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
  state.artistPairCounts=state.artistPairCounts||{};
  const group=hlArtistPairKey(left,right);state.artistPairCounts[group]=(Number(state.artistPairCounts[group])||0)+1;
  state.lastPair=key;hlWriteRotation(state);
 }
 function hlChooseUnplayedPair(left){
- const state=hlReadRotation(),played=new Set(state.pairs),recent=new Set(state.recentRight);
+ const state=hlReadRotation(),played=new Set(state.pairs),recent=new Set(state.recentRight),recentSongs=new Set(state.recentSongs||[]);
  let pairs=[];
  if(left?.id){
   for(const item of hlAllSongs){
@@ -1261,12 +1264,13 @@ function hlChooseUnplayedPair(left){
  const counts=state.artistPairCounts||{};
  const minGroup=Math.min(...pairs.map(pair=>Number(counts[hlArtistPairKey(pair[0],pair[1])])||0));
  pairs=pairs.filter(pair=>(Number(counts[hlArtistPairKey(pair[0],pair[1])])||0)===minGroup);
- // Prefer a right-hand song outside the three-card cooldown, but never discard an unplayed pair.
- const fresh=pairs.filter(pair=>!recent.has(String(pair[1].id)));
+ // Avoid either song from the last four rounds (up to eight displayed tracks),
+ // while keeping the current left card in place. Relax only if the pool is too small.
+ const fresh=pairs.filter(pair=>!recentSongs.has(String(pair[1].id)));
  if(fresh.length)pairs=fresh;
  else{
-  const reversed=pairs.map(([a,b,key])=>[b,a,key]).filter(pair=>!recent.has(String(pair[1].id)));
-  if(reversed.length)pairs=reversed;
+  const outsideCooldown=pairs.filter(pair=>!recent.has(String(pair[1].id)));
+  if(outsideCooldown.length)pairs=outsideCooldown;
  }
  const notLast=pairs.filter(pair=>pair[2]!==state.lastPair);
  if(notLast.length)pairs=notLast;
@@ -1295,7 +1299,7 @@ function hlPrepareSongRound(){
  hlWriteRotation(state);
  if(state.pairs.length>=total){
   const lastPair=state.lastPair;
-  state={day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair};
+  state={day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair};
   hlWriteRotation(state);
  }
  const chosen=hlChooseUnplayedPair(null);
@@ -1609,7 +1613,7 @@ $("restartHigherLower").onclick=hlRestart;
 $("changeGameSetup").onclick=()=>{if(!hlOver)return;rrShowNewGame("higherLowerSetup",true);};
 hlRenderArtistPicker();
 
-const RR_GAME_CACHE_KEY="rr-game-catalog-v2";
+const RR_GAME_CACHE_KEY="rr-game-catalog-v3";
 const RR_GAME_PLAYED_KEY="rr-game-played-v1";
 let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
 function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
@@ -1632,17 +1636,8 @@ function rrShowNewGame(screen,push=true){
 }
 function rrBackToGames(){rrShowNewGame("gameHome",true);}
 function rrPopulateGameArtists(){
- const select=$("tracklistArtist");if(select)select.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de")).map(name=>'<option value="'+esc(name)+'">'+esc(name)+'</option>').join("");
- const search=$("tracklistArtistSearch");
- if(search&&!search.dataset.bound){
-  search.dataset.bound="1";
-  search.addEventListener("input",()=>{
-   const query=search.value.trim().toLocaleLowerCase("de");
-   if(!select)return;
-   [...select.options].forEach(option=>{option.hidden=!!query&&!option.text.toLocaleLowerCase("de").includes(query);});
-   if(query){const match=[...select.options].find(option=>option.text.toLocaleLowerCase("de").startsWith(query));if(match)select.value=match.value;}
-  });
- }
+ const list=$("tracklistArtistOptions");
+ if(list)list.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de")).map(name=>'<option value="'+esc(name)+'"></option>').join("");
 }
 async function rrLoadArtistGameCatalog(artist){
  const key=RR_GAME_CACHE_KEY+":"+artist.toLowerCase();let cached=null;
