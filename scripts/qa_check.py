@@ -12,7 +12,7 @@ def require(condition, message):
 
 # Persistent, artist-scoped, day-scoped song-pair deck.
 for marker in (
-    "rr-hl-pairs-v8:", "function hlLocalDay()", "function hlPairKey(",
+    "rr-hl-pairs-v9:", "function hlLocalDay()", "function hlPairKey(",
     "function hlMarkPairPlayed(", "function hlUnusedRightCandidates(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
     "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
@@ -103,6 +103,9 @@ require("const fresh=pairs.filter(pair=>!recentSongs.has(String(pair[1].id)))" i
 require("if(fresh.length)pairs=fresh" in html,
         "recent-song cooldown must be a preference, not a hard exclusion")
 require("artistPairCounts" in html, "artist-pair balancing counters missing")
+require("let hlGuessInProgress=false;" in html and "if(hlGuessInProgress||hlOver" in html, "Higher or Lower guesses must be single-flight")
+require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Tracklist Detective must prevent duplicate async actions")
+require("rrTrackRecentAlbums.slice(-3)" in html and "rrTrackRecentWrongIds.includes(String(x.id))" in html, "Tracklist tasks need album and distractor variety")
 
 print("RAP RADAR QA invariants: PASS")
 print("Game selection: Higher or Lower + Tracklist Detective")
@@ -115,5 +118,5 @@ require("recentSongs" in html and "slice(-8)" in html, "four-round song cooldown
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
 
-require("rrTrackRecentIndexes.slice(-2)" in html, "Tracklist tasks need position variety")
+require("rrTrackRecentIndexes.slice(-3)" in html, "Tracklist tasks need position variety")
 require("#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}" in html, "Tracklist highscore needs dark text")
