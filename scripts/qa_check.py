@@ -133,7 +133,7 @@ for marker in (
     'rr-song-battle-recent-v1',
     'stRememberPlayedSongs(songs)',
     'return core.shuffle(selected);',
-    'rr-song-tournament-catalog-v2:',
+    'rr-song-tournament-catalog-v3:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'stRenderBracket()',
     'minimum=Math.min(count,8)',
