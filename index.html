@@ -1460,7 +1460,7 @@ async function hlLoadAlbumPool(){
      const expected=Number(data.total_tracks)||tracks.length||Number(item.total_tracks)||0;
      if(!expected){audit.missing++;audit.missingTitles.push(item.name+" (Trackliste fehlt)");continue;}
      const albumArtists=Array.isArray(data.artists)?data.artists:[];
-     if(albumArtists.length&&!albumArtists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()))continue;
+     if(!albumArtists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()))continue;
      let matched=0,trackSum=0,missing=[];
      for(const track of tracks){
       let streams=streamById.get(track.id);
