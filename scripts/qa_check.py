@@ -84,10 +84,10 @@ require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastCh
         "Kworb snapshot refresh is not configured for daily eligibility")
 
 # Tracklist Detective must validate primary album ownership and avoid stale feature catalogs.
-require('const RR_GAME_CACHE_KEY="rr-game-catalog-v3"' in html, "tracklist catalog cache must be invalidated")
+require('const RR_GAME_CACHE_KEY="rr-game-catalog-v4"' in html, "tracklist catalog cache must be invalidated")
 require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Tracklist Detective must exclude feature-only releases")
 require('if(!albumIsPrimary)return null;' in html, "album detail must verify primary album artist credit")
-require('id="tracklistArtistSearch"' in html, "Tracklist Detective artist picker needs search")
+require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist chips missing")
 require('#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip *{color:#20231f!important' in html, "Tracklist Detective score strip needs dark text")
 require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must support forced refresh for undersized game pools")
 require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
@@ -108,5 +108,5 @@ print("40-song unordered duel count: 780")
 
 require("recentSongs" in html and "slice(-8)" in html, "four-round song cooldown missing")
 
-require('id="tracklistArtistOptions"' in html, "searchable Tracklist Detective artist picker missing")
+require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
