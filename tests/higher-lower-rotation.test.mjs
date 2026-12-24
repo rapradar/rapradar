@@ -70,15 +70,15 @@ assert.ok(!savedPairs.includes(secondPair), "a new session must start with an un
 assert.ok(second.state().pairs.length > savedPairs.length, "new session must persist its opening duel");
 assert.equal(second.stats().total, 780, "40 tracks have 780 unordered duels");
 
-// The next local day starts a fresh daily pool; the previous day's deck is not erased.
+// The next local day continues the existing pool without replaying yesterday's duels.
 class Tomorrow extends Date {
   constructor(...args) { super(...(args.length ? args : [Date.now() + 24 * 60 * 60 * 1000])); }
   static now() { return Date.now() + 24 * 60 * 60 * 1000; }
 }
 const tomorrow = makeGame(["Artist A", "Artist B"], Tomorrow);
-assert.equal(tomorrow.stats().played, 1, "a new local day must preserve the unplayed-pair deck");
+assert.equal(tomorrow.stats().played, savedPairs.length, "a new local day must preserve the unplayed-pair deck");
 assert.equal(tomorrow.prepare(), true, "the fresh daily deck should be playable");
-assert.equal(tomorrow.stats().played, 2, "the new day must continue with another unused duel");
+assert.equal(tomorrow.stats().played, savedPairs.length + 1, "the new day must continue with another unused duel");
 
 assert.equal(40 * 39 / 2, 780, "40 unique tracks should yield 780 unordered duels");
 // Exhaust the full pool through the same right-to-left progression used by the game.
