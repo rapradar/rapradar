@@ -68,7 +68,7 @@
 function initSongTournament(core){
  const $=id=>document.getElementById(id);
  if(!$("songTournamentSetup")||typeof api!=="function"||typeof rrShowNewGame!=="function")return;
- let stMode="random",stScope="allSingles",stRandomSize=16,stSizeTouched=false,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stAlbumCatalogIncomplete=false,stArtistSongCounts=new Map(),stArtistCountToken=0,stArtistCountPending=false,stArtistCountFailed=false,stCustomSongs=[],stCustomItems=[],stCustomSlots=[],stCustomActiveSlot=0,stCustomCategory="singles",stCustomSize=16,stSearchResults=[],stRandomEntries=[],stRandomAlbums=[],stRandomAvailable=0,stRandomPending=false,stRandomFailed=false,stRandomPoolToken=0,stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
+ let stMode="random",stScope="allSingles",stRandomSize=16,stSizeTouched=false,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stAlbumCatalogIncomplete=false,stArtistSongCounts=new Map(),stArtistCountToken=0,stArtistCountPending=false,stArtistCountFailed=false,stCustomSongs=[],stCustomItems=[],stCustomSlots=[],stCustomActiveSlot=0,stCustomCategory="singles",stCustomSize=16,stCustomSizeTouched=false,stSearchResults=[],stRandomEntries=[],stRandomAlbums=[],stRandomAvailable=0,stRandomPending=false,stRandomFailed=false,stRandomPoolToken=0,stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
  const validCount=n=>core.isValidSize(n);
  const lang=(de,en)=>typeof rrGameLang==="function"?rrGameLang(de,en):de;
  const escapeText=value=>typeof esc==="function"?esc(value):String(value??"");
@@ -337,7 +337,7 @@ function initSongTournament(core){
   stUpdateCustomStart();
  }
  function stUpdateCustomStart(){
-  const count=stCustomSlots.filter(Boolean).length,valid=count===stCustomSize&&validCount(count);
+  const count=stCustomSlots.filter(Boolean).length,valid=stCustomSizeTouched&&count===stCustomSize&&validCount(count);
   $("stCustomCount").textContent=count+" / "+stCustomSize;
   $("stCustomHint").textContent=valid?"Perfekt – dein Turnier kann starten.":count+" / "+stCustomSize+" Teilnehmer ausgewählt. Wähle noch "+(stCustomSize-count)+".";
   $("stCustomHint").classList.toggle("st-error",!valid);
@@ -388,7 +388,7 @@ function initSongTournament(core){
   stRenderDuel();
  }
  function stStartCustom(){
-  if(stCustomSlots.filter(Boolean).length!==stCustomSize||!validCount(stCustomSize)||stLoading)return;
+  if(!stCustomSizeTouched||stCustomSlots.filter(Boolean).length!==stCustomSize||!validCount(stCustomSize)||stLoading)return;
   stCustomItems=stCustomSlots.filter(Boolean);stStartTournament(stCustomItems.slice(),"custom","Eigene Auswahl · "+(stCustomCategory==="singles"?"Singles":stCustomCategory==="albums"?"Alben":"Artists"));
  }
  function stSongCard(song,side){
@@ -462,8 +462,8 @@ function initSongTournament(core){
    stMode=button.dataset.stMode;stRenderMode();
   }));
   document.querySelectorAll("[data-st-scope]").forEach(button=>button.addEventListener("click",()=>{if(stLoading)return;stScope=button.dataset.stScope;stSelectedArtists.clear();stRenderArtists();stRenderScope();}));
-  document.querySelectorAll("[data-st-custom-category]").forEach(button=>button.addEventListener("click",()=>{if(stLoading)return;stCustomCategory=button.dataset.stCustomCategory;stCustomItems=[];stCustomSongs=[];stCustomSlots=Array.from({length:stCustomSize},()=>null);stCustomActiveSlot=0;stSearchResults=[];$("stSongSearch").value="";$("stSearchResults").innerHTML="";document.querySelectorAll("[data-st-custom-category]").forEach(x=>x.classList.toggle("active",x===button));$("stSongSearch").placeholder=stCustomCategory==="singles"?"Single suchen …":stCustomCategory==="albums"?"Album suchen …":"Artist suchen …";stRenderCustomSongs();}));
-  document.querySelectorAll("[data-st-custom-size]").forEach(button=>button.addEventListener("click",()=>{if(stLoading)return;stCustomSize=Number(button.dataset.stCustomSize);document.querySelectorAll("[data-st-custom-size]").forEach(x=>x.classList.toggle("active",x===button));stCustomItems=[];stCustomSongs=[];stCustomSlots=Array.from({length:stCustomSize},()=>null);stCustomActiveSlot=0;stRenderCustomSongs();}));
+  document.querySelectorAll("[data-st-custom-category]").forEach(button=>button.addEventListener("click",()=>{if(stLoading)return;stCustomCategory=button.dataset.stCustomCategory;stCustomItems=[];stCustomSongs=[];stCustomSlots=Array.from({length:stCustomSize},()=>null);stCustomActiveSlot=0;stCustomSizeTouched=false;stSearchResults=[];$("stSongSearch").value="";$("stSearchResults").innerHTML="";document.querySelectorAll("[data-st-custom-category]").forEach(x=>x.classList.toggle("active",x===button));$("stSongSearch").placeholder=stCustomCategory==="singles"?"Single suchen …":stCustomCategory==="albums"?"Album suchen …":"Artist suchen …";stRenderCustomSongs();}));
+  document.querySelectorAll("[data-st-custom-size]").forEach(button=>button.addEventListener("click",()=>{if(stLoading)return;stCustomSize=Number(button.dataset.stCustomSize);stCustomSizeTouched=true;document.querySelectorAll("[data-st-custom-size]").forEach(x=>x.classList.toggle("active",x===button));stCustomItems=[];stCustomSongs=[];stCustomSlots=Array.from({length:stCustomSize},()=>null);stCustomActiveSlot=0;stRenderCustomSongs();}));
   document.querySelectorAll("[data-st-size]").forEach(button=>button.addEventListener("click",()=>{
    if(stLoading||button.disabled)return;
    stRandomSize=Number(button.dataset.stSize);stSizeTouched=true;stRenderSizes();
