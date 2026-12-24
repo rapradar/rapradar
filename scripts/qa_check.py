@@ -128,7 +128,11 @@ for marker in (
     'stPickVariedSongs(result.albums,stRandomSize)',
     'stRenderBracket()',
     'Es müssen 4, 8, 16 oder 32 Songs angegeben werden.',
-    'window.RRSongTournamentCancel'
+    'window.RRSongTournamentCancel',
+    'stLoadToken=0',
+    'if(token!==stLoadToken)return;',
+    'stSearchSequence',
+    'if(token!==stSearchSequence||query!==$("stSongSearch").value.trim())return;'
 ):
     require(marker in song_tournament, "missing Song Tournament invariant: " + marker)
 for marker in (
