@@ -28,7 +28,7 @@ assert.match(worker,/Date\.now\(\)-last >= 24\*60\*60\*1000/);
 assert.match(worker,/Date\.now\(\)-lastChecked < 24\*60\*60\*1000/);
 
 assert.ok(html.includes("rr-game-catalog-v6"), "Tracklist catalog cache must be invalidated");
-assert.ok(html.includes("tracklistArtistPicker"), "Tracklist Detective must use artist chips");
+assert.ok(html.includes("tracklistArtistPicker"), "Missing Track must use artist chips");
 assert.ok(!html.includes("id=\"tracklistArtistSearch\""), "Duplicate artist search must be removed");
 assert.ok(html.includes("rrTrackRecentIndexes.slice(-3)"), "Tracklist positions must avoid predictable repetition");
 assert.ok(html.includes("rrTrackRecentAlbums.slice(-3)"), "Tracklist albums must rotate across recent rounds");
