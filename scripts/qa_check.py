@@ -187,7 +187,7 @@ require('rap-radar-shell-v28' in sw, "Song Battle update must invalidate the app
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
-require('stArtistCount).textContent=stSelectedArtists.size+' in song_tournament, "Song Battle artist selection counter must update immediately")
+require('$("stArtistCount").textContent=stSelectedArtists.size+' in song_tournament, "Song Battle artist selection counter must update immediately")
 require('data-st-size="64"' in html and 'VALID_SIZES=[4,8,16,32,64]' in song_tournament, "Song Battle 64-song full-catalog mode missing")
 require('#songTournamentSetup .game-footnote' in html, "Song Battle setup contrast missing")
 require('stSizeAvailability' in html and 'st-size-unavailable' in html, "Song Battle must explain and mark unavailable tournament sizes")
