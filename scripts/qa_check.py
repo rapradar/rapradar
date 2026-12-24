@@ -57,7 +57,6 @@ for marker in (
     'id="openHigherLower"', 'id="openTracklistDetective"', 'id="tracklistSetup"',
     'function rrStartTracklist()', 'function rrSubmitTracklist()', 'function rrNormalizeSong(',
     'function rrEditDistance(', 'id="tracklistSuggestions"',
-    'data-track-mode="missing"', 'data-track-mode="wrong"',
     'function rrHandleLocalAssistantCommand(',
     'releaseCalendar: raw.releaseCalendar', 'gameStats: raw.gameStats'
 ):
@@ -96,3 +95,12 @@ print("Game selection: Higher or Lower + Tracklist Detective")
 print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
+
+require('Finde den falschen Song und ergänze den richtigen.' in html, 'Tracklist Detective must explain the combined task')
+require('data-track-mode=' not in html, 'Tracklist Detective must not offer separate modes')
+require('type==="album"&&!/compilation|soundtrack|appears_on/i.test(credit)' in html, 'Tracklist catalog must include only primary-artist albums and exclude compilations / guest appearances')
+require('const verifiedEP=false' in html, 'unverified Spotify single/EP classifications must not enter the album game')
+require('rrTrackMode="wrong"' in html, 'Tracklist Detective must always use the combined task')
+require('albumArtists.length&&!albumArtists.some' in html, 'Tracklist catalog must verify primary album artist')
+require('#home .tile .num' in html and '#tracklistGameList .tracklist-row' in html, 'layout and contrast fixes must be present')
+require('#tracklistPlay .tracklist-row *{color:#17212b!important}' in html and '#tracklistPlay input::placeholder{color:#17212b!important}' in html, 'all Tracklist Detective text needs dark-on-light contrast')
