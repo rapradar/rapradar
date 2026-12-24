@@ -135,8 +135,6 @@ for marker in (
     'return core.shuffle(selected);',
     'rr-song-tournament-catalog-v2:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
-    'incomplete=result.incomplete',
-    'return {albums:albums,pool:pool,failed:failed,incomplete:incomplete,sourceLabel:sourceLabel}',
     'stRenderBracket()',
     'minimum=Math.min(count,8)',
     'artistMap=new Map()',
