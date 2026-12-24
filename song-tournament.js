@@ -234,7 +234,7 @@ function initSongTournament(core){
     (features.albums||[]).forEach(release=>{
      const tracks=(release.tracks||[]).filter(track=>track.id&&track.name);
      if(!tracks.length)return;
-     albums.push({id:release.id||("feature-"+artist+"-"+release.name),name:release.name||"Feature-Release",artist:artist,release_date:release.release_date||"",image:release.image||"",album_type:"feature",rr_type:"Feature",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||[],album:release.name||"Feature-Release"}))});
+     albums.push({id:release.id||("feature-"+artist+"-"+release.name),name:release.name||"Feature-Release",artist:artist,release_date:release.release_date||"",image:release.image||"",album_type:release.album_type||"feature",rr_type:"Feature",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||[],album:release.name||"Feature-Release"}))});
     });
    }catch(_){featureFailures++;}
   }
