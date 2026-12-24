@@ -106,7 +106,7 @@ print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
 
-require("recentSongs" in html && "slice(-8)" in html, "four-round song cooldown missing");
+require("recentSongs" in html and "slice(-8)" in html, "four-round song cooldown missing")
 
-require('id="tracklistArtistOptions"' in html, "searchable Tracklist Detective artist picker missing");
-require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing");
+require('id="tracklistArtistOptions"' in html, "searchable Tracklist Detective artist picker missing")
+require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
