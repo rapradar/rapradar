@@ -527,6 +527,8 @@ header .right{flex-wrap:nowrap;gap:8px}
 #songTournamentPlay .st-bracket-match>div.winner{color:#245b2d!important;-webkit-text-fill-color:#245b2d!important;background:#edf5e9!important}
 #openSongTournament small,#songTournamentSetup .game-panel-head p,#songTournamentPlay .game-panel-head p{display:inline-block;max-width:100%;padding:8px 10px;border-radius:8px;background:#111!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
 
+
+.st-scope-switch.st-horizontal{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:2px 1px 9px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.st-scope-switch.st-horizontal button{flex:0 0 auto;white-space:nowrap;min-width:max-content;padding:10px 12px}.st-scope-switch.st-horizontal button.active{background:var(--dark)!important;color:#fff!important}#stCustomSize{max-width:100%;margin:0 0 12px}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -584,31 +586,28 @@ header .right{flex-wrap:nowrap;gap:8px}
 
 </section>
 <section class="game-panel" id="songTournamentSetup" hidden>
- <div class="game-panel-head"><div><h2>Song Battle</h2><p>Stelle dein eigenes Song-Battle zusammen oder lass RAP RADAR Songs auswählen.</p></div><button class="game-text-btn" data-st-back>Zurück</button></div>
+ <div class="game-panel-head"><div><h2>Song Battle</h2><p>Singles, Alben oder Artists – zufällig oder mit eigener Auswahl.</p></div><button class="game-text-btn" data-st-back>Zurück</button></div>
  <div class="game-mode-switch"><button type="button" class="game-mode active" data-st-mode="random">Zufallsauswahl</button><button type="button" class="game-mode" data-st-mode="custom">Eigene Auswahl</button></div>
  <div id="stRandomSetup">
-  <div class="game-select-label">Woher sollen die Songs kommen?</div>
-  <div class="st-scope-switch"><button type="button" data-st-scope="all" class="active">Gesamter Katalog</button><button type="button" data-st-scope="artists">Artists</button><button type="button" data-st-scope="albums">Alben</button></div>
-  <p class="game-footnote" id="stRandomSourceHint">Songs aus dem verfügbaren RAP-RADAR-Katalog.</p>
+  <div class="game-select-label">Was soll antreten?</div>
+  <div class="st-scope-switch st-horizontal"><button type="button" data-st-scope="allSingles" class="active">Alle Singles</button><button type="button" data-st-scope="artistSingles">Artist-Singles</button><button type="button" data-st-scope="artistAlbums">Artist-Alben</button><button type="button" data-st-scope="artists">Artists</button></div>
+  <p class="game-footnote" id="stRandomSourceHint">Singles aus dem gesamten RAP-RADAR-Katalog.</p>
   <div id="stArtistChooser" hidden><div class="game-select-label">Artists auswählen <small id="stArtistCount">0 ausgewählt · max. 7</small></div><div class="st-artist-picker" id="stArtistPicker"></div></div>
-  <div id="stAlbumChooser" hidden><div class="game-select-label">Alben auswählen <small>max. 5</small></div><button type="button" class="game-text-btn st-load-albums" id="stLoadAlbums">Alben laden</button><div class="st-album-list" id="stAlbumList"><p class="st-empty">Wähle zuerst Artists und lade deren Alben.</p></div></div>
-  <div class="game-select-label">Turniergröße <small id="stRandomSizeLabel">16 Songs</small></div>
-  <div class="st-size-picker"><button type="button" data-st-size="4">4</button><button type="button" data-st-size="8">8</button><button type="button" data-st-size="16" class="active">16</button><button type="button" data-st-size="32">32</button><button type="button" data-st-size="64">64</button></div>
+  <div class="game-select-label">Turniergröße <small id="stRandomSizeLabel">16 Singles</small></div>
+  <div class="st-size-picker"><button type="button" data-st-size="4">4</button><button type="button" data-st-size="8">8</button><button type="button" data-st-size="16">16</button><button type="button" data-st-size="32">32</button><button type="button" data-st-size="64">64</button></div>
   <p class="game-footnote st-size-availability" id="stSizeAvailability" aria-live="polite"></p>
-  <p class="game-footnote">Die Songs werden zufällig und möglichst albumübergreifend zusammengestellt. Es werden nur verifizierte Songs aus vorhandenen RAP-RADAR-Daten verwendet.</p><p class="game-footnote">Bei Artist-Auswahl zählen eigene Releases, Singles und verfügbare Features. Bei Albumauswahl ausschließlich Tracks aus den ausgewählten Alben.</p>
-  <button type="button" class="game-primary ready" id="stStartRandom">Turnier starten</button>
+  <button type="button" class="game-primary" id="stStartRandom" disabled>Turnier starten</button>
  </div>
  <div id="stCustomSetup" hidden>
-  <div class="game-select-label">Deine Songauswahl <small id="stCustomCount">0 / 32</small></div>
-  <input id="stSongSearch" class="game-native-select" type="search" placeholder="Song oder Artist suchen …" autocomplete="off">
-  <div id="stSearchResults" class="st-search-results"></div>
-  <div class="st-custom-song-list" id="stCustomSongList"></div>
-  <p class="st-validation-hint" id="stCustomHint">Es müssen 4, 8, 16 oder 32 Songs angegeben werden.</p>
-  <button type="button" class="game-primary" id="stStartCustom" disabled>Turnier starten</button>
-  <p class="game-footnote">Füge mindestens 4 und höchstens 32 unterschiedliche Songs hinzu. Der Start ist nur bei genau 4, 8, 16 oder 32 Songs möglich.</p>
+  <div class="game-select-label">Was möchtest du selbst zusammenstellen?</div>
+  <div class="st-scope-switch st-horizontal st-custom-categories"><button type="button" data-st-custom-category="singles" class="active">Singles</button><button type="button" data-st-custom-category="albums">Alben</button><button type="button" data-st-custom-category="artists">Artists</button></div>
+  <div class="game-select-label">Teilnehmerzahl</div><select id="stCustomSize" class="game-native-select"><option value="4">4</option><option value="8">8</option><option value="16" selected>16</option><option value="32">32</option><option value="64">64</option></select>
+  <div class="game-select-label">Teilnehmer suchen <small id="stCustomCount">0 / 16</small></div>
+  <input id="stSongSearch" class="game-native-select" type="search" placeholder="Single suchen …" autocomplete="off">
+  <div id="stSearchResults" class="st-search-results"></div><div class="st-custom-song-list" id="stCustomSongList"></div>
+  <p class="st-validation-hint" id="stCustomHint">0 / 16 Teilnehmer ausgewählt.</p><button type="button" class="game-primary" id="stStartCustom" disabled>Turnier starten</button>
  </div>
- <p class="game-status" id="stSetupStatus" aria-live="polite"></p>
- <p class="game-status" id="stCustomStatus" aria-live="polite"></p>
+ <p class="game-status" id="stSetupStatus" aria-live="polite"></p><p class="game-status" id="stCustomStatus" aria-live="polite"></p>
 </section>
 <section class="game-panel" id="songTournamentPlay" hidden>
  <div class="game-panel-head"><div><h2>Song Battle</h2><p id="stPlayNotice">Welcher Song kommt weiter?</p></div><button class="game-text-btn" id="stBackToGames">Spielauswahl</button></div>
