@@ -1614,7 +1614,11 @@ function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="e
 function rrShowNewGame(screen,push=true){
  const screens=["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"];
  if(currentView!=="games"){
-  show("games",push);
+  // Do not call show("games") here: show() delegates back to rrShowNewGame(),
+  // which would recurse indefinitely when opening a game from another view.
+  document.querySelectorAll(".view").forEach(view=>view.classList.remove("on"));
+  const gamesView=$("games");
+  if(gamesView)gamesView.classList.add("on");
   if(push)history.pushState({view:"games",gameScreen:screen},"");
   else history.replaceState({view:"games",gameScreen:screen},"");
  }else if(push){history.pushState({view:"games",gameScreen:screen},"");}
