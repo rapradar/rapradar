@@ -195,7 +195,7 @@ function initSongTournament(core){
    stAvailableAlbums=result.albums;stSelectedAlbums.clear();
    stRenderAlbums();
    if(!stAvailableAlbums.length)throw new Error(lang("Für die ausgewählten Artists wurden keine verifizierten Alben gefunden.","No verified albums were found for the selected artists."));
-   stSetStatus("stSetupStatus",result.failed?lang("Einige Artists konnten nicht geladen werden. Die verfügbaren Alben werden angezeigt.","Some artists could not be loaded. Available albums are shown."):lang("Alben geladen. Du kannst mehrere Releases auswählen.","Albums loaded. You can select multiple releases."));
+   stSetStatus("stSetupStatus",result.failed||result.incomplete?lang("Einige Artist-Kataloge waren nicht vollständig verfügbar. Die geladenen Alben werden angezeigt.","Some artist catalogs were not fully available. Loaded albums are shown."):lang("Alben geladen. Du kannst mehrere Releases auswählen.","Albums loaded. You can select multiple releases."));
   }catch(error){stSetStatus("stSetupStatus",error.message||lang("Alben konnten nicht geladen werden.","Albums could not be loaded."),true);}
   finally{stLoading=false;$("stLoadAlbums").disabled=stSelectedArtists.size===0;stUpdateRandomButton();}
  }
