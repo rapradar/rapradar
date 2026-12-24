@@ -57,3 +57,5 @@ assert.match(html,/<script src="\.\/song-tournament\.js"><\/script>/);
 assert.ok(html.includes('"songTournamentSetup","songTournamentPlay"'), "Song Tournament screens must participate in game navigation");
 assert.ok(tournament.includes("window.RRSongTournamentCancel"), "Song Tournament navigation must cancel pending duel feedback");
 console.log("Song Tournament navigation and integration: PASS");
+
+assert.ok(html.includes('if(target!=="games"&&window.RRSongTournamentCancel)window.RRSongTournamentCancel();'), "App navigation must cancel pending tournament feedback");
