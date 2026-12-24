@@ -224,31 +224,41 @@ header .right{flex-wrap:nowrap;gap:8px}
  #languageToggle,#refresh{width:40px;height:38px;min-width:40px;flex-basis:40px}
 }
 
-/* Tracklist Detective contrast fixes; restore the original compact homepage tile rhythm. */
-#home .tiles{align-items:stretch}
-#home .tile{box-sizing:border-box;height:132px;min-height:132px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;gap:5px;padding:12px}
-#home .tile>.glyph{flex:0 0 auto;line-height:1;margin:0 0 3px}
-#home .tile>div:not(.glyph){display:flex;flex:1 1 auto;min-height:0;min-width:0;flex-direction:column;justify-content:flex-start;gap:3px}
-#home .tile h2{margin:0;line-height:1.2;min-height:0;font-size:15px}
-#home .tile p{margin:0;min-height:0;line-height:1.3;font-size:10px}
-#home .tile .num{display:block;position:static;inset:auto;transform:none;margin:2px 0 0;line-height:1.2;white-space:normal;overflow-wrap:anywhere;font-size:10px}
-#home .games-tile{height:82px!important;min-height:82px!important;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px!important}
-#home .games-tile-main{display:flex;flex:1;align-items:center;gap:12px;min-width:0}
-#home .games-tile-main>div:last-child{min-width:0}
-#home .games-tile .glyph{margin:0;line-height:1}
-header .right{display:flex;flex:0 0 auto;min-width:max-content;flex-wrap:nowrap;gap:6px;align-items:center}
-#refresh{box-sizing:border-box;width:auto!important;min-width:0!important;max-width:none;min-height:38px;height:38px;flex:0 0 auto!important;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:0 10px!important;white-space:nowrap;font-size:12px;line-height:1}
-#languageToggle{box-sizing:border-box;width:42px!important;min-width:42px!important;height:38px;flex:0 0 42px!important;padding:0!important}
+/* Tracklist Detective contrast fixes; stable homepage geometry. */
+#home .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:132px;gap:8px;align-items:stretch}
+#home .tile{box-sizing:border-box!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:25px minmax(0,1fr)!important;align-content:start!important;align-items:start!important;gap:4px!important;width:100%;height:132px!important;min-height:132px!important;max-height:132px!important;min-width:0;overflow:hidden!important;padding:12px!important}
+#home .tile>.glyph{grid-row:1;align-self:start;line-height:1!important;margin:0!important;font-size:23px!important}
+#home .tile>div:not(.glyph){grid-row:2;display:grid!important;grid-template-rows:auto auto minmax(0,1fr)!important;align-content:start!important;align-items:start!important;gap:2px!important;min-width:0!important;min-height:0!important;width:100%;height:100%;overflow:hidden}
+#home .tile h2{margin:0!important;padding:0!important;font-size:15px!important;line-height:1.2!important;min-height:0!important;white-space:normal!important;overflow-wrap:anywhere}
+#home .tile p{margin:0!important;padding:0!important;font-size:10px!important;line-height:1.25!important;min-height:0!important;white-space:normal!important;overflow-wrap:anywhere}
+#home .tile .num{display:block!important;position:static!important;inset:auto!important;transform:none!important;align-self:end!important;margin:2px 0 0!important;padding:0!important;font-size:10px!important;line-height:1.2!important;white-space:normal!important;overflow-wrap:anywhere}
+#home .games-tile{grid-column:1/-1!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:1fr!important;align-items:center!important;height:82px!important;min-height:82px!important;max-height:82px!important;padding:12px 15px!important}
+#home .games-tile .games-tile-main{grid-column:1;grid-row:1;display:flex!important;align-items:center!important;gap:12px!important;min-width:0}
+#home .games-tile .games-tile-main>div:last-child{display:block!important;min-width:0}
+#home .games-tile .glyph{margin:0!important;line-height:1}
+#home .games-arrow{grid-column:2;grid-row:1}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+header .logo{display:flex;align-items:center;gap:8px;min-width:0;flex:1 1 auto}
+header .logo>div:last-child{min-width:0}
+header .symbol{flex:0 0 42px}
+header .right{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:6px!important;flex:0 0 auto!important;min-width:0!important;max-width:none!important;flex-wrap:nowrap!important}
+#refresh{box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;width:max-content!important;min-width:max-content!important;max-width:none!important;height:38px!important;min-height:38px!important;flex:0 0 auto!important;padding:0 10px!important;white-space:nowrap!important;font-size:12px!important;line-height:1!important}
+#refresh span{display:inline-block!important;position:static!important;white-space:nowrap!important}
+#languageToggle{box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;width:42px!important;min-width:42px!important;height:38px!important;min-height:38px!important;flex:0 0 42px!important;padding:0!important}
 @media(max-width:680px){
- #home .tile{height:132px;min-height:132px;padding:12px}
- #home .tiles{grid-auto-rows:132px;gap:8px}
- #home .games-tile{height:82px!important;min-height:82px!important}
- header{gap:8px}
- header .logo{min-width:0;gap:8px}
- header .word{font-size:14px;letter-spacing:.11em}
- header .sub{font-size:8px;letter-spacing:.1em}
- #refresh{padding:0 8px!important;font-size:11px}
+ #home .tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:132px;gap:8px}
+ #home .tile{height:132px!important;min-height:132px!important;max-height:132px!important;padding:12px!important}
+ #home .games-tile{grid-column:1/-1!important;height:82px!important;min-height:82px!important;max-height:82px!important}
+ header{gap:6px!important;margin-bottom:32px}
+ header .logo{gap:7px!important}
+ header .symbol{width:38px!important;height:38px!important;flex-basis:38px!important}
+ header .word{font-size:12px!important;letter-spacing:.10em!important;white-space:nowrap}
+ header .sub{font-size:7px!important;letter-spacing:.08em!important;white-space:nowrap}
+ header .right{gap:5px!important}
+ #refresh{height:36px!important;min-height:36px!important;padding:0 7px!important;font-size:10px!important;gap:4px!important}
+ #languageToggle{width:38px!important;min-width:38px!important;height:36px!important;min-height:36px!important;flex-basis:38px!important}
 }
+@media(min-width:681px){#home .tiles{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:148px}#home .tile{height:148px!important;min-height:148px!important;max-height:148px!important}#home .games-tile{height:82px!important;min-height:82px!important;max-height:82px!important}}
 #tracklistSetup .game-instructions,#tracklistPlay .game-instructions,#tracklistPlay .game-footnote,#tracklistInstruction{background:#f4f6f8!important;color:#17212b!important;border:1px solid #d5dce3;border-radius:12px;padding:14px;line-height:1.55}#tracklistSetup .game-instructions * ,#tracklistPlay .game-instructions * ,#tracklistInstruction *{color:#17212b!important}#tracklistSetup .game-instructions li,#tracklistPlay .game-instructions li{margin:6px 0}#tracklistGameList .tracklist-row{background:#fff!important;color:#17212b!important;border:1px solid #d5dce3}#tracklistGameList .tracklist-row span{color:#17212b!important}#tracklistGameList .tracklist-row.selected{background:#dbeafe!important;border-color:#2563eb!important;color:#102a43!important}#tracklistSuggestions .tracklist-suggestion{background:#fff!important;color:#17212b!important;border:1px solid #d5dce3}#tracklistSuggestions .tracklist-suggestion small{color:#475569!important}#tracklistPlay .game-result{background:#f4f6f8!important;color:#17212b!important}#tracklistPlay .game-result *{color:#17212b!important}#tracklistPlay .tracklist-row,#tracklistPlay .tracklist-row *{color:#17212b!important}#tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}#tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important}#tracklistPlay label,#tracklistPlay small,#tracklistPlay .track-no{color:#17212b!important}#tracklistPlay .tracklist-row.selected,#tracklistPlay .tracklist-row.selected *{color:#102a43!important}@media(min-width:901px){#tracklistSetup,#tracklistPlay{max-width:900px;margin-inline:auto}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
