@@ -31,8 +31,11 @@ assert.ok(html.includes("rr-game-catalog-v5"), "Tracklist catalog cache must be 
 assert.ok(html.includes("tracklistArtistPicker"), "Tracklist Detective must use artist chips");
 assert.ok(!html.includes("id=\"tracklistArtistSearch\""), "Duplicate artist search must be removed");
 assert.ok(html.includes("rrTrackRecentIndexes.slice(-3)"), "Tracklist positions must avoid predictable repetition");
-assert.ok(html.includes("rrTrackRecentAlbums.slice(-2)"), "Tracklist albums must avoid immediate repetition");
-assert.ok(html.includes("const wrong=alternatives.length?hlShuffle(alternatives)[0]:null;"), "Wrong replacement song must be randomized");
+assert.ok(html.includes("rrTrackRecentAlbums.slice(-3)"), "Tracklist albums must rotate across recent rounds");
+assert.ok(html.includes("rrTrackRecentWrongIds.includes(String(x.id))"), "Tracklist distractors must rotate");
+assert.ok(html.includes("if(hlGuessInProgress||hlOver||!hlLeft||!hlRight)return;"), "Higher or Lower must ignore overlapping guesses");
+
+assert.ok(html.includes("const wrong=alternatives.length?hlShuffle(alternatives)[0]:null;")===false, "Wrong replacement song selection should respect recent distractor cooldown");
 assert.ok(html.includes("if(rrGameNavigationBusy)return;"), "Game navigation must have a re-entry guard");
 console.log("Navigation, game scope, contrast, language sizing, artist chips and randomized Tracklist tasks: PASS");
 
