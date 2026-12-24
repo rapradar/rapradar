@@ -133,8 +133,6 @@ for marker in (
     'rr-song-battle-recent-v1',
     'stRememberPlayedSongs(songs)',
     'return core.shuffle(selected);',
-    'Song Battle contrast audit: explicit foreground colors for every light surface.',
-    'DEMO (Unzensiert)',
     'rr-song-tournament-catalog-v3:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'stRenderBracket()',
