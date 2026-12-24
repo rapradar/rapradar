@@ -162,8 +162,19 @@ function initSongTournament(core){
    }));
    albums.push(...batch.filter(Boolean));
   }
+  let featureFailures=0;
+  if(includeSingles){
+   try{
+    const features=await api("/api/artist-features?artist="+encodeURIComponent(artist)+(artistId?"&artistId="+encodeURIComponent(artistId):""));
+    (features.albums||[]).forEach(release=>{
+     const tracks=(release.tracks||[]).filter(track=>track.id&&track.name);
+     if(!tracks.length)return;
+     albums.push({id:release.id||("feature-"+artist+"-"+release.name),name:release.name||"Feature-Release",artist:artist,release_date:release.release_date||"",image:release.image||"",album_type:"feature",rr_type:"Feature",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||[],album:release.name||"Feature-Release"}))});
+    });
+   }catch(_){featureFailures++;}
+  }
   albums.sort((a,b)=>String(b.release_date).localeCompare(String(a.release_date))||a.name.localeCompare(b.name));
-  const complete=data.catalog_complete!==false&&releaseFailures===0;
+  const complete=data.catalog_complete!==false&&releaseFailures===0&&featureFailures===0;
   try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:complete,albums:albums}));}catch(_){}
   return {albums:albums,complete:complete};
  }
