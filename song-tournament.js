@@ -392,10 +392,11 @@ function initSongTournament(core){
   stCustomItems=stCustomSlots.filter(Boolean);stStartTournament(stCustomItems.slice(),"custom","Eigene Auswahl · "+(stCustomCategory==="singles"?"Singles":stCustomCategory==="albums"?"Alben":"Artists"));
  }
  function stSongCard(song,side){
-  const credits=Array.isArray(song.artists)&&song.artists.length?song.artists:[song.artist].filter(Boolean);
+  const credits=song.kind==="artist"?[]:(Array.isArray(song.artists)&&song.artists.length?song.artists:[song.artist].filter(Boolean));
   const crowded=credits.length>3,visibleArtists=crowded?credits[0]:credits.join(" · ");
   const more=crowded?'<button type="button" class="st-artist-expand" data-st-expand="'+side+'" aria-expanded="false" aria-label="'+lang("Alle Artists anzeigen","Show all artists")+'">⌄</button><span class="st-artist-full" data-st-full="'+side+'" hidden>'+escapeText(credits.join(" · "))+'</span>':"";
-  return '<div class="st-song-card-shell"><button type="button" class="st-song-card" data-st-pick="'+side+'"><span class="st-song-cover">'+(song.image?'<img src="'+escapeText(song.image)+'" alt="">':'<span>♪</span>')+'</span><span class="st-song-info"><b>'+escapeText(song.name)+'</b><span class="st-song-artists">'+escapeText(visibleArtists)+'</span><em>'+escapeText(song.album)+'</em></span></button>'+more+'</div>';
+  const detail=song.kind==="album"?"Album · "+(song.artist||""):song.kind==="artist"?"RAP RADAR Artist":song.album||"";
+  return '<div class="st-song-card-shell"><button type="button" class="st-song-card" data-st-pick="'+side+'"><span class="st-song-cover">'+(song.image?'<img src="'+escapeText(song.image)+'" alt="">':'<span>♪</span>')+'</span><span class="st-song-info"><b>'+escapeText(song.name)+'</b>'+(visibleArtists?'<span class="st-song-artists">'+escapeText(visibleArtists)+'</span>':"")+'<em>'+escapeText(detail)+'</em></span></button>'+more+'</div>';
  }
  function stRenderDuel(){
   if(!stTournament||stTournament.champion)return;
