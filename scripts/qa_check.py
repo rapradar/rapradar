@@ -125,7 +125,7 @@ for marker in (
     'stLoadArtistTournamentCatalog(artist,includeSingles)',
     'api("/api/artist-features?artist="+encodeURIComponent(artist)',
     'api("/api/search?q="+encodeURIComponent(query))',
-    'stPickVariedSongs(result.albums,stRandomSize)',
+    'stPickVariedSongs(result.albums,targetSize)',
     'stRenderBracket()',
     'Es müssen 4, 8, 16 oder 32 Songs angegeben werden.',
     'window.RRSongTournamentCancel',
