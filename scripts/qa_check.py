@@ -147,6 +147,7 @@ for marker in (
 ):
     require(marker in html, "missing Song Tournament UI invariant: " + marker)
 require('songTournamentSetup","songTournamentPlay' in html, "Song Tournament screens must be registered with game navigation")
+require('if(target!=="games"&&window.RRSongTournamentCancel)window.RRSongTournamentCancel();' in html, "pending tournament picks must be cancelled on app navigation")
 require('song-tournament.js' in sw, "Song Tournament script must be included in the offline app shell")
 
 print("RAP RADAR QA invariants: PASS")
