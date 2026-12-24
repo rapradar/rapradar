@@ -3,6 +3,7 @@ import fs from "node:fs";
 
 const html=fs.readFileSync("index.html","utf8");
 const worker=fs.readFileSync("worker/src/index.js","utf8");
+const tournament=fs.readFileSync("song-tournament.js","utf8");
 
 assert.match(html,/id="openHigherLower"/);
 assert.match(html,/id="openTracklistDetective"/);
@@ -54,5 +55,5 @@ assert.match(html,/id="songTournamentSetup"/);
 assert.match(html,/id="songTournamentPlay"/);
 assert.match(html,/<script src="\.\/song-tournament\.js"><\/script>/);
 assert.ok(html.includes('"songTournamentSetup","songTournamentPlay"'), "Song Tournament screens must participate in game navigation");
-assert.ok(html.includes("window.RRSongTournamentCancel"), "Song Tournament navigation must cancel pending duel feedback");
+assert.ok(tournament.includes("window.RRSongTournamentCancel"), "Song Tournament navigation must cancel pending duel feedback");
 console.log("Song Tournament navigation and integration: PASS");
