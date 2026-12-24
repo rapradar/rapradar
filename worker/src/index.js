@@ -284,6 +284,7 @@ async function artistFeatures(url, env) {
     if (!albums.has(key)) albums.set(key, {
       id: track.album_id || null, name: track.album || "Unbekanntes Projekt",
       release_date: track.release_date || null, image: track.album_image || null,
+      album_type: track.album_type || null, total_tracks: Number(track.album_total_tracks || 0),
       spotify_url: track.album_spotify_url || null, tracks: []
     });
     albums.get(key).tracks.push({
