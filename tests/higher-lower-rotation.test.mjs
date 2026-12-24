@@ -26,6 +26,13 @@ function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date, gameSon
     hlLeft: null,
     hlRight: null,
     hlIndex: 0,
+    hlPreparedQueue: [],
+    hlQueueBuilding: false,
+    hlQueueRefillTimer: null,
+    hlQueueBuildToken: 0,
+    hlOver: false,
+    setTimeout: () => 1,
+    clearTimeout: () => {},
     hlShuffle: items => items.slice().sort(() => Math.random() - 0.5),
     Date: dateClass
   };
@@ -42,7 +49,9 @@ function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date, gameSon
       right: () => hlRight,
       setLeft: value => { hlLeft = value; },
       setRight: value => { hlRight = value; },
-      storageKey: hlRotationKey
+      storageKey: hlRotationKey,
+      buildQueue: hlBuildPreparedQueue,
+      queue: () => hlPreparedQueue
     };
   `, sandbox);
   return sandbox.rotationTestApi;
@@ -121,3 +130,27 @@ assert.equal(small.stats().played, 6, "small pool must finish only after all six
 
 console.log("Higher or Lower persisted rotation: PASS");
 console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, cross-day persistence and full-pool traversal: PASS");
+
+
+// Preloading must create a fresh queue and background refills must keep the
+// three-round cooldown aligned with the unplayed queue tail, beyond 100 rounds.
+storage.clear();
+const queuedGame = makeGame();
+await queuedGame.buildQueue(100);
+assert.equal(queuedGame.queue().length, 100, "initial preload should prepare 100 duels");
+const queuedKeys = new Set(queuedGame.queue().map(pair => queuedGame.pairKey(pair[0], pair[1])));
+assert.equal(queuedKeys.size, 100, "preloaded duels must all be unique");
+assert.equal(queuedGame.prepare(), true, "preloaded game should start immediately");
+const queuedSeen = new Set([queuedGame.pairKey(queuedGame.left(), queuedGame.right())]);
+for (let round = 1; round < 125; round++) {
+  if (queuedGame.queue().length <= 60) await queuedGame.buildQueue(100);
+  const recent = queuedGame.state().recentSongs.slice();
+  const nextSong = queuedGame.next();
+  assert.ok(nextSong, "background queue/refill must support streaks beyond 100");
+  assert.ok(!recent.includes(String(queuedGame.left().id)) && !recent.includes(String(nextSong.id)),
+    "refilled queue must preserve the three-round song cooldown");
+  const key = queuedGame.pairKey(queuedGame.left(), nextSong);
+  assert.ok(!queuedSeen.has(key), "refilled queue must never repeat an already played duel");
+  queuedSeen.add(key);
+}
+assert.equal(queuedSeen.size, 125, "125-round streak must contain 125 unique duels");
