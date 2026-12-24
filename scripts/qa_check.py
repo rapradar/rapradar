@@ -46,7 +46,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v21"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v22"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -108,6 +108,9 @@ require("artistPairCounts" in html, "artist-pair balancing counters missing")
 require("let hlGuessInProgress=false;" in html and "if(hlGuessInProgress||hlOver" in html, "Higher or Lower guesses must be single-flight")
 require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Tracklist Detective must prevent duplicate async actions")
 require("rrTrackRecentAlbums.slice(-3)" in html and "rrTrackRecentWrongIds.includes(String(x.id))" in html, "Tracklist tasks need album and distractor variety")
+require("rrTrackFeedbackTimer=setTimeout" in html and "rrNextTracklist();" in html, "Tracklist Detective must advance automatically after answer feedback")
+require("tracklist-new-tag" in html and "tracklist-row-song" in html and "hlScreenFeedback(isCorrect)" in html, "Tracklist Detective must show inline replacement and full-screen feedback")
+require("#startTracklist.game-primary{background:#a9d68e!important" in html and "grid-auto-rows:minmax(48px,auto)" in html, "Tracklist Detective start button and artist picker must have stable styling")
 
 print("RAP RADAR QA invariants: PASS")
 print("Game selection: Higher or Lower + Tracklist Detective")
