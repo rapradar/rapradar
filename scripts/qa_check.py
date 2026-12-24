@@ -140,7 +140,7 @@ for marker in (
     'artistMap=new Map()',
     'cached.complete!==false',
     'stChampionContinue',
-    'stCustomItems.length!==stCustomSize',
+    'stCustomSlots.filter(Boolean).length!==stCustomSize',
     'stRandomAvailable>=stRandomSize',
     'album_type==="single"',
     'album_type==="album"',
