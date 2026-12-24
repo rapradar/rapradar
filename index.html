@@ -1231,7 +1231,7 @@ function hlShuffle(items){
 }
 function hlRotationKey(){
  const artists=hlSelected.slice().map(String).sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).join("|");
- return "rr-hl-pairs-v10:"+hlMode+":"+encodeURIComponent(artists);
+ return "rr-hl-pairs-v11:"+hlMode+":"+encodeURIComponent(artists);
 }
 function hlLocalDay(){
  const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -1270,16 +1270,25 @@ function hlMarkPairPlayed(left,right){
  state.lastPair=key;hlWriteRotation(state);
 }
 function hlChooseUnplayedPair(){
- const state=hlReadRotation(),played=new Set(state.pairs),recentSongs=new Set(state.recentSongs||[]);
+ const state=hlReadRotation(),played=new Set(state.pairs);
  const songs=hlAllSongs.filter(item=>item&&item.id);
  if(songs.length<2)return null;
- const candidates=[];
- for(let i=0;i<songs.length;i++){
-  const a=songs[i],aid=String(a.id);if(recentSongs.has(aid))continue;
-  for(let j=i+1;j<songs.length;j++){
-   const b=songs[j],bid=String(b.id);if(recentSongs.has(bid))continue;
-   const key=hlPairKey(a,b);if(key&&!played.has(key))candidates.push([a,b,key]);
+ // Keep the strongest possible freshness window, but never end a game early
+ // just because a small catalog cannot satisfy three full rounds of cooldown.
+ // The cooldown is relaxed one step at a time; an already-played duel is
+ // never reused until every valid unordered pair in this pool has been seen.
+ let candidates=[];
+ for(let cooldown=3;cooldown>=0;cooldown--){
+  const recentSongs=new Set((state.recentSongs||[]).slice(-cooldown*2||undefined));
+  candidates=[];
+  for(let i=0;i<songs.length;i++){
+   const a=songs[i],aid=String(a.id);if(recentSongs.has(aid))continue;
+   for(let j=i+1;j<songs.length;j++){
+    const b=songs[j],bid=String(b.id);if(recentSongs.has(bid))continue;
+    const key=hlPairKey(a,b);if(key&&!played.has(key))candidates.push([a,b,key]);
+   }
   }
+  if(candidates.length)break;
  }
  if(!candidates.length)return null;
  const counts=state.artistPairCounts||{};
