@@ -678,6 +678,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 let currentView="home";
 function show(id,push=true){
  const target=$(id)?id:"home";
+ if(target!=="games"&&window.RRSongTournamentCancel)window.RRSongTournamentCancel();
  document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(target).classList.add("on");
  if(push&&target!==currentView){history.pushState(target==="games"?{view:target,gameScreen:"gameHome"}:{view:target},"");}
  currentView=target;window.scrollTo({top:0,behavior:"smooth"});
@@ -693,6 +694,7 @@ function rrGoBack(fallback="home"){
 }
 window.addEventListener("popstate",e=>{
  const state=e.state||{view:"home"},id=$(state.view)?state.view:"home";
+ if(id!=="games"&&window.RRSongTournamentCancel)window.RRSongTournamentCancel();
  document.querySelectorAll(".view").forEach(v=>v.classList.remove("on"));$(id).classList.add("on");currentView=id;
  if(id==="games")rrShowNewGame(state.gameScreen||"gameHome",false);
 });
