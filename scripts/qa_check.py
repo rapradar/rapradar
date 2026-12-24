@@ -132,6 +132,7 @@ for marker in (
     'core.rotateSongs',
     'rr-song-battle-recent-v1',
     'stRememberPlayedSongs(songs)',
+    'return core.shuffle(selected);',
     'rr-song-tournament-catalog-v2:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'incomplete=result.incomplete',
