@@ -339,6 +339,19 @@ header .right{flex-wrap:nowrap;gap:8px}
  .game-answer{padding:12px 5px}
 }
 
+
+/* Higher or Lower: clear, full-screen preparation state */
+#hlLoadingOverlay{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:22px;background:rgba(14,18,16,.78);backdrop-filter:blur(9px)}
+#hlLoadingOverlay[hidden]{display:none}
+.hl-loading-card{width:min(100%,390px);padding:28px 24px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:#20251f;color:#fff;text-align:center;box-shadow:0 24px 80px rgba(0,0,0,.4)}
+.hl-loading-mark{width:58px;height:58px;margin:0 auto 18px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,#d9f0df,#a7d7b4);color:#183d27;font-size:23px;font-weight:950}
+.hl-loading-card h3{margin:0 0 8px;font-size:21px}
+.hl-loading-card p{margin:0;color:#d4ddd5;font-size:13px;line-height:1.5}
+.hl-loading-track{height:9px;margin:23px 0 10px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+#hlLoadingBar{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#8bc99b,#d9f0df);transition:width .16s ease}
+.hl-loading-meta{display:flex;justify-content:space-between;align-items:center;color:#cbd5cc;font-size:12px}
+#hlLoadingPercent{font-weight:850;color:#fff;font-variant-numeric:tabular-nums}
+
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -376,7 +389,7 @@ header .right{flex-wrap:nowrap;gap:8px}
 <section id="special" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle">Sonderreleases</h1><p class="hint">Angekündigte Alben, EPs & besondere Projekte.</p><div id="specialList" class="release-list"></div></section>
 <section id="concerts" class="view"><button class="back" data-home>← Zurück</button><h1 class="viewtitle">Konzerte</h1><p class="hint">Touren und Live-Termine deiner Artists.</p><div class="release"><div><b>Derzeit nicht verfügbar</b><small>Für RAP RADAR ist aktuell keine verlässliche Konzert-Datenquelle verbunden. Deshalb werden hier keine Termine erfunden oder als bestätigt angezeigt.</small></div><span class="status">Nicht verfügbar</span></div></section>
 
-<section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button><button class="game-choice" id="openTracklistDetective"><span class="game-choice-mark">T ?</span><span><b>Tracklist Detective</b><small>Finde den fehlenden Song oder korrigiere einen falschen Eintrag.</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle „Singles“ für Songs oder „Alben“ für Alben und EPs.</li><li>Wähle bis zu fünf Artists und tippe auf „Spiel starten“.</li><li>Vergleiche die linke Karte mit der rechten. Tippe auf <b>HIGHER</b>, wenn rechts mehr Streams erwartet werden, oder <b>LOWER</b>, wenn du weniger erwartest.</li><li>Nach einer richtigen Antwort wandert die rechte Karte nach links. Eine falsche Antwort beendet deine Runde.</li></ol><small>Ziel: Baue eine möglichst lange Serie richtiger Antworten auf. Dein Highscore wird auf diesem Gerät gespeichert.</small></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="gamePlayBackToList">Spielauswahl</button><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div>
+<section id="games" class="view"><div id="hlLoadingOverlay" hidden role="status" aria-live="polite"><div class="hl-loading-card"><div class="hl-loading-mark">H/L</div><h3>Dein Game wird vorbereitet</h3><p id="hlLoadingLabel">Wir stellen abwechslungsreiche Duelle zusammen.</p><div class="hl-loading-track"><div id="hlLoadingBar"></div></div><div class="hl-loading-meta"><span>Spielpool wird aufgebaut</span><b id="hlLoadingPercent">0%</b></div></div></div><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button><button class="game-choice" id="openTracklistDetective"><span class="game-choice-mark">T ?</span><span><b>Tracklist Detective</b><small>Finde den fehlenden Song oder korrigiere einen falschen Eintrag.</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle „Singles“ für Songs oder „Alben“ für Alben und EPs.</li><li>Wähle bis zu fünf Artists und tippe auf „Spiel starten“.</li><li>Vergleiche die linke Karte mit der rechten. Tippe auf <b>HIGHER</b>, wenn rechts mehr Streams erwartet werden, oder <b>LOWER</b>, wenn du weniger erwartest.</li><li>Nach einer richtigen Antwort wandert die rechte Karte nach links. Eine falsche Antwort beendet deine Runde.</li></ol><small>Ziel: Baue eine möglichst lange Serie richtiger Antworten auf. Dein Highscore wird auf diesem Gerät gespeichert.</small></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="gamePlayBackToList">Spielauswahl</button><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div>
 <section class="game-panel" id="tracklistSetup" hidden>
  <div class="game-panel-head"><div><h2>Tracklist Detective</h2><p>Entlarve Fehler in echten Album-Tracklists.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
  <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist.</li><li>In einer echten Album-Tracklist ist genau ein Song falsch. Tippe den falschen Eintrag an.</li><li>Suche den Albumtrack, der an seine Stelle gehört, und wähle den richtigen Treffer.</li><li>Prüfe deine Antwort. Für jede richtige Korrektur bekommst du einen Punkt.</li></ol><small>Es geht ausschließlich um die Tracklist des Albums – nicht um Streams. Auch Songs ohne verfügbare Streamzahlen können die richtige Lösung sein. Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal.</small></div>
@@ -1220,13 +1233,14 @@ $("backAlbum").onclick=()=>rrGoBack(albumReturn||"home");$("backTrack").onclick=
 
 /* Higher or Lower — stream figures are only used when an exact Kworb Spotify track ID is available. */
 let hlMode="single",hlSelected=[],hlPool=[],hlAllSongs=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[],hlSongAudit={rows:0,unique:0,excluded:0,missingId:0,invalidStreams:0,duplicates:0};
+let hlPreparedQueue=[],hlQueueBuilding=false,hlQueueRefillTimer=null;
 const hlTrackInfoCache=new Map();
 const hlBestKey=()=> "rr-higher-lower-best-v2:"+hlMode;
 function hlSetScreen(screen){
  rrShowNewGame(screen==="home"?"gameHome":screen==="setup"?"higherLowerSetup":"higherLowerPlay",false);
 }
 function hlDiscardRound(){
- hlPool=[];hlAllSongs=[];hlPairs=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
+ hlPool=[];hlAllSongs=[];hlPairs=[];hlPreparedQueue=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
  $("higherLowerPlay").classList.remove("game-lost");
  $("restartHigherLower").hidden=true;$("changeGameSetup").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
@@ -1297,7 +1311,7 @@ function hlMarkPairPlayed(left,right){
  const group=hlArtistPairKey(left,right);state.artistPairCounts[group]=(Number(state.artistPairCounts[group])||0)+1;
  state.lastPair=key;hlWriteRotation(state);
 }
-function hlChooseUnplayedPair(){
+function hlChooseUnplayedPair(reservedPairs=new Set(),recentOverride=null){
  const state=hlReadRotation(),played=hlPlayedSet(state);
  const songs=hlAllSongs.filter(item=>item&&item.id),n=songs.length;
  if(n<2)return null;
@@ -1306,7 +1320,8 @@ function hlChooseUnplayedPair(){
  // Only near exhaustion do we fall back to a complete scan.
  let candidates=[];
  for(let cooldown=3;cooldown>=0;cooldown--){
-  const recentSongs=new Set(cooldown===0?[]:(state.recentSongs||[]).slice(-cooldown*2));
+  const recentBase=Array.isArray(recentOverride)?recentOverride:(state.recentSongs||[]);
+  const recentSongs=new Set(cooldown===0?[]:recentBase.slice(-cooldown*2));
   candidates=[];
   const attempts=Math.min(1800,Math.max(240,n*5)),sampled=new Set();
   for(let k=0;k<attempts;k++){
@@ -1315,7 +1330,7 @@ function hlChooseUnplayedPair(){
    const a=songs[i],b=songs[j],aid=String(a.id),bid=String(b.id);
    if(recentSongs.has(aid)||recentSongs.has(bid))continue;
    const key=hlPairKey(a,b);
-   if(key&&!played.has(key)&&!sampled.has(key)){sampled.add(key);candidates.push([a,b,key]);}
+   if(key&&!played.has(key)&&!reservedPairs.has(key)&&!sampled.has(key)){sampled.add(key);candidates.push([a,b,key]);}
   }
   if(candidates.length)break;
   // A complete pass is reserved for rare endgame situations or tiny pools.
@@ -1323,7 +1338,7 @@ function hlChooseUnplayedPair(){
    const a=songs[i],aid=String(a.id);if(recentSongs.has(aid))continue;
    for(let j=i+1;j<n;j++){
     const b=songs[j],bid=String(b.id);if(recentSongs.has(String(b.id)))continue;
-    const key=hlPairKey(a,b);if(key&&!played.has(key))candidates.push([a,b,key]);
+    const key=hlPairKey(a,b);if(key&&!played.has(key)&&!reservedPairs.has(key))candidates.push([a,b,key]);
    }
   }
   if(candidates.length)break;
@@ -1338,9 +1353,31 @@ function hlChooseUnplayedPair(){
  const choices=fair.length?fair:balanced;
  return choices[Math.floor(Math.random()*choices.length)]||null;
 }
+function hlScheduleQueueRefill(){
+ if(hlQueueRefillTimer||hlQueueBuilding||hlPreparedQueue.length>20||hlOver)return;
+ hlQueueRefillTimer=setTimeout(()=>{hlQueueRefillTimer=null;hlBuildPreparedQueue(100).catch(()=>{});},0);
+}
 function hlNextRight(){
- const chosen=hlChooseUnplayedPair();if(!chosen)return null;
- hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);return hlRight;
+ const chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();if(!chosen)return null;
+ hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);
+ hlScheduleQueueRefill();return hlRight;
+}
+async function hlBuildPreparedQueue(target=100,onProgress=null){
+ if(hlQueueBuilding)return;hlQueueBuilding=true;
+ try{
+  const state=hlReadRotation(),reserved=new Set(hlPreparedQueue.map(p=>hlPairKey(p[0],p[1])));
+  const recent=(state.recentSongs||[]).slice(-6);
+  const needed=Math.max(0,target-hlPreparedQueue.length);
+  for(let i=0;i<needed;i++){
+   const pair=hlChooseUnplayedPair(reserved,recent);
+   if(!pair)break;
+   const key=pair[2]||hlPairKey(pair[0],pair[1]);reserved.add(key);
+   hlPreparedQueue.push(pair);
+   recent.push(String(pair[0].id),String(pair[1].id));recent.splice(0,Math.max(0,recent.length-6));
+   if(onProgress)onProgress(Math.min(100,Math.round((i+1)/needed*100)));
+   if(i%8===7)await new Promise(resolve=>setTimeout(resolve,0));
+  }
+ }finally{hlQueueBuilding=false;}
 }
 function hlPrepareSongRound(){
  if(hlAllSongs.length<2)return false;
@@ -1350,8 +1387,8 @@ function hlPrepareSongRound(){
  hlPlayedPairCache.delete(hlRotationKey());
  hlWriteRotation(state);
  if(state.pairs.length>=total){const lastPair=state.lastPair;hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair});}
- const chosen=hlChooseUnplayedPair();if(!chosen)return false;
- hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;hlMarkPairPlayed(hlLeft,hlRight);return true;
+ const chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();if(!chosen)return false;
+ hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;hlMarkPairPlayed(hlLeft,hlRight);hlScheduleQueueRefill();return true;
 }
 function hlBuildAlbumPairs(items){
  const pairs=[];
@@ -1632,7 +1669,18 @@ async function startHigherLower(){
    return;
   }
   hlDiscardRound();hlAllSongs=pool.slice();hlPool=pool.slice();hlStreak=0;hlScore=0;hlOver=false;
-  if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Nicht genügend Songs/Alben außerhalb der letzten drei Runden für ein neues Duell.";return;}
+  const loader=$("hlLoadingOverlay"),bar=$("hlLoadingBar"),percent=$("hlLoadingPercent"),label=$("hlLoadingLabel");
+  loader.hidden=false;bar.style.width="0%";percent.textContent="0%";
+  label.textContent="100 abwechslungsreiche Duelle werden vorbereitet …";
+  await new Promise(resolve=>setTimeout(resolve,80));
+  if(hlMode==="single"){
+   await hlBuildPreparedQueue(100,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
+  }else{
+   // Album duels already have a compact, fully loaded pool; prepare the first set.
+   await hlBuildPreparedQueue(100,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
+  }
+  if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Nicht genügend Songs/Alben für ein neues Duell.";return;}
+  loader.hidden=true;
   if(hlMode==="album"){
    const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");
    $("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairCount(hlPool.length).toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
@@ -1642,7 +1690,7 @@ async function startHigherLower(){
   rrShowNewGame("higherLowerPlay",true);await hlShowPair();
   $("gameSetupStatus").textContent="";
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
- finally{hlStartInProgress=false;button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);}
+ finally{const loader=$("hlLoadingOverlay");if(loader)loader.hidden=true;hlStartInProgress=false;button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);}
 }
 function hlRestart(){
  if(!hlOver||hlPool.length<2)return;
