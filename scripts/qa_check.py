@@ -10,7 +10,7 @@ def require(condition, message):
     if not condition:
         raise SystemExit("RAP RADAR QA FAILED: " + message)
 
-# Persistent, artist-scoped, day-scoped song-pair deck.
+# Persistent, artist-scoped song-pair deck that survives date changes.
 for marker in (
     "rr-hl-pairs-v11:", "function hlLocalDay()", "function hlPairKey(",
     "function hlMarkPairPlayed(", "function hlNextRight(",
