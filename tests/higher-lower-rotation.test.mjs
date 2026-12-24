@@ -76,9 +76,9 @@ class Tomorrow extends Date {
   static now() { return Date.now() + 24 * 60 * 60 * 1000; }
 }
 const tomorrow = makeGame(["Artist A", "Artist B"], Tomorrow);
-assert.equal(tomorrow.stats().played, 0, "a new local day should start a fresh deck");
+assert.equal(tomorrow.stats().played, 1, "a new local day must preserve the unplayed-pair deck");
 assert.equal(tomorrow.prepare(), true, "the fresh daily deck should be playable");
-assert.equal(tomorrow.stats().played, 1, "the new day's opening duel should be persisted");
+assert.equal(tomorrow.stats().played, 2, "the new day must continue with another unused duel");
 
 assert.equal(40 * 39 / 2, 780, "40 unique tracks should yield 780 unordered duels");
 // Exhaust the full pool through the same right-to-left progression used by the game.
@@ -120,4 +120,4 @@ assert.equal(smallSeen.size, 6, "four tracks must produce all six unique duels d
 assert.equal(small.stats().played, 6, "small pool must finish only after all six duels have been played");
 
 console.log("Higher or Lower persisted rotation: PASS");
-console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, daily reset and full-pool traversal: PASS");
+console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, cross-day persistence and full-pool traversal: PASS");
