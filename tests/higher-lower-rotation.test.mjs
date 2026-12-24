@@ -75,8 +75,8 @@ assert.equal(second.stats().total, 28, "eight tracks have 28 unordered duels");
 
 // The next local day starts a fresh daily pool; the previous day's deck is not erased.
 class Tomorrow extends Date {
-  constructor(...args) { super(...(args.length ? args : ["2026-12-24T12:00:00Z"])); }
-  static now() { return new Date("2026-12-24T12:00:00Z").getTime(); }
+  constructor(...args) { super(...(args.length ? args : [Date.now() + 24 * 60 * 60 * 1000])); }
+  static now() { return Date.now() + 24 * 60 * 60 * 1000; }
 }
 const tomorrow = makeGame(["Artist A", "Artist B"], Tomorrow);
 assert.equal(tomorrow.stats().played, 0, "a new local day should start a fresh deck");
