@@ -14,7 +14,7 @@ const songs = Array.from({ length: 40 }, (_, index) => ({
   artist: index % 2 ? "Artist B" : "Artist A"
 }));
 
-function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date) {
+function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date, gameSongs = songs) {
   const sandbox = {
     localStorage: {
       getItem: key => storage.has(key) ? storage.get(key) : null,
@@ -22,7 +22,7 @@ function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date) {
     },
     hlSelected: selected,
     hlMode: "single",
-    hlAllSongs: songs,
+    hlAllSongs: gameSongs,
     hlLeft: null,
     hlRight: null,
     hlIndex: 0,
@@ -99,6 +99,25 @@ while (guard++ < 100) {
 }
 assert.equal(exhaustive.stats().played, 101, "all 101 displayed duels should be recorded");
 assert.equal(exhaustive.stats().total, 780, "the full pool count must remain 780 unordered duels");
+
+
+// Small catalogs must relax only the song cooldown, not abandon unplayed pairs.
+storage.clear();
+const smallSongs = Array.from({ length: 4 }, (_, index) => ({
+  id: "small-track-" + index,
+  artist: "Small Artist"
+}));
+const small = makeGame(["Small Artist"], Date, smallSongs);
+assert.equal(small.prepare(), true);
+const smallSeen = new Set([small.pairKey(small.left(), small.right())]);
+let smallNext;
+while ((smallNext = small.next())) {
+  const key = small.pairKey(small.left(), smallNext);
+  assert.ok(!smallSeen.has(key), "small pools must still never repeat a duel before exhausting all pairs");
+  smallSeen.add(key);
+}
+assert.equal(smallSeen.size, 6, "four tracks must produce all six unique duels despite cooldown relaxation");
+assert.equal(small.stats().played, 6, "small pool must finish only after all six duels have been played");
 
 console.log("Higher or Lower persisted rotation: PASS");
 console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, daily reset and full-pool traversal: PASS");
