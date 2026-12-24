@@ -1288,7 +1288,8 @@ function hlChooseUnplayedPair(){
  const artistCounts=state.artistCounts||{};
  const minRight=balanced.reduce((min,pair)=>Math.min(min,Number(artistCounts[pair[1].artist])||0),Infinity);
  const fair=balanced.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRight);
- return hlShuffle(fair.length?fair:balanced)[0]||null;
+ const choices=fair.length?fair:balanced;
+ return choices[Math.floor(Math.random()*choices.length)]||null;
 }
 function hlNextRight(){
  const chosen=hlChooseUnplayedPair();if(!chosen)return null;
