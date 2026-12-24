@@ -249,7 +249,7 @@ function initSongTournament(core){
   if(!duel)return;
   $("stDuelPanel").hidden=false;$("stChampionPanel").hidden=true;
   $("stRoundTitle").textContent=round.name;
-  $("stRoundMeta").textContent=lang("Runde ","Round ")+(stTournament.roundIndex+1)+" / "+stTournament.rounds.length;
+  $("stRoundMeta").textContent=lang("Runde ","Round ")+(stTournament.roundIndex+1)+" / "+stTournament.roundNames.length;
   $("stDuelNumber").textContent=lang("Duell ","Duel ")+(stTournament.duelIndex+1)+" / "+round.duels.length;
   $("stSongsRemaining").textContent=round.songs.length-stTournament.duelIndex*2;
   $("stProgressText").textContent=stTournament.completedDuels+" / "+(stTournament.size-1)+" "+lang("Duellen abgeschlossen","duels completed");
