@@ -74,3 +74,8 @@ assert.ok(html.includes("TIPPE DIREKT AUF DEN SONG") && tournament.includes("st-
 assert.ok(html.includes('id="stChampionContinue"') && html.includes('id="stTournamentBracket"') && html.includes('id="stChampionConfetti"'), "Song Battle winner reveal and bracket flow must exist");
 assert.ok(tournament.includes('minimum=Math.min(count,8)') && tournament.includes('artistMap=new Map()'), "Full catalog random selection must balance across artists");
 console.log("Song Battle mobile duel layout, artist diversity and winner reveal: PASS");
+
+assert.ok(tournament.includes("stRefreshArtistSongCounts") && tournament.includes("stCountForSelectedAlbums"), "Song Battle must count songs for selected artists and albums");
+assert.ok(html.includes('id="stSizeAvailability"') && html.includes("st-size-unavailable"), "Song Battle must show unavailable sizes and an explanation");
+assert.ok(tournament.includes('button.disabled=Boolean(impossible||pending)') && tournament.includes('(size-available)+" fehlen."'), "Unavailable sizes must be disabled and show the song shortfall");
+console.log("Song Battle available tournament sizes and artist counts: PASS");
