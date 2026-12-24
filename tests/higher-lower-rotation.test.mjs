@@ -31,7 +31,7 @@ function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date, gameSon
     hlQueueRefillTimer: null,
     hlQueueBuildToken: 0,
     hlOver: false,
-    setTimeout: () => 1,
+    setTimeout: fn => { if (fn.name === "resolve") fn(); return 1; },
     clearTimeout: () => {},
     hlShuffle: items => items.slice().sort(() => Math.random() - 0.5),
     Date: dateClass
