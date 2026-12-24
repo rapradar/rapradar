@@ -126,10 +126,14 @@ for marker in (
     'stLoadArtistTournamentCatalog(artist,includeSingles)',
     'api("/api/artist-features?artist="+encodeURIComponent(artist)',
     'api("/api/search?q="+encodeURIComponent(query))',
-    'stPickVariedSongs(result.albums,targetSize)',
+    'stPickVariedSongs(result.albums,targetSize,stScope==="all")',
     'incomplete=result.incomplete',
     'return {albums:albums,pool:pool,failed:failed,incomplete:incomplete,sourceLabel:sourceLabel}',
     'stRenderBracket()',
+    'minimum=Math.min(count,8)',
+    'artistMap=new Map()',
+    'cached.complete!==false',
+    'stChampionContinue',
     'Es müssen 4, 8, 16 oder 32 Songs angegeben werden.',
     'window.RRSongTournamentCancel',
     'stLoadToken=0',
@@ -174,3 +178,9 @@ require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "
 
 require("rrTrackRecentIndexes.slice(-3)" in html, "Tracklist tasks need position variety")
 require("#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}" in html, "Tracklist highscore needs dark text")
+
+require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song Battle cards must stay side-by-side on mobile")
+require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
+require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
+require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
+require('rap-radar-shell-v26' in sw, "Song Battle update must invalidate the app shell cache")
