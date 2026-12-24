@@ -464,6 +464,14 @@ header .right{flex-wrap:nowrap;gap:8px}
  .st-result-actions{grid-template-columns:1fr 1fr}
 }
 
+
+/* Song Tournament winner reveal and reduced-motion support. */
+@keyframes stChampionReveal{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes stCrownFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.st-champion{animation:stChampionReveal .55s cubic-bezier(.2,.8,.2,1) both}
+.st-champion-crown{animation:stCrownFloat 1.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.st-progress-track span,.st-song-card,.st-champion,.st-champion-crown{animation:none!important;transition:none!important}}
+
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
