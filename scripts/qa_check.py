@@ -97,7 +97,7 @@ require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must 
 require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
-require("function hlChooseUnplayedPair()" in html and "for(let cooldown=3;cooldown>=0;cooldown--)" in html and "cooldown===0?[]:(state.recentSongs||[]).slice(-cooldown*2)" in html, "Rotation must prefer three-round freshness and relax safely for small catalogs")
+require("function hlChooseUnplayedPair(reservedPairs=new Set(),recentOverride=null)" in html and "for(let cooldown=3;cooldown>=0;cooldown--)" in html and "recentBase.slice(-cooldown*2)" in html, "Rotation must prefer three-round freshness and relax safely for small catalogs")
 require("state.recentSongs=state.recentSongs.slice(-6)" in html, "Rotation must remember both songs across three rounds")
 require("candidates.reduce((min,pair)" in html and "Math.min(...pairs.map" not in html, "Large pair pools must not overflow the call stack")
 require('const albumOrEP=type==="album"||verifiedEP;' in html, "Higher or Lower must exclude compilations and unverified multi-track singles")
@@ -116,6 +116,7 @@ print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
 
 require("recentSongs" in html and "slice(-6)" in html, "three-round song cooldown missing")
+require("hlBuildPreparedQueue(100" in html and "hlPreparedQueue.shift()" in html and "hlLoadingOverlay" in html, "Higher or Lower must preload a visible queue of varied duels")
 
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
