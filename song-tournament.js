@@ -438,6 +438,7 @@ function initSongTournament(core){
   $("stPlayNotice").textContent=lang("Turnier abgeschlossen – dein Gewinner steht fest!","Tournament complete – your winner is decided!");
   $("stRestartCustom").hidden=stTournament.mode!=="custom";
   $("stChampionContinue").hidden=false;
+  document.querySelector(".st-champion-label").textContent=winner.kind==="album"?"ALBUM CHAMPION":winner.kind==="artist"?"ARTIST CHAMPION":"SINGLE CHAMPION";
   const confetti=$("stChampionConfetti");confetti.innerHTML=Array.from({length:42},(_,i)=>'<i style="--i:'+i+'"></i>').join("");confetti.hidden=false;
   stRenderBracket();
  }
@@ -458,7 +459,7 @@ function initSongTournament(core){
    if(stLoading||button.disabled)return;
    stRandomSize=Number(button.dataset.stSize);stSizeTouched=true;stRenderSizes();
   }));
-  $("stLoadAlbums").addEventListener("click",stLoadAlbumChoices);
+  
   $("stStartRandom").addEventListener("click",stStartRandom);
   $("stStartCustom").addEventListener("click",stStartCustom);
   $("stSongSearch").addEventListener("input",()=>{
@@ -471,7 +472,7 @@ function initSongTournament(core){
   document.querySelectorAll("[data-st-back]").forEach(button=>button.addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();}));
   $("stNewTournament").addEventListener("click",stResetSetup);
   $("stChampionContinue").addEventListener("click",()=>{$("stChampionContinue").hidden=true;$("stChampionConfetti").hidden=true;$("stTournamentBracket").hidden=false;$("stTournamentBracket").scrollIntoView({behavior:"smooth",block:"start"});});
-  $("stRestartCustom").addEventListener("click",()=>stStartTournament(stCustomSongs.slice(),"custom",lang("Eigene Songauswahl","Custom song selection")));
+  $("stRestartCustom").addEventListener("click",()=>stStartTournament(stCustomItems.slice(),"custom","Eigene Auswahl"));
   $("openSongTournament").addEventListener("click",()=>{stRenderMode();stRenderScope();stRenderArtists();stRenderSizeAvailability();stRenderSizes();stRenderCustomSongs();rrShowNewGame("songTournamentSetup",true);});
   stRenderMode();stRenderScope();stRenderArtists();stRenderSizes();stRenderCustomSongs();
  }
