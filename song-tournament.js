@@ -19,6 +19,11 @@
   for(let i=out.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
   return out;
  }
+ function rotateSongs(items,recentIds,random){
+  const recent=new Set((recentIds||[]).map(String)),fresh=[],played=[];
+  (items||[]).forEach(item=>(recent.has(String(item&&item.id||""))?played:fresh).push(item));
+  return shuffle(fresh,random).concat(shuffle(played,random));
+ }
  function roundNames(size){
   if(size===64)return ["Runde der letzten 64","Runde der letzten 32","Achtelfinale","Viertelfinale","Halbfinale","Finale"];
   if(size===32)return ["Runde der letzten 32","Achtelfinale","Viertelfinale","Halbfinale","Finale"];
@@ -58,7 +63,7 @@
   }
   return {winner:duel.winner,roundComplete:roundComplete,champion:state.champion};
  }
- return {VALID_SIZES:VALID_SIZES,isValidSize:isValidSize,uniqueSongs:uniqueSongs,shuffle:shuffle,roundNames:roundNames,createTournament:createTournament,chooseWinner:chooseWinner};
+ return {VALID_SIZES:VALID_SIZES,isValidSize:isValidSize,uniqueSongs:uniqueSongs,shuffle:shuffle,rotateSongs:rotateSongs,roundNames:roundNames,createTournament:createTournament,chooseWinner:chooseWinner};
 });
 function initSongTournament(core){
  const $=id=>document.getElementById(id);
@@ -248,12 +253,18 @@ function initSongTournament(core){
   }catch(error){if(token===stLoadToken)stSetStatus("stSetupStatus",error.message||lang("Alben konnten nicht geladen werden.","Albums could not be loaded."),true);}
   finally{if(token===stLoadToken){stLoading=false;$("stLoadAlbums").disabled=stSelectedArtists.size===0;stUpdateRandomButton();}}
  }
+ function stRecentSongIds(){
+  try{const saved=JSON.parse(localStorage.getItem("rr-song-battle-recent-v1")||"[]");return Array.isArray(saved)?saved.map(String):[];}catch(_){return [];}
+ }
+ function stRememberPlayedSongs(songs){
+  try{const history=stRecentSongIds(),next=history.concat((songs||[]).map(song=>String(song.id||"")).filter(Boolean));localStorage.setItem("rr-song-battle-recent-v1",JSON.stringify(Array.from(new Set(next)).slice(-256)));}catch(_){}
+ }
  function stPickVariedSongs(albums,count,requireArtistDiversity){
-  const artistMap=new Map(),seen=new Set();
+  const artistMap=new Map(),seen=new Set(),recentIds=stRecentSongIds();
   albums.forEach(album=>{
    const artist=String(album.artist||((album.artists||[])[0]?.name)||"Unbekannt").trim();
    if(!artistMap.has(artist))artistMap.set(artist,[]);
-   const songs=core.shuffle((album.tracks||[]).map(track=>stTrackFromAlbum(track,album)).filter(track=>track.id&&track.name&&!seen.has(track.id)));
+   const songs=core.rotateSongs((album.tracks||[]).map(track=>stTrackFromAlbum(track,album)).filter(track=>track.id&&track.name&&!seen.has(track.id)),recentIds);
    songs.forEach(song=>seen.add(song.id));
    if(songs.length)artistMap.get(artist).push({album:album,songs:songs});
   });
@@ -351,6 +362,7 @@ function initSongTournament(core){
   stPickLocked=false;
   try{stTournament=core.createTournament(songs,mode,sourceLabel);}
   catch(error){stSetStatus(mode==="custom"?"stCustomStatus":"stSetupStatus",error.message,true);return;}
+  stRememberPlayedSongs(songs);
   $("stPlayNotice").textContent="";
   rrShowNewGame("songTournamentPlay",true);
   stRenderDuel();
