@@ -1618,7 +1618,17 @@ async function startHigherLower(){
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
  finally{hlStartInProgress=false;button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);}
 }
-function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen rechten Songs verfügbar.</b> Der heutige Song-Pool bleibt erhalten. Du kannst später oder am nächsten Tag weiterspielen."; $("restartHigherLower").hidden=false;return;}}hlShowPair();}
+function hlRestart(){
+ if(!hlOver||hlPool.length<2)return;
+ $("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;
+ hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;
+ if(!hlPrepareSongRound()){
+  $("gameResult").hidden=false;
+  $("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen Songs/Alben verfügbar.</b> Der heutige Pool bleibt erhalten.";
+  $("restartHigherLower").hidden=false;return;
+ }
+ hlShowPair();
+}
 $("openHigherLower").onclick=()=>{rrShowNewGame("higherLowerSetup",true);hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
 $("gameBackToList").onclick=()=>rrBackToGames();
 $("gamePlayBackToList").onclick=()=>rrBackToGames();
