@@ -46,7 +46,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v20"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v21"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -116,7 +116,10 @@ print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
 
 require("recentSongs" in html and "slice(-6)" in html, "three-round song cooldown missing")
-require("hlBuildPreparedQueue(100" in html and "hlPreparedQueue.shift()" in html and "hlLoadingOverlay" in html, "Higher or Lower must preload a visible queue of varied duels")
+require("hlBuildPreparedQueue(HL_QUEUE_TARGET" in html and "hlPreparedQueue.shift()" in html and "hlLoadingOverlay" in html, "Higher or Lower must preload a visible queue of varied duels")
+require("const HL_QUEUE_TARGET=100,HL_QUEUE_LOW_WATER=60" in html, "Higher or Lower must refill its queue before it runs low")
+require("for(const queued of hlPreparedQueue)" in html and "hlQueueBuildToken" in html, "background queue refills must preserve live cooldown history and cancel stale builds")
+require("hlResetRotationIfExhausted()" in html and "recentSongs:(state.recentSongs||[]).slice(-6)" in html, "full-pool reset must preserve the three-round song cooldown")
 
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
