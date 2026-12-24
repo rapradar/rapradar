@@ -78,7 +78,7 @@ console.log("Song Battle mobile duel layout, artist diversity and winner reveal:
 assert.ok(tournament.includes("stRefreshArtistSongCounts") && tournament.includes("stCountForSelectedAlbums"), "Song Battle must count songs for selected artists and albums");
 assert.ok(tournament.includes("stSelectedArtists.size>=7") && tournament.includes("stSelectedAlbums.size>=5"), "Song Battle artist and album caps must be enforced");
 assert.ok(tournament.includes('$("stArtistCount").textContent=stSelectedArtists.size+'), "Song Battle artist counter must update on each selection");
-assert.ok(html.includes('data-st-size="64"') && tournament.includes("VALID_SIZES=[4,8,16,32,64]"), "64-song full-catalog tournament must be available");
+assert.ok(html.includes('data-st-size="64"') && html.includes('data-st-custom-category="artists"') && tournament.includes("VALID_SIZES=[4,8,16,32,64]"), "64-participant tournaments and all custom categories must be available");
 assert.ok(html.includes("#songTournamentSetup .game-footnote"), "Song Battle setup contrast must be explicit");
 assert.ok(html.includes('id="stSizeAvailability"') && html.includes("st-size-unavailable"), "Song Battle must show unavailable sizes and an explanation");
 assert.ok(tournament.includes('button.disabled=Boolean(unavailable||pending)') && tournament.includes('(size-available)+" fehlen."'), "Unavailable sizes must be disabled and show the song shortfall");
@@ -86,6 +86,8 @@ assert.ok(tournament.includes("stSizeTouched&&Number(button.dataset.stSize)===st
 assert.ok(tournament.includes("core.shuffle(buckets)") && tournament.includes('type==="compilation"'), "Random Song Battle must shuffle release order and include verified compilation releases");
 assert.ok(tournament.includes("core.rotateSongs") && tournament.includes("rr-song-battle-recent-v1") && tournament.includes("stRememberPlayedSongs"), "Song Battle must prioritize songs not used in recent tournaments");
 assert.ok(tournament.includes("return core.shuffle(selected);"), "Random Song Battle must shuffle the final order across albums and artists");
+assert.ok(html.includes('data-st-scope="allSingles"') && html.includes('data-st-scope="artistSingles"') && html.includes('data-st-scope="artistAlbums"'), "Song Battle must offer all four random categories");
+assert.ok(tournament.includes("stCustomSlots.filter(Boolean)") && html.includes('id="stCustomSize"'), "Custom Song Battle must provide exact-size participant slots");
 assert.ok(html.includes("#songTournamentPlay .st-progress-card *") && html.includes("#songTournamentPlay .st-bracket-match>div"), "Progress and bracket labels must have readable contrast");
 assert.ok(html.includes("#songTournamentSetup .game-panel-head p") && html.includes("background:#111!important;color:#fff!important"), "Song Battle description must be white on black");
 console.log("Song Battle available tournament sizes and artist counts: PASS");
