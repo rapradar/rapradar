@@ -1377,10 +1377,13 @@ async function hlBuildPreparedQueue(target=HL_QUEUE_TARGET,onProgress=null){
  const buildToken=hlQueueBuildToken;let added=0;
  try{
   hlResetRotationIfExhausted();
-  const state=hlReadRotation(),reserved=new Set(hlPreparedQueue.map(p=>hlPairKey(p[0],p[1])));
-  const recent=(state.recentSongs||[]).slice(-6);
+  const reserved=new Set(hlPreparedQueue.map(p=>hlPairKey(p[0],p[1])));
   while(hlPreparedQueue.length<target){
    if(buildToken!==hlQueueBuildToken||hlOver)break;
+   // Rebuild cooldown history from the latest played state plus every queued duel.
+   // This stays correct even if the player consumes items while background work yields.
+   const recent=(hlReadRotation().recentSongs||[]).slice(-6);
+   for(const queued of hlPreparedQueue){recent.push(String(queued[0].id),String(queued[1].id));if(recent.length>6)recent.splice(0,recent.length-6);}
    const pair=hlChooseUnplayedPair(reserved,recent);
    if(!pair)break;
    const key=pair[2]||hlPairKey(pair[0],pair[1]);reserved.add(key);
