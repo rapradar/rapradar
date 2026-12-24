@@ -1581,8 +1581,11 @@ async function hlGuess(guess){
  }
  await hlShowPair();
 }
+let hlStartInProgress=false;
 async function startHigherLower(){
+ if(hlStartInProgress)return;
  if(!hlSelected.length){$("gameSetupStatus").textContent="Wähle mindestens einen Artist aus.";return;}
+ hlStartInProgress=true;
  const button=$("startHigherLower");button.disabled=true;button.textContent="Daten werden vorbereitet …";
  $("gameSetupStatus").textContent=hlMode==="single"?"Suche exakte Song-Streamdaten …":"Lade Kworb-Albumstreams und gleiche Spotify-Releases ab …";
  try{
@@ -1614,7 +1617,7 @@ async function startHigherLower(){
   rrShowNewGame("higherLowerPlay",true);await hlShowPair();
   $("gameSetupStatus").textContent="";
  }catch(error){$("gameSetupStatus").textContent=error.message||"Das Spiel konnte nicht vorbereitet werden.";}
- finally{button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");}
+ finally{hlStartInProgress=false;button.disabled=hlSelected.length===0;button.textContent="Spiel starten";button.classList.toggle("ready",hlSelected.length>0);}
 }
 function hlRestart(){if(!hlOver||hlPool.length<2)return;$("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;if(hlMode==="album"){hlPairs=hlBuildAlbumPairs(hlPool);hlIndex=0;[hlLeft,hlRight]=hlPairs[0];}else{if(!hlPrepareSongRound()){$("gameResult").hidden=false;$("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen rechten Songs verfügbar.</b> Der heutige Song-Pool bleibt erhalten. Du kannst später oder am nächsten Tag weiterspielen."; $("restartHigherLower").hidden=false;return;}}hlShowPair();}
 $("openHigherLower").onclick=()=>{rrShowNewGame("higherLowerSetup",true);hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
@@ -1736,7 +1739,7 @@ function rrNextTrackTask(albums,mode,seen){
  if(!candidates.length)return null;
  // Avoid a visible position pattern (1st, 2nd, 3rd ...) and avoid repeating
  // the same album in adjacent rounds whenever alternatives exist.
- const recentPositions=new Set(rrTrackRecentIndexes.slice(-3));
+ const recentPositions=new Set(rrTrackRecentIndexes.slice(-2));
  let varied=candidates.filter(task=>!recentPositions.has(task.index));
  if(!varied.length)varied=candidates;
  const recentAlbums=new Set(rrTrackRecentAlbums.slice(-2));
