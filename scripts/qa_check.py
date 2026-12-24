@@ -2,6 +2,7 @@ import re
 from pathlib import Path
 
 html = Path("index.html").read_text(encoding="utf-8")
+tournament = Path("song-tournament.js").read_text(encoding="utf-8")
 worker = Path("worker/src/index.js").read_text(encoding="utf-8")
 sw = Path("sw.js").read_text(encoding="utf-8")
 wrangler = Path("worker/wrangler.toml").read_text(encoding="utf-8")
@@ -68,7 +69,7 @@ require('id="concerts"' in html and 'data-open="concerts"' in html,
         "Concerts tile and destination must remain present")
 require('function rrGoBack(' in html and 'rrBackToGames(){if(rrTrackFeedbackTimer){clearTimeout(rrTrackFeedbackTimer);rrTrackFeedbackTimer=null;}rrShowNewGame("gameHome",true);}' in html,
         "previous-page and game-selection navigation missing")
-require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html and 'rrShowNewGame("songTournamentPlay",true)' in html,
+require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html and 'rrShowNewGame("songTournamentPlay",true)' in tournament,
         "game play screens need browser history entries")
 require("let hlStartInProgress=false;" in html and "if(hlStartInProgress)return;" in html,
         "Higher or Lower start must be re-entry guarded")
