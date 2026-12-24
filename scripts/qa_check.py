@@ -46,13 +46,13 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v23"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v24"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
 require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
 
-# Current game selection: Higher or Lower + Missing Track only.
+# Current game selection: Higher or Lower + Missing Track + Song Tournament.
 for marker in (
     'id="openHigherLower"', 'id="openTracklistDetective"', 'id="tracklistSetup"',
     'function rrStartTracklist()', 'function rrSubmitTracklist()', 'function rrNormalizeSong(',
@@ -112,8 +112,44 @@ require("rrTrackFeedbackTimer=setTimeout" in html and "rrNextTracklist();" in ht
 require("tracklist-new-tag" in html and "tracklist-row-song" in html and "hlScreenFeedback(isCorrect)" in html, "Missing Track must show inline replacement and full-screen feedback")
 require("#startTracklist.game-primary{background:#a9d68e!important" in html and "grid-auto-rows:minmax(48px,auto)" in html, "Missing Track start button and artist picker must have stable styling")
 
+
+# Song Tournament: two modes, exact bracket sizes, verified catalog data and full result path.
+song_tournament = Path("song-tournament.js").read_text(encoding="utf-8")
+for marker in (
+    'VALID_SIZES=[4,8,16,32]',
+    'function isValidSize(value)',
+    'function uniqueSongs(songs)',
+    'function createTournament(songs,mode,sourceLabel,random)',
+    'function chooseWinner(state,duelIndex,side)',
+    'function roundNames(size)',
+    'rrLoadArtistGameCatalog(artist)',
+    'api("/api/search?q="+encodeURIComponent(query))',
+    'stPickVariedSongs(result.albums,stRandomSize)',
+    'stRenderBracket()',
+    'Es müssen 4, 8, 16 oder 32 Songs angegeben werden.',
+    'window.RRSongTournamentCancel'
+):
+    require(marker in song_tournament, "missing Song Tournament invariant: " + marker)
+for marker in (
+    'id="openSongTournament"',
+    'id="songTournamentSetup"',
+    'id="songTournamentPlay"',
+    'data-st-mode="random"',
+    'data-st-mode="custom"',
+    'data-st-scope="all"',
+    'data-st-scope="artists"',
+    'data-st-scope="albums"',
+    'id="stCustomHint"',
+    'id="stDuelCards"',
+    'id="stRoundHistory"',
+    '<script src="./song-tournament.js"></script>'
+):
+    require(marker in html, "missing Song Tournament UI invariant: " + marker)
+require('songTournamentSetup","songTournamentPlay' in html, "Song Tournament screens must be registered with game navigation")
+require('song-tournament.js' in sw, "Song Tournament script must be included in the offline app shell")
+
 print("RAP RADAR QA invariants: PASS")
-print("Game selection: Higher or Lower + Missing Track")
+print("Game selection: Higher or Lower + Missing Track + Song Tournament")
 print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
