@@ -92,7 +92,7 @@ function initSongTournament(core){
  function stRenderScope(){
   document.querySelectorAll("[data-st-scope]").forEach(button=>button.classList.toggle("active",button.dataset.stScope===stScope));
   $("stArtistChooser").hidden=!(stScope==="artistSingles"||stScope==="artistAlbums");
-  $("stAlbumChooser").hidden=true;
+  if($("stAlbumChooser"))$("stAlbumChooser").hidden=true;
   const labels={allSingles:"Singles aus dem gesamten RAP-RADAR-Katalog.",artistSingles:"Singles von 1 bis 7 ausgewählten Artists.",artistAlbums:"Alben und EPs von 1 bis 7 ausgewählten Artists.",artists:"Alle Artists auf RAP RADAR treten gegeneinander an."};
   $("stRandomSourceHint").textContent=labels[stScope]||labels.allSingles;
   stRefreshRandomPool();
