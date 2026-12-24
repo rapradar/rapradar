@@ -15,7 +15,7 @@ for marker in (
     "rr-hl-pairs-v8:", "function hlLocalDay()", "function hlPairKey(",
     "function hlMarkPairPlayed(", "function hlUnusedRightCandidates(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
-    "hlRotationStats()", "state.recentRight=state.recentRight.slice(-3)",
+    "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
     "state.pairs.length>=total", "hlLeft=hlRight", "hlRight=hlNextRight()"
 ):
     require(marker in html, "missing song-rotation invariant: " + marker)
@@ -46,7 +46,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v11"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v12"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -82,6 +82,15 @@ require('@media(min-width:1100px)' in html and '.wrap{max-width:1320px' in html,
         "laptop responsive layout missing")
 require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastChecked < 24*60*60*1000' in worker,
         "Kworb snapshot refresh is not configured for daily eligibility")
+
+# Tracklist Detective must validate primary album ownership and avoid stale feature catalogs.
+require('const RR_GAME_CACHE_KEY="rr-game-catalog-v2"' in html, "tracklist catalog cache must be invalidated")
+require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Tracklist Detective must exclude feature-only releases")
+require('if(!albumIsPrimary)return null;' in html, "album detail must verify primary album artist credit")
+require('id="tracklistArtistSearch"' in html, "Tracklist Detective artist picker needs search")
+require('#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip *{color:#20231f!important' in html, "Tracklist Detective score strip needs dark text")
+require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must support forced refresh for undersized game pools")
+require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
 require("function hlChooseUnplayedPair(" in html, "global unplayed-pair fallback missing")
