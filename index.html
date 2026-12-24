@@ -319,6 +319,26 @@ header .right{flex-wrap:nowrap;gap:8px}
 #tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}
 #tracklistPlay .game-score-strip b{font-size:16px!important;font-weight:800!important}
 @media(min-width:520px){#tracklistSetup .tracklist-artist-picker{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
+
+/* Mobile interaction repair: controls must wrap instead of competing for one line. */
+@media(max-width:680px){
+ header{align-items:flex-start;gap:12px;flex-wrap:wrap}
+ header .right{margin-left:auto;max-width:100%;flex-wrap:wrap;justify-content:flex-end;min-width:0}
+ #refresh{max-width:calc(100vw - 90px)!important;overflow:hidden;text-overflow:ellipsis}
+ .game-panel-head{align-items:center;flex-wrap:wrap}
+ .game-panel-head>div{flex:1 1 180px;min-width:0}
+ .game-panel-head>.game-text-btn{flex:0 0 auto}
+ .game-bottom-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .game-bottom-actions button{width:100%;min-width:0;min-height:42px;padding:9px 7px;white-space:normal}
+ #higherLowerPlay.game-lost .game-bottom-actions{display:block}
+}
+@media(max-width:360px){
+ .game-scoreline{gap:7px;padding:8px 9px;font-size:9px}
+ .game-scoreline b{font-size:13px}
+ .game-answer-buttons{gap:7px}
+ .game-answer{padding:12px 5px}
+}
+
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -1251,6 +1271,7 @@ function hlWriteRotation(state){
  const key=hlRotationKey();hlRotationMemory.set(key,state);
  try{localStorage.setItem(key,JSON.stringify(state));}catch(_){}
 }
+const hlPlayedPairCache=new Map();
 function hlPairKey(left,right){
  const ids=[String(left?.id||""),String(right?.id||"")].sort();
  return ids[0]&&ids[1]?ids[0]+"::"+ids[1]:"";
@@ -1261,10 +1282,15 @@ function hlRotationStats(){
  return {total,played,remaining:Math.max(0,total-played)};
 }
 function hlArtistPairKey(a,b){return [String(a?.artist||""),String(b?.artist||"")].sort((x,y)=>x.localeCompare(y,"de",{sensitivity:"base"})).join("::");}
+function hlPlayedSet(state){
+ const key=hlRotationKey(),cached=hlPlayedPairCache.get(key);
+ if(cached&&cached.size===state.pairs.length)return cached;
+ const set=new Set(state.pairs);hlPlayedPairCache.set(key,set);return set;
+}
 function hlMarkPairPlayed(left,right){
  const key=hlPairKey(left,right);if(!key)return;
- const state=hlReadRotation();
- if(!state.pairs.includes(key))state.pairs.push(key);
+ const state=hlReadRotation(),played=hlPlayedSet(state);
+ if(!played.has(key)){played.add(key);state.pairs.push(key);}
  state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);state.recentSongs=Array.isArray(state.recentSongs)?state.recentSongs:[];state.recentSongs=state.recentSongs.filter(id=>String(id)!==String(left.id)&&String(id)!==String(right.id));state.recentSongs.push(String(left.id),String(right.id));state.recentSongs=state.recentSongs.slice(-6);
  state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
  state.artistPairCounts=state.artistPairCounts||{};
@@ -1272,21 +1298,31 @@ function hlMarkPairPlayed(left,right){
  state.lastPair=key;hlWriteRotation(state);
 }
 function hlChooseUnplayedPair(){
- const state=hlReadRotation(),played=new Set(state.pairs);
- const songs=hlAllSongs.filter(item=>item&&item.id);
- if(songs.length<2)return null;
- // Keep the strongest possible freshness window, but never end a game early
- // just because a small catalog cannot satisfy three full rounds of cooldown.
- // The cooldown is relaxed one step at a time; an already-played duel is
- // never reused until every valid unordered pair in this pool has been seen.
+ const state=hlReadRotation(),played=hlPlayedSet(state);
+ const songs=hlAllSongs.filter(item=>item&&item.id),n=songs.length;
+ if(n<2)return null;
+ // Sample first: normal turns inspect a fixed number of possible duels rather
+ // than allocating and sorting the entire O(n²) pair pool on every tap.
+ // Only near exhaustion do we fall back to a complete scan.
  let candidates=[];
  for(let cooldown=3;cooldown>=0;cooldown--){
   const recentSongs=new Set(cooldown===0?[]:(state.recentSongs||[]).slice(-cooldown*2));
   candidates=[];
-  for(let i=0;i<songs.length;i++){
+  const attempts=Math.min(1800,Math.max(240,n*5));
+  for(let k=0;k<attempts;k++){
+   let i=Math.floor(Math.random()*n),j=Math.floor(Math.random()*(n-1));
+   if(j>=i)j++;
+   const a=songs[i],b=songs[j],aid=String(a.id),bid=String(b.id);
+   if(recentSongs.has(aid)||recentSongs.has(bid))continue;
+   const key=hlPairKey(a,b);
+   if(key&&!played.has(key))candidates.push([a,b,key]);
+  }
+  if(candidates.length)break;
+  // A complete pass is reserved for rare endgame situations or tiny pools.
+  for(let i=0;i<n;i++){
    const a=songs[i],aid=String(a.id);if(recentSongs.has(aid))continue;
-   for(let j=i+1;j<songs.length;j++){
-    const b=songs[j],bid=String(b.id);if(recentSongs.has(bid))continue;
+   for(let j=i+1;j<n;j++){
+    const b=songs[j],bid=String(b.id);if(recentSongs.has(String(b.id)))continue;
     const key=hlPairKey(a,b);if(key&&!played.has(key))candidates.push([a,b,key]);
    }
   }
