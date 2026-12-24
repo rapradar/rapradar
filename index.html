@@ -1240,8 +1240,10 @@ const hlRotationMemory=new Map();
 function hlReadRotation(){
  try{
   const key=hlRotationKey(),value=hlRotationMemory.get(key)||JSON.parse(localStorage.getItem(key)||"null");
-  if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};
-  const state={day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string"):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-6):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+  if(!value)return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};
+  // Keep the unplayed-pair deck across dates; a calendar change must not
+  // silently reintroduce yesterday's duels. Only a fully exhausted pool resets.
+  const state={day:hlLocalDay(),pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string"):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-6):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
   hlRotationMemory.set(key,state);return state;
  }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
 }
