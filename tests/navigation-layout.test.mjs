@@ -27,4 +27,10 @@ assert.match(html,/#languageToggle,#refresh\{width:42px;height:38px;min-width:42
 assert.match(worker,/Date\.now\(\)-last >= 24\*60\*60\*1000/);
 assert.match(worker,/Date\.now\(\)-lastChecked < 24\*60\*60\*1000/);
 
-console.log("Navigation, game scope, contrast, language sizing and laptop layout: PASS");
+assert.ok(html.includes("rr-game-catalog-v4"), "Tracklist catalog cache must be invalidated");
+assert.ok(html.includes("tracklistArtistPicker"), "Tracklist Detective must use artist chips");
+assert.ok(!html.includes("id=\"tracklistArtistSearch\""), "Duplicate artist search must be removed");
+assert.ok(html.includes("return candidates.length?hlShuffle(candidates)[0]:null;"), "Tracklist tasks must randomize album positions");
+assert.ok(html.includes("const wrong=alternatives.length?hlShuffle(alternatives)[0]:null;"), "Wrong replacement song must be randomized");
+assert.ok(html.includes("if(rrGameNavigationBusy)return;"), "Game navigation must have a re-entry guard");
+console.log("Navigation, game scope, contrast, language sizing, artist chips and randomized Tracklist tasks: PASS");
