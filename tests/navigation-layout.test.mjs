@@ -10,7 +10,7 @@ assert.doesNotMatch(html,/id="openReleaseOrder"|id="releaseOrderSetup"|id="relea
 assert.match(html,/id="concerts"/);
 assert.match(html,/data-open="concerts"/);
 assert.match(html,/function rrGoBack\(/);
-assert.match(html,/rrBackToGames\(\)\{rrShowNewGame\("gameHome",true\);\}/);
+assert.match(html,/rrBackToGames\(\)\{if\(rrTrackFeedbackTimer\)\{clearTimeout\(rrTrackFeedbackTimer\);rrTrackFeedbackTimer=null;\}rrShowNewGame\("gameHome",true\);\}/);
 assert.ok(html.includes('// Do not call show("games") here'), "game navigation must avoid recursive show() calls");
 assert.ok(!html.includes('  show("games",push);'), "rrShowNewGame must activate the games view directly");
 assert.match(html,/\$\("gameBackToList"\)\.onclick=\(\)=>rrBackToGames\(\)/);
@@ -40,6 +40,9 @@ assert.ok(html.includes("rrTrackAnswerCatalog") && html.includes("isFeature:true
 
 assert.ok(html.includes("let alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist") && html.includes("rrTrackRecentWrongIds.includes(String(x.id))"), "Wrong replacement song selection should respect recent distractor cooldown");
 assert.ok(html.includes("if(rrGameNavigationBusy)return;"), "Game navigation must have a re-entry guard");
+assert.ok(html.includes("rrTrackFeedbackTimer=setTimeout") && html.includes("rrNextTracklist();"), "Tracklist answers must auto-advance after visible feedback");
+assert.ok(html.includes("tracklist-new-tag") && html.includes("tracklist-row-song") && html.includes("hlScreenFeedback(isCorrect)"), "Tracklist answer must show replacement inline with screen flash");
+assert.ok(html.includes("#startTracklist.game-primary{background:#a9d68e!important") && html.includes("grid-auto-rows:minmax(48px,auto)"), "Tracklist setup button and artist chips must have stable styling");
 console.log("Navigation, game scope, contrast, language sizing, artist chips and randomized Tracklist tasks: PASS");
 
 assert.ok(html.includes("The generic view router only opens the game hub"), "Generic game navigation must be one-way");
