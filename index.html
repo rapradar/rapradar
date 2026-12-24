@@ -515,6 +515,18 @@ header .right{flex-wrap:nowrap;gap:8px}
 #songTournamentSetup .st-size-picker button.st-size-pending{background:#dedbd2!important;color:#52564e!important;-webkit-text-fill-color:#52564e!important}
 @media(max-width:420px){#songTournamentSetup .st-size-picker{grid-template-columns:repeat(5,minmax(0,1fr))}}
 
+/* Song Battle contrast and selection-state fixes. */
+#songTournamentSetup .st-size-picker button{background:#fffefa!important;color:#20251f!important;-webkit-text-fill-color:#20251f!important;opacity:1!important}
+#songTournamentSetup .st-size-picker button.st-size-unavailable,#songTournamentSetup .st-size-picker button.st-size-unavailable:disabled{background:linear-gradient(135deg,#69080d 0%,#a52b32 43%,#e8b8ba 100%)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable){background:#2f8548!important;border-color:#246d39!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+#songTournamentSetup .st-size-picker button.st-size-pending{background:#fffefa!important;color:#20251f!important;-webkit-text-fill-color:#20251f!important;opacity:1!important}
+#songTournamentPlay .st-progress-card,#songTournamentPlay .st-progress-card *{color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentPlay .st-progress-card{background:#fffefa!important}
+#songTournamentPlay .st-bracket-round h4,#songTournamentPlay .st-history-heading h3,#songTournamentPlay .st-history-heading p{color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentPlay .st-bracket-match,#songTournamentPlay .st-bracket-match>div,#songTournamentPlay .st-bracket-match small{color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentPlay .st-bracket-match>div.winner{color:#245b2d!important;-webkit-text-fill-color:#245b2d!important;background:#edf5e9!important}
+#openSongTournament small,#songTournamentSetup .game-panel-head p,#songTournamentPlay .game-panel-head p{display:inline-block;max-width:100%;padding:8px 10px;border-radius:8px;background:#111!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
