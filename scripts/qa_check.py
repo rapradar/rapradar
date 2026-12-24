@@ -47,7 +47,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v32"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v33"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -133,6 +133,8 @@ for marker in (
     'rr-song-battle-recent-v1',
     'stRememberPlayedSongs(songs)',
     'return core.shuffle(selected);',
+    'Song Battle contrast audit: explicit foreground colors for every light surface.',
+    'DEMO (Unzensiert)',
     'rr-song-tournament-catalog-v3:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'stRenderBracket()',
@@ -193,7 +195,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v32' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v33' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
@@ -206,4 +208,4 @@ require('button.disabled=pending||unavailable' in song_tournament, "Song Battle 
 require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
-require('rap-radar-shell-v32' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+require('rap-radar-shell-v33' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
