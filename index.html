@@ -1231,7 +1231,7 @@ function hlShuffle(items){
 }
 function hlRotationKey(){
  const artists=hlSelected.slice().map(String).sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).join("|");
- return "rr-hl-pairs-v8:"+hlMode+":"+encodeURIComponent(artists);
+ return "rr-hl-pairs-v9:"+hlMode+":"+encodeURIComponent(artists);
 }
 function hlLocalDay(){
  const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -1555,8 +1555,12 @@ function hlFinish(correctAnswer){
  hlSaveBest();$("restartHigherLower").hidden=false;
  $("higherLowerPlay").classList.add("game-lost");
 }
+let hlGuessInProgress=false;
 async function hlGuess(guess){
- if(hlOver||!hlLeft||!hlRight)return;
+ if(hlGuessInProgress||hlOver||!hlLeft||!hlRight)return;
+ hlGuessInProgress=true;
+ $("guessHigher").disabled=true;$("guessLower").disabled=true;
+ try{
  const correct=hlRight.streams>hlLeft.streams?"higher":"lower";
  if(guess!==correct){hlScreenFeedback(false);hlFinish(correct);return;}
  hlScreenFeedback(true);
@@ -1580,6 +1584,10 @@ async function hlGuess(guess){
   [hlLeft,hlRight]=hlPairs[hlIndex];
  }
  await hlShowPair();
+ }finally{
+  hlGuessInProgress=false;
+  if(!hlOver){$("guessHigher").disabled=false;$("guessLower").disabled=false;}
+ }
 }
 let hlStartInProgress=false;
 async function startHigherLower(){
@@ -1664,7 +1672,8 @@ function rrShowNewGame(screen,push=true){
 }
 function rrBackToGames(){rrShowNewGame("gameHome",true);}
 let rrTrackSelectedArtist="";
-let rrTrackRecentIndexes=[],rrTrackRecentAlbums=[];
+let rrTrackRecentIndexes=[],rrTrackRecentAlbums=[],rrTrackRecentWrongIds=[];
+let rrTrackStartInProgress=false,rrTrackNextInProgress=false;
 function rrPopulateGameArtists(){
  const host=$("tracklistArtistPicker");
  if(!host)return;
@@ -1739,14 +1748,14 @@ function rrNextTrackTask(albums,mode,seen){
  if(!candidates.length)return null;
  // Avoid a visible position pattern (1st, 2nd, 3rd ...) and avoid repeating
  // the same album in adjacent rounds whenever alternatives exist.
- const recentPositions=new Set(rrTrackRecentIndexes.slice(-2));
+ const recentPositions=new Set(rrTrackRecentIndexes.slice(-3));
  let varied=candidates.filter(task=>!recentPositions.has(task.index));
  if(!varied.length)varied=candidates;
- const recentAlbums=new Set(rrTrackRecentAlbums.slice(-2));
+ const recentAlbums=new Set(rrTrackRecentAlbums.slice(-3));
  const otherAlbums=varied.filter(task=>!recentAlbums.has(String(task.album.id)));
  if(otherAlbums.length)varied=otherAlbums;
  const chosen=hlShuffle(varied)[0]||null;
- if(chosen){rrTrackRecentIndexes.push(chosen.index);rrTrackRecentIndexes=rrTrackRecentIndexes.slice(-3);rrTrackRecentAlbums.push(String(chosen.album.id));rrTrackRecentAlbums=rrTrackRecentAlbums.slice(-2);}
+ if(chosen){rrTrackRecentIndexes.push(chosen.index);rrTrackRecentIndexes=rrTrackRecentIndexes.slice(-3);rrTrackRecentAlbums.push(String(chosen.album.id));rrTrackRecentAlbums=rrTrackRecentAlbums.slice(-3);}
  return chosen;
 }
 function rrRenderTrackTask(){
@@ -1756,10 +1765,11 @@ function rrRenderTrackTask(){
  let rows=task.album.tracks.slice(),correct=rows[task.index];
  if(rrTrackMode==="missing")rows.splice(task.index,1);
  else{
-  const alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id||rrNormalizeSong(t.name)===rrNormalizeSong(x.name)));
+  let alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id||rrNormalizeSong(t.name)===rrNormalizeSong(x.name))&&!rrTrackRecentWrongIds.includes(String(x.id)));
+  if(!alternatives.length)alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id||rrNormalizeSong(t.name)===rrNormalizeSong(x.name)));
   const wrong=alternatives.length?hlShuffle(alternatives)[0]:null;
   if(!wrong){$("tracklistSetupStatus").textContent=rrGameLang("Für dieses Album fehlt ein sicherer Ersatzsong aus einem anderen Release.","No verified replacement song from another release is available for this album.");return;}
-  task.wrong=wrong;rows[task.index]=wrong;
+  task.wrong=wrong;rrTrackRecentWrongIds.push(String(wrong.id));rrTrackRecentWrongIds=rrTrackRecentWrongIds.slice(-5);rows[task.index]=wrong;
  }
  $("tracklistGameList").innerHTML=rows.map((track,index)=>rrTrackMode==="missing"?'<div class="tracklist-row"><span class="track-no">'+(index+1)+'.</span><span>'+esc(track.name)+'</span></div>':'<button type="button" class="tracklist-row'+(rrTrackSelectedWrong?.id===track.id?" selected":"")+'" data-wrong-track="'+esc(track.id)+'"><span class="track-no">'+(index+1)+'.</span><span>'+esc(track.name)+'</span></button>').join("");
  $("tracklistGameList").querySelectorAll("[data-wrong-track]").forEach(btn=>btn.onclick=()=>{rrTrackSelectedWrong=task.wrong&&btn.dataset.wrongTrack===task.wrong.id?task.wrong:task.album.tracks.find(x=>x.id===btn.dataset.wrongTrack);$("tracklistGameList").querySelectorAll(".tracklist-row").forEach(x=>x.classList.toggle("selected",x===btn));$("submitTracklist").disabled=!rrTrackSelectedWrong||!rrTrackSelectedAnswer;});
@@ -1767,16 +1777,21 @@ function rrRenderTrackTask(){
  $("tracklistRound").textContent=String(rrTrackRound);$("tracklistScore").textContent=String(rrTrackScore);$("tracklistBest").textContent=localStorage.getItem("rr-tracklist-best")||"0";
 }
 async function rrStartTracklist(){
- const artist=rrTrackSelectedArtist||$("tracklistArtist").value; $("tracklistSetupStatus").textContent=rrGameLang("Lade Album-Tracklists …","Loading album tracklists …");
+ if(rrTrackStartInProgress)return;
+ const artist=rrTrackSelectedArtist||$("tracklistArtist").value;
+ if(!artist){$("tracklistSetupStatus").textContent=rrGameLang("Bitte wähle zuerst einen Artist.","Please select an artist first.");return;}
+ rrTrackStartInProgress=true;$("startTracklist").disabled=true;
+ $("tracklistSetupStatus").textContent=rrGameLang("Lade Album-Tracklists …","Loading album tracklists …");
  try{
   const albums=await rrLoadArtistGameCatalog(artist);
   if(albums.length<1)throw Error(rrGameLang("Keine verifizierbaren Album-Tracklists verfügbar. Prüfe später erneut oder wähle einen anderen Artist.","No verifiable album tracklists available. Try again later or choose another artist."));
   rrTrackCatalog=albums.flatMap(album=>album.tracks.map(track=>({...track,artist:album.artist,album:album.name})));
-  rrTrackMode="wrong";rrTrackScore=0;rrTrackRound=1;rrTrackRecentIndexes=[];rrTrackRecentAlbums=[];
+  rrTrackMode="wrong";rrTrackScore=0;rrTrackRound=1;rrTrackRecentIndexes=[];rrTrackRecentAlbums=[];rrTrackRecentWrongIds=[];
   rrTrackTask=rrNextTrackTask(albums,rrTrackMode,[]);
   if(!rrTrackTask)throw Error(rrGameLang("Keine Aufgaben verfügbar.","No challenges available."));
   rrTrackTask.albums=albums;rrRenderTrackTask();rrShowNewGame("tracklistPlay",true);
  }catch(error){$("tracklistSetupStatus").textContent=error.message||"Tracklists konnten nicht geladen werden.";}
+ finally{rrTrackStartInProgress=false;$("startTracklist").disabled=false;}
 }
 function rrSubmitTracklist(){
  if(!rrTrackTask||!rrTrackSelectedAnswer)return;
@@ -1789,9 +1804,12 @@ function rrSubmitTracklist(){
  const playedKey=RR_GAME_PLAYED_KEY+":"+rrTrackTask.album.artist.toLowerCase()+":"+rrTrackMode;let seen=[];try{seen=JSON.parse(localStorage.getItem(playedKey)||"[]");}catch(_){}seen.push(rrTrackChallengeKey(rrTrackTask));localStorage.setItem(playedKey,JSON.stringify(seen));
 }
 async function rrNextTracklist(){
+ if(rrTrackNextInProgress)return;rrTrackNextInProgress=true;$("nextTracklist").disabled=true;
+ try{
  const albums=rrTrackTask.albums||await rrLoadArtistGameCatalog(rrTrackTask.album.artist),key=RR_GAME_PLAYED_KEY+":"+rrTrackTask.album.artist.toLowerCase()+":"+rrTrackMode;let seen=[];try{seen=JSON.parse(localStorage.getItem(key)||"[]");}catch(_){}
  rrTrackTask=rrNextTrackTask(albums,rrTrackMode,seen);if(!rrTrackTask){$("tracklistResult").innerHTML+='<p>'+rrGameLang("Alle verfügbaren Aufgaben dieses Modus wurden gespielt. Wähle einen anderen Modus oder Artist.","All available challenges in this mode have been played. Choose another mode or artist.")+'</p>';$("nextTracklist").hidden=true;return;}
  rrTrackTask.albums=albums;rrTrackRound++;rrRenderTrackTask();
+ }finally{rrTrackNextInProgress=false;$("nextTracklist").disabled=false;}
 }
 $("openTracklistDetective").onclick=()=>{rrShowNewGame("tracklistSetup",true);};
 $("startTracklist").onclick=rrStartTracklist;$("submitTracklist").onclick=rrSubmitTracklist;$("nextTracklist").onclick=rrNextTracklist;
