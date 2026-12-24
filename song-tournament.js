@@ -317,6 +317,7 @@ function initSongTournament(core){
   });
   $("stSongSearch").addEventListener("keydown",event=>{if(event.key==="Enter"){event.preventDefault();if(stSearchTimer)clearTimeout(stSearchTimer);stSearchSongs();}});
   $("stBackToGames").addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();});
+  document.querySelectorAll("[data-st-back]").forEach(button=>button.addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();}));
   $("stNewTournament").addEventListener("click",stResetSetup);
   $("stRestartCustom").addEventListener("click",()=>stStartTournament(stCustomSongs.slice(),"custom",lang("Eigene Songauswahl","Custom song selection")));
   $("openSongTournament").addEventListener("click",()=>{stRenderMode();stRenderScope();stRenderArtists();stRenderSizes();stRenderCustomSongs();rrShowNewGame("songTournamentSetup",true);});
