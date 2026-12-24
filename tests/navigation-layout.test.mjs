@@ -85,6 +85,7 @@ assert.ok(tournament.includes('button.disabled=Boolean(unavailable||pending)') &
 assert.ok(tournament.includes("stSizeTouched&&Number(button.dataset.stSize)===stRandomSize"), "Only an explicitly clicked tournament size may turn green");
 assert.ok(tournament.includes("core.shuffle(buckets)") && tournament.includes('type==="compilation"'), "Random Song Battle must shuffle release order and include verified compilation releases");
 assert.ok(tournament.includes("core.rotateSongs") && tournament.includes("rr-song-battle-recent-v1") && tournament.includes("stRememberPlayedSongs"), "Song Battle must prioritize songs not used in recent tournaments");
+assert.ok(tournament.includes("return core.shuffle(selected);"), "Random Song Battle must shuffle the final order across albums and artists");
 assert.ok(html.includes("#songTournamentPlay .st-progress-card *") && html.includes("#songTournamentPlay .st-bracket-match>div"), "Progress and bracket labels must have readable contrast");
 assert.ok(html.includes("#songTournamentSetup .game-panel-head p") && html.includes("background:#111!important;color:#fff!important"), "Song Battle description must be white on black");
 console.log("Song Battle available tournament sizes and artist counts: PASS");
