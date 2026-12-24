@@ -66,7 +66,7 @@ require('id="openReleaseOrder"' not in html and 'id="releaseOrderSetup"' not in 
         "Release-Reihenfolge must remain removed")
 require('id="concerts"' in html and 'data-open="concerts"' in html,
         "Concerts tile and destination must remain present")
-require('function rrGoBack(' in html and 'rrBackToGames(){rrShowNewGame("gameHome",true);}' in html,
+require('function rrGoBack(' in html and 'rrBackToGames(){if(rrTrackFeedbackTimer){clearTimeout(rrTrackFeedbackTimer);rrTrackFeedbackTimer=null;}rrShowNewGame("gameHome",true);}' in html,
         "previous-page and game-selection navigation missing")
 require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html,
         "game play screens need browser history entries")
