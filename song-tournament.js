@@ -346,7 +346,6 @@ function initSongTournament(core){
   cards.querySelectorAll("[data-st-pick]").forEach(button=>{
    const chosen=button.dataset.stPick===side;
    button.disabled=true;button.classList.add(chosen?"chosen":"eliminated");
-   const label=button.querySelector(".st-pick-label");if(label)label.textContent=chosen?lang("Kommt weiter ✓","Advances ✓"):lang("Ausgeschieden","Eliminated");
   });
   stPickTimer=setTimeout(()=>{
    stPickTimer=null;
