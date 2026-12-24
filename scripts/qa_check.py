@@ -84,7 +84,7 @@ require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastCh
         "Kworb snapshot refresh is not configured for daily eligibility")
 
 # Tracklist Detective must validate primary album ownership and avoid stale feature catalogs.
-require('const RR_GAME_CACHE_KEY="rr-game-catalog-v2"' in html, "tracklist catalog cache must be invalidated")
+require('const RR_GAME_CACHE_KEY="rr-game-catalog-v3"' in html, "tracklist catalog cache must be invalidated")
 require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Tracklist Detective must exclude feature-only releases")
 require('if(!albumIsPrimary)return null;' in html, "album detail must verify primary album artist credit")
 require('id="tracklistArtistSearch"' in html, "Tracklist Detective artist picker needs search")
@@ -105,3 +105,8 @@ print("Game selection: Higher or Lower + Tracklist Detective")
 print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
+
+require("recentSongs" in html && "slice(-8)" in html, "four-round song cooldown missing");
+
+require('id="tracklistArtistOptions"' in html, "searchable Tracklist Detective artist picker missing");
+require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing");
