@@ -138,7 +138,7 @@ function initSongTournament(core){
   const cacheKey="rr-song-tournament-catalog-v1:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
   try{
    const cached=JSON.parse(localStorage.getItem(cacheKey)||"null");
-   if(cached?.albums?.length&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:cached.complete!==false};
+   if(cached?.albums?.length&&cached.complete!==false&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:true};
   }catch(_){}
   const artistIdStored=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
   const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(artistIdStored?"&artistId="+encodeURIComponent(artistIdStored):""));
@@ -181,7 +181,7 @@ function initSongTournament(core){
   return {albums:albums,complete:complete};
  }
  async function stLoadAlbumsForArtists(artists,statusId,includeSingles){
-  const results=await stMapLimit(artists,3,artist=>stLoadArtistTournamentCatalog(artist,includeSingles),(done,total)=>stSetStatus(statusId,lang("Lade Artist-Kataloge … ","Loading artist catalogs … ")+done+"/"+total));
+  const results=await stMapLimit(artists,2,artist=>stLoadArtistTournamentCatalog(artist,includeSingles),(done,total)=>stSetStatus(statusId,lang("Lade Artist-Kataloge … ","Loading artist catalogs … ")+done+"/"+total));
   const failed=results.filter(item=>item&&item.__error);
   const usable=results.filter(item=>item&&Array.isArray(item.albums));
   const albums=usable.flatMap(item=>item.albums);
@@ -204,16 +204,33 @@ function initSongTournament(core){
   }catch(error){if(token===stLoadToken)stSetStatus("stSetupStatus",error.message||lang("Alben konnten nicht geladen werden.","Albums could not be loaded."),true);}
   finally{if(token===stLoadToken){stLoading=false;$("stLoadAlbums").disabled=stSelectedArtists.size===0;stUpdateRandomButton();}}
  }
- function stPickVariedSongs(albums,count){
-  const buckets=albums.map(album=>({album:album,songs:core.shuffle((album.tracks||[]).map(track=>stTrackFromAlbum(track,album)).filter(track=>track.id&&track.name))})).filter(bucket=>bucket.songs.length);
-  const selected=[],seen=new Set();let cursor=0;
+ function stPickVariedSongs(albums,count,requireArtistDiversity){
+  const artistMap=new Map(),seen=new Set();
+  albums.forEach(album=>{
+   const artist=String(album.artist||((album.artists||[])[0]?.name)||"Unbekannt").trim();
+   if(!artistMap.has(artist))artistMap.set(artist,[]);
+   const songs=core.shuffle((album.tracks||[]).map(track=>stTrackFromAlbum(track,album)).filter(track=>track.id&&track.name&&!seen.has(track.id)));
+   songs.forEach(song=>seen.add(song.id));
+   if(songs.length)artistMap.get(artist).push({album:album,songs:songs});
+  });
+  const artistNames=core.shuffle(Array.from(artistMap.keys()).filter(name=>artistMap.get(name).some(bucket=>bucket.songs.length)));
+  if(requireArtistDiversity){
+   const minimum=Math.min(count,8);
+   if(artistNames.length<minimum)throw new Error(lang("Der Gesamtkatalog liefert gerade nur "+artistNames.length+" verschiedene Artists. Für eine faire Mischung werden mindestens "+minimum+" benötigt. Bitte später erneut versuchen – es wird kein einseitiges Turnier gestartet.","The full catalog currently provides only "+artistNames.length+" different artists. At least "+minimum+" are required for a balanced mix. Please try again later; a one-artist tournament will not be started."));
+  }
+  const selected=[],albumCursor=new Map();
   while(selected.length<count){
    let added=false;
-   for(let i=0;i<buckets.length&&selected.length<count;i++){
-    const bucket=buckets[(cursor+i)%buckets.length];
-    while(bucket.songs.length){const song=bucket.songs.shift();if(!seen.has(song.id)){seen.add(song.id);selected.push(song);added=true;break;}}
+   for(const artist of artistNames){
+    if(selected.length>=count)break;
+    const buckets=artistMap.get(artist).filter(bucket=>bucket.songs.length);
+    if(!buckets.length)continue;
+    const index=(albumCursor.get(artist)||0)%buckets.length;
+    selected.push(buckets[index].songs.shift());
+    albumCursor.set(artist,(index+1)%Math.max(1,buckets.length));
+    added=true;
    }
-   if(!added)break;cursor=(cursor+1)%Math.max(1,buckets.length);
+   if(!added)break;
   }
   return selected;
  }
@@ -239,7 +256,7 @@ function initSongTournament(core){
    const result=await stBuildRandomPool();
    if(token!==stLoadToken)return;
    if(result.pool.length<targetSize)throw new Error(lang("Es sind nur ","Only ")+result.pool.length+lang(" unterschiedliche Songs verfügbar. Wähle eine kleinere Turniergröße oder einen größeren Songpool."," unique songs are available. Choose a smaller tournament size or a larger song pool."));
-   const chosen=stPickVariedSongs(result.albums,targetSize);
+   const chosen=stPickVariedSongs(result.albums,targetSize,stScope==="all");
    if(chosen.length!==targetSize)throw new Error(lang("Es konnten nicht genügend unterschiedliche Songs zusammengestellt werden.","Not enough unique songs could be selected."));
    stStartTournament(chosen,"random",result.sourceLabel);
    if(result.failed||result.incomplete)stSetStatus("stPlayNotice",lang("Hinweis: Einige Artist-Kataloge waren nicht vollständig verfügbar; das Turnier nutzt die geladenen verifizierten Songs.","Note: Some artist catalogs were not fully available; this tournament uses the verified songs that loaded."));
@@ -298,13 +315,16 @@ function initSongTournament(core){
   stStartTournament(stCustomSongs.slice(),"custom",lang("Eigene Songauswahl","Custom song selection"));
  }
  function stSongCard(song,side){
-  return '<button type="button" class="st-song-card" data-st-pick="'+side+'"><span class="st-song-cover">'+(song.image?'<img src="'+escapeText(song.image)+'" alt="">':'<span>♪</span>')+'</span><span class="st-song-info"><b>'+escapeText(song.name)+'</b><small>'+escapeText(song.artist)+'</small><em>'+escapeText(song.album)+'</em></span><span class="st-pick-label">'+lang("Diesen Song wählen","Choose this song")+'</span></button>';
+  const credits=Array.isArray(song.artists)&&song.artists.length?song.artists:[song.artist].filter(Boolean);
+  const crowded=credits.length>3,visibleArtists=crowded?credits[0]:credits.join(" · ");
+  const more=crowded?'<button type="button" class="st-artist-expand" data-st-expand="'+side+'" aria-expanded="false" aria-label="'+lang("Alle Artists anzeigen","Show all artists")+'">⌄</button><span class="st-artist-full" data-st-full="'+side+'" hidden>'+escapeText(credits.join(" · "))+'</span>':"";
+  return '<div class="st-song-card-shell"><button type="button" class="st-song-card" data-st-pick="'+side+'"><span class="st-song-cover">'+(song.image?'<img src="'+escapeText(song.image)+'" alt="">':'<span>♪</span>')+'</span><span class="st-song-info"><b>'+escapeText(song.name)+'</b><span class="st-song-artists">'+escapeText(visibleArtists)+'</span><em>'+escapeText(song.album)+'</em></span></button>'+more+'</div>';
  }
  function stRenderDuel(){
   if(!stTournament||stTournament.champion)return;
   const round=stTournament.rounds[stTournament.roundIndex],duel=round.duels[stTournament.duelIndex];
   if(!duel)return;
-  $("stDuelPanel").hidden=false;$("stChampionPanel").hidden=true;
+  $("stDuelPanel").hidden=false;$("stChampionPanel").hidden=true;$("stTournamentBracket").hidden=true;
   $("stRoundTitle").textContent=round.name;
   $("stRoundMeta").textContent=lang("Runde ","Round ")+(stTournament.roundIndex+1)+" / "+stTournament.roundNames.length;
   $("stDuelNumber").textContent=lang("Duell ","Duel ")+(stTournament.duelIndex+1)+" / "+round.duels.length;
@@ -313,6 +333,7 @@ function initSongTournament(core){
   $("stProgressBar").style.width=(stTournament.completedDuels/(stTournament.size-1)*100)+"%";
   $("stDuelCards").innerHTML=stSongCard(duel.a,"a")+'<div class="st-versus">VS</div>'+stSongCard(duel.b,"b");
   $("stDuelCards").querySelectorAll("[data-st-pick]").forEach(button=>button.addEventListener("click",()=>stPickSong(button.dataset.stPick)));
+  $("stDuelCards").querySelectorAll("[data-st-expand]").forEach(button=>button.addEventListener("click",event=>{event.stopPropagation();const full=$("stDuelCards").querySelector('[data-st-full="'+button.dataset.stExpand+'"]');if(!full)return;full.hidden=!full.hidden;button.setAttribute("aria-expanded",full.hidden?"false":"true");button.textContent=full.hidden?"⌄":"⌃";}));
   $("stRoundHistory").innerHTML="";
  }
  function stPickSong(side){
@@ -321,6 +342,7 @@ function initSongTournament(core){
   if(!duel||duel.winner)return;
   stPickLocked=true;
   const cards=$("stDuelCards");
+  $("songTournamentPlay").classList.remove("st-feedback-flash");void $("songTournamentPlay").offsetWidth;$("songTournamentPlay").classList.add("st-feedback-flash");
   cards.querySelectorAll("[data-st-pick]").forEach(button=>{
    const chosen=button.dataset.stPick===side;
    button.disabled=true;button.classList.add(chosen?"chosen":"eliminated");
@@ -336,11 +358,11 @@ function initSongTournament(core){
  }
  function stRenderBracket(){
   const host=$("stRoundHistory");
-  host.innerHTML=stTournament.rounds.map(round=>'<section class="st-history-round"><h4>'+escapeText(round.name)+'</h4>'+round.duels.map(duel=>'<div class="st-history-duel"><span class="'+(duel.winner?.id===duel.a.id?"winner":"")+'">'+escapeText(duel.a.name)+'</span><small>vs.</small><span class="'+(duel.winner?.id===duel.b.id?"winner":"")+'">'+escapeText(duel.b.name)+'</span><b>✓ '+escapeText(duel.winner?.name||"")+'</b></div>').join("")+'</section>').join("");
+  host.innerHTML='<div class="st-bracket-scroll"><div class="st-bracket">'+stTournament.rounds.map(round=>'<section class="st-bracket-round"><h4>'+escapeText(round.name)+'</h4><div class="st-bracket-matches">'+round.duels.map(duel=>'<article class="st-bracket-match"><div class="'+(duel.winner?.id===duel.a.id?"winner":"")+'">'+escapeText(duel.a.name)+'</div><div class="'+(duel.winner?.id===duel.b.id?"winner":"")+'">'+escapeText(duel.b.name)+'</div><small>Weiter: '+escapeText(duel.winner?.name||"–")+'</small></article>').join("")+'</div></section>').join("")+'</div></div>';
  }
  function stRenderChampion(){
   const winner=stTournament.champion;
-  $("stDuelPanel").hidden=true;$("stChampionPanel").hidden=false;
+  $("stDuelPanel").hidden=true;$("stChampionPanel").hidden=false;$("stTournamentBracket").hidden=true;
   $("stChampionCover").innerHTML=winner.image?'<img src="'+escapeText(winner.image)+'" alt="">':'♪';
   $("stChampionTitle").textContent=winner.name;$("stChampionArtist").textContent=winner.artist;
   $("stChampionSource").textContent=stTournament.sourceLabel+" · "+stTournament.size+" "+lang("Songs","songs");
@@ -348,6 +370,8 @@ function initSongTournament(core){
   $("stProgressBar").style.width="100%";
   $("stPlayNotice").textContent=lang("Turnier abgeschlossen – dein Gewinner steht fest!","Tournament complete – your winner is decided!");
   $("stRestartCustom").hidden=stTournament.mode!=="custom";
+  $("stChampionContinue").hidden=false;
+  const confetti=$("stChampionConfetti");confetti.innerHTML=Array.from({length:42},(_,i)=>'<i style="--i:'+i+'"></i>').join("");confetti.hidden=false;
   stRenderBracket();
  }
  function stResetSetup(){
@@ -380,6 +404,7 @@ function initSongTournament(core){
   $("stBackToGames").addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();});
   document.querySelectorAll("[data-st-back]").forEach(button=>button.addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();}));
   $("stNewTournament").addEventListener("click",stResetSetup);
+  $("stChampionContinue").addEventListener("click",()=>{$("stChampionContinue").hidden=true;$("stChampionConfetti").hidden=true;$("stTournamentBracket").hidden=false;$("stTournamentBracket").scrollIntoView({behavior:"smooth",block:"start"});});
   $("stRestartCustom").addEventListener("click",()=>stStartTournament(stCustomSongs.slice(),"custom",lang("Eigene Songauswahl","Custom song selection")));
   $("openSongTournament").addEventListener("click",()=>{stRenderMode();stRenderScope();stRenderArtists();stRenderSizes();stRenderCustomSongs();rrShowNewGame("songTournamentSetup",true);});
   stRenderMode();stRenderScope();stRenderArtists();stRenderSizes();stRenderCustomSongs();
