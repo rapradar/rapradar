@@ -72,7 +72,7 @@ require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("trac
         "game play screens need browser history entries")
 require("let hlStartInProgress=false;" in html and "if(hlStartInProgress)return;" in html,
         "Higher or Lower start must be re-entry guarded")
-require("finally{hlStartInProgress=false;" in html,
+require("hlStartInProgress=false;button.disabled=hlSelected.length===0;" in html,
         "Higher or Lower start lock must always be released")
 require('id="gamePlayBackToList"' in html and '$("gamePlayBackToList").onclick=()=>rrBackToGames();' in html,
         "Higher or Lower play screen needs a visible route back to game selection")
