@@ -1337,7 +1337,7 @@ async function hlEnsureSelectedKworbSources(){
   let id=artistSpotifyId(artist)||"";
   try{
    if(id){
-    const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
+    const data=await api("/api/kworb?artistId="+encodeURIComponent(id)+(Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""));
     if(Array.isArray(data.songs)&&data.songs.length){KWORB_STREAMS[artist]=data;writeKworbCache(artist,{...data,artistId:id,live:!data.refreshError});return;}
    }
   }catch(_){}
