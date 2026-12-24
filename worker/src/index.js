@@ -420,6 +420,8 @@ async function searchSpotifyTracks(query, env, maxPages = 1) {
         album: track.album?.name || null,
         album_id: track.album?.id || null,
         album_image: track.album?.images?.[0]?.url || null,
+        album_type: track.album?.album_type || null,
+        album_total_tracks: Number(track.album?.total_tracks || 0),
         album_artists: (track.album?.artists || []).map(x => ({ id: x.id, name: x.name })),
         album_spotify_url: track.album?.external_urls?.spotify || null,
         release_date: track.album?.release_date || null,
