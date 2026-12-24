@@ -1,7 +1,7 @@
 const assert = require("node:assert/strict");
 const core = require("../song-tournament.js");
 
-assert.deepEqual(core.VALID_SIZES, [4, 8, 16, 32]);
+assert.deepEqual(core.VALID_SIZES, [4, 8, 16, 32, 64]);
 for (const size of core.VALID_SIZES) {
   const songs = Array.from({ length: size }, (_, index) => ({
     id: "spotify-" + index,
@@ -9,7 +9,7 @@ for (const size of core.VALID_SIZES) {
     artist: "Artist",
     album: "Album"
   }));
-  const state = core.createTournament(songs, "custom", "Test", () => 0.37);
+  const state = core.createTournament(songs, size===64 ? "random" : "custom", "Test", () => 0.37);
   assert.equal(state.size, size);
   assert.equal(state.rounds[0].duels.length, size / 2);
   assert.equal(state.rounds[0].songs.length, size);
@@ -42,7 +42,7 @@ for (const size of core.VALID_SIZES) {
   }
 }
 
-for (const invalid of [0, 1, 2, 3, 5, 6, 7, 9, 12, 20, 31, 33]) {
+for (const invalid of [0, 1, 2, 3, 5, 6, 7, 9, 12, 20, 31, 33, 65]) {
   assert.equal(core.isValidSize(invalid), false);
   assert.throws(() => core.createTournament(
     Array.from({ length: invalid }, (_, i) => ({ id: "x" + i, name: "X" + i })),
