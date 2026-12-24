@@ -126,7 +126,7 @@ for marker in (
     'stLoadArtistTournamentCatalog(artist,includeSingles)',
     'api("/api/artist-features?artist="+encodeURIComponent(artist)',
     'api("/api/search?q="+encodeURIComponent(query))',
-    'stPickVariedSongs(result.albums,targetSize,stScope==="all")',
+    'core.shuffle(result.pool).slice(0,targetSize)',
     'artistMap.forEach((buckets,artist)=>artistMap.set(artist,core.shuffle(buckets)))',
     'type==="compilation"',
     'core.rotateSongs',
