@@ -13,7 +13,7 @@ for (const size of core.VALID_SIZES) {
   assert.equal(state.size, size);
   assert.equal(state.rounds[0].duels.length, size / 2);
   assert.equal(state.rounds[0].songs.length, size);
-  assert.equal(state.roundNames.length, Math.log2(size) + 1);
+  assert.equal(state.roundNames.length, Math.log2(size));
 
   let safety = 0;
   while (!state.champion) {
@@ -31,7 +31,7 @@ for (const size of core.VALID_SIZES) {
 
   assert.equal(state.completedDuels, size - 1);
   assert.equal(state.champion.id.length > 0, true);
-  assert.equal(state.rounds.length, Math.log2(size) + 1);
+  assert.equal(state.rounds.length, Math.log2(size));
   assert.equal(state.rounds.at(-1).duels.length, 1);
   assert.equal(state.rounds.at(-1).duels[0].winner.id, state.champion.id);
 
