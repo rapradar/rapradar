@@ -531,6 +531,68 @@ header .right{flex-wrap:nowrap;gap:8px}
 .st-scope-switch.st-horizontal{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:2px 1px 9px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.st-scope-switch.st-horizontal button{flex:0 0 auto;white-space:nowrap;min-width:max-content;padding:10px 12px}.st-scope-switch.st-horizontal button.active{background:var(--dark)!important;color:#fff!important}#stCustomSize{max-width:100%;margin:0 0 12px}
 
 .st-custom-slot{padding:5px;min-height:60px}.st-slot-select{display:flex;align-items:center;gap:9px;min-width:0;flex:1;border:0;background:transparent;color:var(--ink);text-align:left;padding:2px}.st-custom-slot.active{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}.st-slot-select .st-custom-copy{min-width:0}
+
+/* Song Battle contrast audit: explicit foreground colors for every light surface. */
+#songTournamentSetup .st-scope-switch button:not(.active),
+#songTournamentSetup .st-artist-picker button:not(.selected),
+#songTournamentSetup .st-album-choice,
+#songTournamentSetup .st-custom-song,
+#songTournamentSetup .st-slot-select,
+#songTournamentSetup .st-search-result,
+#songTournamentSetup .st-empty,
+#songTournamentSetup .st-validation-hint,
+#songTournamentSetup .st-size-availability,
+#songTournamentSetup .st-custom-copy b,
+#songTournamentSetup .st-custom-copy small,
+#songTournamentSetup .st-album-copy b,
+#songTournamentSetup .st-album-copy small,
+#songTournamentSetup .st-search-result b,
+#songTournamentSetup .st-search-result small {
+ color:#20251f!important;-webkit-text-fill-color:#20251f!important;
+}
+#songTournamentSetup .st-scope-switch button:not(.active),
+#songTournamentSetup .st-artist-picker button:not(.selected),
+#songTournamentSetup .st-album-choice,
+#songTournamentSetup .st-custom-song,
+#songTournamentSetup .st-search-result {background:#fffefa!important}
+#songTournamentSetup .st-scope-switch button.active,
+#songTournamentSetup .st-artist-picker button.selected,
+#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable) {
+ color:#fff!important;-webkit-text-fill-color:#fff!important;
+}
+#songTournamentSetup .st-scope-switch button.active {background:#263329!important}
+#songTournamentSetup .st-artist-picker button.selected {background:#dce4cf!important;color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentSetup .st-size-picker button:not(.st-size-unavailable):not(.active) {background:#fffefa!important;color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentSetup .st-size-picker button.st-size-unavailable,
+#songTournamentSetup .st-size-picker button.st-size-unavailable:disabled {color:#fff!important;-webkit-text-fill-color:#fff!important}
+#songTournamentSetup .st-custom-hint,
+#songTournamentSetup .st-status,
+#songTournamentSetup .st-search-status {color:#30352e!important;-webkit-text-fill-color:#30352e!important}
+#songTournamentPlay .st-duel-heading,
+#songTournamentPlay .st-duel-footnote,
+#songTournamentPlay .st-song-info b,
+#songTournamentPlay .st-song-artists,
+#songTournamentPlay .st-song-info em,
+#songTournamentPlay .st-history-round,
+#songTournamentPlay .st-history-round *,
+#songTournamentPlay .st-history-duel,
+#songTournamentPlay .st-champion,
+#songTournamentPlay .st-champion * {color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentPlay .st-song-info em,
+#songTournamentPlay .st-song-artists,
+#songTournamentPlay .st-duel-footnote,
+#songTournamentPlay .st-history-duel small {color:#596052!important;-webkit-text-fill-color:#596052!important}
+#songTournamentPlay .st-history-round,
+#songTournamentPlay .st-song-card-shell {background:#fffefa!important}
+#songTournamentPlay .st-song-card.chosen {background:#f0f5eb!important}
+#songTournamentPlay .st-bracket-match,
+#songTournamentPlay .st-bracket-match>div,
+#songTournamentPlay .st-bracket-match small {color:#20251f!important;-webkit-text-fill-color:#20251f!important}
+#songTournamentPlay .st-bracket-match>div.winner,
+#songTournamentPlay .st-history-duel .winner {color:#245b2d!important;-webkit-text-fill-color:#245b2d!important;background:#edf5e9!important}
+#songTournamentPlay .st-champion-label {color:#526747!important;-webkit-text-fill-color:#526747!important}
+#songTournamentPlay .st-versus {color:#596052!important;-webkit-text-fill-color:#596052!important}
+
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -701,6 +763,7 @@ const ARTIST_BIOS={
 };
 const SPECIAL=[
 {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"31.12.2026",status:"Angekündigt",info:"Posse-Track mit angekündigten 40 Rappern aus NRW · vollständige Featureliste noch nicht offiziell bestätigt."},
+{artist:"CAVE",title:"DEMO (Unzensiert)",date:"25.12.2026",type:"Album",status:"Angekündigt",info:"Unzensierte Version von DEMO · Release in der Nacht auf den 25. Dezember."},
 {artist:"Boondawg",title:"GODSPEED",date:"Kein bestätigtes Datum",status:"Angekündigt",info:"Albumprojekt angekündigt · Datum noch offen"},
 {artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"EP",status:"Angekündigt",source:"PURE.HONEST.MUSIC",sourceUrl:"https://purehonestmusic.com/concerts/idolinjo-2027-01-22",info:"EP mit sieben Tracks; Vorstellung am 22. Januar 2027."},
 {artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",type:"Album / Tape",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
