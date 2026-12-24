@@ -12,7 +12,7 @@ def require(condition, message):
 
 # Persistent, artist-scoped, day-scoped song-pair deck.
 for marker in (
-    "rr-hl-pairs-v9:", "function hlLocalDay()", "function hlPairKey(",
+    "rr-hl-pairs-v10:", "function hlLocalDay()", "function hlPairKey(",
     "function hlMarkPairPlayed(", "function hlUnusedRightCandidates(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
     "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
@@ -88,7 +88,7 @@ require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastCh
         "Kworb snapshot refresh is not configured for daily eligibility")
 
 # Tracklist Detective must validate primary album ownership and avoid stale feature catalogs.
-require('const RR_GAME_CACHE_KEY="rr-game-catalog-v5"' in html, "tracklist catalog cache must be invalidated")
+require('const RR_GAME_CACHE_KEY="rr-game-catalog-v6"' in html, "tracklist catalog cache must be invalidated")
 require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Tracklist Detective must exclude feature-only releases")
 require('if(!albumIsPrimary)return null;' in html, "album detail must verify primary album artist credit")
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist chips missing")
@@ -97,7 +97,11 @@ require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must 
 require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
-require("function hlChooseUnplayedPair(" in html, "global unplayed-pair fallback missing")
+require("function hlChooseUnplayedPair()" in html and "recentSongs.has(aid)" in html and "recentSongs.has(bid)" in html, "Both songs must be outside the three-round cooldown")
+require("state.recentSongs=state.recentSongs.slice(-6)" in html, "Rotation must remember both songs across three rounds")
+require("candidates.reduce((min,pair)" in html and "Math.min(...pairs.map" not in html, "Large pair pools must not overflow the call stack")
+require("const albumOrEP=type===\\"album\\"||verifiedEP;" in html, "Higher or Lower must exclude compilations and unverified multi-track singles")
+require("rrTrackAnswerCatalog" in html and "isFeature:true" in html and "/api/artist-features?artist=" in html, "Feature tracks must be distractors, not valid album answers")
 require("const fresh=pairs.filter(pair=>!recentSongs.has(String(pair[1].id)))" in html,
         "four-round recent-song cooldown preference missing")
 require("if(fresh.length)pairs=fresh" in html,
