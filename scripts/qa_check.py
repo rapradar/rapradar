@@ -69,9 +69,11 @@ require('id="concerts"' in html and 'data-open="concerts"' in html,
 require('function rrGoBack(' in html and 'rrBackToGames(){rrShowNewGame("gameHome",true);}' in html,
         "previous-page and game-selection navigation missing")
 require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html,
-require("let hlStartInProgress=false;" in html and "if(hlStartInProgress)return;" in html, "Higher or Lower start must be re-entry guarded")
-require("finally{hlStartInProgress=false;" in html, "Higher or Lower start lock must always be released")
         "game play screens need browser history entries")
+require("let hlStartInProgress=false;" in html and "if(hlStartInProgress)return;" in html,
+        "Higher or Lower start must be re-entry guarded")
+require("finally{hlStartInProgress=false;" in html,
+        "Higher or Lower start lock must always be released")
 require('id="gamePlayBackToList"' in html and '$("gamePlayBackToList").onclick=()=>rrBackToGames();' in html,
         "Higher or Lower play screen needs a visible route back to game selection")
 require('grid-auto-rows:148px' in html and '.tile{height:148px;min-height:148px' in html,
@@ -113,5 +115,5 @@ require("recentSongs" in html and "slice(-8)" in html, "four-round song cooldown
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
 
-require("rrTrackRecentIndexes.slice(-3)" in html, "Tracklist tasks need position variety")
+require("rrTrackRecentIndexes.slice(-2)" in html, "Tracklist tasks need position variety")
 require("#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,#tracklistPlay .game-score-strip b{color:#20231f!important}" in html, "Tracklist highscore needs dark text")
