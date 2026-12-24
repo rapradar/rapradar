@@ -288,7 +288,7 @@ function initSongTournament(core){
    }
    if(!added)break;
   }
-  return selected;
+  return core.shuffle(selected);
  }
  async function stBuildRandomPool(){
   let albums=[],failed=0,incomplete=0,sourceLabel="";
