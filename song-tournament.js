@@ -99,7 +99,7 @@ function initSongTournament(core){
    if(stLoading)return;
    const name=button.dataset.stArtist;
    if(stSelectedArtists.has(name)){stSelectedArtists.delete(name);stArtistCountToken++;stArtistCountPending=false;stArtistCountFailed=false;}else if(stSelectedArtists.size>=7){stSetStatus("stSetupStatus",lang("Maximal 7 Artists auswählen.","You can select up to 7 artists."),true);return;}else stSelectedArtists.add(name);
-   $("stArtistCount").textContent=stSelectedArtists.size+" "+lang("ausgewählt","selected");
+   $("stArtistCount").textContent=stSelectedArtists.size+" "+lang("ausgewählt · max. 7","selected · max. 7");
    stArtistCountFailed=false;
    button.classList.toggle("selected",stSelectedArtists.has(name));button.setAttribute("aria-pressed",stSelectedArtists.has(name)?"true":"false");
    if(stScope==="albums"){stAvailableAlbums=[];stAlbumCatalogIncomplete=false;stSelectedAlbums.clear();$("stAlbumList").innerHTML="";$("stLoadAlbums").disabled=stSelectedArtists.size===0;stRenderSizeAvailability();}
@@ -133,7 +133,8 @@ function initSongTournament(core){
   });
   if(artistScope&&stArtistCountFailed)label=lang("Songanzahl konnte nicht vollständig geprüft werden. Bitte erneut auswählen oder später versuchen.","Could not verify the song count. Please reselect or try again later.");
   const note=$("stSizeAvailability");if(note)note.textContent=label;
-  if(available!==null&&stRandomSize>available){const fallback=[16,8,4].find(size=>size<=available);if(fallback)stRandomSize=fallback;}
+  if(stScope!=="all"&&stRandomSize===64)stRandomSize=32;
+  if(available!==null&&stRandomSize>available){const fallback=[32,16,8,4].find(size=>size<=available);if(fallback)stRandomSize=fallback;}
   stRenderSizes();
  }
  async function stRefreshArtistSongCounts(){
@@ -148,7 +149,7 @@ function initSongTournament(core){
  }
  function stUpdateRandomButton(){
   const button=$("stStartRandom");if(!button)return;
-  const ready=validCount(stRandomSize)&&(stScope==="all"||(stScope==="artists"&&stSelectedArtists.size>0&&!stArtistCountPending&&!stArtistCountFailed&&stArtistSongCounts.size===stSelectedArtists.size)||(stScope==="albums"&&stSelectedAlbums.size>0&&stSelectedAlbums.size<=5&&stCountForSelectedAlbums()>=stRandomSize))&&!stLoading;
+  const ready=validCount(stRandomSize)&&!(stScope!=="all"&&stRandomSize===64)&&(stScope==="all"||(stScope==="artists"&&stSelectedArtists.size>0&&!stArtistCountPending&&!stArtistCountFailed&&stArtistSongCounts.size===stSelectedArtists.size)||(stScope==="albums"&&stSelectedAlbums.size>0&&stSelectedAlbums.size<=5&&stCountForSelectedAlbums()>=stRandomSize))&&!stLoading;
   button.disabled=!ready;button.classList.toggle("ready",ready);
   $("stRandomSizeLabel").textContent=stRandomSize+" "+lang("Songs","songs");
  }
