@@ -59,6 +59,7 @@ first.setLeft(first.right());
 const next = first.next();
 if (next) {
   assert.ok(!recentBefore.includes(String(next.id)), "a recently shown right card must be on cooldown");
+  assert.ok(!(first.state().recentSongs||[]).slice(-8).includes(String(next.id)) || String(next.id)===String(first.left().id), "recently displayed tracks must be avoided as new right cards");
   const nextPair = first.pairKey(first.left(), next);
   assert.ok(!first.state().pairs.includes(nextPair), "a previously played duel must not be drawn again");
   first.setRight(next);
