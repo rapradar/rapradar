@@ -1236,14 +1236,19 @@ function hlRotationKey(){
 function hlLocalDay(){
  const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 }
+const hlRotationMemory=new Map();
 function hlReadRotation(){
  try{
-  const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
+  const key=hlRotationKey(),value=hlRotationMemory.get(key)||JSON.parse(localStorage.getItem(key)||"null");
   if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};
-  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-6):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+  const state={day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string"):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-6):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+  hlRotationMemory.set(key,state);return state;
  }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
 }
-function hlWriteRotation(state){try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}}
+function hlWriteRotation(state){
+ const key=hlRotationKey();hlRotationMemory.set(key,state);
+ try{localStorage.setItem(key,JSON.stringify(state));}catch(_){}
+}
 function hlPairKey(left,right){
  const ids=[String(left?.id||""),String(right?.id||"")].sort();
  return ids[0]&&ids[1]?ids[0]+"::"+ids[1]:"";
