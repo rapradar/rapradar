@@ -1240,7 +1240,7 @@ function hlSetScreen(screen){
  rrShowNewGame(screen==="home"?"gameHome":screen==="setup"?"higherLowerSetup":"higherLowerPlay",false);
 }
 function hlDiscardRound(){
- hlQueueBuildToken++;if(hlQueueRefillTimer){clearTimeout(hlQueueRefillTimer);hlQueueRefillTimer=null;}hlPreparedQueue=[];hlPool=[];hlAllSongs=[];hlPairs=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
+ hlQueueBuildToken++;hlQueueBuilding=false;if(hlQueueRefillTimer){clearTimeout(hlQueueRefillTimer);hlQueueRefillTimer=null;}hlPreparedQueue=[];hlPool=[];hlAllSongs=[];hlPairs=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
  $("higherLowerPlay").classList.remove("game-lost");
  $("restartHigherLower").hidden=true;$("changeGameSetup").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
