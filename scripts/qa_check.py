@@ -94,10 +94,10 @@ require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in ht
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
 require("function hlChooseUnplayedPair(" in html, "global unplayed-pair fallback missing")
-require("const fresh=pairs.filter(pair=>!recent.has(String(pair[1].id)))" in html,
-        "right-card cooldown preference missing")
+require("const fresh=pairs.filter(pair=>!recentSongs.has(String(pair[1].id)))" in html,
+        "four-round recent-song cooldown preference missing")
 require("if(fresh.length)pairs=fresh" in html,
-        "cooldown must be a preference, not a hard exclusion")
+        "recent-song cooldown must be a preference, not a hard exclusion")
 require("artistPairCounts" in html, "artist-pair balancing counters missing")
 
 print("RAP RADAR QA invariants: PASS")
