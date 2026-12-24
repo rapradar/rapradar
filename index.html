@@ -1652,6 +1652,8 @@ async function startHigherLower(){
  if(!hlSelected.length){$("gameSetupStatus").textContent="Wähle mindestens einen Artist aus.";return;}
  hlStartInProgress=true;
  const button=$("startHigherLower");button.disabled=true;button.textContent="Daten werden vorbereitet …";
+ const loader=$("hlLoadingOverlay"),bar=$("hlLoadingBar"),percent=$("hlLoadingPercent"),label=$("hlLoadingLabel");
+ loader.hidden=false;bar.style.width="8%";percent.textContent="8%";label.textContent="Song- und Streamdaten werden geladen …";
  $("gameSetupStatus").textContent=hlMode==="single"?"Suche exakte Song-Streamdaten …":"Lade Kworb-Albumstreams und gleiche Spotify-Releases ab …";
  try{
   await hlEnsureSelectedKworbSources();
@@ -1669,9 +1671,8 @@ async function startHigherLower(){
    return;
   }
   hlDiscardRound();hlAllSongs=pool.slice();hlPool=pool.slice();hlStreak=0;hlScore=0;hlOver=false;
-  const loader=$("hlLoadingOverlay"),bar=$("hlLoadingBar"),percent=$("hlLoadingPercent"),label=$("hlLoadingLabel");
-  loader.hidden=false;bar.style.width="0%";percent.textContent="0%";
-  label.textContent="100 abwechslungsreiche Duelle werden vorbereitet …";
+  bar.style.width="10%";percent.textContent="10%";
+  label.textContent="Bis zu 100 abwechslungsreiche Duelle werden vorbereitet …";
   await new Promise(resolve=>setTimeout(resolve,80));
   if(hlMode==="single"){
    await hlBuildPreparedQueue(100,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
@@ -1680,7 +1681,8 @@ async function startHigherLower(){
    await hlBuildPreparedQueue(100,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
   }
   if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Nicht genügend Songs/Alben für ein neues Duell.";return;}
-  loader.hidden=true;
+  bar.style.width="100%";percent.textContent="100%";label.textContent=hlPreparedQueue.length+" Duelle sind bereit – viel Erfolg!";
+  await new Promise(resolve=>setTimeout(resolve,220));loader.hidden=true;
   if(hlMode==="album"){
    const playableByArtist=hlAlbumAudit.map(x=>x.artist+": "+x.playable+"/"+x.checked+" Alben/EPs spielbar"+(x.incomplete?" (Diskografie unvollständig)":"")).join(" · ");
    $("gameSetupStatus").textContent=hlPool.length+" Alben · "+hlPairCount(hlPool.length).toLocaleString("de-DE")+" mögliche Duelle"+(playableByArtist?" · "+playableByArtist:"");
