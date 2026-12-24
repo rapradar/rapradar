@@ -375,6 +375,9 @@ header .right{flex-wrap:nowrap;gap:8px}
 .st-scope-switch button,.st-size-picker button{min-width:0;border:1px solid var(--line);border-radius:10px;background:#fffefa;color:var(--ink);padding:10px 6px;font-size:11px;font-weight:750}
 .st-scope-switch button.active,.st-size-picker button.active{background:var(--dark);border-color:var(--dark);color:#fff}
 .st-size-picker{grid-template-columns:repeat(4,minmax(0,1fr))}
+.st-size-picker button.st-size-unavailable,.st-size-picker button.st-size-unavailable:disabled{position:relative;overflow:hidden;color:#fff!important;border-color:#7f171b!important;background:linear-gradient(135deg,#69080d 0%,#a52b32 43%,#e8b8ba 100%)!important;opacity:1!important;cursor:not-allowed!important;box-shadow:none!important}
+.st-size-picker button.st-size-pending{opacity:.55;cursor:progress}
+.st-size-availability{min-height:16px;color:var(--muted)}
 .st-artist-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-height:230px;overflow:auto;padding:2px 2px 8px}
 .st-artist-chip{min-width:0;min-height:40px;border:1px solid var(--line);border-radius:9px;background:#fffefa;color:var(--ink);padding:8px 5px;font-size:11px;font-weight:700;overflow-wrap:anywhere}
 .st-artist-chip.selected{background:#dce4cf;border-color:#aab89b;color:#172019;box-shadow:0 0 0 1px #aab89b}
@@ -571,6 +574,7 @@ header .right{flex-wrap:nowrap;gap:8px}
   <div id="stAlbumChooser" hidden><div class="game-select-label">Alben auswählen</div><button type="button" class="game-text-btn st-load-albums" id="stLoadAlbums">Alben laden</button><div class="st-album-list" id="stAlbumList"><p class="st-empty">Wähle zuerst Artists und lade deren Alben.</p></div></div>
   <div class="game-select-label">Turniergröße <small id="stRandomSizeLabel">16 Songs</small></div>
   <div class="st-size-picker"><button type="button" data-st-size="4">4</button><button type="button" data-st-size="8">8</button><button type="button" data-st-size="16" class="active">16</button><button type="button" data-st-size="32">32</button></div>
+  <p class="game-footnote st-size-availability" id="stSizeAvailability" aria-live="polite"></p>
   <p class="game-footnote">Die Songs werden zufällig und möglichst albumübergreifend zusammengestellt. Es werden nur verifizierte Songs aus vorhandenen RAP-RADAR-Daten verwendet.</p><p class="game-footnote">Bei Artist-Auswahl zählen eigene Releases, Singles und verfügbare Features. Bei Albumauswahl ausschließlich Tracks aus den ausgewählten Alben.</p>
   <button type="button" class="game-primary ready" id="stStartRandom">Turnier starten</button>
  </div>
