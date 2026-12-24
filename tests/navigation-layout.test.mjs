@@ -48,3 +48,11 @@ console.log("Navigation, game scope, contrast, language sizing, artist chips and
 assert.ok(html.includes("The generic view router only opens the game hub"), "Generic game navigation must be one-way");
 assert.ok(!html.includes('if(target==="games")rrShowNewGame(history.state?.gameScreen||"gameHome",false);'), "Generic view router must not re-enter game router");
 assert.ok(html.includes("#tracklistPlay .game-score-strip b{font-size:16px!important"), "Tracklist score strip must be styled for readability");
+
+assert.match(html,/id="openSongTournament"/);
+assert.match(html,/id="songTournamentSetup"/);
+assert.match(html,/id="songTournamentPlay"/);
+assert.match(html,/<script src="\.\/song-tournament\.js"><\/script>/);
+assert.ok(html.includes('"songTournamentSetup","songTournamentPlay"'), "Song Tournament screens must participate in game navigation");
+assert.ok(html.includes("window.RRSongTournamentCancel"), "Song Tournament navigation must cancel pending duel feedback");
+console.log("Song Tournament navigation and integration: PASS");
