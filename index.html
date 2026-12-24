@@ -903,7 +903,7 @@ function renderArtistCards(items){
  const cardMarkup=list=>list.map(item=>{
   const saved=localStorage.getItem("rr-spotify-artist:"+item.name.toLowerCase());
   let storedProfile=null;try{storedProfile=JSON.parse(localStorage.getItem("rr-spotify-profile-v2:"+item.name.toLowerCase())||"null");}catch(_){}
-  const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null)||(storedProfile&&norm(storedProfile.name)===norm(item.name)?storedProfile:null);
+  const profile=(item.matches||[]).find(x=>x.id===saved)||((item.matches||[]).length===1?item.matches[0]:null);
   const initials=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||"").join("").toUpperCase();
   const streamCache=readKworbCache(item.name); const streamLabel=streamCache?.total?fmtCompactStreams(streamCache.total)+" Streams · "+(streamCache.updated||"Kworb"):(profile?"Spotify-Profil zugeordnet":"Profil noch offen"); const sub=streamLabel+(profile&&Number.isFinite(profile.followers)&&profile.followers>0?" · "+profile.followers.toLocaleString("de-DE")+" Follower":"");
   const photo=profile&&profile.image?'<img loading="lazy" src="'+esc(profile.image)+'" alt="">':"";
