@@ -1233,14 +1233,14 @@ $("backAlbum").onclick=()=>rrGoBack(albumReturn||"home");$("backTrack").onclick=
 
 /* Higher or Lower — stream figures are only used when an exact Kworb Spotify track ID is available. */
 let hlMode="single",hlSelected=[],hlPool=[],hlAllSongs=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[],hlSongAudit={rows:0,unique:0,excluded:0,missingId:0,invalidStreams:0,duplicates:0};
-let hlPreparedQueue=[],hlQueueBuilding=false,hlQueueRefillTimer=null;
+let hlPreparedQueue=[],hlQueueBuilding=false,hlQueueRefillTimer=null,hlQueueBuildToken=0;
 const hlTrackInfoCache=new Map();
 const hlBestKey=()=> "rr-higher-lower-best-v2:"+hlMode;
 function hlSetScreen(screen){
  rrShowNewGame(screen==="home"?"gameHome":screen==="setup"?"higherLowerSetup":"higherLowerPlay",false);
 }
 function hlDiscardRound(){
- hlPool=[];hlAllSongs=[];hlPairs=[];hlPreparedQueue=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
+ hlQueueBuildToken++;if(hlQueueRefillTimer){clearTimeout(hlQueueRefillTimer);hlQueueRefillTimer=null;}hlPreparedQueue=[];hlPool=[];hlAllSongs=[];hlPairs=[];hlLeft=null;hlRight=null;hlStreak=0;hlScore=0;hlIndex=0;hlOver=false;
  $("higherLowerPlay").classList.remove("game-lost");
  $("restartHigherLower").hidden=true;$("changeGameSetup").hidden=true;
  $("guessHigher").disabled=false;$("guessLower").disabled=false;
@@ -1353,32 +1353,48 @@ function hlChooseUnplayedPair(reservedPairs=new Set(),recentOverride=null){
  const choices=fair.length?fair:balanced;
  return choices[Math.floor(Math.random()*choices.length)]||null;
 }
+const HL_QUEUE_TARGET=100,HL_QUEUE_LOW_WATER=60;
 function hlScheduleQueueRefill(){
- if(hlQueueRefillTimer||hlQueueBuilding||hlPreparedQueue.length>20||hlOver)return;
- hlQueueRefillTimer=setTimeout(()=>{hlQueueRefillTimer=null;hlBuildPreparedQueue(100).catch(()=>{});},0);
+ if(hlQueueRefillTimer||hlQueueBuilding||hlPreparedQueue.length>HL_QUEUE_LOW_WATER||hlOver||hlAllSongs.length<2)return;
+ hlQueueRefillTimer=setTimeout(()=>{hlQueueRefillTimer=null;if(!hlOver)hlBuildPreparedQueue(HL_QUEUE_TARGET).catch(()=>{});},0);
 }
 function hlNextRight(){
  const chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();if(!chosen)return null;
  hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);
  hlScheduleQueueRefill();return hlRight;
 }
-async function hlBuildPreparedQueue(target=100,onProgress=null){
- if(hlQueueBuilding)return;hlQueueBuilding=true;
+function hlResetRotationIfExhausted(){
+ const state=hlReadRotation(),total=hlPairTotal();
+ if(total>0&&state.pairs.length>=total){
+  hlPlayedPairCache.delete(hlRotationKey());
+  hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:(state.recentRight||[]).slice(-4),recentSongs:(state.recentSongs||[]).slice(-6),artistCounts:{},artistPairCounts:{},lastPair:state.lastPair||""});
+  return true;
+ }
+ return false;
+}
+async function hlBuildPreparedQueue(target=HL_QUEUE_TARGET,onProgress=null){
+ if(hlQueueBuilding||hlAllSongs.length<2)return;hlQueueBuilding=true;
+ const buildToken=hlQueueBuildToken;let added=0;
  try{
+  hlResetRotationIfExhausted();
   const state=hlReadRotation(),reserved=new Set(hlPreparedQueue.map(p=>hlPairKey(p[0],p[1])));
   const recent=(state.recentSongs||[]).slice(-6);
-  const needed=Math.max(0,target-hlPreparedQueue.length);
-  for(let i=0;i<needed;i++){
+  while(hlPreparedQueue.length<target){
+   if(buildToken!==hlQueueBuildToken||hlOver)break;
    const pair=hlChooseUnplayedPair(reserved,recent);
    if(!pair)break;
    const key=pair[2]||hlPairKey(pair[0],pair[1]);reserved.add(key);
-   hlPreparedQueue.push(pair);
+   hlPreparedQueue.push(pair);added++;
    recent.push(String(pair[0].id),String(pair[1].id));recent.splice(0,Math.max(0,recent.length-6));
-   if(onProgress)onProgress(Math.min(100,Math.round((i+1)/needed*100)));
-   if(i%8===7)await new Promise(resolve=>setTimeout(resolve,0));
+   if(onProgress)onProgress(Math.min(100,Math.round(hlPreparedQueue.length/target*100)));
+   if(added%8===0)await new Promise(resolve=>setTimeout(resolve,0));
   }
- }finally{hlQueueBuilding=false;}
+ }finally{
+  if(buildToken===hlQueueBuildToken)hlQueueBuilding=false;
+  if(buildToken===hlQueueBuildToken&&added>0&&hlPreparedQueue.length<=HL_QUEUE_LOW_WATER&&!hlOver)hlScheduleQueueRefill();
+ }
 }
+
 function hlPrepareSongRound(){
  if(hlAllSongs.length<2)return false;
  let state=hlReadRotation(),total=hlPairTotal();
@@ -1386,7 +1402,7 @@ function hlPrepareSongRound(){
  state.pairs=state.pairs.filter(key=>{const ids=key.split("::");return ids.length===2&&validIds.has(ids[0])&&validIds.has(ids[1]);});
  hlPlayedPairCache.delete(hlRotationKey());
  hlWriteRotation(state);
- if(state.pairs.length>=total){const lastPair=state.lastPair;hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair});}
+ hlResetRotationIfExhausted();
  const chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();if(!chosen)return false;
  hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;hlMarkPairPlayed(hlLeft,hlRight);hlScheduleQueueRefill();return true;
 }
@@ -1674,12 +1690,7 @@ async function startHigherLower(){
   bar.style.width="10%";percent.textContent="10%";
   label.textContent="Bis zu 100 abwechslungsreiche Duelle werden vorbereitet …";
   await new Promise(resolve=>setTimeout(resolve,80));
-  if(hlMode==="single"){
-   await hlBuildPreparedQueue(100,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
-  }else{
-   // Album duels already have a compact, fully loaded pool; prepare the first set.
-   await hlBuildPreparedQueue(100,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
-  }
+  await hlBuildPreparedQueue(HL_QUEUE_TARGET,value=>{bar.style.width=value+"%";percent.textContent=value+"%";});
   if(!hlPrepareSongRound()){$("gameSetupStatus").textContent="Nicht genügend Songs/Alben für ein neues Duell.";return;}
   bar.style.width="100%";percent.textContent="100%";label.textContent=hlPreparedQueue.length+" Duelle sind bereit – viel Erfolg!";
   await new Promise(resolve=>setTimeout(resolve,220));loader.hidden=true;
