@@ -11,6 +11,8 @@ assert.match(html,/id="concerts"/);
 assert.match(html,/data-open="concerts"/);
 assert.match(html,/function rrGoBack\(/);
 assert.match(html,/rrBackToGames\(\)\{rrShowNewGame\("gameHome",true\);\}/);
+assert.ok(html.includes('// Do not call show("games") here'), "game navigation must avoid recursive show() calls");
+assert.ok(!html.includes('  show("games",push);'), "rrShowNewGame must activate the games view directly");
 assert.match(html,/\$\("gameBackToList"\)\.onclick=\(\)=>rrBackToGames\(\)/);
 assert.ok(html.includes('document.querySelectorAll("[data-newgame-back]").forEach(btn=>btn.onclick=()=>rrBackToGames());'));
 assert.match(html,/rrShowNewGame\("higherLowerPlay",true\)/);
