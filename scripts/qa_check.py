@@ -192,5 +192,5 @@ require('data-st-size="64"' in html and 'VALID_SIZES=[4,8,16,32,64]' in song_tou
 require('#songTournamentSetup .game-footnote' in html, "Song Battle setup contrast missing")
 require('stSizeAvailability' in html and 'st-size-unavailable' in html, "Song Battle must explain and mark unavailable tournament sizes")
 require('available+" Songs verfügbar' in song_tournament and '(size-available)+" fehlen.' in song_tournament, "Song Battle unavailable sizes must show the exact shortfall")
-require('button.disabled=Boolean(impossible||pending)' in song_tournament, "Song Battle must prevent choosing unavailable sizes")
+require('button.disabled=Boolean(unavailable||pending)' in song_tournament, "Song Battle must prevent choosing unavailable sizes")
 require('rap-radar-shell-v28' in sw, "Song Battle size validation must invalidate the app shell cache")
