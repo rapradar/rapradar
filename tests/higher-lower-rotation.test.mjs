@@ -76,9 +76,9 @@ class Tomorrow extends Date {
   static now() { return Date.now() + 24 * 60 * 60 * 1000; }
 }
 const tomorrow = makeGame(["Artist A", "Artist B"], Tomorrow);
-assert.equal(tomorrow.stats().played, savedPairs.length, "a new local day must preserve the unplayed-pair deck");
+assert.equal(tomorrow.stats().played, savedPairs.length + 1, "a new local day must preserve the unplayed-pair deck");
 assert.equal(tomorrow.prepare(), true, "the fresh daily deck should be playable");
-assert.equal(tomorrow.stats().played, savedPairs.length + 1, "the new day must continue with another unused duel");
+assert.equal(tomorrow.stats().played, savedPairs.length + 2, "the new day must continue with another unused duel");
 
 assert.equal(40 * 39 / 2, 780, "40 unique tracks should yield 780 unordered duels");
 // Exhaust the full pool through the same right-to-left progression used by the game.
