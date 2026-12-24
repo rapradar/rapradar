@@ -1305,34 +1305,6 @@ function hlPrepareSongRound(){
  const chosen=hlChooseUnplayedPair();if(!chosen)return false;
  hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;hlMarkPairPlayed(hlLeft,hlRight);return true;
 }
-function hlUnusedRightCandidates(left){
- if(!left?.id)return [];
- const state=hlReadRotation(),played=new Set(state.pairs);
- return hlAllSongs.filter(item=>item?.id&&String(item.id)!==String(left.id)&&!played.has(hlPairKey(left,item)));
-}
-function hlNextRight(){
- const chosen=hlChooseUnplayedPair(hlLeft);
- if(!chosen)return null;
- hlLeft=chosen[0];
- return chosen[1];
-}
-function hlPrepareSongRound(){
- if(hlAllSongs.length<2)return false;
- let state=hlReadRotation(),total=hlPairTotal();
- const validIds=new Set(hlAllSongs.map(item=>String(item.id)));
- state.pairs=state.pairs.filter(key=>{const ids=key.split("::");return ids.length===2&&validIds.has(ids[0])&&validIds.has(ids[1]);});
- hlWriteRotation(state);
- if(state.pairs.length>=total){
-  const lastPair=state.lastPair;
-  state={day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair};
-  hlWriteRotation(state);
- }
- const chosen=hlChooseUnplayedPair(null);
- if(!chosen)return false;
- hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;
- hlMarkPairPlayed(hlLeft,hlRight);
- return true;
-}
 function hlBuildAlbumPairs(items){
  const pairs=[];
  for(let i=0;i<items.length;i++){
