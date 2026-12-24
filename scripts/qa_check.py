@@ -16,7 +16,7 @@ for marker in (
     "function hlMarkPairPlayed(", "function hlUnusedRightCandidates(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
     "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
-    "state.pairs.length>=total", "hlLeft=hlRight", "hlRight=hlNextRight()"
+    "state.pairs.length>=total", "hlLeft=chosen[0];hlRight=chosen[1]", "hlRight=hlNextRight()"
 ):
     require(marker in html, "missing song-rotation invariant: " + marker)
 
@@ -46,7 +46,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v16"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v19"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -115,7 +115,7 @@ print("Concerts tile and previous-page navigation: present")
 print("Duplicate HTML IDs: 0")
 print("40-song unordered duel count: 780")
 
-require("recentSongs" in html and "slice(-8)" in html, "four-round song cooldown missing")
+require("recentSongs" in html and "slice(-6)" in html, "three-round song cooldown missing")
 
 require('id="tracklistArtistPicker"' in html, "Tracklist Detective artist picker missing")
 require('#tracklistPlay .game-score-strip b{color:#17212b!important}' in html, "Tracklist Detective score strip contrast missing")
