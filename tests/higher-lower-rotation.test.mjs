@@ -9,7 +9,7 @@ assert.ok(start >= 0 && end > start, "song rotation implementation must exist");
 const rotationSource = html.slice(start, end);
 
 const storage = new Map();
-const songs = Array.from({ length: 8 }, (_, index) => ({
+const songs = Array.from({ length: 40 }, (_, index) => ({
   id: "spotify-track-" + index,
   artist: index % 2 ? "Artist B" : "Artist A"
 }));
@@ -54,16 +54,12 @@ const firstPair = first.pairKey(first.left(), first.right());
 assert.ok(first.state().pairs.includes(firstPair), "opening duel must be persisted immediately");
 assert.equal(first.stats().played, 1, "opening duel should count as played");
 
-const recentBefore = first.state().recentRight.slice();
-first.setLeft(first.right());
+const recentBefore = first.state().recentSongs.slice();
 const next = first.next();
 if (next) {
-  assert.ok(!recentBefore.includes(String(next.id)), "a recently shown right card must be on cooldown");
-  assert.ok(!(first.state().recentSongs||[]).slice(-8).includes(String(next.id)) || String(next.id)===String(first.left().id), "recently displayed tracks must be avoided as new right cards");
+  assert.ok(!recentBefore.includes(String(first.left().id)) && !recentBefore.includes(String(next.id)), "both cards must avoid the previous three rounds");
   const nextPair = first.pairKey(first.left(), next);
-  assert.ok(!first.state().pairs.includes(nextPair), "a previously played duel must not be drawn again");
-  first.setRight(next);
-  first.mark(first.left(), next);
+  assert.ok(first.state().pairs.includes(nextPair), "the new duel must be persisted immediately");
 }
 
 const savedPairs = first.state().pairs.slice();
@@ -72,7 +68,7 @@ assert.equal(second.prepare(), true, "same artist selection in a new order shoul
 const secondPair = second.pairKey(second.left(), second.right());
 assert.ok(!savedPairs.includes(secondPair), "a new session must start with an unused duel");
 assert.ok(second.state().pairs.length > savedPairs.length, "new session must persist its opening duel");
-assert.equal(second.stats().total, 28, "eight tracks have 28 unordered duels");
+assert.equal(second.stats().total, 780, "40 tracks have 780 unordered duels");
 
 // The next local day starts a fresh daily pool; the previous day's deck is not erased.
 class Tomorrow extends Date {
@@ -91,17 +87,14 @@ const exhaustive = makeGame();
 assert.equal(exhaustive.prepare(), true);
 const seen = new Set([exhaustive.pairKey(exhaustive.left(), exhaustive.right())]);
 let guard = 0;
-while (exhaustive.stats().remaining > 0 && guard++ < 40) {
-  exhaustive.setLeft(exhaustive.right());
+while (exhaustive.stats().remaining > 0 && guard++ < 1000) {
   const candidate = exhaustive.next();
-  assert.ok(candidate, "rotation must find another unplayed pair until the pool is exhausted");
+  assert.ok(candidate, "rotation must find another cooldown-safe unplayed pair while one exists");
   const key = exhaustive.pairKey(exhaustive.left(), candidate);
   assert.ok(!seen.has(key), "rotation must never repeat an unordered pair");
-  exhaustive.setRight(candidate);
-  exhaustive.mark(exhaustive.left(), candidate);
   seen.add(key);
 }
-assert.equal(seen.size, 28, "rotation must expose every one of the 28 pairs");
+assert.equal(seen.size, 780, "rotation must expose every one of the 780 pairs");
 assert.equal(exhaustive.stats().remaining, 0, "the full pool should be exhausted only after all pairs were used");
 
 console.log("Higher or Lower persisted rotation: PASS");
