@@ -274,6 +274,11 @@ header .right{flex-wrap:nowrap;gap:8px}
 }
 .games-tile{min-height:88px!important;height:auto!important;grid-column:1/-1;flex-direction:row!important;align-items:center!important;justify-content:space-between!important}
 @media(max-width:680px){.games-tile{min-height:88px!important;padding:13px 15px!important}}
+/* Tracklist artist picker: compact selectable chips instead of nested search inputs. */
+.tracklist-artist-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 16px}
+.tracklist-artist-chip{min-width:0;min-height:42px;padding:8px 6px;border:1px solid #44464b;border-radius:12px;background:#202126;color:#f5f5f2;font:600 13px/1.2 inherit;overflow-wrap:anywhere}
+.tracklist-artist-chip.selected{background:#dce4cf;color:#172019;border-color:#dce4cf;box-shadow:0 0 0 2px #aab89b}
+@media(min-width:680px){.tracklist-artist-picker{grid-template-columns:repeat(5,minmax(0,1fr))}}
 /* Tracklist Detective: explicit high-contrast controls and instructions. */
 #tracklistSetup .game-instructions,#tracklistSetup .game-instructions *{color:#20231f!important}
 #tracklistSetup .game-instructions small{color:#55594f!important}
@@ -344,7 +349,7 @@ header .right{flex-wrap:nowrap;gap:8px}
 <section class="game-panel" id="tracklistSetup" hidden>
  <div class="game-panel-head"><div><h2>Tracklist Detective</h2><p>Entlarve Fehler in echten Album-Tracklists.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
  <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist.</li><li>In einer echten Album-Tracklist ist genau ein Song falsch. Tippe den falschen Eintrag an.</li><li>Suche den Albumtrack, der an seine Stelle gehört, und wähle den richtigen Treffer.</li><li>Prüfe deine Antwort. Für jede richtige Korrektur bekommst du einen Punkt.</li></ol><small>Es geht ausschließlich um die Tracklist des Albums – nicht um Streams. Auch Songs ohne verfügbare Streamzahlen können die richtige Lösung sein. Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal.</small></div>
- <label class="game-select-label" for="tracklistArtistSearch">Artist suchen</label><input class="game-native-select" id="tracklistArtistSearch" type="search" placeholder="Artist eingeben …" autocomplete="off"><label class="game-select-label" for="tracklistArtist">Artist suchen und auswählen</label><input class="game-native-select" id="tracklistArtist" type="search" list="tracklistArtistOptions" placeholder="Artist eingeben …" autocomplete="off"><datalist id="tracklistArtistOptions"></datalist>
+ <label class="game-select-label">Artist auswählen</label><div class="tracklist-artist-picker" id="tracklistArtistPicker" role="group" aria-label="Artist auswählen"></div><input id="tracklistArtist" type="hidden" value="">
  <p class="game-footnote">Ein falscher Song muss durch den tatsächlich fehlenden Albumtrack ersetzt werden.</p>
  <button class="game-primary" id="startTracklist">Spiel starten</button><p class="game-status" id="tracklistSetupStatus"></p>
 </section>
@@ -1613,11 +1618,15 @@ $("restartHigherLower").onclick=hlRestart;
 $("changeGameSetup").onclick=()=>{if(!hlOver)return;rrShowNewGame("higherLowerSetup",true);};
 hlRenderArtistPicker();
 
-const RR_GAME_CACHE_KEY="rr-game-catalog-v3";
+const RR_GAME_CACHE_KEY="rr-game-catalog-v4";
 const RR_GAME_PLAYED_KEY="rr-game-played-v1";
 let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
 function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
+let rrGameNavigationBusy=false;
 function rrShowNewGame(screen,push=true){
+ if(rrGameNavigationBusy)return;
+ rrGameNavigationBusy=true;
+ try{
  const screens=["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"];
  if(currentView!=="games"){
   // Do not call show("games") here: show() delegates back to rrShowNewGame(),
@@ -1633,11 +1642,23 @@ function rrShowNewGame(screen,push=true){
  ["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"].forEach(id=>{const el=$(id);if(el)el.hidden=true;});
  const target=screens.includes(screen)?screen:"gameHome",el=$(target);if(el)el.hidden=false;
  rrApplyLanguage(localStorage.getItem(RR_LANG_KEY)||"de");
+ }finally{rrGameNavigationBusy=false;}
 }
 function rrBackToGames(){rrShowNewGame("gameHome",true);}
+let rrTrackSelectedArtist="";
 function rrPopulateGameArtists(){
- const list=$("tracklistArtistOptions");
- if(list)list.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de")).map(name=>'<option value="'+esc(name)+'"></option>').join("");
+ const host=$("tracklistArtistPicker");
+ if(!host)return;
+ host.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).map(name=>'<button type="button" class="tracklist-artist-chip'+(rrTrackSelectedArtist===name?" selected":"")+'" data-tracklist-artist="'+esc(name)+'" aria-pressed="'+(rrTrackSelectedArtist===name?"true":"false")+'">'+esc(name)+'</button>').join("");
+ host.querySelectorAll("[data-tracklist-artist]").forEach(button=>button.onclick=()=>{
+  rrTrackSelectedArtist=button.dataset.tracklistArtist;
+  $("tracklistArtist").value=rrTrackSelectedArtist;
+  host.querySelectorAll("[data-tracklist-artist]").forEach(chip=>{
+   const selected=chip.dataset.tracklistArtist===rrTrackSelectedArtist;
+   chip.classList.toggle("selected",selected);chip.setAttribute("aria-pressed",selected?"true":"false");
+  });
+  $("tracklistSetupStatus").textContent="";
+ });
 }
 async function rrLoadArtistGameCatalog(artist){
  const key=RR_GAME_CACHE_KEY+":"+artist.toLowerCase();let cached=null;
@@ -1696,7 +1717,7 @@ function rrNextTrackTask(albums,mode,seen){
    const task={album,mode,index};if(!seen.includes(rrTrackChallengeKey(task)))candidates.push(task);
   }
  }
- return candidates[0]||null;
+ return candidates.length?hlShuffle(candidates)[0]:null;
 }
 function rrRenderTrackTask(){
  const task=rrTrackTask;if(!task)return;
@@ -1706,7 +1727,7 @@ function rrRenderTrackTask(){
  if(rrTrackMode==="missing")rows.splice(task.index,1);
  else{
   const alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist&&x.id!==correct.id&&!task.album.tracks.some(t=>t.id===x.id||rrNormalizeSong(t.name)===rrNormalizeSong(x.name)));
-  const wrong=alternatives[(task.index+task.album.tracks.length)%Math.max(1,alternatives.length)];
+  const wrong=alternatives.length?hlShuffle(alternatives)[0]:null;
   if(!wrong){$("tracklistSetupStatus").textContent=rrGameLang("Für dieses Album fehlt ein sicherer Ersatzsong aus einem anderen Release.","No verified replacement song from another release is available for this album.");return;}
   task.wrong=wrong;rows[task.index]=wrong;
  }
@@ -1716,7 +1737,7 @@ function rrRenderTrackTask(){
  $("tracklistRound").textContent=String(rrTrackRound);$("tracklistScore").textContent=String(rrTrackScore);$("tracklistBest").textContent=localStorage.getItem("rr-tracklist-best")||"0";
 }
 async function rrStartTracklist(){
- const artist=$("tracklistArtist").value; $("tracklistSetupStatus").textContent=rrGameLang("Lade Album-Tracklists …","Loading album tracklists …");
+ const artist=rrTrackSelectedArtist||$("tracklistArtist").value; $("tracklistSetupStatus").textContent=rrGameLang("Lade Album-Tracklists …","Loading album tracklists …");
  try{
   const albums=await rrLoadArtistGameCatalog(artist);
   if(albums.length<1)throw Error(rrGameLang("Keine verifizierbaren Album-Tracklists verfügbar. Prüfe später erneut oder wähle einen anderen Artist.","No verifiable album tracklists available. Try again later or choose another artist."));
