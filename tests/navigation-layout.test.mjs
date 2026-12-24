@@ -17,7 +17,7 @@ assert.match(html,/rrShowNewGame\("higherLowerPlay",true\)/);
 assert.match(html,/rrShowNewGame\("tracklistPlay",true\)/);
 assert.match(html,/id="gamePlayBackToList"/);
 assert.ok(html.includes('$("gamePlayBackToList").onclick=()=>rrBackToGames();'));
-assert.match(html,/grid-auto-rows:minmax(184px,auto)/);
+assert.ok(html.includes("grid-auto-rows:minmax(184px,auto)"));
 assert.match(html,/\.game-instructions,\.game-instructions \*\{color:#20231f!important\}/);
 assert.match(html,/@media\(min-width:1100px\)/);
 assert.match(html,/\.wrap\{max-width:1320px/);
