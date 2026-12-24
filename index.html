@@ -1231,7 +1231,7 @@ function hlShuffle(items){
 }
 function hlRotationKey(){
  const artists=hlSelected.slice().map(String).sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).join("|");
- return "rr-hl-pairs-v9:"+hlMode+":"+encodeURIComponent(artists);
+ return "rr-hl-pairs-v10:"+hlMode+":"+encodeURIComponent(artists);
 }
 function hlLocalDay(){
  const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
@@ -1240,7 +1240,7 @@ function hlReadRotation(){
  try{
   const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
   if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};
-  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-8):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],recentSongs:Array.isArray(value.recentSongs)?value.recentSongs.map(String).slice(-6):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
  }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
 }
 function hlWriteRotation(state){try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}}
@@ -1258,47 +1258,46 @@ function hlMarkPairPlayed(left,right){
  const key=hlPairKey(left,right);if(!key)return;
  const state=hlReadRotation();
  if(!state.pairs.includes(key))state.pairs.push(key);
- state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);state.recentSongs=Array.isArray(state.recentSongs)?state.recentSongs:[];state.recentSongs=state.recentSongs.filter(id=>String(id)!==String(left.id)&&String(id)!==String(right.id));state.recentSongs.push(String(left.id),String(right.id));state.recentSongs=state.recentSongs.slice(-8);
+ state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);state.recentSongs=Array.isArray(state.recentSongs)?state.recentSongs:[];state.recentSongs=state.recentSongs.filter(id=>String(id)!==String(left.id)&&String(id)!==String(right.id));state.recentSongs.push(String(left.id),String(right.id));state.recentSongs=state.recentSongs.slice(-6);
  state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
  state.artistPairCounts=state.artistPairCounts||{};
  const group=hlArtistPairKey(left,right);state.artistPairCounts[group]=(Number(state.artistPairCounts[group])||0)+1;
  state.lastPair=key;hlWriteRotation(state);
 }
-function hlChooseUnplayedPair(left){
- const state=hlReadRotation(),played=new Set(state.pairs),recent=new Set(state.recentRight),recentSongs=new Set(state.recentSongs||[]);
- let pairs=[];
- if(left?.id){
-  for(const item of hlAllSongs){
-   if(!item?.id||String(item.id)===String(left.id))continue;
-   const key=hlPairKey(left,item);if(!played.has(key))pairs.push([left,item,key]);
+function hlChooseUnplayedPair(){
+ const state=hlReadRotation(),played=new Set(state.pairs),recentSongs=new Set(state.recentSongs||[]);
+ const songs=hlAllSongs.filter(item=>item&&item.id);
+ if(songs.length<2)return null;
+ const candidates=[];
+ for(let i=0;i<songs.length;i++){
+  const a=songs[i],aid=String(a.id);if(recentSongs.has(aid))continue;
+  for(let j=i+1;j<songs.length;j++){
+   const b=songs[j],bid=String(b.id);if(recentSongs.has(bid))continue;
+   const key=hlPairKey(a,b);if(key&&!played.has(key))candidates.push([a,b,key]);
   }
  }
- if(!pairs.length){
-  for(let i=0;i<hlAllSongs.length;i++)for(let j=i+1;j<hlAllSongs.length;j++){
-   const a=hlAllSongs[i],b=hlAllSongs[j],key=hlPairKey(a,b);
-   if(!played.has(key))pairs.push([a,b,key]);
-  }
- }
- if(!pairs.length)return null;
- // Balance artist-pair categories so same-artist and cross-artist duels both enter rotation early.
+ if(!candidates.length)return null;
  const counts=state.artistPairCounts||{};
- const minGroup=Math.min(...pairs.map(pair=>Number(counts[hlArtistPairKey(pair[0],pair[1])])||0));
- pairs=pairs.filter(pair=>(Number(counts[hlArtistPairKey(pair[0],pair[1])])||0)===minGroup);
- // Avoid either song from the last four rounds (up to eight displayed tracks),
- // while keeping the current left card in place. Relax only if the pool is too small.
- const fresh=pairs.filter(pair=>!recentSongs.has(String(pair[1].id)));
- if(fresh.length)pairs=fresh;
- else{
-  const outsideCooldown=pairs.filter(pair=>!recent.has(String(pair[1].id)));
-  if(outsideCooldown.length)pairs=outsideCooldown;
- }
- const notLast=pairs.filter(pair=>pair[2]!==state.lastPair);
- if(notLast.length)pairs=notLast;
- // Within the least-used artist-pair group, balance the artist shown on the right.
+ const minGroup=candidates.reduce((min,pair)=>Math.min(min,Number(counts[hlArtistPairKey(pair[0],pair[1])])||0),Infinity);
+ const balanced=candidates.filter(pair=>(Number(counts[hlArtistPairKey(pair[0],pair[1])])||0)===minGroup);
  const artistCounts=state.artistCounts||{};
- const minRight=Math.min(...pairs.map(pair=>Number(artistCounts[pair[1].artist])||0));
- const fair=pairs.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRight);
- return hlShuffle(fair.length?fair:pairs)[0]||null;
+ const minRight=balanced.reduce((min,pair)=>Math.min(min,Number(artistCounts[pair[1].artist])||0),Infinity);
+ const fair=balanced.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRight);
+ return hlShuffle(fair.length?fair:balanced)[0]||null;
+}
+function hlNextRight(){
+ const chosen=hlChooseUnplayedPair();if(!chosen)return null;
+ hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);return hlRight;
+}
+function hlPrepareSongRound(){
+ if(hlAllSongs.length<2)return false;
+ let state=hlReadRotation(),total=hlPairTotal();
+ const validIds=new Set(hlAllSongs.map(item=>String(item.id)));
+ state.pairs=state.pairs.filter(key=>{const ids=key.split("::");return ids.length===2&&validIds.has(ids[0])&&validIds.has(ids[1]);});
+ hlWriteRotation(state);
+ if(state.pairs.length>=total){const lastPair=state.lastPair;hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:[],recentSongs:[],artistCounts:{},artistPairCounts:{},lastPair});}
+ const chosen=hlChooseUnplayedPair();if(!chosen)return false;
+ hlLeft=chosen[0];hlRight=chosen[1];hlIndex=1;hlMarkPairPlayed(hlLeft,hlRight);return true;
 }
 function hlUnusedRightCandidates(left){
  if(!left?.id)return [];
@@ -1442,7 +1441,8 @@ async function hlLoadAlbumPool(){
   }
   const eligible=catalog.filter(x=>{
    const type=String(x.album_type||"").toLowerCase(),tracks=Number(x.total_tracks)||0,credit=String(x.rr_type||"").toLowerCase();
-   const albumOrEP=type==="album"||type==="compilation"||(type==="single"&&tracks>=2);
+   const verifiedEP=type==="single"&&credit.trim().toLowerCase()==="ep";
+  const albumOrEP=type==="album"||verifiedEP;
    const artists=Array.isArray(x.artists)?x.artists:[];
    const isPrimary=artists.length?artists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()):!credit.startsWith("feature");
    return x.id&&albumOrEP&&isPrimary&&!credit.startsWith("feature");
@@ -1644,9 +1644,9 @@ $("restartHigherLower").onclick=hlRestart;
 $("changeGameSetup").onclick=()=>{if(!hlOver)return;rrShowNewGame("higherLowerSetup",true);};
 hlRenderArtistPicker();
 
-const RR_GAME_CACHE_KEY="rr-game-catalog-v5";
+const RR_GAME_CACHE_KEY="rr-game-catalog-v6";
 const RR_GAME_PLAYED_KEY="rr-game-played-v1";
-let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
+let rrTrackCatalog=[],rrTrackAnswerCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
 function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
 let rrGameNavigationBusy=false;
 function rrShowNewGame(screen,push=true){
@@ -1726,7 +1726,7 @@ function rrEditDistance(a,b){
 }
 function rrTrackMatches(query){
  const q=rrNormalizeSong(query);if(!q)return [];
- return rrTrackCatalog.map(track=>({track,score:(()=>{const title=rrNormalizeSong(track.name);if(title===q)return 0;if(title.startsWith(q)||q.startsWith(title))return 1;return rrEditDistance(q,title)/Math.max(q.length,title.length);})()})).filter(x=>x.score<=.34).sort((a,b)=>a.score-b.score||a.track.name.localeCompare(b.track.name)).slice(0,7).map(x=>x.track);
+ return rrTrackAnswerCatalog.map(track=>({track,score:(()=>{const title=rrNormalizeSong(track.name);if(title===q)return 0;if(title.startsWith(q)||q.startsWith(title))return 1;return rrEditDistance(q,title)/Math.max(q.length,title.length);})()})).filter(x=>x.score<=.34).sort((a,b)=>a.score-b.score||a.track.name.localeCompare(b.track.name)).slice(0,7).map(x=>x.track);
 }
 function rrRenderTrackSuggestions(){
  const query=$("tracklistSearch").value.trim(),matches=rrTrackMatches(query);
@@ -1785,7 +1785,10 @@ async function rrStartTracklist(){
  try{
   const albums=await rrLoadArtistGameCatalog(artist);
   if(albums.length<1)throw Error(rrGameLang("Keine verifizierbaren Album-Tracklists verfügbar. Prüfe später erneut oder wähle einen anderen Artist.","No verifiable album tracklists available. Try again later or choose another artist."));
-  rrTrackCatalog=albums.flatMap(album=>album.tracks.map(track=>({...track,artist:album.artist,album:album.name})));
+  rrTrackAnswerCatalog=albums.flatMap(album=>album.tracks.map(track=>({...track,artist:album.artist,album:album.name,isFeature:false}))); 
+  let featureTracks=[];
+  try{const id=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";const features=await api("/api/artist-features?artist="+encodeURIComponent(artist)+(id?"&artistId="+encodeURIComponent(id):""));featureTracks=(features.albums||[]).flatMap(release=>(release.tracks||[]).map(track=>({...track,artist,album:release.name||"Feature-Release",isFeature:true})));}catch(_){}
+  const distractorMap=new Map();[...rrTrackAnswerCatalog,...featureTracks].forEach(track=>{if(track.id&&!distractorMap.has(String(track.id)))distractorMap.set(String(track.id),track);});rrTrackCatalog=[...distractorMap.values()];
   rrTrackMode="wrong";rrTrackScore=0;rrTrackRound=1;rrTrackRecentIndexes=[];rrTrackRecentAlbums=[];rrTrackRecentWrongIds=[];
   rrTrackTask=rrNextTrackTask(albums,rrTrackMode,[]);
   if(!rrTrackTask)throw Error(rrGameLang("Keine Aufgaben verfügbar.","No challenges available."));
