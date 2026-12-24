@@ -318,7 +318,8 @@ function initSongTournament(core){
    const result=await stBuildRandomPool();
    if(token!==stLoadToken)return;
    if(result.pool.length<targetSize)throw new Error("Es sind nur "+result.pool.length+" eindeutige Teilnehmer verfügbar.");
-   const chosen=core.shuffle(result.pool).slice(0,targetSize);
+   let chosen=core.shuffle(result.pool).slice(0,targetSize);
+   if(stScope==="artists")chosen=await stMapLimit(chosen,3,async item=>{try{const data=await api("/api/artist-search?artist="+encodeURIComponent(item.name));item.image=(data.matches||[])[0]?.image||"";}catch(_){}return item;});
    if(chosen.length!==targetSize)throw new Error(lang("Es konnten nicht genügend unterschiedliche Songs zusammengestellt werden.","Not enough unique songs could be selected."));
    stStartTournament(chosen,"random",result.sourceLabel);
    if(result.failed||result.incomplete)stSetStatus("stPlayNotice",lang("Hinweis: Einige Artist-Kataloge waren nicht vollständig verfügbar; das Turnier nutzt die geladenen verifizierten Songs.","Note: Some artist catalogs were not fully available; this tournament uses the verified songs that loaded."));
@@ -363,7 +364,10 @@ function initSongTournament(core){
   if(query.length<2){stSearchResults=[];$("stSearchResults").innerHTML="";return;}
   stSetStatus("stCustomStatus","Suche Teilnehmer …");
   try{
-   if(stCustomCategory==="artists")stSearchResults=ARTISTS.filter(name=>name.toLowerCase().includes(query.toLowerCase())).slice(0,10).map(name=>({id:"artist:"+name.toLowerCase(),name,artist:name,image:""}));
+   if(stCustomCategory==="artists"){
+    const matches=ARTISTS.filter(name=>name.toLowerCase().includes(query.toLowerCase())).slice(0,8);
+    stSearchResults=await stMapLimit(matches,3,async name=>{try{const data=await api("/api/artist-search?artist="+encodeURIComponent(name));const profile=(data.matches||[])[0];return {id:"artist:"+name.toLowerCase(),name,artist:name,image:profile?.image||""};}catch(_){return {id:"artist:"+name.toLowerCase(),name,artist:name,image:""};}});
+   }
    else{
     const data=await api("/api/search?q="+encodeURIComponent(query));
     if(token!==stSearchSequence||query!==$("stSongSearch").value.trim())return;
