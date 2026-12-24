@@ -225,22 +225,36 @@ header .right{flex-wrap:nowrap;gap:8px}
 }
 
 
-/* Restore the original homepage tile flow; keep the game text readable. */
-#refresh{width:auto!important;min-width:max-content!important;max-width:none!important;flex:0 0 auto!important;padding:8px 11px!important;white-space:nowrap!important;height:auto!important;min-height:36px!important}
-#languageToggle{width:42px!important;min-width:42px!important;max-width:42px!important;flex:0 0 42px!important;height:38px!important;min-height:38px!important;padding:0!important}
-@media(max-width:680px){
- #refresh{width:auto!important;min-width:max-content!important;flex:0 0 auto!important;padding:7px 9px!important;font-size:11px!important;height:36px!important;min-height:36px!important}
- #languageToggle{width:38px!important;min-width:38px!important;max-width:38px!important;flex-basis:38px!important;height:36px!important;min-height:36px!important}
-}
-#tracklistGameList .tracklist-row{background:#fff!important;color:#17212b!important;border:1px solid #d5dce3}
-#tracklistGameList .tracklist-row span{color:#17212b!important}
-#tracklistGameList .tracklist-row.selected{background:#dbeafe!important;border-color:#2563eb!important;color:#102a43!important}
-#tracklistSuggestions .tracklist-suggestion{background:#fff!important;color:#17212b!important;border:1px solid #d5dce3}
-#tracklistSuggestions .tracklist-suggestion small{color:#475569!important}
+/* Homepage cards: keep every green count inside its own tile. */
+.tiles{grid-auto-rows:148px;align-items:stretch}
+.tile{height:148px;min-height:148px;min-width:0;box-sizing:border-box;overflow:hidden;justify-content:flex-start;gap:7px}
+.tile>div:last-child{min-width:0;display:flex;flex-direction:column;flex:1}
+.tile h2{line-height:1.2;margin:5px 0 3px}
+.tile p{line-height:1.35;min-height:2.7em}
+.tile .num{display:block;position:static;margin-top:auto;padding-top:7px;line-height:1.2;white-space:normal;overflow-wrap:anywhere}
+.games-tile{height:82px!important;min-height:82px!important;display:flex;flex-direction:row;justify-content:space-between;align-items:center}
+#refresh{width:auto!important;min-width:max-content!important;max-width:none!important;flex:0 0 auto!important;padding:8px 11px!important;white-space:nowrap!important;height:38px!important;min-height:38px!important;box-sizing:border-box}
+#languageToggle{width:42px!important;min-width:42px!important;max-width:42px!important;flex:0 0 42px!important;height:38px!important;min-height:38px!important;padding:0!important;box-sizing:border-box}
+.game-instructions{background:#f2f1e9!important;color:#20231f!important;border-color:#cbc9be!important}
+.game-instructions,.game-instructions *{color:#20231f!important}
+.game-instructions small{color:#55594f!important}
+.game-native-select,#tracklistArtist,.game-native-select:focus,#tracklistArtist:focus{background:#fff!important;color:#17212b!important;-webkit-text-fill-color:#17212b!important;opacity:1!important}
+.game-native-select option,#tracklistArtist option{background:#fff!important;color:#17212b!important}
+#tracklistSetup .game-footnote{color:#c6c8c2!important}
 #tracklistPlay .tracklist-row,#tracklistPlay .tracklist-row *{color:#17212b!important}
 #tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}
-#tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important}
+#tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important;-webkit-text-fill-color:#17212b!important}
 #tracklistPlay .tracklist-row.selected,#tracklistPlay .tracklist-row.selected *{color:#102a43!important}
+@media(max-width:680px){
+ .tiles{grid-auto-rows:154px}
+ .tile{height:154px;min-height:154px;padding:12px;gap:7px}
+ .tile h2{font-size:14px}
+ .tile p{font-size:10px;min-height:2.7em}
+ .tile .num{font-size:10px;padding-top:6px}
+ .games-tile{height:82px!important;min-height:82px!important;padding:12px 15px!important}
+ #refresh{height:36px!important;min-height:36px!important;padding:7px 9px!important;font-size:11px!important}
+ #languageToggle{width:38px!important;min-width:38px!important;max-width:38px!important;flex-basis:38px!important;height:36px!important;min-height:36px!important}
+}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -281,9 +295,9 @@ header .right{flex-wrap:nowrap;gap:8px}
 <section id="games" class="view"><button class="back" data-home>← Übersicht</button><h1 class="viewtitle" data-i18n="Spiele">Spiele</h1><p class="hint">Musik-Games rund um deine Artists und ihre Streams.</p><div id="gameHome" class="game-home"><button class="game-choice" id="openHigherLower"><span class="game-choice-mark">H / L</span><span><b>Higher or Lower</b><small>Welcher Song oder welches Album hat mehr Streams?</small></span><span class="games-arrow">↗</span></button><button class="game-choice" id="openTracklistDetective"><span class="game-choice-mark">T ?</span><span><b>Tracklist Detective</b><small>Finde den fehlenden Song oder korrigiere einen falschen Eintrag.</small></span><span class="games-arrow">↗</span></button></div><div id="higherLowerSetup" class="game-panel" hidden><div class="game-panel-head"><div><h2>Higher or Lower</h2><p>Wähle Songs oder Alben und bis zu fünf Artists.</p></div><button class="game-text-btn" id="gameBackToList">Zurück</button></div><div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle „Singles“ für Songs oder „Alben“ für Alben und EPs.</li><li>Wähle bis zu fünf Artists und tippe auf „Spiel starten“.</li><li>Vergleiche die linke Karte mit der rechten. Tippe auf <b>HIGHER</b>, wenn rechts mehr Streams erwartet werden, oder <b>LOWER</b>, wenn du weniger erwartest.</li><li>Nach einer richtigen Antwort wandert die rechte Karte nach links. Eine falsche Antwort beendet deine Runde.</li></ol><small>Ziel: Baue eine möglichst lange Serie richtiger Antworten auf. Dein Highscore wird auf diesem Gerät gespeichert.</small></div><div class="game-mode-switch"><button type="button" class="game-mode active" data-game-mode="single">Singles</button><button type="button" class="game-mode" data-game-mode="album">Alben</button></div><div class="game-select-label">Artists auswählen <small id="gameArtistCount">0 / 5</small></div><div id="gameArtistPicker" class="game-artist-picker"></div><p class="game-footnote">Alle eigenen Alben und EPs werden geprüft. Ein Release kommt ab 75 % zugeordneten Track-Streams ins Spiel. Der Gesamtwert stammt bevorzugt aus Kworb, sonst aus den bekannten Track-Streams.</p><button class="game-primary" id="startHigherLower">Spiel starten</button><p class="game-status" id="gameSetupStatus"></p></div><div id="higherLowerPlay" class="game-panel" hidden><div class="game-scoreline"><span>HIGHSCORE <b id="gameHighscore">0</b></span><i></i><span>AKTUELL <b id="gameStreak">0</b></span></div><div id="gameCatalogAudit" class="game-catalog-audit" hidden></div><div class="game-versus-grid" id="gameVersusGrid"><article class="game-item" id="gameLeftCard"><div class="game-cover" id="gameLeftCover"></div><div class="game-item-meta"><small id="gameLeftArtist"></small><b id="gameLeftTitle"></b><strong id="gameLeftStreams"></strong><div class="game-left-missing" id="gameLeftMissing" hidden></div></div></article><div class="game-versus">VS</div><article class="game-item" id="gameRightCard"><div class="game-cover" id="gameRightCover"></div><div class="game-item-meta"><small id="gameRightArtist"></small><b id="gameRightTitle"></b><strong id="gameRightStreams">?</strong></div></article></div><div class="game-question" id="gameQuestion">Hat der rechte Release mehr oder weniger Streams?</div><div class="game-answer-buttons"><button type="button" class="game-answer higher" id="guessHigher"><span class="game-chevron-stack" aria-hidden="true"><i></i><i></i></span><b>HIGHER</b><small>Mehr Streams</small></button><button type="button" class="game-answer lower" id="guessLower"><span class="game-chevron-stack down" aria-hidden="true"><i></i><i></i></span><b>LOWER</b><small>Weniger Streams</small></button></div><div id="gameResult" class="game-result" hidden></div><div class="game-bottom-actions"><button class="game-text-btn" id="gamePlayBackToList">Spielauswahl</button><button class="game-text-btn" id="restartHigherLower" hidden>NEUSTART</button><button class="game-text-btn" id="changeGameSetup" hidden>Artists ändern</button></div></div>
 <section class="game-panel" id="tracklistSetup" hidden>
  <div class="game-panel-head"><div><h2>Tracklist Detective</h2><p>Entlarve Fehler in echten Album-Tracklists.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
- <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist und einen Spielmodus.</li><li><b>Song fehlt:</b> Ein Albumtrack fehlt. Suche ihn unten und wähle den richtigen Treffer.</li><li><b>Song ist falsch:</b> Tippe zuerst den falschen Track in der Liste an. Suche danach den Song, der dort wirklich hingehört.</li><li>Für jede richtige Korrektur bekommst du einen Punkt. Deine Bestleistung wird gespeichert.</li></ol><small>Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal. Bei gleichnamigen Songs helfen Artist- und Albumangaben.</small></div>
+ <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist.</li><li>In einer echten Album-Tracklist ist genau ein Song falsch. Tippe den falschen Eintrag an.</li><li>Suche den Albumtrack, der an seine Stelle gehört, und wähle den richtigen Treffer.</li><li>Prüfe deine Antwort. Für jede richtige Korrektur bekommst du einen Punkt.</li></ol><small>Es geht ausschließlich um die Tracklist des Albums – nicht um Streams. Auch Songs ohne verfügbare Streamzahlen können die richtige Lösung sein. Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal.</small></div>
  <label class="game-select-label" for="tracklistArtist">Artist auswählen</label><select class="game-native-select" id="tracklistArtist"></select>
- <div class="game-mode-switch"><button type="button" class="game-mode active" data-track-mode="missing">Song fehlt</button><button type="button" class="game-mode" data-track-mode="wrong">Song ist falsch</button></div>
+ <p class="game-footnote">Ein falscher Song muss durch den tatsächlich fehlenden Albumtrack ersetzt werden.</p>
  <button class="game-primary" id="startTracklist">Spiel starten</button><p class="game-status" id="tracklistSetupStatus"></p>
 </section>
 <section class="game-panel" id="tracklistPlay" hidden>
@@ -1552,7 +1566,7 @@ hlRenderArtistPicker();
 
 const RR_GAME_CACHE_KEY="rr-game-catalog-v1";
 const RR_GAME_PLAYED_KEY="rr-game-played-v1";
-let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="missing",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
+let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
 function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
 function rrShowNewGame(screen,push=true){
  const screens=["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"];
@@ -1647,7 +1661,7 @@ async function rrStartTracklist(){
   const albums=await rrLoadArtistGameCatalog(artist);
   if(albums.length<1)throw Error(rrGameLang("Keine verifizierbaren Album-Tracklists verfügbar. Prüfe später erneut oder wähle einen anderen Artist.","No verifiable album tracklists available. Try again later or choose another artist."));
   rrTrackCatalog=albums.flatMap(album=>album.tracks.map(track=>({...track,artist:album.artist,album:album.name})));
-  rrTrackMode=rrTrackMode||"missing";rrTrackScore=0;rrTrackRound=1;
+  rrTrackMode="wrong";rrTrackScore=0;rrTrackRound=1;
   rrTrackTask=rrNextTrackTask(albums,rrTrackMode,[]);
   if(!rrTrackTask)throw Error(rrGameLang("Keine Aufgaben verfügbar.","No challenges available."));
   rrTrackTask.albums=albums;rrRenderTrackTask();rrShowNewGame("tracklistPlay",true);
@@ -1671,7 +1685,7 @@ async function rrNextTracklist(){
 $("openTracklistDetective").onclick=()=>{rrShowNewGame("tracklistSetup",true);};
 $("startTracklist").onclick=rrStartTracklist;$("submitTracklist").onclick=rrSubmitTracklist;$("nextTracklist").onclick=rrNextTracklist;
 $("tracklistSearch").addEventListener("input",()=>{rrTrackSelectedAnswer=null;$("submitTracklist").disabled=true;rrRenderTrackSuggestions();});
-document.querySelectorAll("[data-track-mode]").forEach(btn=>btn.onclick=()=>{rrTrackMode=btn.dataset.trackMode;document.querySelectorAll("[data-track-mode]").forEach(x=>x.classList.toggle("active",x===btn));});
+
 document.querySelectorAll("[data-newgame-back]").forEach(btn=>btn.onclick=()=>rrBackToGames());
 rrPopulateGameArtists();
 
