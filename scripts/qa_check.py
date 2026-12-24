@@ -12,7 +12,7 @@ def require(condition, message):
 
 # Persistent, artist-scoped, day-scoped song-pair deck.
 for marker in (
-    "rr-hl-pairs-v10:", "function hlLocalDay()", "function hlPairKey(",
+    "rr-hl-pairs-v11:", "function hlLocalDay()", "function hlPairKey(",
     "function hlMarkPairPlayed(", "function hlNextRight(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
     "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
@@ -97,13 +97,13 @@ require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must 
 require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
-require("function hlChooseUnplayedPair()" in html and "recentSongs.has(aid)" in html and "recentSongs.has(bid)" in html, "Both songs must be outside the three-round cooldown")
+require("function hlChooseUnplayedPair()" in html and "for(let cooldown=3;cooldown>=0;cooldown--)" in html and "cooldown===0?[]:(state.recentSongs||[]).slice(-cooldown*2)" in html, "Rotation must prefer three-round freshness and relax safely for small catalogs")
 require("state.recentSongs=state.recentSongs.slice(-6)" in html, "Rotation must remember both songs across three rounds")
 require("candidates.reduce((min,pair)" in html and "Math.min(...pairs.map" not in html, "Large pair pools must not overflow the call stack")
 require('const albumOrEP=type==="album"||verifiedEP;' in html, "Higher or Lower must exclude compilations and unverified multi-track singles")
 require("rrTrackAnswerCatalog" in html and "isFeature:true" in html and "/api/artist-features?artist=" in html, "Feature tracks must be distractors, not valid album answers")
-require("recentSongs.has(aid)" in html and "recentSongs.has(bid)" in html,
-        "both songs must be excluded for the full three-round cooldown")
+require("for(let cooldown=3;cooldown>=0;cooldown--)" in html and "if(candidates.length)break;" in html,
+        "rotation must relax freshness only when no three-round-safe pair remains")
 require("artistPairCounts" in html, "artist-pair balancing counters missing")
 require("let hlGuessInProgress=false;" in html and "if(hlGuessInProgress||hlOver" in html, "Higher or Lower guesses must be single-flight")
 require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Tracklist Detective must prevent duplicate async actions")
