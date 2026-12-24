@@ -47,7 +47,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v27"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v28"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -117,7 +117,7 @@ require("#startTracklist.game-primary{background:#a9d68e!important" in html and 
 # Song Tournament: two modes, exact bracket sizes, verified catalog data and full result path.
 song_tournament = Path("song-tournament.js").read_text(encoding="utf-8")
 for marker in (
-    'VALID_SIZES=[4,8,16,32]',
+    'VALID_SIZES=[4,8,16,32,64]',
     'function isValidSize(value)',
     'function uniqueSongs(songs)',
     'function createTournament(songs,mode,sourceLabel,random)',
@@ -183,10 +183,14 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v27' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v28' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
+require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
+require('stArtistCount).textContent=stSelectedArtists.size+' in song_tournament, "Song Battle artist selection counter must update immediately")
+require('data-st-size="64"' in html and 'VALID_SIZES=[4,8,16,32,64]' in song_tournament, "Song Battle 64-song full-catalog mode missing")
+require('#songTournamentSetup .game-footnote' in html, "Song Battle setup contrast missing")
 require('stSizeAvailability' in html and 'st-size-unavailable' in html, "Song Battle must explain and mark unavailable tournament sizes")
 require('available+" Songs verfügbar' in song_tournament and '(size-available)+" fehlen.' in song_tournament, "Song Battle unavailable sizes must show the exact shortfall")
 require('button.disabled=Boolean(impossible||pending)' in song_tournament, "Song Battle must prevent choosing unavailable sizes")
-require('rap-radar-shell-v27' in sw, "Song Battle size validation must invalidate the app shell cache")
+require('rap-radar-shell-v28' in sw, "Song Battle size validation must invalidate the app shell cache")
