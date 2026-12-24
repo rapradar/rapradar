@@ -224,7 +224,31 @@ header .right{flex-wrap:nowrap;gap:8px}
  #languageToggle,#refresh{width:40px;height:38px;min-width:40px;flex-basis:40px}
 }
 
-/* Tracklist Detective contrast fixes; homepage keeps its established layout. *//* Keep the refresh control fully inside its header pill on narrow screens. */header .right{flex:0 0 auto;min-width:0}#refresh{width:auto!important;min-width:0!important;min-height:38px;flex:0 1 auto!important;padding:8px 10px!important;white-space:nowrap;font-size:12px}#languageToggle{width:42px!important;min-width:42px!important;flex:0 0 42px!important}
+/* Tracklist Detective contrast fixes; restore the original compact homepage tile rhythm. */
+#home .tiles{align-items:stretch}
+#home .tile{box-sizing:border-box;height:132px;min-height:132px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;gap:5px;padding:12px}
+#home .tile>.glyph{flex:0 0 auto;line-height:1;margin:0 0 3px}
+#home .tile>div:not(.glyph){display:flex;flex:1 1 auto;min-height:0;min-width:0;flex-direction:column;justify-content:flex-start;gap:3px}
+#home .tile h2{margin:0;line-height:1.2;min-height:0;font-size:15px}
+#home .tile p{margin:0;min-height:0;line-height:1.3;font-size:10px}
+#home .tile .num{display:block;position:static;inset:auto;transform:none;margin:2px 0 0;line-height:1.2;white-space:normal;overflow-wrap:anywhere;font-size:10px}
+#home .games-tile{height:82px!important;min-height:82px!important;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px!important}
+#home .games-tile-main{display:flex;flex:1;align-items:center;gap:12px;min-width:0}
+#home .games-tile-main>div:last-child{min-width:0}
+#home .games-tile .glyph{margin:0;line-height:1}
+header .right{display:flex;flex:0 0 auto;min-width:max-content;flex-wrap:nowrap;gap:6px;align-items:center}
+#refresh{box-sizing:border-box;width:auto!important;min-width:0!important;max-width:none;min-height:38px;height:38px;flex:0 0 auto!important;display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:0 10px!important;white-space:nowrap;font-size:12px;line-height:1}
+#languageToggle{box-sizing:border-box;width:42px!important;min-width:42px!important;height:38px;flex:0 0 42px!important;padding:0!important}
+@media(max-width:680px){
+ #home .tile{height:132px;min-height:132px;padding:12px}
+ #home .tiles{grid-auto-rows:132px;gap:8px}
+ #home .games-tile{height:82px!important;min-height:82px!important}
+ header{gap:8px}
+ header .logo{min-width:0;gap:8px}
+ header .word{font-size:14px;letter-spacing:.11em}
+ header .sub{font-size:8px;letter-spacing:.1em}
+ #refresh{padding:0 8px!important;font-size:11px}
+}
 #tracklistSetup .game-instructions,#tracklistPlay .game-instructions,#tracklistPlay .game-footnote,#tracklistInstruction{background:#f4f6f8!important;color:#17212b!important;border:1px solid #d5dce3;border-radius:12px;padding:14px;line-height:1.55}#tracklistSetup .game-instructions * ,#tracklistPlay .game-instructions * ,#tracklistInstruction *{color:#17212b!important}#tracklistSetup .game-instructions li,#tracklistPlay .game-instructions li{margin:6px 0}#tracklistGameList .tracklist-row{background:#fff!important;color:#17212b!important;border:1px solid #d5dce3}#tracklistGameList .tracklist-row span{color:#17212b!important}#tracklistGameList .tracklist-row.selected{background:#dbeafe!important;border-color:#2563eb!important;color:#102a43!important}#tracklistSuggestions .tracklist-suggestion{background:#fff!important;color:#17212b!important;border:1px solid #d5dce3}#tracklistSuggestions .tracklist-suggestion small{color:#475569!important}#tracklistPlay .game-result{background:#f4f6f8!important;color:#17212b!important}#tracklistPlay .game-result *{color:#17212b!important}#tracklistPlay .tracklist-row,#tracklistPlay .tracklist-row *{color:#17212b!important}#tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}#tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important}#tracklistPlay label,#tracklistPlay small,#tracklistPlay .track-no{color:#17212b!important}#tracklistPlay .tracklist-row.selected,#tracklistPlay .tracklist-row.selected *{color:#102a43!important}@media(min-width:901px){#tracklistSetup,#tracklistPlay{max-width:900px;margin-inline:auto}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
