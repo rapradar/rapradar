@@ -57,7 +57,7 @@ for marker in (
     'id="openHigherLower"', 'id="openTracklistDetective"', 'id="tracklistSetup"',
     'function rrStartTracklist()', 'function rrSubmitTracklist()', 'function rrNormalizeSong(',
     'function rrEditDistance(', 'id="tracklistSuggestions"',
-    'data-track-mode="missing"', 'data-track-mode="wrong"',
+    'Ein falscher Song muss durch den tatsächlich fehlenden Albumtrack ersetzt werden.',
     'function rrHandleLocalAssistantCommand(',
     'releaseCalendar: raw.releaseCalendar', 'gameStats: raw.gameStats'
 ):
