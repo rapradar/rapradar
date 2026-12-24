@@ -16,7 +16,7 @@ for marker in (
     "function hlMarkPairPlayed(", "function hlUnusedRightCandidates(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
     "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
-    "state.pairs.length>=total", "hlLeft=chosen[0];hlRight=chosen[1]", "hlRight=hlNextRight()"
+    "state.pairs.length>=total", "hlLeft=chosen[0];hlRight=chosen[1]", "if(!hlNextRight())"
 ):
     require(marker in html, "missing song-rotation invariant: " + marker)
 
