@@ -13,7 +13,7 @@ def require(condition, message):
 # Persistent, artist-scoped, day-scoped song-pair deck.
 for marker in (
     "rr-hl-pairs-v10:", "function hlLocalDay()", "function hlPairKey(",
-    "function hlMarkPairPlayed(", "function hlUnusedRightCandidates(",
+    "function hlMarkPairPlayed(", "function hlNextRight(",
     "function hlRotationStats()", "hlMarkPairPlayed(hlLeft,hlRight)",
     "hlRotationStats()", "state.recentRight=state.recentRight.slice(-4)",
     "state.pairs.length>=total", "hlLeft=chosen[0];hlRight=chosen[1]", "if(!hlNextRight())"
