@@ -59,3 +59,12 @@ assert.ok(tournament.includes("window.RRSongTournamentCancel"), "Song Tournament
 console.log("Song Tournament navigation and integration: PASS");
 
 assert.ok(html.includes('if(target!=="games"&&window.RRSongTournamentCancel)window.RRSongTournamentCancel();'), "App navigation must cancel pending tournament feedback");
+
+const tracklistPlayStart=html.indexOf('<section class="game-panel" id="tracklistPlay"');
+const songSetupStart=html.indexOf('<section class="game-panel" id="songTournamentSetup"');
+assert.ok(tracklistPlayStart>=0&&songSetupStart>tracklistPlayStart, "Tracklist and Song Battle panels must both exist");
+assert.ok(html.indexOf("</section>",tracklistPlayStart)<songSetupStart, "Missing Track panel must close before Song Battle starts");
+assert.ok(html.includes('<b>Higher or Lower</b>')&&html.includes('<b>Missing Track</b>')&&html.includes('<b>Song Battle</b>'), "All three game choices must remain visible in the game hub");
+assert.ok(html.includes('id="openSongTournament"')&&html.includes('id="songTournamentPlay"'), "Song Battle entry and play screen must be registered");
+assert.ok(html.includes("SONG BATTLE CHAMPION"), "Song Battle champion label must use the new game name");
+console.log("Three-game hub, independent game panels and Song Battle naming: PASS");
