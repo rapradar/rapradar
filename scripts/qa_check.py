@@ -46,15 +46,15 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v24"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v25"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
 require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
 
-# Current game selection: Higher or Lower + Missing Track + Song Tournament.
+# Current game selection: Higher or Lower + Missing Track + Song Battle.
 for marker in (
-    'id="openHigherLower"', 'id="openTracklistDetective"', 'id="tracklistSetup"',
+    'id="openHigherLower"', 'id="openTracklistDetective"', 'id="openSongTournament"', 'id="tracklistSetup"', 'id="songTournamentSetup"', 'id="songTournamentPlay"',
     'function rrStartTracklist()', 'function rrSubmitTracklist()', 'function rrNormalizeSong(',
     'function rrEditDistance(', 'id="tracklistSuggestions"',
     'Ein falscher Song muss durch den tatsächlich fehlenden Albumtrack ersetzt werden.',
@@ -68,7 +68,7 @@ require('id="concerts"' in html and 'data-open="concerts"' in html,
         "Concerts tile and destination must remain present")
 require('function rrGoBack(' in html and 'rrBackToGames(){if(rrTrackFeedbackTimer){clearTimeout(rrTrackFeedbackTimer);rrTrackFeedbackTimer=null;}rrShowNewGame("gameHome",true);}' in html,
         "previous-page and game-selection navigation missing")
-require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html,
+require('rrShowNewGame("higherLowerPlay",true)' in html and 'rrShowNewGame("tracklistPlay",true)' in html and 'rrShowNewGame("songTournamentPlay",true)' in html,
         "game play screens need browser history entries")
 require("let hlStartInProgress=false;" in html and "if(hlStartInProgress)return;" in html,
         "Higher or Lower start must be re-entry guarded")
