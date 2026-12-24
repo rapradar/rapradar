@@ -35,7 +35,7 @@ assert.ok(html.includes("rrTrackRecentAlbums.slice(-3)"), "Tracklist albums must
 assert.ok(html.includes("rrTrackRecentWrongIds.includes(String(x.id))"), "Tracklist distractors must rotate");
 assert.ok(html.includes("if(hlGuessInProgress||hlOver||!hlLeft||!hlRight)return;"), "Higher or Lower must ignore overlapping guesses");
 
-assert.ok(html.includes("const wrong=alternatives.length?hlShuffle(alternatives)[0]:null;")===false, "Wrong replacement song selection should respect recent distractor cooldown");
+assert.ok(html.includes("let alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist") && html.includes("rrTrackRecentWrongIds.includes(String(x.id))"), "Wrong replacement song selection should respect recent distractor cooldown");
 assert.ok(html.includes("if(rrGameNavigationBusy)return;"), "Game navigation must have a re-entry guard");
 console.log("Navigation, game scope, contrast, language sizing, artist chips and randomized Tracklist tasks: PASS");
 
