@@ -47,7 +47,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v26"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v27"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -183,4 +183,10 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v26' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v27' in sw, "Song Battle update must invalidate the app shell cache")
+
+require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
+require('stSizeAvailability' in html and 'st-size-unavailable' in html, "Song Battle must explain and mark unavailable tournament sizes")
+require('available+" Songs verfügbar' in song_tournament and '(size-available)+" fehlen.' in song_tournament, "Song Battle unavailable sizes must show the exact shortfall")
+require('button.disabled=Boolean(impossible||pending)' in song_tournament, "Song Battle must prevent choosing unavailable sizes")
+require('rap-radar-shell-v27' in sw, "Song Battle size validation must invalidate the app shell cache")
