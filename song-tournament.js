@@ -147,21 +147,23 @@ function initSongTournament(core){
    const primary=credits.length?credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()):!credit.startsWith("feature");
    return Boolean(item.id&&primary&&!credit.startsWith("feature")&&(type==="album"||(includeSingles&&type==="single")));
   });
-  const albums=[];
+  const albums=[];let releaseFailures=0;
   for(let i=0;i<eligible.length;i+=3){
    const batch=await Promise.all(eligible.slice(i,i+3).map(async item=>{
-    const album=await api("/api/album?id="+encodeURIComponent(item.id));
-    const credits=Array.isArray(album.artists)?album.artists:[];
-    const isPrimary=credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase());
-    if(!isPrimary)return null;
-    const tracks=(album.tracks||[]).filter(track=>track.id&&track.name);
-    if(!tracks.length||tracks.length!==Number(album.total_tracks||tracks.length))return null;
-    return {id:item.id,name:item.name,artist:artist,release_date:item.release_date||album.release_date||"",image:item.image||album.image||"",album_type:item.album_type,rr_type:item.rr_type||album.rr_type||"Release",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||credits,album:item.name}))};
+    try{
+     const album=await api("/api/album?id="+encodeURIComponent(item.id));
+     const credits=Array.isArray(album.artists)?album.artists:[];
+     const isPrimary=credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase());
+     if(!isPrimary)return null;
+     const tracks=(album.tracks||[]).filter(track=>track.id&&track.name);
+     if(!tracks.length||tracks.length!==Number(album.total_tracks||tracks.length))return null;
+     return {id:item.id,name:item.name,artist:artist,release_date:item.release_date||album.release_date||"",image:item.image||album.image||"",album_type:item.album_type,rr_type:item.rr_type||album.rr_type||"Release",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||credits,album:item.name}))};
+    }catch(_){releaseFailures++;return null;}
    }));
    albums.push(...batch.filter(Boolean));
   }
   albums.sort((a,b)=>String(b.release_date).localeCompare(String(a.release_date))||a.name.localeCompare(b.name));
-  const complete=data.catalog_complete!==false;
+  const complete=data.catalog_complete!==false&&releaseFailures===0;
   try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:complete,albums:albums}));}catch(_){}
   return {albums:albums,complete:complete};
  }
