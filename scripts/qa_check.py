@@ -100,12 +100,10 @@ require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in ht
 require("function hlChooseUnplayedPair()" in html and "recentSongs.has(aid)" in html and "recentSongs.has(bid)" in html, "Both songs must be outside the three-round cooldown")
 require("state.recentSongs=state.recentSongs.slice(-6)" in html, "Rotation must remember both songs across three rounds")
 require("candidates.reduce((min,pair)" in html and "Math.min(...pairs.map" not in html, "Large pair pools must not overflow the call stack")
-require("const albumOrEP=type===\\"album\\"||verifiedEP;" in html, "Higher or Lower must exclude compilations and unverified multi-track singles")
+require('const albumOrEP=type==="album"||verifiedEP;' in html, "Higher or Lower must exclude compilations and unverified multi-track singles")
 require("rrTrackAnswerCatalog" in html and "isFeature:true" in html and "/api/artist-features?artist=" in html, "Feature tracks must be distractors, not valid album answers")
-require("const fresh=pairs.filter(pair=>!recentSongs.has(String(pair[1].id)))" in html,
-        "four-round recent-song cooldown preference missing")
-require("if(fresh.length)pairs=fresh" in html,
-        "recent-song cooldown must be a preference, not a hard exclusion")
+require("recentSongs.has(aid)" in html and "recentSongs.has(bid)" in html,
+        "both songs must be excluded for the full three-round cooldown")
 require("artistPairCounts" in html, "artist-pair balancing counters missing")
 require("let hlGuessInProgress=false;" in html and "if(hlGuessInProgress||hlOver" in html, "Higher or Lower guesses must be single-flight")
 require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Tracklist Detective must prevent duplicate async actions")
