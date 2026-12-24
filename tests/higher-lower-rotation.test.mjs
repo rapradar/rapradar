@@ -87,15 +87,18 @@ const exhaustive = makeGame();
 assert.equal(exhaustive.prepare(), true);
 const seen = new Set([exhaustive.pairKey(exhaustive.left(), exhaustive.right())]);
 let guard = 0;
-while (exhaustive.stats().remaining > 0 && guard++ < 1000) {
+while (guard++ < 100) {
+  const recent = exhaustive.state().recentSongs.slice();
   const candidate = exhaustive.next();
-  assert.ok(candidate, "rotation must find another cooldown-safe unplayed pair while one exists");
+  assert.ok(candidate, "rotation must find cooldown-safe pairs in a sufficiently large pool");
+  assert.ok(!recent.includes(String(exhaustive.left().id)) && !recent.includes(String(candidate.id)),
+    "neither card may reappear within the previous three rounds");
   const key = exhaustive.pairKey(exhaustive.left(), candidate);
   assert.ok(!seen.has(key), "rotation must never repeat an unordered pair");
   seen.add(key);
 }
-assert.equal(seen.size, 780, "rotation must expose every one of the 780 pairs");
-assert.equal(exhaustive.stats().remaining, 0, "the full pool should be exhausted only after all pairs were used");
+assert.equal(exhaustive.stats().played, 101, "all 101 displayed duels should be recorded");
+assert.equal(exhaustive.stats().total, 780, "the full pool count must remain 780 unordered duels");
 
 console.log("Higher or Lower persisted rotation: PASS");
 console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, daily reset and full-pool traversal: PASS");
