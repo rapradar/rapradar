@@ -62,7 +62,7 @@
 function initSongTournament(core){
  const $=id=>document.getElementById(id);
  if(!$("songTournamentSetup")||typeof api!=="function"||typeof rrShowNewGame!=="function")return;
- let stMode="random",stScope="all",stRandomSize=16,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stCustomSongs=[],stSearchResults=[],stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null;
+ let stMode="random",stScope="all",stRandomSize=16,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stCustomSongs=[],stSearchResults=[],stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
  const validCount=n=>core.isValidSize(n);
  const lang=(de,en)=>typeof rrGameLang==="function"?rrGameLang(de,en):de;
  const escapeText=value=>typeof esc==="function"?esc(value):String(value??"");
@@ -94,6 +94,7 @@ function initSongTournament(core){
   const host=$("stArtistPicker");if(!host)return;
   host.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})).map(name=>'<button type="button" class="st-artist-chip'+(stSelectedArtists.has(name)?" selected":"")+'" data-st-artist="'+escapeText(name)+'" aria-pressed="'+(stSelectedArtists.has(name)?"true":"false")+'">'+escapeText(name)+'</button>').join("");
   host.querySelectorAll("[data-st-artist]").forEach(button=>button.addEventListener("click",()=>{
+   if(stLoading)return;
    const name=button.dataset.stArtist;
    if(stSelectedArtists.has(name))stSelectedArtists.delete(name);else stSelectedArtists.add(name);
    button.classList.toggle("selected",stSelectedArtists.has(name));button.setAttribute("aria-pressed",stSelectedArtists.has(name)?"true":"false");
@@ -117,6 +118,7 @@ function initSongTournament(core){
   if(!stAvailableAlbums.length){host.innerHTML='<p class="st-empty">'+lang("Noch keine Alben geladen.","No albums loaded yet.")+'</p>';return;}
   host.innerHTML=stAvailableAlbums.map((album,index)=>'<button type="button" class="st-album-choice'+(stSelectedAlbums.has(String(album.id))?" selected":"")+'" data-st-album-index="'+index+'"><span class="st-album-art">'+(album.image?'<img src="'+escapeText(album.image)+'" alt="">':'♪')+'</span><span class="st-album-copy"><b>'+escapeText(album.name)+'</b><small>'+escapeText(album.artist)+' · '+album.tracks.length+' '+lang("Songs","songs")+'</small></span><span class="st-album-check">'+(stSelectedAlbums.has(String(album.id))?"✓":"+ ")+'</span></button>').join("");
   host.querySelectorAll("[data-st-album-index]").forEach(button=>button.addEventListener("click",()=>{
+   if(stLoading)return;
    const album=stAvailableAlbums[Number(button.dataset.stAlbumIndex)],id=String(album.id);
    if(stSelectedAlbums.has(id))stSelectedAlbums.delete(id);else stSelectedAlbums.add(id);
    stRenderAlbums();stUpdateRandomButton();
@@ -190,15 +192,17 @@ function initSongTournament(core){
  async function stLoadAlbumChoices(){
   if(!stSelectedArtists.size){stSetStatus("stSetupStatus",lang("Bitte wähle zuerst mindestens einen Artist aus.","Choose at least one artist first."),true);return;}
   if(stLoading)return;
+  const token=++stLoadToken;
   stLoading=true;$("stLoadAlbums").disabled=true;stUpdateRandomButton();stSetStatus("stSetupStatus",lang("Lade verifizierte Alben …","Loading verified albums …"));
   try{
    const result=await stLoadAlbumsForArtists(Array.from(stSelectedArtists),"stSetupStatus",false);
+   if(token!==stLoadToken)return;
    stAvailableAlbums=result.albums;stSelectedAlbums.clear();
    stRenderAlbums();
    if(!stAvailableAlbums.length)throw new Error(lang("Für die ausgewählten Artists wurden keine verifizierten Alben gefunden.","No verified albums were found for the selected artists."));
    stSetStatus("stSetupStatus",result.failed||result.incomplete?lang("Einige Artist-Kataloge waren nicht vollständig verfügbar. Die geladenen Alben werden angezeigt.","Some artist catalogs were not fully available. Loaded albums are shown."):lang("Alben geladen. Du kannst mehrere Releases auswählen.","Albums loaded. You can select multiple releases."));
-  }catch(error){stSetStatus("stSetupStatus",error.message||lang("Alben konnten nicht geladen werden.","Albums could not be loaded."),true);}
-  finally{stLoading=false;$("stLoadAlbums").disabled=stSelectedArtists.size===0;stUpdateRandomButton();}
+  }catch(error){if(token===stLoadToken)stSetStatus("stSetupStatus",error.message||lang("Alben konnten nicht geladen werden.","Albums could not be loaded."),true);}
+  finally{if(token===stLoadToken){stLoading=false;$("stLoadAlbums").disabled=stSelectedArtists.size===0;stUpdateRandomButton();}}
  }
  function stPickVariedSongs(albums,count){
   const buckets=albums.map(album=>({album:album,songs:core.shuffle((album.tracks||[]).map(track=>stTrackFromAlbum(track,album)).filter(track=>track.id&&track.name))})).filter(bucket=>bucket.songs.length);
@@ -228,17 +232,19 @@ function initSongTournament(core){
  }
  async function stStartRandom(){
   if(stLoading||$("stStartRandom").disabled)return;
+  const token=++stLoadToken,targetSize=stRandomSize;
   stLoading=true;$("stStartRandom").disabled=true;$("stStartRandom").textContent=lang("Turnier wird vorbereitet …","Preparing tournament …");
   stSetStatus("stSetupStatus",lang("Wir stellen deinen Songpool zusammen. Das kann beim ersten Laden kurz dauern.","We are building your song pool. The first load may take a little while."));
   try{
    const result=await stBuildRandomPool();
-   if(result.pool.length<stRandomSize)throw new Error(lang("Es sind nur ","Only ")+result.pool.length+lang(" unterschiedliche Songs verfügbar. Wähle eine kleinere Turniergröße oder einen größeren Songpool."," unique songs are available. Choose a smaller tournament size or a larger song pool."));
-   const chosen=stPickVariedSongs(result.albums,stRandomSize);
-   if(chosen.length!==stRandomSize)throw new Error(lang("Es konnten nicht genügend unterschiedliche Songs zusammengestellt werden.","Not enough unique songs could be selected."));
+   if(token!==stLoadToken)return;
+   if(result.pool.length<targetSize)throw new Error(lang("Es sind nur ","Only ")+result.pool.length+lang(" unterschiedliche Songs verfügbar. Wähle eine kleinere Turniergröße oder einen größeren Songpool."," unique songs are available. Choose a smaller tournament size or a larger song pool."));
+   const chosen=stPickVariedSongs(result.albums,targetSize);
+   if(chosen.length!==targetSize)throw new Error(lang("Es konnten nicht genügend unterschiedliche Songs zusammengestellt werden.","Not enough unique songs could be selected."));
    stStartTournament(chosen,"random",result.sourceLabel);
    if(result.failed||result.incomplete)stSetStatus("stPlayNotice",lang("Hinweis: Einige Artist-Kataloge waren nicht vollständig verfügbar; das Turnier nutzt die geladenen verifizierten Songs.","Note: Some artist catalogs were not fully available; this tournament uses the verified songs that loaded."));
-  }catch(error){stSetStatus("stSetupStatus",error.message||lang("Das Turnier konnte nicht vorbereitet werden.","The tournament could not be prepared."),true);}
-  finally{stLoading=false;$("stStartRandom").textContent=lang("Turnier starten","Start tournament");stUpdateRandomButton();}
+  }catch(error){if(token===stLoadToken)stSetStatus("stSetupStatus",error.message||lang("Das Turnier konnte nicht vorbereitet werden.","The tournament could not be prepared."),true);}
+  finally{if(token===stLoadToken){stLoading=false;$("stStartRandom").textContent=lang("Turnier starten","Start tournament");stUpdateRandomButton();}}
  }
  function stRenderCustomSongs(){
   const host=$("stCustomSongList");if(!host)return;
@@ -266,15 +272,17 @@ function initSongTournament(core){
    stCustomSongs.push(song);$("stSongSearch").value="";stSearchResults=[];host.innerHTML="";stSetStatus("stCustomStatus","");stRenderCustomSongs();
   }));
  }
- async function stSearchSongs(){
+ async function stSearchSongs(requestToken){
+  const token=requestToken||++stSearchSequence;
   const query=$("stSongSearch").value.trim();
   if(query.length<2){stSearchResults=[];$("stSearchResults").innerHTML="";return;}
   stSetStatus("stCustomStatus",lang("Suche Songs …","Searching songs …"));
   try{
    const data=await api("/api/search?q="+encodeURIComponent(query));
+   if(token!==stSearchSequence||query!==$("stSongSearch").value.trim())return;
    stSearchResults=(data.tracks||[]).filter(track=>track.id&&track.name).slice(0,8);
    stRenderSearchResults();stSetStatus("stCustomStatus",stSearchResults.length?lang("Song auswählen, um ihn hinzuzufügen.","Select a song to add it."):lang("Keine passenden Songs gefunden.","No matching songs found."));
-  }catch(error){stSetStatus("stCustomStatus",error.message||lang("Die Spotify-Suche ist gerade nicht erreichbar.","Spotify search is currently unavailable."),true);}
+  }catch(error){if(token===stSearchSequence)stSetStatus("stCustomStatus",error.message||lang("Die Spotify-Suche ist gerade nicht erreichbar.","Spotify search is currently unavailable."),true);}
  }
  function stStartTournament(songs,mode,sourceLabel){
   if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}
@@ -349,22 +357,26 @@ function initSongTournament(core){
  }
  function stInit(){
   document.querySelectorAll("[data-st-mode]").forEach(button=>button.addEventListener("click",()=>{
+   if(stLoading)return;
    stMode=button.dataset.stMode;stRenderMode();
   }));
   document.querySelectorAll("[data-st-scope]").forEach(button=>button.addEventListener("click",()=>{
+   if(stLoading)return;
    stScope=button.dataset.stScope;stRenderScope();
   }));
   document.querySelectorAll("[data-st-size]").forEach(button=>button.addEventListener("click",()=>{
+   if(stLoading)return;
    stRandomSize=Number(button.dataset.stSize);stRenderSizes();
   }));
   $("stLoadAlbums").addEventListener("click",stLoadAlbumChoices);
   $("stStartRandom").addEventListener("click",stStartRandom);
   $("stStartCustom").addEventListener("click",stStartCustom);
   $("stSongSearch").addEventListener("input",()=>{
+   const token=++stSearchSequence;
    if(stSearchTimer)clearTimeout(stSearchTimer);
-   stSearchTimer=setTimeout(stSearchSongs,260);
+   stSearchTimer=setTimeout(()=>stSearchSongs(token),260);
   });
-  $("stSongSearch").addEventListener("keydown",event=>{if(event.key==="Enter"){event.preventDefault();if(stSearchTimer)clearTimeout(stSearchTimer);stSearchSongs();}});
+  $("stSongSearch").addEventListener("keydown",event=>{if(event.key==="Enter"){event.preventDefault();if(stSearchTimer)clearTimeout(stSearchTimer);stSearchSongs(++stSearchSequence);}});
   $("stBackToGames").addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();});
   document.querySelectorAll("[data-st-back]").forEach(button=>button.addEventListener("click",()=>{if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}stPickLocked=false;rrBackToGames();}));
   $("stNewTournament").addEventListener("click",stResetSetup);
@@ -373,8 +385,12 @@ function initSongTournament(core){
   stRenderMode();stRenderScope();stRenderArtists();stRenderSizes();stRenderCustomSongs();
  }
  window.RRSongTournamentCancel=function(){
+  stLoadToken++;stSearchSequence++;
+  if(stSearchTimer){clearTimeout(stSearchTimer);stSearchTimer=null;}
   if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}
-  stPickLocked=false;
+  stLoading=false;stPickLocked=false;
+  if($("stStartRandom")){$("stStartRandom").textContent=lang("Turnier starten","Start tournament");stUpdateRandomButton();}
+  if($("stLoadAlbums"))$("stLoadAlbums").disabled=stSelectedArtists.size===0;
   if(stTournament&&!stTournament.champion)stRenderDuel();
  };
  stInit();
