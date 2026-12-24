@@ -183,8 +183,9 @@ function initSongTournament(core){
   const failed=results.filter(item=>item&&item.__error);
   const usable=results.filter(item=>item&&Array.isArray(item.albums));
   const albums=usable.flatMap(item=>item.albums);
+  const uniqueAlbums=Array.from(new Map(albums.map(album=>[String(album.id||album.artist+":"+album.name),album])).values());
   const incomplete=usable.filter(item=>item.complete===false).length;
-  return {albums:albums,failed:failed.length,incomplete:incomplete};
+  return {albums:uniqueAlbums,failed:failed.length,incomplete:incomplete};
  }
  async function stLoadAlbumChoices(){
   if(!stSelectedArtists.size){stSetStatus("stSetupStatus",lang("Bitte wähle zuerst mindestens einen Artist aus.","Choose at least one artist first."),true);return;}
