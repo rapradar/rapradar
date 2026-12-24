@@ -375,6 +375,7 @@ function initSongTournament(core){
  window.RRSongTournamentCancel=function(){
   if(stPickTimer){clearTimeout(stPickTimer);stPickTimer=null;}
   stPickLocked=false;
+  if(stTournament&&!stTournament.champion)stRenderDuel();
  };
  stInit();
 }
