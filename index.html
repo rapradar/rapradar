@@ -1340,7 +1340,7 @@ async function hlLoadAlbumPool(){
   }
   const eligible=catalog.filter(x=>{
    const type=String(x.album_type||"").toLowerCase(),tracks=Number(x.total_tracks)||0,credit=String(x.rr_type||"").toLowerCase();
-   const albumOrEP=type==="album"&&String(row.rr_type||"").toLowerCase()!=="compilation";
+   const albumOrEP=type==="album"||type==="compilation"||(type==="single"&&tracks>=2);
    const artists=Array.isArray(x.artists)?x.artists:[];
    const isPrimary=artists.length?artists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()):!credit.startsWith("feature");
    return x.id&&albumOrEP&&isPrimary&&!credit.startsWith("feature");
