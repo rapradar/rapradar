@@ -281,6 +281,23 @@ header .right{flex-wrap:nowrap;gap:8px}
 #tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}
 #tracklistPlay .tracklist-suggestion small{color:#475569!important}
 #tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important}
+
+/* Final explicit safeguards for the mobile layout and Tracklist Detective. */
+@media(max-width:680px){.tiles{grid-auto-rows:minmax(184px,auto)}}
+#tracklistSetup .game-instructions,#tracklistSetup .game-instructions *{color:#20231f!important}
+#tracklistSetup .game-instructions small{color:#55594f!important}
+#tracklistSetup select#tracklistArtist,
+#tracklistSetup select#tracklistArtist:focus,
+#tracklistSetup select#tracklistArtist:active{
+ background:#fffefa!important;color:#17212b!important;
+ -webkit-text-fill-color:#17212b!important;opacity:1!important;color-scheme:light
+}
+#tracklistSetup select#tracklistArtist option{background:#fffefa!important;color:#17212b!important}
+#tracklistSetup .game-footnote{color:#55594f!important}
+#tracklistPlay .tracklist-row,#tracklistPlay .tracklist-row *{color:#17212b!important}
+#tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}
+#tracklistPlay .tracklist-suggestion small{color:#475569!important}
+#tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important;-webkit-text-fill-color:#17212b!important}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
