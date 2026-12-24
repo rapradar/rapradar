@@ -1774,7 +1774,7 @@ function rrShowNewGame(screen,push=true){
  else{history.replaceState({view:"games",gameScreen:screen},"");}
  currentView="games";
  ["gameHome","higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay"].forEach(id=>{const el=$(id);if(el)el.hidden=true;});
- const target=screens.includes(screen)?screen:"gameHome",el=$(target);if(el)el.hidden=false;
+ const target=screens.includes(screen)?screen:"gameHome",el=$(target);if(target!=="tracklistPlay"&&rrTrackFeedbackTimer){clearTimeout(rrTrackFeedbackTimer);rrTrackFeedbackTimer=null;}if(el)el.hidden=false;
  // Language is applied once at startup and when the user changes it; avoid a full-document walk on every game transition.
  }finally{rrGameNavigationBusy=false;}
 }
