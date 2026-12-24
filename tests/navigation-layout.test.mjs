@@ -34,6 +34,9 @@ assert.ok(html.includes("rrTrackRecentIndexes.slice(-3)"), "Tracklist positions 
 assert.ok(html.includes("rrTrackRecentAlbums.slice(-3)"), "Tracklist albums must rotate across recent rounds");
 assert.ok(html.includes("rrTrackRecentWrongIds.includes(String(x.id))"), "Tracklist distractors must rotate");
 assert.ok(html.includes("if(hlGuessInProgress||hlOver||!hlLeft||!hlRight)return;"), "Higher or Lower must ignore overlapping guesses");
+assert.ok(html.includes("recentSongs.has(aid)") && html.includes("recentSongs.has(bid)"), "Both cards must respect three-round cooldown");
+assert.ok(html.includes("candidates.reduce((min,pair)") && !html.includes("Math.min(...pairs.map"), "Large pair pools must avoid spread-call stack overflow");
+assert.ok(html.includes("rrTrackAnswerCatalog") && html.includes("isFeature:true"), "Feature tracks must not become correct album answers");
 
 assert.ok(html.includes("let alternatives=rrTrackCatalog.filter(x=>x.artist===task.album.artist") && html.includes("rrTrackRecentWrongIds.includes(String(x.id))"), "Wrong replacement song selection should respect recent distractor cooldown");
 assert.ok(html.includes("if(rrGameNavigationBusy)return;"), "Game navigation must have a re-entry guard");
