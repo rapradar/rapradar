@@ -47,7 +47,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v29"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v30"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -129,6 +129,9 @@ for marker in (
     'stPickVariedSongs(result.albums,targetSize,stScope==="all")',
     'artistMap.forEach((buckets,artist)=>artistMap.set(artist,core.shuffle(buckets)))',
     'type==="compilation"',
+    'core.rotateSongs',
+    'rr-song-battle-recent-v1',
+    'stRememberPlayedSongs(songs)',
     'rr-song-tournament-catalog-v2:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'incomplete=result.incomplete',
