@@ -1238,7 +1238,7 @@ function hlMarkPairPlayed(left,right){
  const key=hlPairKey(left,right);if(!key)return;
  const state=hlReadRotation();
  if(!state.pairs.includes(key))state.pairs.push(key);
- state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);state.recentSongs=Array.isArray(state.recentSongs)?state.recentSongs:[];state.recentSongs.push(String(left.id),String(right.id));state.recentSongs=state.recentSongs.slice(-8);
+ state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);state.recentSongs=Array.isArray(state.recentSongs)?state.recentSongs:[];state.recentSongs=state.recentSongs.filter(id=>String(id)!==String(left.id)&&String(id)!==String(right.id));state.recentSongs.push(String(left.id),String(right.id));state.recentSongs=state.recentSongs.slice(-8);
  state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
  state.artistPairCounts=state.artistPairCounts||{};
  const group=hlArtistPairKey(left,right);state.artistPairCounts[group]=(Number(state.artistPairCounts[group])||0)+1;
