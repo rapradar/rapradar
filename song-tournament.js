@@ -198,7 +198,7 @@ function initSongTournament(core){
   await Promise.all(workers);return output;
  }
  async function stLoadArtistTournamentCatalog(artist,includeSingles){
-  const cacheKey="rr-song-tournament-catalog-v2:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
+  const cacheKey="rr-song-tournament-catalog-v3:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
   try{
    const cached=JSON.parse(localStorage.getItem(cacheKey)||"null");
    if(cached?.albums?.length&&cached.complete!==false&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:true};
