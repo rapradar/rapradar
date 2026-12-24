@@ -241,6 +241,8 @@ header .right{flex-wrap:nowrap;gap:8px}
 .game-native-select,#tracklistArtist,.game-native-select:focus,#tracklistArtist:focus{background:#fff!important;color:#17212b!important;-webkit-text-fill-color:#17212b!important;opacity:1!important}
 .game-native-select option,#tracklistArtist option{background:#fff!important;color:#17212b!important}
 #tracklistSetup .game-footnote{color:#c6c8c2!important}
+#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip *{color:#20231f!important;-webkit-text-fill-color:#20231f!important}
+#tracklistPlay .game-score-strip b{color:#17212b!important;-webkit-text-fill-color:#17212b!important}
 #tracklistPlay .tracklist-row,#tracklistPlay .tracklist-row *{color:#17212b!important}
 #tracklistPlay .tracklist-suggestion,#tracklistPlay .tracklist-suggestion *{color:#17212b!important}
 #tracklistPlay input,#tracklistPlay input::placeholder{color:#17212b!important;-webkit-text-fill-color:#17212b!important}
@@ -339,7 +341,7 @@ header .right{flex-wrap:nowrap;gap:8px}
 <section class="game-panel" id="tracklistSetup" hidden>
  <div class="game-panel-head"><div><h2>Tracklist Detective</h2><p>Entlarve Fehler in echten Album-Tracklists.</p></div><button class="game-text-btn" data-newgame-back>Zurück</button></div>
  <div class="game-instructions"><b>So funktioniert's</b><ol><li>Wähle einen Artist.</li><li>In einer echten Album-Tracklist ist genau ein Song falsch. Tippe den falschen Eintrag an.</li><li>Suche den Albumtrack, der an seine Stelle gehört, und wähle den richtigen Treffer.</li><li>Prüfe deine Antwort. Für jede richtige Korrektur bekommst du einen Punkt.</li></ol><small>Es geht ausschließlich um die Tracklist des Albums – nicht um Streams. Auch Songs ohne verfügbare Streamzahlen können die richtige Lösung sein. Groß-/Kleinschreibung und Satzzeichen sind bei der Suche egal.</small></div>
- <label class="game-select-label" for="tracklistArtist">Artist auswählen</label><select class="game-native-select" id="tracklistArtist"></select>
+ <label class="game-select-label" for="tracklistArtistSearch">Artist suchen</label><input class="game-native-select" id="tracklistArtistSearch" type="search" placeholder="Artist eingeben …" autocomplete="off"><label class="game-select-label" for="tracklistArtist">Artist auswählen</label><select class="game-native-select" id="tracklistArtist"></select>
  <p class="game-footnote">Ein falscher Song muss durch den tatsächlich fehlenden Albumtrack ersetzt werden.</p>
  <button class="game-primary" id="startTracklist">Spiel starten</button><p class="game-status" id="tracklistSetupStatus"></p>
 </section>
@@ -702,7 +704,7 @@ async function loadKworbLive(a){
  if(KWORB_STREAMS[a])renderJazeekStreams();
  else host.innerHTML='<div class="release"><div><b>Aktuelle Kworb-Daten werden geladen …</b><small>Automatischer Abruf der verfügbaren Streamdaten.</small></div></div>';
  try{
-  const data=await api("/api/kworb?artistId="+encodeURIComponent(id));
+  const data=await api("/api/kworb?artistId="+encodeURIComponent(id)+(Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""));
   if(!data.songs?.length||!Number(data.total)||!data.updated)throw new Error("Kworb hat keine vollständigen Daten geliefert.");
   const fresh=!data.refreshError&&data.persistence!=="kept_newer_snapshot";
   writeKworbCache(a,{...data,artistId:id,live:fresh});
@@ -1215,7 +1217,7 @@ function hlReadRotation(){
  try{
   const value=JSON.parse(localStorage.getItem(hlRotationKey())||"null");
   if(!value||value.day!==hlLocalDay())return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair:""};
-  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-3):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
+  return {day:value.day,pairs:Array.isArray(value.pairs)?value.pairs.filter(x=>typeof x==="string").slice(-50000):[],recentRight:Array.isArray(value.recentRight)?value.recentRight.map(String).slice(-4):[],artistCounts:value.artistCounts&&typeof value.artistCounts==="object"?value.artistCounts:{},artistPairCounts:value.artistPairCounts&&typeof value.artistPairCounts==="object"?value.artistPairCounts:{},lastPair:String(value.lastPair||"")};
  }catch(_){return {day:hlLocalDay(),pairs:[],recentRight:[],artistCounts:{},artistPairCounts:{},lastPair:""};}
 }
 function hlWriteRotation(state){try{localStorage.setItem(hlRotationKey(),JSON.stringify(state));}catch(_){}}
@@ -1233,7 +1235,7 @@ function hlMarkPairPlayed(left,right){
  const key=hlPairKey(left,right);if(!key)return;
  const state=hlReadRotation();
  if(!state.pairs.includes(key))state.pairs.push(key);
- state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-3);
+ state.recentRight.push(String(right.id));state.recentRight=state.recentRight.slice(-4);
  state.artistCounts=state.artistCounts||{};if(right.artist)state.artistCounts[right.artist]=(Number(state.artistCounts[right.artist])||0)+1;
  state.artistPairCounts=state.artistPairCounts||{};
  const group=hlArtistPairKey(left,right);state.artistPairCounts[group]=(Number(state.artistPairCounts[group])||0)+1;
@@ -1607,7 +1609,7 @@ $("restartHigherLower").onclick=hlRestart;
 $("changeGameSetup").onclick=()=>{if(!hlOver)return;rrShowNewGame("higherLowerSetup",true);};
 hlRenderArtistPicker();
 
-const RR_GAME_CACHE_KEY="rr-game-catalog-v1";
+const RR_GAME_CACHE_KEY="rr-game-catalog-v2";
 const RR_GAME_PLAYED_KEY="rr-game-played-v1";
 let rrTrackCatalog=[],rrTrackTask=null,rrTrackMode="wrong",rrTrackScore=0,rrTrackRound=1,rrTrackSelectedWrong=null,rrTrackSelectedAnswer=null;
 function rrGameLang(de,en){return (localStorage.getItem(RR_LANG_KEY)||"de")==="en"?en:de;}
@@ -1631,6 +1633,16 @@ function rrShowNewGame(screen,push=true){
 function rrBackToGames(){rrShowNewGame("gameHome",true);}
 function rrPopulateGameArtists(){
  const select=$("tracklistArtist");if(select)select.innerHTML=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de")).map(name=>'<option value="'+esc(name)+'">'+esc(name)+'</option>').join("");
+ const search=$("tracklistArtistSearch");
+ if(search&&!search.dataset.bound){
+  search.dataset.bound="1";
+  search.addEventListener("input",()=>{
+   const query=search.value.trim().toLocaleLowerCase("de");
+   if(!select)return;
+   [...select.options].forEach(option=>{option.hidden=!!query&&!option.text.toLocaleLowerCase("de").includes(query);});
+   if(query){const match=[...select.options].find(option=>option.text.toLocaleLowerCase("de").startsWith(query));if(match)select.value=match.value;}
+  });
+ }
 }
 async function rrLoadArtistGameCatalog(artist){
  const key=RR_GAME_CACHE_KEY+":"+artist.toLowerCase();let cached=null;
@@ -1638,17 +1650,23 @@ async function rrLoadArtistGameCatalog(artist){
  if(cached?.albums?.length&&Date.now()-cached.savedAt<7*86400000)return cached.albums;
  const id=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
  const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(id?"&artistId="+encodeURIComponent(id):""));
+ const artistId=String(data.artist?.id||id||"");
  const eligible=(data.items||[]).filter(item=>{
-  const type=String(item.album_type||"").toLowerCase(),tracks=Number(item.total_tracks)||0;
-  return type==="album"||(type==="single"&&tracks>=4&&/ep/i.test(String(item.rr_type||"")));
+  const type=String(item.album_type||"").toLowerCase(),credit=String(item.rr_type||"").toLowerCase();
+  const credits=Array.isArray(item.artists)?item.artists:[];
+  const primary=credits.length?credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase()):!credit.startsWith("feature");
+  return Boolean(item.id&&type==="album"&&primary&&!credit.startsWith("feature"));
  });
  const albums=[];
  for(let i=0;i<eligible.length;i+=3){
   const batch=await Promise.all(eligible.slice(i,i+3).map(async item=>{
    const album=await api("/api/album?id="+encodeURIComponent(item.id));
+   const albumArtists=Array.isArray(album.artists)?album.artists:[];
+   const albumIsPrimary=albumArtists.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase());
+   if(!albumIsPrimary)return null;
    const tracks=(album.tracks||[]).filter(track=>track.id&&track.name);
    if(tracks.length<4||tracks.length!==Number(album.total_tracks||tracks.length))return null;
-   return {id:item.id,name:item.name,artist,release_date:item.release_date||album.release_date||"",image:item.image||album.image||"",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||album.artists||[],album:item.name}))};
+   return {id:item.id,name:item.name,artist,release_date:item.release_date||album.release_date||"",image:item.image||album.image||"",tracks:tracks.map(track=>({id:track.id,name:track.name,artists:track.artists||albumArtists,album:item.name}))};
   }));
   albums.push(...batch.filter(Boolean));
  }
