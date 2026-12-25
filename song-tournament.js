@@ -315,7 +315,12 @@ function initSongTournament(core){
    songs.forEach(song=>seen.add(song.id));
    if(songs.length)artistMap.get(artist).push({album:album,songs:songs});
   });
-  artistMap.forEach((buckets,artist)=>artistMap.set(artist,core.shuffle(buckets)));
+  artistMap.forEach((buckets,artist)=>{
+   const sorted=core.shuffle(buckets).sort((a,b)=>String(a.album.release_date||"").localeCompare(String(b.album.release_date||"")));
+   const balanced=[];let low=0,high=sorted.length-1;
+   while(low<=high){balanced.push(sorted[low++]);if(low<=high)balanced.push(sorted[high--]);}
+   artistMap.set(artist,balanced);
+  });
   const artistNames=core.shuffle(Array.from(artistMap.keys()).filter(name=>artistMap.get(name).some(bucket=>bucket.songs.length)));
   if(requireArtistDiversity){
    const minimum=Math.min(count,8);
@@ -351,7 +356,16 @@ function initSongTournament(core){
    const result=await stBuildRandomPool();
    if(token!==stLoadToken)return;
    if(result.pool.length<targetSize)throw new Error("Es sind nur "+result.pool.length+" eindeutige Teilnehmer verfügbar.");
-   let chosen=core.shuffle(result.pool).slice(0,targetSize);
+   let chosen;
+   if(stScope==="allSingles"||stScope==="artistSingles"){
+    const singles=result.albums.filter(album=>(album.album_type==="single"&&(album.tracks||[]).length===1)||album.album_type==="kworb");
+    chosen=stPickVariedSongs(singles,targetSize,stScope==="allSingles");
+    if(chosen.length<targetSize){
+     const used=new Set(chosen.map(song=>String(song.id)));
+     const fill=core.shuffle(result.pool.filter(song=>!used.has(String(song.id)))).slice(0,targetSize-chosen.length);
+     chosen=chosen.concat(fill);
+    }
+   }else chosen=core.shuffle(result.pool).slice(0,targetSize);
    if(stScope==="artists")chosen=await stMapLimit(chosen,3,async item=>{try{const data=await api("/api/artist-search?artist="+encodeURIComponent(item.name));item.image=(data.matches||[])[0]?.image||"";}catch(_){}return item;});
    if(chosen.length!==targetSize)throw new Error(lang("Es konnten nicht genügend unterschiedliche Songs zusammengestellt werden.","Not enough unique songs could be selected."));
    stStartTournament(chosen,"random",result.sourceLabel);
