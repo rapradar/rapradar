@@ -49,17 +49,15 @@ const checkpoint = async (label) => {
   execFileSync("git", ["config", "user.name", "github-actions[bot]"]);
   execFileSync("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
   execFileSync("git", ["add", OUT]);
-  try {
-    execFileSync("git", ["commit", "-m", "Checkpoint Spotify catalogue: " + label + " [skip ci]"], { stdio: "inherit" });
-    execFileSync("git", ["push", "origin", "HEAD:main"], { stdio: "inherit" });
-    console.log("REMOTE CHECKPOINT SAVED:", label);
-  } catch (e) {
-    // An unchanged snapshot needs no commit; other git errors must fail loudly.
-    if (!String(e?.message || "").includes("Command failed")) throw e;
-    const status = execFileSync("git", ["status", "--porcelain"], { encoding: "utf8" });
-    if (status.trim()) throw e;
+  let hasChanges = true;
+  try { execFileSync("git", ["diff", "--cached", "--quiet"], { stdio: "ignore" }); hasChanges = false; } catch {}
+  if (!hasChanges) {
     console.log("No snapshot changes to commit:", label);
+    return;
   }
+  execFileSync("git", ["commit", "-m", "Checkpoint Spotify catalogue: " + label + " [skip ci]"], { stdio: "inherit" });
+  execFileSync("git", ["push", "origin", "HEAD:main"], { stdio: "inherit" });
+  console.log("REMOTE CHECKPOINT SAVED:", label);
 };
 await save();
 
