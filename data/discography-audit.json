@@ -4667,7 +4667,8 @@
             "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
+          "notes": "Arktide listet das Release am 12.06.2026 als 2-Track-Single. Vollständige Trackliste und Spotify-Track-IDs noch prüfen.",
+          "trackCount": 2
         },
         {
           "title": "Yeah Yeah",
@@ -4689,7 +4690,10 @@
             "https://arktide.com/artist/noe-jr"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
+          "notes": "Spotify listet die Single als 2-Track-Paket (ZEHN, Yeah Yeah); Arktide bestätigt das Veröffentlichungsdatum 20.08.2026. Yeah Yeah erschien separat bereits am 30.07.2026; für Spiele nur einmal als Aufnahme zählen.",
+          "trackCount": 2,
+          "spotifyReleaseId": "03w0SDJWD9VO5nkqFa9PGH",
+          "spotifyReleaseUrl": "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH"
         },
         {
           "title": "Fake Love",
@@ -4699,17 +4703,8 @@
             "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
-        },
-        {
-          "title": "Mhh Mhh",
-          "releaseDate": "2026-11-05",
-          "sourceUrls": [
-            "https://arktide.com/artist/noe-jr",
-            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
-          ],
-          "verificationStatus": "cross_checked",
-          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
+          "notes": "Arktide listet das Release am 01.10.2026 als 3-Track-Single; Apple Music bestätigt die Single-Veröffentlichung mit einem Song. Trackzahl/Versionen noch gegen Spotify auflösen.",
+          "trackCount": 3
         },
         {
           "title": "Familientreffen",
@@ -4720,23 +4715,39 @@
             "https://arktide.com/artist/noe-jr"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
+          "notes": "Arktide listet das Release am 10.12.2026 als Single mit 4 Tracks; Apple Music führt die Single mit 1 Song. Trackzahl/Versionen widersprüchlich und vor Übernahme in die finale Trackliste gegen Spotify auflösen.",
+          "trackCount": 4
         }
       ],
-      "features": [],
+      "features": [
+        {
+          "title": "Mhh Mhh",
+          "date": "2026-11-05",
+          "primaryArtist": "Noé jr",
+          "creditedAs": "Noé jr & Faroon",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr",
+            "https://www.youtube.com/channel/UCBbj95VJATaUqRiK8icgApQ"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Gemeinsame Single von Noé jr und Faroon; als Co-Artist-Veröffentlichung in den Kollaborationen statt als Solo-Single geführt."
+        }
+      ],
       "metrics": {
         "albumCount": 0,
         "epCount": 0,
         "albumTrackCount": 0,
-        "standaloneSingleCount": 10,
-        "featureCount": 0,
+        "standaloneSingleCount": 9,
+        "featureCount": 1,
         "tracksWithoutKworb": 0
       },
       "unresolved": [
         "Kein Album oder EP im aktuell auffindbaren 10-Releases-Katalog; fortlaufend gegen Label-/Streamingkatalog prüfen",
         "Offizielle Single-Releases vollständig mit Tracklisten/Versionsabgleich prüfen",
         "Feature-Auftritte außerhalb eigener Releases noch prüfen",
-        "Exakte Spotify-Track-IDs und Kworb-Zuordnung noch offen"
+        "Exakte Spotify-Track-IDs und Kworb-Zuordnung noch offen",
+        "Tracklisten der mehrteiligen Single-Pakete Familientreffen, Fake Love, ZEHN und Say My Name gegen Spotify final abgleichen",
+        "Spotify-Track-IDs aller Noé-jr-Singles und der Kollaboration Mhh Mhh noch zuordnen"
       ],
       "lastResearchedAt": "2026-12-25"
     },
