@@ -41117,7 +41117,7 @@
           "spotify_url": "https://open.spotify.com/album/2OOkal4shLzrFfb5GOL3vi",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / ON A (feat. Luciano): HTTP 429"
+          "tracklistError": "Luciano / ON A (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1IspgyaPEgZEvvKDT1MCMm",
@@ -41142,7 +41142,7 @@
           "spotify_url": "https://open.spotify.com/album/1IspgyaPEgZEvvKDT1MCMm",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / BAD EYEZ: HTTP 429"
+          "tracklistError": "Luciano / BAD EYEZ: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4tI8E4OxNSugtkatNStIzZ",
@@ -41167,7 +41167,7 @@
           "spotify_url": "https://open.spotify.com/album/4tI8E4OxNSugtkatNStIzZ",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Wings 2.0: HTTP 429"
+          "tracklistError": "Luciano / Wings 2.0: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1cAnLg5kKzJqIIR150vRd1",
@@ -41188,7 +41188,7 @@
           "spotify_url": "https://open.spotify.com/album/1cAnLg5kKzJqIIR150vRd1",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / NICHT WACH: HTTP 429"
+          "tracklistError": "Luciano / NICHT WACH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4jnyzm6bGOLXlBzsOA0wrh",
@@ -41217,7 +41217,7 @@
           "spotify_url": "https://open.spotify.com/album/4jnyzm6bGOLXlBzsOA0wrh",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429"
+          "tracklistError": "Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6CE3VlzX849hzqo8C4ZSKt",
@@ -42334,7 +42334,12 @@
         "Tracklist ELMAS: Luciano / ELMAS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist KIDS FROM THE BLOCK: Luciano / KIDS FROM THE BLOCK: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Melodien: Luciano / Melodien: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist PEPPERMINT: Luciano / PEPPERMINT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist PEPPERMINT: Luciano / PEPPERMINT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist ON A (feat. Luciano): Luciano / ON A (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BAD EYEZ: Luciano / BAD EYEZ: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Wings 2.0: Luciano / Wings 2.0: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist NICHT WACH: Luciano / NICHT WACH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42352,5 +42357,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:05:06.064Z"
+  "updatedAt": "2026-12-25T16:05:14.437Z"
 }
