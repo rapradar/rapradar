@@ -32508,7 +32508,7 @@
           "spotify_url": "https://open.spotify.com/album/08UxOamLMZMoSF0qpGu7Te",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / 100 Schuss: HTTP 429"
+          "tracklistError": "Kalim / 100 Schuss: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3gaUmAg4wUA7znwsVLyWEl",
@@ -32533,7 +32533,7 @@
           "spotify_url": "https://open.spotify.com/album/3gaUmAg4wUA7znwsVLyWEl",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Von vorn: HTTP 429"
+          "tracklistError": "Kalim / Von vorn: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3k1ssfVYXHeNwKGpkd4OVU",
@@ -34179,7 +34179,9 @@
         "Tracklist Odyssee 579: Kalim / Odyssee 579: HTTP 429",
         "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429",
         "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429",
-        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429"
+        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429",
+        "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42190,5 +42192,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:00:27.157Z"
+  "updatedAt": "2026-12-25T16:00:30.499Z"
 }
