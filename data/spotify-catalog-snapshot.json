@@ -44038,7 +44038,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2F0qN01HIyAlTUJw2oYLzS",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / BORN SPINNER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2sOpURo0TdgHpyoQxA67sx",
@@ -44062,7 +44063,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2sOpURo0TdgHpyoQxA67sx",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / 888: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "65ijsTDn3s79szZs096u95",
@@ -44086,7 +44088,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/65ijsTDn3s79szZs096u95",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / REWIND: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7KYwwV8y6KiffiOeIHaIiJ",
@@ -44106,7 +44109,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7KYwwV8y6KiffiOeIHaIiJ",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / TWINS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2THT4i4zVbTvwoF0sLREOH",
@@ -44126,7 +44130,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2THT4i4zVbTvwoF0sLREOH",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / GANGSTAAA (GLS CLASS): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3BELR2rzU6HU14t2cShe3Z",
@@ -45957,7 +45962,12 @@
         "Tracklist vroeg of laat: Reezy / vroeg of laat: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: Reezy / LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist DOCTOR LIVE - RED BULL SYMPHONIC: Reezy / DOCTOR LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist AFTERSHOW LIVE - RED BULL SYMPHONIC: Reezy / AFTERSHOW LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist AFTERSHOW LIVE - RED BULL SYMPHONIC: Reezy / AFTERSHOW LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BORN SPINNER: Reezy / BORN SPINNER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 888: Reezy / 888: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist REWIND: Reezy / REWIND: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TWINS: Reezy / TWINS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist GANGSTAAA (GLS CLASS): Reezy / GANGSTAAA (GLS CLASS): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -45973,5 +45983,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:07:01.774Z"
+  "updatedAt": "2026-12-25T16:07:10.129Z"
 }
