@@ -25,8 +25,8 @@ assert.match(html,/\.game-instructions,\.game-instructions \*\{color:#20231f!imp
 assert.match(html,/@media\(min-width:1100px\)/);
 assert.match(html,/\.wrap\{max-width:1320px/);
 assert.match(html,/#languageToggle,#refresh\{width:42px;height:38px;min-width:42px/);
-assert.match(worker,/Date\.now\(\)-last >= 24\*60\*60\*1000/);
-assert.match(worker,/Date\.now\(\)-lastChecked < 24\*60\*60\*1000/);
+assert.match(worker,/Date\.now\(\)-last >= 48\*60\*60\*1000/);
+assert.match(worker,/Date\.now\(\)-lastChecked < 48\*60\*60\*1000/);
 
 assert.ok(html.includes("rr-game-catalog-v6"), "Tracklist catalog cache must be invalidated");
 assert.ok(html.includes("tracklistArtistPicker"), "Missing Track must use artist chips");
