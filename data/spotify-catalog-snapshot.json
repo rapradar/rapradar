@@ -42384,8 +42384,8 @@
         "Tracklist Banditorinho: Luciano / Banditorinho: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Locosquad präsentiert 12812: Luciano / Locosquad präsentiert 12812: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "started",
-      "status": "started",
+      "primaryStatus": "partial",
+      "status": "partial",
       "artist": {
         "id": "3CJKkU0XuElRT1z8rEtIYg",
         "name": "Luciano",
@@ -42397,8 +42397,8 @@
       },
       "catalogComplete": false,
       "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
+      "primaryRetrievedAt": "2026-12-25T16:06:29.580Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:06:27.054Z"
+  "updatedAt": "2026-12-25T16:06:29.580Z"
 }
