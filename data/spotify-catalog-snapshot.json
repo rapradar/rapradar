@@ -36350,7 +36350,18 @@
       "catalogPages": 7,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T15:23:06.033Z"
+    },
+    {
+      "name": "Sean OK",
+      "spotifyArtistId": "1bsrTaW6CckCpXMVCVRD2y",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Sean OK releases: HTTP 429"
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T15:23:06.033Z"
+  "updatedAt": "2026-12-25T15:23:23.151Z"
 }
