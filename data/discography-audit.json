@@ -18375,16 +18375,119 @@
           ]
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "title": "X Files",
+          "releaseDate": "2013-11-19",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.capitalxtra.com/artists/chris-brown/music/mixtape-the-x-files-stream/",
+            "https://livemixtapes.com/mixtape/chris-brown-x-files",
+            "https://mixtapemonkey.com/825/chris-brown-x-files-ep"
+          ],
+          "notes": "5-Track-Veröffentlichung; Capital XTRA nennt fünf Songs plus Bonus-Track, Streaming-/Mixtape-Kataloge führen die fünf Titel inklusive Fantasy 2. Versionsunterschied zum freien Mixtape vermerkt.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "War for You",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Waiting",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Sweet Caroline (feat. Busta Rhymes)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Love 2 Remember",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Fantasy 2 (feat. Ludacris)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "Royalty International",
+          "releaseDate": "2015-12-25",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://vulpecamusic.com/bands/chris-brown/albums/royalty-international/",
+            "https://www.hotnewhiphop.com/44155-chris-brown-drops-royalty-international-ep-for-fans-outside-of-us-news",
+            "https://thatgrapejuice.net/2015/12/chris-brown-releases-royalty-featuring-new-songs/"
+          ],
+          "notes": "Offizielle 5-Track-EP; Release am 25.12.2015. Tracklist und Future-Feature auf Blue Jeans cross-checked.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Blood on My Hands",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Shattered",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Lonely Dancer",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "The 80s",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Blue Jeans (feat. Future)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
         "albumCount": 19,
-        "epCount": 0,
-        "albumTrackCount": 427,
+        "epCount": 2,
+        "albumTrackCount": 437,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 427
+        "tracksWithoutKworb": 437
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
