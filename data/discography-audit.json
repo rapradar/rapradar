@@ -5573,6 +5573,69 @@
           "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AfyDw_LpMIRr5MDQJf0kUV-iO_VQNEeoPHHchKsMtprewJcsCU92aiafsnel9guk67QO6sgFhrp5Yhr5dWlbUb5Mlw8aCSTXaQT4ulpwZpuT",
           "coverArtSource": "Arktide public artwork image",
           "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AfyDw_LpMIRr5MDQJf0kUV-iO_VQNEeoPHHchKsMtprewJcsCU92aiafsnel9guk67QO6sgFhrp5Yhr5dWlbUb5Mlw8aCSTXaQT4ulpwZpuT"
+        },
+        {
+          "title": "Fallen Angel",
+          "releaseDate": "2025-09-12",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Release date and Yc artist credit listed in Arktide public catalogue. Spotify track ID and Kworb stream total not yet individually matched."
+        },
+        {
+          "title": "MIC CHECK",
+          "releaseDate": "2025-02-06",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Release date and Yc artist credit listed in Arktide public catalogue. Spotify track ID and Kworb stream total not yet individually matched."
+        },
+        {
+          "title": "PAINS MEMORY",
+          "releaseDate": "2025-01-06",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Release date and Yc artist credit listed in Arktide public catalogue. Spotify track ID and Kworb stream total not yet individually matched."
+        },
+        {
+          "title": "ASH €ASH",
+          "releaseDate": "2023-05-27",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Release date and Yc artist credit listed in Arktide public catalogue. Spotify track ID and Kworb stream total not yet individually matched.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AbZIJfzhS41Zp8IQ95B5TbAsZCdznF2xr1XJKU0-XKAYo7CjyyBQTx1Pepwvq5hMUa-47GSXvV7lYJ0JQXgIzGVHWDFoLfvMFGsE9agccrnD",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AbZIJfzhS41Zp8IQ95B5TbAsZCdznF2xr1XJKU0-XKAYo7CjyyBQTx1Pepwvq5hMUa-47GSXvV7lYJ0JQXgIzGVHWDFoLfvMFGsE9agccrnD"
+        },
+        {
+          "title": "Metan",
+          "releaseDate": "2022-05-05",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Release date and Yc artist credit listed in Arktide public catalogue. Spotify track ID and Kworb stream total not yet individually matched.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/Adb8r4Jg1FF9qTbf1P_0UMkeX-MipXAil2LPeJoYsqhElDbBzLrNo3dcUgpcJwTcGsj80Bv8YI2dXFDvO0uK0cpKtfMyPOFWitnTySYhE-JK",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/Adb8r4Jg1FF9qTbf1P_0UMkeX-MipXAil2LPeJoYsqhElDbBzLrNo3dcUgpcJwTcGsj80Bv8YI2dXFDvO0uK0cpKtfMyPOFWitnTySYhE-JK"
+        },
+        {
+          "title": "Don't Cry To Me",
+          "releaseDate": "2022-02-21",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Release date and Yc artist credit listed in Arktide public catalogue. Spotify track ID and Kworb stream total not yet individually matched.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AQJOEYz21ZXPQP0xUMPMWRwuLCrgkoMVJpn9WlBc5w3z1ca4yLXaMdjXslbpkzK-1mFDSWKeSR2lLv7m_XKEhNHGZT5Jep8Whb8XA-8Wmbgd",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AQJOEYz21ZXPQP0xUMPMWRwuLCrgkoMVJpn9WlBc5w3z1ca4yLXaMdjXslbpkzK-1mFDSWKeSR2lLv7m_XKEhNHGZT5Jep8Whb8XA-8Wmbgd"
         }
       ],
       "features": [
@@ -5647,23 +5710,35 @@
           "kworbStatus": "matched_exact_title",
           "kworbSnapshotDate": "2026-11-29",
           "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+        },
+        {
+          "title": "Everytime (feat. YC)",
+          "releaseDate": "2014-02-14",
+          "primaryArtist": "Unresolved",
+          "creditedAs": "YC (guest credit)",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Arktide lists this as a YC guest credit on a DBT Entertainment release. Primary artist and Spotify track ID still need identification; do not treat as verified feature yet."
         }
       ],
       "metrics": {
         "albumCount": 0,
         "epCount": 1,
         "albumTrackCount": 4,
-        "standaloneSingleCount": 18,
-        "featureCount": 4,
+        "standaloneSingleCount": 24,
+        "featureCount": 5,
         "tracksWithoutKworb": 0,
         "tracksWithoutSpotifyId": 0
       },
       "unresolved": [
-        "Complete historical Yc catalogue audit still open: verify releases before 2024 and confirm whether any albums/mixtapes exist.",
         "See Why¿ direct Spotify album ID and direct image file URL not yet captured.",
         "Feature track IDs and source links still open for Fancy Shit, JUST DO IT, MAÑAN and Head n' Shoulders, pt.II.",
         "Check if additional guest appearances exist beyond the four found.",
-        "Ohne dich: Spotify track ID and Kworb total still not resolved; release is dated 17.12.2026."
+        "Ohne dich: Spotify track ID and Kworb total still not resolved; release is dated 17.12.2026.",
+        "Historical YC catalogue still needs deeper verification: Arktide lists FIRST STEP (07.07.2025, 2 tracks), plus older releases and an Everytime (feat. YC) guest credit from 2014; tracklists, exact Spotify IDs, and primary-artist credits remain open.",
+        "Fallen Angel, MIC CHECK, PAINS MEMORY, ASH €ASH, Metan and Don't Cry To Me are now catalogue-listed but still need individual Spotify IDs and Kworb matches."
       ],
       "lastResearchedAt": "2026-12-25"
     },
