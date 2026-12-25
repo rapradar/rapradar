@@ -43530,7 +43530,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4eDmkhKE7xHhe55TWAL2Xc",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / DOCTOR LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2K58HeHNwX6wsHrbgumlWv",
@@ -43553,8 +43554,62 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733fe83e29ce944a4f3b25c2ee",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2K58HeHNwX6wsHrbgumlWv",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "2K58HeHNwX6wsHrbgumlWv",
+            "name": "RAUCH",
+            "release_date": "2025-12-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733fe83e29ce944a4f3b25c2ee",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/2K58HeHNwX6wsHrbgumlWv",
+            "tracks": [
+              {
+                "id": "54hLXHFtrWb9ModG5BrS4V",
+                "name": "RAUCH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/54hLXHFtrWb9ModG5BrS4V"
+              },
+              {
+                "id": "0OqoeY7sJCQ49w8cdpcNOE",
+                "name": "PRESTOS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0OqoeY7sJCQ49w8cdpcNOE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659528
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "6GqkjlZ4tLyye5KyZj9QIN",
@@ -43574,7 +43629,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6GqkjlZ4tLyye5KyZj9QIN",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / AFTERSHOW LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "24Oq72JnkdXeUgxZhKRxFr",
@@ -43593,8 +43649,114 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273f4171b1206a13026cb602187",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/24Oq72JnkdXeUgxZhKRxFr",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "24Oq72JnkdXeUgxZhKRxFr",
+            "name": "NUR DAMIT DU WEISST 2",
+            "release_date": "2025-09-07",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f4171b1206a13026cb602187",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/24Oq72JnkdXeUgxZhKRxFr",
+            "tracks": [
+              {
+                "id": "4M7uBg4aK1rXUgRT6bbJPM",
+                "name": "NIEMALS GEDACHT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4M7uBg4aK1rXUgRT6bbJPM"
+              },
+              {
+                "id": "1d0jmFdEgVZOT0CC0iB3uo",
+                "name": "GELD VERDIEN'",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1d0jmFdEgVZOT0CC0iB3uo"
+              },
+              {
+                "id": "0JR9wiPPlxipHEQKZYAryJ",
+                "name": "WHAT'S HATTNIN",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0JR9wiPPlxipHEQKZYAryJ"
+              },
+              {
+                "id": "6fQdK6jo4Y6sgl9c5xhmN9",
+                "name": "GERVONTA DAVIS",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6fQdK6jo4Y6sgl9c5xhmN9"
+              },
+              {
+                "id": "1ep9CErWbavWATdIDMT1jt",
+                "name": "BIEST",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ep9CErWbavWATdIDMT1jt"
+              },
+              {
+                "id": "6e3nVHgrttflB31Gu0T29H",
+                "name": "OK GARMIN",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6e3nVHgrttflB31Gu0T29H"
+              },
+              {
+                "id": "2vg52YKLsSYVolohvJTgOo",
+                "name": "OBSESSED FREESTYLE",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2vg52YKLsSYVolohvJTgOo"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116476735
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "04p6W318hkCTz3SNUqtsP8",
@@ -43613,8 +43775,246 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27309478ca8b6defe868b5bc32b",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/04p6W318hkCTz3SNUqtsP8",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "04p6W318hkCTz3SNUqtsP8",
+            "name": "BORN SPINNER",
+            "release_date": "2025-08-08",
+            "total_tracks": 17,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27309478ca8b6defe868b5bc32b",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/04p6W318hkCTz3SNUqtsP8",
+            "tracks": [
+              {
+                "id": "2gbTS4lVPP5oZwIyyWHeym",
+                "name": "HIDE & SEEK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gbTS4lVPP5oZwIyyWHeym"
+              },
+              {
+                "id": "1sgBmF3v07mSgGfq1DgCMv",
+                "name": "DALÉ",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1sgBmF3v07mSgGfq1DgCMv"
+              },
+              {
+                "id": "05dqHMKyyfljPXUejy2WoD",
+                "name": "FUNKEL",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/05dqHMKyyfljPXUejy2WoD"
+              },
+              {
+                "id": "04pirMs7PuxxA0oXQl711R",
+                "name": "TWINS",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/04pirMs7PuxxA0oXQl711R"
+              },
+              {
+                "id": "01n0AAFCwna3a3rA5rQbVY",
+                "name": "GANGSTAAA (GLS CLASS)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01n0AAFCwna3a3rA5rQbVY"
+              },
+              {
+                "id": "78TzMoTSRAHzvbPbfq35v6",
+                "name": "SASHIMI",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/78TzMoTSRAHzvbPbfq35v6"
+              },
+              {
+                "id": "0kxMIYW6ykVBDN9R4MFPbi",
+                "name": "TO BE HONEST",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kxMIYW6ykVBDN9R4MFPbi"
+              },
+              {
+                "id": "17xC4jTj1kzw4PhaQyOhUd",
+                "name": "TRAPPER'S LULLABY",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17xC4jTj1kzw4PhaQyOhUd"
+              },
+              {
+                "id": "7eDCvhuP21p1YXAKkChdrU",
+                "name": "KOORDINIEREN",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7eDCvhuP21p1YXAKkChdrU"
+              },
+              {
+                "id": "3yAc2aiDRHPDusNQgJ1YQE",
+                "name": "BORN SPINNER",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "4Xi6LSfFqv26XgP9NKN26U",
+                    "name": "AJ Tracey"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3yAc2aiDRHPDusNQgJ1YQE"
+              },
+              {
+                "id": "4oa3TGxgPA8HNuKN89Umut",
+                "name": "CAUGHT UP",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4oa3TGxgPA8HNuKN89Umut"
+              },
+              {
+                "id": "0erTCOiwn0YiXJjDr6Xw62",
+                "name": "ALLEZ LES BLEUS",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0erTCOiwn0YiXJjDr6Xw62"
+              },
+              {
+                "id": "2hGnCDMArfeHeKCtJKnnL3",
+                "name": "THOUGHTS",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2hGnCDMArfeHeKCtJKnnL3"
+              },
+              {
+                "id": "1nmwQg2NjcDYc7zGuROpzN",
+                "name": "REWIND",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1nmwQg2NjcDYc7zGuROpzN"
+              },
+              {
+                "id": "4iiDhwWGTVWPJhtE4Pbez8",
+                "name": "LIONEL/RICKYS",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4iiDhwWGTVWPJhtE4Pbez8"
+              },
+              {
+                "id": "5wof2kmlRiUWNs13FSro6O",
+                "name": "888",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5wof2kmlRiUWNs13FSro6O"
+              },
+              {
+                "id": "3q3rQNqzfZgWj7CARttj0F",
+                "name": "SABÍA QUE NO",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3q3rQNqzfZgWj7CARttj0F"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116476705
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2F0qN01HIyAlTUJw2oYLzS",
@@ -45555,7 +45955,9 @@
         "Tracklist FABRIZIO ROMANO: Reezy / FABRIZIO ROMANO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist MOODSWINGS LIVE - RED BULL SYMPHONIC: Reezy / MOODSWINGS LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist vroeg of laat: Reezy / vroeg of laat: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: Reezy / LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: Reezy / LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DOCTOR LIVE - RED BULL SYMPHONIC: Reezy / DOCTOR LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist AFTERSHOW LIVE - RED BULL SYMPHONIC: Reezy / AFTERSHOW LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -45571,5 +45973,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:06:53.730Z"
+  "updatedAt": "2026-12-25T16:07:01.774Z"
 }
