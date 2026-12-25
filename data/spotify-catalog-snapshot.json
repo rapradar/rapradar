@@ -47504,7 +47504,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Faroon",
+      "spotifyArtistId": "39KEQQAG9JhIt71g9NEVhh",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Faroon releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:47.560Z"
+  "updatedAt": "2026-12-25T16:09:48.979Z"
 }
