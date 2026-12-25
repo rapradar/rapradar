@@ -1,0 +1,4177 @@
+{
+  "schemaVersion": 2,
+  "source": "RAP RADAR Cloudflare Worker / Spotify Web API",
+  "scope": "Eigene Alben, EP-/Single-Veröffentlichungen, vollständige Tracklisten und Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",
+  "retrievedAt": "2026-12-25T14:51:56.386Z",
+  "phase": "primary_catalogues",
+  "artists": [
+    {
+      "name": "CAVE",
+      "spotifyArtistId": "2LAMcjEMXfL8mWohcAkCF9",
+      "releases": [
+        {
+          "id": "0tGVH4upj7JzP4Ghuktzkf",
+          "name": "DEMO (unzensiert)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-12-24",
+          "release_date_precision": "day",
+          "total_tracks": 19,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27375ca98b0d8b4a3c782bcf3b5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0tGVH4upj7JzP4Ghuktzkf",
+          "tracklist": {
+            "id": "0tGVH4upj7JzP4Ghuktzkf",
+            "name": "DEMO (unzensiert)",
+            "release_date": "2026-12-24",
+            "total_tracks": 19,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27375ca98b0d8b4a3c782bcf3b5",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/0tGVH4upj7JzP4Ghuktzkf",
+            "tracks": [
+              {
+                "id": "7qioJeVj4RTqGHxG4UdgYr",
+                "name": "TOTTI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qioJeVj4RTqGHxG4UdgYr"
+              },
+              {
+                "id": "2zZHyo0Po35g346wpzsMZ8",
+                "name": "3 ENGEL FÜR CAVE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2zZHyo0Po35g346wpzsMZ8"
+              },
+              {
+                "id": "0M6lxxw4cPqGjwmS09T7bO",
+                "name": "STRASSE",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0M6lxxw4cPqGjwmS09T7bO"
+              },
+              {
+                "id": "4IwdbR8B819VwiXvxxfjES",
+                "name": "MARIA",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4IwdbR8B819VwiXvxxfjES"
+              },
+              {
+                "id": "1aYunu7vUL6y3ohM2kjKxP",
+                "name": "MIU MIU",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1aYunu7vUL6y3ohM2kjKxP"
+              },
+              {
+                "id": "3sNePEnlFUTqdJnk1x8QT4",
+                "name": "WÄSCHEKORB",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3sNePEnlFUTqdJnk1x8QT4"
+              },
+              {
+                "id": "1BHQi7ybSJNWKG4KLQfope",
+                "name": "CASA CUBA",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1BHQi7ybSJNWKG4KLQfope"
+              },
+              {
+                "id": "5uo0pB9rXEB0KHs1GCvGNV",
+                "name": "TREPPENHAUS",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5uo0pB9rXEB0KHs1GCvGNV"
+              },
+              {
+                "id": "2qf2W2oJivPOnOAdfmW9mC",
+                "name": "KODEX",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2qf2W2oJivPOnOAdfmW9mC"
+              },
+              {
+                "id": "7BPNaovkIzIxuSg3rvOwsp",
+                "name": "MAHALLE",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7BPNaovkIzIxuSg3rvOwsp"
+              },
+              {
+                "id": "4exfSaEnbDdcOmmY8YKqaI",
+                "name": "LIDSCHATTEN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4exfSaEnbDdcOmmY8YKqaI"
+              },
+              {
+                "id": "61TV4Q5G2JTCz0enIasTLI",
+                "name": "DAMALS",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/61TV4Q5G2JTCz0enIasTLI"
+              },
+              {
+                "id": "1ULmIhhC8wy0MRM7PXk40T",
+                "name": "HAUS MIT BOOT",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ULmIhhC8wy0MRM7PXk40T"
+              },
+              {
+                "id": "3vgDbhj8nSOiaMX0Hnh8So",
+                "name": "ATLET/SUNSET",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3vgDbhj8nSOiaMX0Hnh8So"
+              },
+              {
+                "id": "5U8Pz2xABzq6vN5bem9vAf",
+                "name": "DAYE",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5U8Pz2xABzq6vN5bem9vAf"
+              },
+              {
+                "id": "3LgRXRKj2fmCl2jbfSiau4",
+                "name": "DON CORLEONE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3LgRXRKj2fmCl2jbfSiau4"
+              },
+              {
+                "id": "334Wre3YCk0tns8IjslWJt",
+                "name": "STRASSE - RMX",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "2N3l2KHvPvRPi4qFFoVZuU",
+                    "name": "GANGSTA RALPH"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/334Wre3YCk0tns8IjslWJt"
+              },
+              {
+                "id": "5yRXswfUI7KV3RgfnTKp3o",
+                "name": "ES TUT WEH",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5yRXswfUI7KV3RgfnTKp3o"
+              },
+              {
+                "id": "7z6J8szrWai20U1PVW45Yr",
+                "name": "HAUS MIT BOOT - RMX",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7z6J8szrWai20U1PVW45Yr"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148617018
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "46FWZxUy28ALTvmP2jkBWQ",
+          "name": "DEMO",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-11-06",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b9ff757274cdb9abe36b1393",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/46FWZxUy28ALTvmP2jkBWQ",
+          "tracklist": {
+            "id": "46FWZxUy28ALTvmP2jkBWQ",
+            "name": "DEMO",
+            "release_date": "2026-11-06",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b9ff757274cdb9abe36b1393",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/46FWZxUy28ALTvmP2jkBWQ",
+            "tracks": [
+              {
+                "id": "6gtSNhfLnUpxDm4em9NJsG",
+                "name": "TOTTI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6gtSNhfLnUpxDm4em9NJsG"
+              },
+              {
+                "id": "32P20UBHsg0TzUrocYw3FN",
+                "name": "3 ENGEL FÜR CAVE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/32P20UBHsg0TzUrocYw3FN"
+              },
+              {
+                "id": "2yShQvuuB8WX65Hpq1D3sd",
+                "name": "STRASSE",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2yShQvuuB8WX65Hpq1D3sd"
+              },
+              {
+                "id": "47qvOaFLAQKWIODd7Ko1v4",
+                "name": "MARIA",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/47qvOaFLAQKWIODd7Ko1v4"
+              },
+              {
+                "id": "2ZIlklMg9TE9fpzUyT8dq4",
+                "name": "MIU MIU",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ZIlklMg9TE9fpzUyT8dq4"
+              },
+              {
+                "id": "7faswpsAeg9xGzGwn2sAOM",
+                "name": "WÄSCHEKORB",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7faswpsAeg9xGzGwn2sAOM"
+              },
+              {
+                "id": "1Bl5WQAlH9u6ouyHoKVz8Q",
+                "name": "CASA CUBA",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Bl5WQAlH9u6ouyHoKVz8Q"
+              },
+              {
+                "id": "2gN2vPqFASxKQ8NTTOyMBe",
+                "name": "TREPPENHAUS",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gN2vPqFASxKQ8NTTOyMBe"
+              },
+              {
+                "id": "7dHTi8FBhTeAqKRRfODdoz",
+                "name": "KODEX",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7dHTi8FBhTeAqKRRfODdoz"
+              },
+              {
+                "id": "2bA24AU8sdXIxEerHQdCp9",
+                "name": "MAHALLE",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bA24AU8sdXIxEerHQdCp9"
+              },
+              {
+                "id": "5wvtDD66u6c6EElku4k5MM",
+                "name": "LIDSCHATTEN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5wvtDD66u6c6EElku4k5MM"
+              },
+              {
+                "id": "7EBgCc101B6tFhqhaV1FMA",
+                "name": "DAMALS",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7EBgCc101B6tFhqhaV1FMA"
+              },
+              {
+                "id": "6pI3PP88aTkWCAs3j5ravn",
+                "name": "HAUS MIT BOOT",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6pI3PP88aTkWCAs3j5ravn"
+              },
+              {
+                "id": "79Mn5i7kVatybsD4QINNSd",
+                "name": "ATLET/SUNSET",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/79Mn5i7kVatybsD4QINNSd"
+              },
+              {
+                "id": "4Zn1wvW4hXcqASK5jPS0ZV",
+                "name": "DAYE",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Zn1wvW4hXcqASK5jPS0ZV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148616957
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0bYF25zlNGp6EAzG7jh5Ty",
+          "name": "ATLET/SUNSET",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-05",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739dfff3ef01ec8ef6fc95f7e5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0bYF25zlNGp6EAzG7jh5Ty",
+          "tracklist": {
+            "id": "0bYF25zlNGp6EAzG7jh5Ty",
+            "name": "ATLET/SUNSET",
+            "release_date": "2026-11-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739dfff3ef01ec8ef6fc95f7e5",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/0bYF25zlNGp6EAzG7jh5Ty",
+            "tracks": [
+              {
+                "id": "6oYOuwXY57ufI4QXq22WtH",
+                "name": "ATLET/SUNSET",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6oYOuwXY57ufI4QXq22WtH"
+              },
+              {
+                "id": "3yUCTW3HaQKAZhUOBJ7mwi",
+                "name": "WÄSCHEKORB",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3yUCTW3HaQKAZhUOBJ7mwi"
+              },
+              {
+                "id": "2FB0jeNtHNqayAsAhTMvb7",
+                "name": "STRASSE",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2FB0jeNtHNqayAsAhTMvb7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148616994
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0MEcRq1xOrzforKgusooPP",
+          "name": "WÄSCHEKORB",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-10-16",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735829d9aca66bceda8b3c6900",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0MEcRq1xOrzforKgusooPP",
+          "tracklist": {
+            "id": "0MEcRq1xOrzforKgusooPP",
+            "name": "WÄSCHEKORB",
+            "release_date": "2026-10-16",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735829d9aca66bceda8b3c6900",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/0MEcRq1xOrzforKgusooPP",
+            "tracks": [
+              {
+                "id": "60mVAKu9Yvsixtpvgr3uv4",
+                "name": "WÄSCHEKORB",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/60mVAKu9Yvsixtpvgr3uv4"
+              },
+              {
+                "id": "06HPfPWEBwBxiqSOn1cMjh",
+                "name": "STRASSE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/06HPfPWEBwBxiqSOn1cMjh"
+              },
+              {
+                "id": "1ipWaMNDPuIMVCjbcVZI0L",
+                "name": "MIU MIU",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ipWaMNDPuIMVCjbcVZI0L"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148617580
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6UlpE9Y7MeUoiAJrHh8g7W",
+          "name": "STRASSE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+              "name": "Amo"
+            },
+            {
+              "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+              "name": "Soufian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739fe42f9f596224e8ef8cdbf3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W",
+          "tracklist": {
+            "id": "6UlpE9Y7MeUoiAJrHh8g7W",
+            "name": "STRASSE",
+            "release_date": "2026-09-11",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                "name": "Soufian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739fe42f9f596224e8ef8cdbf3",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/6UlpE9Y7MeUoiAJrHh8g7W",
+            "tracks": [
+              {
+                "id": "7pRWIMEOT4YMZcsm4YMA3G",
+                "name": "STRASSE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7pRWIMEOT4YMZcsm4YMA3G"
+              },
+              {
+                "id": "0Jcv56g7fIEq6qO4Ho9AJM",
+                "name": "MIU MIU",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Jcv56g7fIEq6qO4Ho9AJM"
+              },
+              {
+                "id": "3oymigND6ZxugIZvCYdP1G",
+                "name": "CASA CUBA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3oymigND6ZxugIZvCYdP1G"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148617505
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3okn6amKJwWkBCzKJzB3kU",
+          "name": "MIU MIU",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27313aa2fc6d3ddd6c96d94905f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3okn6amKJwWkBCzKJzB3kU",
+          "tracklist": {
+            "id": "3okn6amKJwWkBCzKJzB3kU",
+            "name": "MIU MIU",
+            "release_date": "2026-08-28",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27313aa2fc6d3ddd6c96d94905f",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/3okn6amKJwWkBCzKJzB3kU",
+            "tracks": [
+              {
+                "id": "2fAhWq0vKKjv2pLDlEqyyu",
+                "name": "MIU MIU",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2fAhWq0vKKjv2pLDlEqyyu"
+              },
+              {
+                "id": "7yY4nkZnrfULPSm5xVeSFh",
+                "name": "TREPPENHAUS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7yY4nkZnrfULPSm5xVeSFh"
+              },
+              {
+                "id": "6IBv3LmJRHlWktssapeQca",
+                "name": "CASA CUBA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IBv3LmJRHlWktssapeQca"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148617602
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "01jh0svzT8sxJuVxgVD1hF",
+          "name": "Juana",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+              "name": "Amo"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27321ce4b82e622457b866ae210",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/01jh0svzT8sxJuVxgVD1hF",
+          "tracklist": {
+            "id": "01jh0svzT8sxJuVxgVD1hF",
+            "name": "Juana",
+            "release_date": "2026-08-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27321ce4b82e622457b866ae210",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/01jh0svzT8sxJuVxgVD1hF",
+            "tracks": [
+              {
+                "id": "1KaGQY8CNpAq1YjLWOxS39",
+                "name": "Juana",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1KaGQY8CNpAq1YjLWOxS39"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148618099
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0h5ukyE86OUY5VHetaxDfa",
+          "name": "TREPPENHAUS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27328aa83f2929280faa0b982bd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0h5ukyE86OUY5VHetaxDfa",
+          "tracklist": {
+            "id": "0h5ukyE86OUY5VHetaxDfa",
+            "name": "TREPPENHAUS",
+            "release_date": "2026-07-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27328aa83f2929280faa0b982bd",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/0h5ukyE86OUY5VHetaxDfa",
+            "tracks": [
+              {
+                "id": "6jeXHjiFqXyx3hhH9hkImP",
+                "name": "TREPPENHAUS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jeXHjiFqXyx3hhH9hkImP"
+              },
+              {
+                "id": "5z2IAE9iNH5Gs7JsU85I4U",
+                "name": "CASA CUBA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5z2IAE9iNH5Gs7JsU85I4U"
+              },
+              {
+                "id": "1v0M98CuCuHuRrbVQCTz56",
+                "name": "HAUS MIT BOOT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1v0M98CuCuHuRrbVQCTz56"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148618186
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4cN1JeGhSjVJ6EnVGeJ7BL",
+          "name": "An Die Wand",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4PUr4W5mWlzMkyVpSiX2ZN",
+              "name": "Makar"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "10zALJfqcWgEaNt8PAtgWl",
+              "name": "KNGZ"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4893213f142da10ae2ea0b4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4cN1JeGhSjVJ6EnVGeJ7BL",
+          "tracklist": {
+            "id": "4cN1JeGhSjVJ6EnVGeJ7BL",
+            "name": "An Die Wand",
+            "release_date": "2026-07-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4PUr4W5mWlzMkyVpSiX2ZN",
+                "name": "Makar"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "10zALJfqcWgEaNt8PAtgWl",
+                "name": "KNGZ"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a4893213f142da10ae2ea0b4",
+            "label": "Mayfaro Ent.",
+            "spotify_url": "https://open.spotify.com/album/4cN1JeGhSjVJ6EnVGeJ7BL",
+            "tracks": [
+              {
+                "id": "5cDBCrKr0PR9qM6uAO0j5l",
+                "name": "An Die Wand",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4PUr4W5mWlzMkyVpSiX2ZN",
+                    "name": "Makar"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "10zALJfqcWgEaNt8PAtgWl",
+                    "name": "KNGZ"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5cDBCrKr0PR9qM6uAO0j5l"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148618255
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3kmJhrjqaY1oLLxwfz4rtK",
+          "name": "MARIA",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732aaccc55c90d095830edb7b0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3kmJhrjqaY1oLLxwfz4rtK",
+          "tracklist": {
+            "id": "3kmJhrjqaY1oLLxwfz4rtK",
+            "name": "MARIA",
+            "release_date": "2026-06-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732aaccc55c90d095830edb7b0",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/3kmJhrjqaY1oLLxwfz4rtK",
+            "tracks": [
+              {
+                "id": "4kasb5PYtJ4qTe8f4JxXnm",
+                "name": "MARIA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4kasb5PYtJ4qTe8f4JxXnm"
+              },
+              {
+                "id": "0Prb1hiG3mW4qS9QvnROFA",
+                "name": "CASA CUBA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Prb1hiG3mW4qS9QvnROFA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148618815
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2orQN4990dgRovs2wtfRvN",
+          "name": "ICH WEISS ES BESSER",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-05-14",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2FyxcdLSH7XqsfJE6Iu0tJ",
+              "name": "Musso"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738c8c25a902638d9ce159b65c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2orQN4990dgRovs2wtfRvN",
+          "tracklist": {
+            "id": "2orQN4990dgRovs2wtfRvN",
+            "name": "ICH WEISS ES BESSER",
+            "release_date": "2026-05-14",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2FyxcdLSH7XqsfJE6Iu0tJ",
+                "name": "Musso"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738c8c25a902638d9ce159b65c",
+            "label": "Super1Records",
+            "spotify_url": "https://open.spotify.com/album/2orQN4990dgRovs2wtfRvN",
+            "tracks": [
+              {
+                "id": "4iKyPIT0aO9N5f9E3CXvum",
+                "name": "ICH WEISS ES BESSER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2FyxcdLSH7XqsfJE6Iu0tJ",
+                    "name": "Musso"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4iKyPIT0aO9N5f9E3CXvum"
+              },
+              {
+                "id": "17nUtvyLH5LthBIPY6jyvH",
+                "name": "EBBASTA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2FyxcdLSH7XqsfJE6Iu0tJ",
+                    "name": "Musso"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17nUtvyLH5LthBIPY6jyvH"
+              },
+              {
+                "id": "7fYNTm2xDzOY4ZcX7IjWIC",
+                "name": "TICKEN",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2FyxcdLSH7XqsfJE6Iu0tJ",
+                    "name": "Musso"
+                  },
+                  {
+                    "id": "3NZPZUWDcJngcu8MuBpT69",
+                    "name": "KARDO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fYNTm2xDzOY4ZcX7IjWIC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148619014
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "096CyB48X0XXSzlY3DzWtM",
+          "name": "CASA CUBA",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-05-08",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+              "name": "Amo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d9b1ce9b5c4d60f4fad38431",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/096CyB48X0XXSzlY3DzWtM",
+          "tracklist": {
+            "id": "096CyB48X0XXSzlY3DzWtM",
+            "name": "CASA CUBA",
+            "release_date": "2026-05-08",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d9b1ce9b5c4d60f4fad38431",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/096CyB48X0XXSzlY3DzWtM",
+            "tracks": [
+              {
+                "id": "3XWKL33NgAJfOmMP8xnu9U",
+                "name": "CASA CUBA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3XWKL33NgAJfOmMP8xnu9U"
+              },
+              {
+                "id": "3q39bxDIUXFLlSyDCA8QEk",
+                "name": "LIDSCHATTEN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3q39bxDIUXFLlSyDCA8QEk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148618778
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "08oKnVAQR676illfZgpYW0",
+          "name": "LIDSCHATTEN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-17",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27379bd7eb75e34344400cd34c1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/08oKnVAQR676illfZgpYW0",
+          "tracklist": {
+            "id": "08oKnVAQR676illfZgpYW0",
+            "name": "LIDSCHATTEN",
+            "release_date": "2026-04-17",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27379bd7eb75e34344400cd34c1",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/08oKnVAQR676illfZgpYW0",
+            "tracks": [
+              {
+                "id": "5JQBSO3RsHgGeViD9skxgu",
+                "name": "LIDSCHATTEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5JQBSO3RsHgGeViD9skxgu"
+              },
+              {
+                "id": "47tHp27z95tYpTNUwZTwfo",
+                "name": "MAHALLE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/47tHp27z95tYpTNUwZTwfo"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148619566
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5WRLZIN6bWlDs72t4cn77W",
+          "name": "MAHALLE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-03-27",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "3GBBxBdoolb0B5YizZq9bF",
+              "name": "Eno"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27375344820dd24b61770017882",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5WRLZIN6bWlDs72t4cn77W",
+          "tracklist": {
+            "id": "5WRLZIN6bWlDs72t4cn77W",
+            "name": "MAHALLE",
+            "release_date": "2026-03-27",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "3GBBxBdoolb0B5YizZq9bF",
+                "name": "Eno"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27375344820dd24b61770017882",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/5WRLZIN6bWlDs72t4cn77W",
+            "tracks": [
+              {
+                "id": "7oAvqaxnc5WEKtmPDEv59s",
+                "name": "MAHALLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7oAvqaxnc5WEKtmPDEv59s"
+              },
+              {
+                "id": "44gbpFRCoUzPJgqCM2dqtu",
+                "name": "HAUS MIT BOOT",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/44gbpFRCoUzPJgqCM2dqtu"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148619538
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1jVb7l0YvazooEGMOn5YpQ",
+          "name": "HAUS MIT BOOT",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-02-13",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738503df2137c867f3a04b77a3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1jVb7l0YvazooEGMOn5YpQ",
+          "tracklist": {
+            "id": "1jVb7l0YvazooEGMOn5YpQ",
+            "name": "HAUS MIT BOOT",
+            "release_date": "2026-02-13",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738503df2137c867f3a04b77a3",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/1jVb7l0YvazooEGMOn5YpQ",
+            "tracks": [
+              {
+                "id": "5LhlFA9WBKwAVWHd6bdpsQ",
+                "name": "HAUS MIT BOOT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5LhlFA9WBKwAVWHd6bdpsQ"
+              },
+              {
+                "id": "7ugtXk9wSTGljWKmdvfOZl",
+                "name": "DAMALS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7ugtXk9wSTGljWKmdvfOZl"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148619544
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6DGimbk8FdewYDVreDfjPC",
+          "name": "Damals",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-01-16",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738ff8efa863c679f92c96f88c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6DGimbk8FdewYDVreDfjPC",
+          "tracklist": {
+            "id": "6DGimbk8FdewYDVreDfjPC",
+            "name": "Damals",
+            "release_date": "2026-01-16",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738ff8efa863c679f92c96f88c",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/6DGimbk8FdewYDVreDfjPC",
+            "tracks": [
+              {
+                "id": "3ZgG3ACSbipGeToRvoSDtW",
+                "name": "DAMALS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ZgG3ACSbipGeToRvoSDtW"
+              },
+              {
+                "id": "4VCRVVzMpx0VHtffVNdKFJ",
+                "name": "DAYE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4VCRVVzMpx0VHtffVNdKFJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148620114
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "77br6lbKOzTQfp6l8tpCjH",
+          "name": "Daye",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-19",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27385e411deb1068b0ab7615c0f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/77br6lbKOzTQfp6l8tpCjH",
+          "tracklist": {
+            "id": "77br6lbKOzTQfp6l8tpCjH",
+            "name": "Daye",
+            "release_date": "2025-12-19",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27385e411deb1068b0ab7615c0f",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/77br6lbKOzTQfp6l8tpCjH",
+            "tracks": [
+              {
+                "id": "7HndCGgtZrP8PVRVt6bOni",
+                "name": "DAYE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7HndCGgtZrP8PVRVt6bOni"
+              },
+              {
+                "id": "20qJz1if1KLSKoTslNmfd9",
+                "name": "KODEX",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/20qJz1if1KLSKoTslNmfd9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148620083
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5IsJ8ba4xlt30iP3XIWmOZ",
+          "name": "Lolo ma Killy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "1kiKJNF8pnlncgTIpoTxAI",
+              "name": "Lord Jko"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aea98ce8261b29d4f3c989dc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5IsJ8ba4xlt30iP3XIWmOZ",
+          "tracklist": {
+            "id": "5IsJ8ba4xlt30iP3XIWmOZ",
+            "name": "Lolo ma Killy",
+            "release_date": "2025-12-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "1kiKJNF8pnlncgTIpoTxAI",
+                "name": "Lord Jko"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aea98ce8261b29d4f3c989dc",
+            "label": "MOONBOYS ENTERTAINMENT/Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/5IsJ8ba4xlt30iP3XIWmOZ",
+            "tracks": [
+              {
+                "id": "2Wp5zmv1lkGFc552gLzrbi",
+                "name": "Lolo ma Killy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "1kiKJNF8pnlncgTIpoTxAI",
+                    "name": "Lord Jko"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Wp5zmv1lkGFc552gLzrbi"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148620112
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7o0nZVcmciQEMApCgzwRkE",
+          "name": "Kodex",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-28",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27324c04b52e3bd4101c520ce9e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7o0nZVcmciQEMApCgzwRkE",
+          "tracklist": {
+            "id": "7o0nZVcmciQEMApCgzwRkE",
+            "name": "Kodex",
+            "release_date": "2025-11-28",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27324c04b52e3bd4101c520ce9e",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/7o0nZVcmciQEMApCgzwRkE",
+            "tracks": [
+              {
+                "id": "4UkBELRYYTMUwyNl5PXSOU",
+                "name": "KODEX",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4UkBELRYYTMUwyNl5PXSOU"
+              },
+              {
+                "id": "2XgGI3UwViCytmPeDbCvjI",
+                "name": "3 ENGEL FÜR CAVE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2XgGI3UwViCytmPeDbCvjI"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148620725
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "36N7FGrmCp2wPRL3DsMlBC",
+          "name": "3 Engel für Cave",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735c50d401fd69478b3ef13471",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/36N7FGrmCp2wPRL3DsMlBC",
+          "tracklist": {
+            "id": "36N7FGrmCp2wPRL3DsMlBC",
+            "name": "3 Engel für Cave",
+            "release_date": "2025-11-07",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c50d401fd69478b3ef13471",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/36N7FGrmCp2wPRL3DsMlBC",
+            "tracks": [
+              {
+                "id": "4nQmittuiFsPeU4nGfXDha",
+                "name": "3 ENGEL FÜR CAVE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4nQmittuiFsPeU4nGfXDha"
+              },
+              {
+                "id": "40qcUo2Tieisz4BOcBbBU9",
+                "name": "TOTTI",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/40qcUo2Tieisz4BOcBbBU9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148620720
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5LRpluutjtYAkZ553lEuMZ",
+          "name": "TOTTI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9ab0f625dd7f85451f2b2f4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5LRpluutjtYAkZ553lEuMZ",
+          "tracklist": {
+            "id": "5LRpluutjtYAkZ553lEuMZ",
+            "name": "TOTTI",
+            "release_date": "2025-09-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a9ab0f625dd7f85451f2b2f4",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/5LRpluutjtYAkZ553lEuMZ",
+            "tracks": [
+              {
+                "id": "5GTbv1MvH7G8k34VzLE83Y",
+                "name": "TOTTI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5GTbv1MvH7G8k34VzLE83Y"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148620734
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4DS1o9VWSi0JGwwNWhWaoW",
+          "name": "Jawline",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1Y5ZPIMVOc1QgWPYnaiBSp",
+              "name": "Azu"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cb6d44d1a5ae1801ffd747ca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4DS1o9VWSi0JGwwNWhWaoW",
+          "tracklist": {
+            "id": "4DS1o9VWSi0JGwwNWhWaoW",
+            "name": "Jawline",
+            "release_date": "2025-08-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1Y5ZPIMVOc1QgWPYnaiBSp",
+                "name": "Azu"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cb6d44d1a5ae1801ffd747ca",
+            "label": "igroovemusic.com",
+            "spotify_url": "https://open.spotify.com/album/4DS1o9VWSi0JGwwNWhWaoW",
+            "tracks": [
+              {
+                "id": "3Un3uRZPuMUtGGsli4mc6d",
+                "name": "Jawline",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1Y5ZPIMVOc1QgWPYnaiBSp",
+                    "name": "Azu"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Un3uRZPuMUtGGsli4mc6d"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621267
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4okq8VAcotLJDbGxq0t9n3",
+          "name": "Draussen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732e6a9612e785c8b8cb094ab4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4okq8VAcotLJDbGxq0t9n3",
+          "tracklist": {
+            "id": "4okq8VAcotLJDbGxq0t9n3",
+            "name": "Draussen",
+            "release_date": "2025-07-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732e6a9612e785c8b8cb094ab4",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/4okq8VAcotLJDbGxq0t9n3",
+            "tracks": [
+              {
+                "id": "5lQkxtXSGA3vSBAXJ3L4OS",
+                "name": "Draussen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5lQkxtXSGA3vSBAXJ3L4OS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621273
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5HDW7xKMxNQ3RBBVZJU3fh",
+          "name": "Tu nicht so",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734c24452cb10c3c697747f7b4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5HDW7xKMxNQ3RBBVZJU3fh",
+          "tracklist": {
+            "id": "5HDW7xKMxNQ3RBBVZJU3fh",
+            "name": "Tu nicht so",
+            "release_date": "2025-07-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734c24452cb10c3c697747f7b4",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5HDW7xKMxNQ3RBBVZJU3fh",
+            "tracks": [
+              {
+                "id": "4cNqXolGnX5KFzofa6ROyJ",
+                "name": "Tu nicht so",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4cNqXolGnX5KFzofa6ROyJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621313
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6bzwssVEcJQByU3Cgkl8gV",
+          "name": "La Ferrari",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "1m1Z3TrGetTWWB8CiQN4S8",
+              "name": "Ego"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "48MK5SlYzMfHwMaBbEoSLs",
+              "name": "Finessim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27312cf22014ac178a79376cfa1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6bzwssVEcJQByU3Cgkl8gV",
+          "tracklist": {
+            "id": "6bzwssVEcJQByU3Cgkl8gV",
+            "name": "La Ferrari",
+            "release_date": "2025-07-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                "name": "Ego"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "48MK5SlYzMfHwMaBbEoSLs",
+                "name": "Finessim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27312cf22014ac178a79376cfa1",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/6bzwssVEcJQByU3Cgkl8gV",
+            "tracks": [
+              {
+                "id": "2gnp4qzvRBK20ETAaNS6nL",
+                "name": "La Ferrari",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "48MK5SlYzMfHwMaBbEoSLs",
+                    "name": "Finessim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gnp4qzvRBK20ETAaNS6nL"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621829
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0JjgpkobeoheJFJJlLtlQe",
+          "name": "Licht aus",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739a653733f740516cfc215075",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0JjgpkobeoheJFJJlLtlQe",
+          "tracklist": {
+            "id": "0JjgpkobeoheJFJJlLtlQe",
+            "name": "Licht aus",
+            "release_date": "2025-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a653733f740516cfc215075",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/0JjgpkobeoheJFJJlLtlQe",
+            "tracks": [
+              {
+                "id": "4ns89MxW1mjwJrjiAUvUgx",
+                "name": "Licht aus",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ns89MxW1mjwJrjiAUvUgx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621999
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "42xCMNfroUw1XitoTxgnkv",
+          "name": "Mi Gna",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "74ENgHSkG8XtMbCALnwQU5",
+              "name": "VS Mosquito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa20b908cd67ce8eaa621045",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/42xCMNfroUw1XitoTxgnkv",
+          "tracklist": {
+            "id": "42xCMNfroUw1XitoTxgnkv",
+            "name": "Mi Gna",
+            "release_date": "2025-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "74ENgHSkG8XtMbCALnwQU5",
+                "name": "VS Mosquito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aa20b908cd67ce8eaa621045",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/42xCMNfroUw1XitoTxgnkv",
+            "tracks": [
+              {
+                "id": "2j1tTK84ymaoSjWOSqVW1l",
+                "name": "Mi Gna",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2j1tTK84ymaoSjWOSqVW1l"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621945
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7wP8vVmdFVm9lQZIaEjNaF",
+          "name": "Rammbock",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c07481d32ad7576619b3dc9b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7wP8vVmdFVm9lQZIaEjNaF",
+          "tracklist": {
+            "id": "7wP8vVmdFVm9lQZIaEjNaF",
+            "name": "Rammbock",
+            "release_date": "2025-06-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c07481d32ad7576619b3dc9b",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/7wP8vVmdFVm9lQZIaEjNaF",
+            "tracks": [
+              {
+                "id": "4OOkphYSdj7Xqd2Tdsm5co",
+                "name": "Rammbock",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4OOkphYSdj7Xqd2Tdsm5co"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148622578
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "60CkyYTpsmvl6cD9ahG0cS",
+          "name": "Leben lang",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "59qNA3x8KEFnzFWINGlkyt",
+              "name": "Der Yavuz"
+            },
+            {
+              "id": "1m1Z3TrGetTWWB8CiQN4S8",
+              "name": "Ego"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27391455e78924bd15999c2e358",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/60CkyYTpsmvl6cD9ahG0cS",
+          "tracklist": {
+            "id": "60CkyYTpsmvl6cD9ahG0cS",
+            "name": "Leben lang",
+            "release_date": "2025-06-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "59qNA3x8KEFnzFWINGlkyt",
+                "name": "Der Yavuz"
+              },
+              {
+                "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                "name": "Ego"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27391455e78924bd15999c2e358",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/60CkyYTpsmvl6cD9ahG0cS",
+            "tracks": [
+              {
+                "id": "0z49o1hePfeHd6HnsJanIQ",
+                "name": "Leben lang",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "59qNA3x8KEFnzFWINGlkyt",
+                    "name": "Der Yavuz"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0z49o1hePfeHd6HnsJanIQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148622562
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4z9mCIK7BShj5uq36Re71a",
+          "name": "Evian",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "1m1Z3TrGetTWWB8CiQN4S8",
+              "name": "Ego"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cfde02a7b1de5bf141526768",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4z9mCIK7BShj5uq36Re71a",
+          "tracklist": {
+            "id": "4z9mCIK7BShj5uq36Re71a",
+            "name": "Evian",
+            "release_date": "2025-06-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                "name": "Ego"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cfde02a7b1de5bf141526768",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/4z9mCIK7BShj5uq36Re71a",
+            "tracks": [
+              {
+                "id": "6g5UKW4eE8Phx5ODs9ZRhv",
+                "name": "Evian",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6g5UKW4eE8Phx5ODs9ZRhv"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148622567
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "32xTsGmgI3jnB0WDCgcQrM",
+          "name": "Wasabi",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "6C9O6bcCet9UvWiEZkAdWP",
+              "name": "Moonseason"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735c4ed0fcbbfff6ad37b4c5dc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/32xTsGmgI3jnB0WDCgcQrM",
+          "tracklist": {
+            "id": "32xTsGmgI3jnB0WDCgcQrM",
+            "name": "Wasabi",
+            "release_date": "2025-05-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "6C9O6bcCet9UvWiEZkAdWP",
+                "name": "Moonseason"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c4ed0fcbbfff6ad37b4c5dc",
+            "label": "MOONBOYS ENT. II/Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/32xTsGmgI3jnB0WDCgcQrM",
+            "tracks": [
+              {
+                "id": "1VFQwGlehEiGzyGTgbmY7Y",
+                "name": "Wasabi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "6C9O6bcCet9UvWiEZkAdWP",
+                    "name": "Moonseason"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VFQwGlehEiGzyGTgbmY7Y"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148623062
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6KuvwXHw3d256VCQkRu2cV",
+          "name": "Ich komme",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736ccdc3f4191da5e4c90e2b70",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6KuvwXHw3d256VCQkRu2cV",
+          "tracklist": {
+            "id": "6KuvwXHw3d256VCQkRu2cV",
+            "name": "Ich komme",
+            "release_date": "2025-05-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736ccdc3f4191da5e4c90e2b70",
+            "label": "Epic/DEMO",
+            "spotify_url": "https://open.spotify.com/album/6KuvwXHw3d256VCQkRu2cV",
+            "tracks": [
+              {
+                "id": "4OsmnwH3DaPNkFqH0dU0eJ",
+                "name": "Ich komme",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4OsmnwH3DaPNkFqH0dU0eJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148623105
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4ljXk2hOMCXdSr8v8CYy1n",
+          "name": "Noch einmal",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731a742baaf7db2d2b736dfba5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4ljXk2hOMCXdSr8v8CYy1n",
+          "tracklist": {
+            "id": "4ljXk2hOMCXdSr8v8CYy1n",
+            "name": "Noch einmal",
+            "release_date": "2025-03-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731a742baaf7db2d2b736dfba5",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/4ljXk2hOMCXdSr8v8CYy1n",
+            "tracks": [
+              {
+                "id": "2BobJij6n0yaSPoH1WlK7Q",
+                "name": "Noch einmal",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2BobJij6n0yaSPoH1WlK7Q"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148623096
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1tujiVC3N59oAeAGw19Hsi",
+          "name": "Paranoia",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c5ca823e2877f9c29d408fb1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1tujiVC3N59oAeAGw19Hsi",
+          "tracklist": {
+            "id": "1tujiVC3N59oAeAGw19Hsi",
+            "name": "Paranoia",
+            "release_date": "2025-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c5ca823e2877f9c29d408fb1",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/1tujiVC3N59oAeAGw19Hsi",
+            "tracks": [
+              {
+                "id": "2QAYQ50ZYN76M5Um4OcKSE",
+                "name": "Paranoia",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2QAYQ50ZYN76M5Um4OcKSE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148623664
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6cCqXDKKmICZLpkrm7TzS1",
+          "name": "ab und zu (feat. Cave, Erda & Infinit)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "0Zd813hYpR0qlSmJt5T8E7",
+              "name": "Erda"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c41f7d0a13601c1312b37b9b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6cCqXDKKmICZLpkrm7TzS1",
+          "tracklist": {
+            "id": "6cCqXDKKmICZLpkrm7TzS1",
+            "name": "ab und zu (feat. Cave, Erda & Infinit)",
+            "release_date": "2025-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "0Zd813hYpR0qlSmJt5T8E7",
+                "name": "Erda"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c41f7d0a13601c1312b37b9b",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/6cCqXDKKmICZLpkrm7TzS1",
+            "tracks": [
+              {
+                "id": "0A1hdBlUePmjqHogLy6Jba",
+                "name": "ab und zu (feat. Cave, Erda & Infinit)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "0Zd813hYpR0qlSmJt5T8E7",
+                    "name": "Erda"
+                  },
+                  {
+                    "id": "3VDh3hIeQKMHrBKDG9oCwj",
+                    "name": "Infinit"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0A1hdBlUePmjqHogLy6Jba"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148623724
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6KqcpBOrnkst3IUi3Fz0UY",
+          "name": "Spanisch",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9e1e0b3572ecceb17dcddcf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6KqcpBOrnkst3IUi3Fz0UY",
+          "tracklist": {
+            "id": "6KqcpBOrnkst3IUi3Fz0UY",
+            "name": "Spanisch",
+            "release_date": "2025-03-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f9e1e0b3572ecceb17dcddcf",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/6KqcpBOrnkst3IUi3Fz0UY",
+            "tracks": [
+              {
+                "id": "3PxqKMOuHB3ikzboWvDcMj",
+                "name": "Spanisch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3PxqKMOuHB3ikzboWvDcMj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148623711
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4tOJowGOVT6HgsvDdOZkKI",
+          "name": "HARLEY QUINN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "1m1Z3TrGetTWWB8CiQN4S8",
+              "name": "Ego"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f87c1ec4adbc10c0f27147f1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4tOJowGOVT6HgsvDdOZkKI",
+          "tracklist": {
+            "id": "4tOJowGOVT6HgsvDdOZkKI",
+            "name": "HARLEY QUINN",
+            "release_date": "2025-03-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                "name": "Ego"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f87c1ec4adbc10c0f27147f1",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/4tOJowGOVT6HgsvDdOZkKI",
+            "tracks": [
+              {
+                "id": "2JkmHRnXGfC6LH0YyO494q",
+                "name": "HARLEY QUINN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2JkmHRnXGfC6LH0YyO494q"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148624359
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0PcbhLylPX3xMdvdUAx9D5",
+          "name": "Easy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "0MXOOWASgeNN1aaFqYzXWS",
+              "name": "ALECO"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273237f2451679d733a5690fb39",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0PcbhLylPX3xMdvdUAx9D5",
+          "tracklist": {
+            "id": "0PcbhLylPX3xMdvdUAx9D5",
+            "name": "Easy",
+            "release_date": "2025-02-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "0MXOOWASgeNN1aaFqYzXWS",
+                "name": "ALECO"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273237f2451679d733a5690fb39",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/0PcbhLylPX3xMdvdUAx9D5",
+            "tracks": [
+              {
+                "id": "3BhkxKCHd50YjxVRtp4d7L",
+                "name": "Easy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0MXOOWASgeNN1aaFqYzXWS",
+                    "name": "ALECO"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3BhkxKCHd50YjxVRtp4d7L"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148624268
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6AjkEUIsAySCtGSUlxEROX",
+          "name": "2L2R",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27360c44e5c2f9ae6d6b42a021a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6AjkEUIsAySCtGSUlxEROX",
+          "tracklist": {
+            "id": "6AjkEUIsAySCtGSUlxEROX",
+            "name": "2L2R",
+            "release_date": "2025-02-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27360c44e5c2f9ae6d6b42a021a",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/6AjkEUIsAySCtGSUlxEROX",
+            "tracks": [
+              {
+                "id": "2VuNyEiEXhGmg1sbAWdVdY",
+                "name": "2L2R",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VuNyEiEXhGmg1sbAWdVdY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148624278
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "11dqdHvwSROl6ISwYZsjXb",
+          "name": "okay",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            },
+            {
+              "id": "74ENgHSkG8XtMbCALnwQU5",
+              "name": "VS Mosquito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a73bc823eaafd56211b6ea66",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/11dqdHvwSROl6ISwYZsjXb",
+          "tracklist": {
+            "id": "11dqdHvwSROl6ISwYZsjXb",
+            "name": "okay",
+            "release_date": "2025-02-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              },
+              {
+                "id": "74ENgHSkG8XtMbCALnwQU5",
+                "name": "VS Mosquito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a73bc823eaafd56211b6ea66",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/11dqdHvwSROl6ISwYZsjXb",
+            "tracks": [
+              {
+                "id": "1aKpbKNLfZfKEhwenEim30",
+                "name": "okay",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1aKpbKNLfZfKEhwenEim30"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148624999
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "25jnZUwjTPKvwWNORvgk91",
+          "name": "Dein Herz Klopft",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27324d377098d0c6c3b8b5cd6b7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/25jnZUwjTPKvwWNORvgk91",
+          "tracklist": {
+            "id": "25jnZUwjTPKvwWNORvgk91",
+            "name": "Dein Herz Klopft",
+            "release_date": "2025-01-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27324d377098d0c6c3b8b5cd6b7",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/25jnZUwjTPKvwWNORvgk91",
+            "tracks": [
+              {
+                "id": "5djUGIQi7i9fHoEgJ4rsG7",
+                "name": "Dein Herz Klopft",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5djUGIQi7i9fHoEgJ4rsG7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148624942
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5RurNN3IIIHtvJdWXHdLxS",
+          "name": "Macarena (feat. JUU, Cave & LeoLaBandit)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "6XMzUDYpIRqxbSUdpXUysl",
+              "name": "JUU"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c0a767576cf6a0b09308611f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5RurNN3IIIHtvJdWXHdLxS",
+          "tracklist": {
+            "id": "5RurNN3IIIHtvJdWXHdLxS",
+            "name": "Macarena (feat. JUU, Cave & LeoLaBandit)",
+            "release_date": "2025-01-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "6XMzUDYpIRqxbSUdpXUysl",
+                "name": "JUU"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c0a767576cf6a0b09308611f",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5RurNN3IIIHtvJdWXHdLxS",
+            "tracks": [
+              {
+                "id": "5ddDAhYmTnw8Lc7kIhUMDa",
+                "name": "Macarena (feat. JUU, Cave & LeoLaBandit)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "6XMzUDYpIRqxbSUdpXUysl",
+                    "name": "JUU"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "7mHe47ruTMBfqIZz4hSWxR",
+                    "name": "LeoLaBandit"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ddDAhYmTnw8Lc7kIhUMDa"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148624927
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7CYjlUZapePTAAX7tbGjzc",
+          "name": "DEMO state of mind",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3oaGNYMn968LbpA1sthjos",
+              "name": "Rap La Rue"
+            },
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d21160f5bc5f24a7da9acef3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7CYjlUZapePTAAX7tbGjzc",
+          "tracklist": {
+            "id": "7CYjlUZapePTAAX7tbGjzc",
+            "name": "DEMO state of mind",
+            "release_date": "2024-09-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d21160f5bc5f24a7da9acef3",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/7CYjlUZapePTAAX7tbGjzc",
+            "tracks": [
+              {
+                "id": "2wjN9hZtPxHwGsEdnduuNY",
+                "name": "DEMO state of mind",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2wjN9hZtPxHwGsEdnduuNY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148625636
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1xmFHPJ7zWocbY6omdHp1z",
+          "name": "Bullensohn",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273190c8212316c34dd183b8c61",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1xmFHPJ7zWocbY6omdHp1z",
+          "tracklist": {
+            "id": "1xmFHPJ7zWocbY6omdHp1z",
+            "name": "Bullensohn",
+            "release_date": "2024-08-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273190c8212316c34dd183b8c61",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/1xmFHPJ7zWocbY6omdHp1z",
+            "tracks": [
+              {
+                "id": "0J1Y8MHsC1Gu5evDtZ0Zjg",
+                "name": "Bullensohn",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0J1Y8MHsC1Gu5evDtZ0Zjg"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148625654
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4NcNtgEO46rZAN3gHKvqxe",
+          "name": "Aperol",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273491003626a061be54d6e01b1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4NcNtgEO46rZAN3gHKvqxe",
+          "tracklist": {
+            "id": "4NcNtgEO46rZAN3gHKvqxe",
+            "name": "Aperol",
+            "release_date": "2024-07-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273491003626a061be54d6e01b1",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/4NcNtgEO46rZAN3gHKvqxe",
+            "tracks": [
+              {
+                "id": "2RjRwqlQXAwgvirrn5uKxB",
+                "name": "Aperol",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2RjRwqlQXAwgvirrn5uKxB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148625600
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1zcHnysL39xYJTYE2xT0Gu",
+          "name": "Carpaccio",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732278823fa8a7da55c34321d1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1zcHnysL39xYJTYE2xT0Gu",
+          "tracklist": {
+            "id": "1zcHnysL39xYJTYE2xT0Gu",
+            "name": "Carpaccio",
+            "release_date": "2024-07-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732278823fa8a7da55c34321d1",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/1zcHnysL39xYJTYE2xT0Gu",
+            "tracks": [
+              {
+                "id": "5JGYFfTSWNOsOXc2e7P9wK",
+                "name": "Carpaccio",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5JGYFfTSWNOsOXc2e7P9wK"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626242
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3MKlwDbCa89nTw3quioHen",
+          "name": "Zwei Euro",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738b0f8435bcff9573987bbcec",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3MKlwDbCa89nTw3quioHen",
+          "tracklist": {
+            "id": "3MKlwDbCa89nTw3quioHen",
+            "name": "Zwei Euro",
+            "release_date": "2024-04-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738b0f8435bcff9573987bbcec",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/3MKlwDbCa89nTw3quioHen",
+            "tracks": [
+              {
+                "id": "41YoTeSEnfXftfY7WJcr7u",
+                "name": "Zwei Euro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/41YoTeSEnfXftfY7WJcr7u"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626183
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5oQ52rOsj0fRm093wvOk6o",
+          "name": "Brandloch",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d9eb2b406aa1cbc40b15f4b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5oQ52rOsj0fRm093wvOk6o",
+          "tracklist": {
+            "id": "5oQ52rOsj0fRm093wvOk6o",
+            "name": "Brandloch",
+            "release_date": "2024-03-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733d9eb2b406aa1cbc40b15f4b",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/5oQ52rOsj0fRm093wvOk6o",
+            "tracks": [
+              {
+                "id": "5HfwwiQN7Nx2pgiGLGNXZ7",
+                "name": "Brandloch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5HfwwiQN7Nx2pgiGLGNXZ7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626261
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7gbQDoLGkzwODBoVdZr84Y",
+          "name": "Abi",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-02-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738d9fdb54f782a3ff7b7449d2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7gbQDoLGkzwODBoVdZr84Y",
+          "tracklist": {
+            "id": "7gbQDoLGkzwODBoVdZr84Y",
+            "name": "Abi",
+            "release_date": "2024-02-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738d9fdb54f782a3ff7b7449d2",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/7gbQDoLGkzwODBoVdZr84Y",
+            "tracks": [
+              {
+                "id": "2RFVGhpyhUES46jjM87xQU",
+                "name": "Abi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2RFVGhpyhUES46jjM87xQU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626773
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0PjRPsizDaFp2qKtVFF1Bd",
+          "name": "Maschine",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733e802bc03caebcddcbfb6250",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0PjRPsizDaFp2qKtVFF1Bd",
+          "tracklist": {
+            "id": "0PjRPsizDaFp2qKtVFF1Bd",
+            "name": "Maschine",
+            "release_date": "2023-12-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733e802bc03caebcddcbfb6250",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/0PjRPsizDaFp2qKtVFF1Bd",
+            "tracks": [
+              {
+                "id": "3r4JM82mfMhNjKzGGgtk6u",
+                "name": "Maschine",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3r4JM82mfMhNjKzGGgtk6u"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626813
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5snFsrwuEqZtOtO53Ytsbc",
+          "name": "Frage Der Zeit",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a7121cd88cfb4048642800e5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5snFsrwuEqZtOtO53Ytsbc",
+          "tracklist": {
+            "id": "5snFsrwuEqZtOtO53Ytsbc",
+            "name": "Frage Der Zeit",
+            "release_date": "2023-12-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a7121cd88cfb4048642800e5",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/5snFsrwuEqZtOtO53Ytsbc",
+            "tracks": [
+              {
+                "id": "7448ab2sWZBlioZSetKqrs",
+                "name": "Frage Der Zeit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7448ab2sWZBlioZSetKqrs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626825
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6AGUJ6qlUApjuW2nWFSbsz",
+          "name": "Atemprobleme",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-11-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d52e0bd2f68aac04deea1cf7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6AGUJ6qlUApjuW2nWFSbsz",
+          "tracklist": {
+            "id": "6AGUJ6qlUApjuW2nWFSbsz",
+            "name": "Atemprobleme",
+            "release_date": "2023-11-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d52e0bd2f68aac04deea1cf7",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/6AGUJ6qlUApjuW2nWFSbsz",
+            "tracks": [
+              {
+                "id": "5xWNFxbVEcVjqS0OQRCdL7",
+                "name": "Atemprobleme",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5xWNFxbVEcVjqS0OQRCdL7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627338
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3QE1pyHRFUQFlIuHUljzYk",
+          "name": "Pure Joints",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-11-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27375c4378fe32629e0b14e8378",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3QE1pyHRFUQFlIuHUljzYk",
+          "tracklist": {
+            "id": "3QE1pyHRFUQFlIuHUljzYk",
+            "name": "Pure Joints",
+            "release_date": "2023-11-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27375c4378fe32629e0b14e8378",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/3QE1pyHRFUQFlIuHUljzYk",
+            "tracks": [
+              {
+                "id": "1rUjj5ssO7GbM8ULS2Ds4h",
+                "name": "Pure Joints",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1rUjj5ssO7GbM8ULS2Ds4h"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627401
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1DilOfj7jYwNmwCe8Wi9gH",
+          "name": "Reisekoffer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2LAMcjEMXfL8mWohcAkCF9",
+              "name": "Cave"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e2ea8259a4b8a02def5f993d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1DilOfj7jYwNmwCe8Wi9gH",
+          "tracklist": {
+            "id": "1DilOfj7jYwNmwCe8Wi9gH",
+            "name": "Reisekoffer",
+            "release_date": "2023-10-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2LAMcjEMXfL8mWohcAkCF9",
+                "name": "Cave"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e2ea8259a4b8a02def5f993d",
+            "label": "DEMO/Ghostbassters",
+            "spotify_url": "https://open.spotify.com/album/1DilOfj7jYwNmwCe8Wi9gH",
+            "tracks": [
+              {
+                "id": "3mO3wINHXEXX0CFUthGCiN",
+                "name": "Reisekoffer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3mO3wINHXEXX0CFUthGCiN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627404
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "complete",
+      "status": "complete",
+      "artist": {
+        "id": "2LAMcjEMXfL8mWohcAkCF9",
+        "name": "Cave",
+        "spotify_url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebed575e57ea1daec3a36ede38",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 6,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T14:52:09.111Z"
+    }
+  ],
+  "updatedAt": "2026-12-25T14:52:09.112Z"
+}
