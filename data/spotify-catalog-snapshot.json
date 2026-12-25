@@ -33099,7 +33099,7 @@
           "spotify_url": "https://open.spotify.com/album/2iHBhYtnofBIwFz7e1guYf",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / GEISTER IN MEIN TRAPHOUSE: HTTP 429"
+          "tracklistError": "Kalim / GEISTER IN MEIN TRAPHOUSE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3xsPQLTi1UWkSSr3d69GjS",
@@ -33124,7 +33124,7 @@
           "spotify_url": "https://open.spotify.com/album/3xsPQLTi1UWkSSr3d69GjS",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Mentalité RMX (feat. KALIM): HTTP 429"
+          "tracklistError": "Kalim / Mentalité RMX (feat. KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0izTm4bKOwFZNYUN1XGFCi",
@@ -33149,7 +33149,7 @@
           "spotify_url": "https://open.spotify.com/album/0izTm4bKOwFZNYUN1XGFCi",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / 16: HTTP 429"
+          "tracklistError": "Kalim / 16: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6bp3WvyOFynXop1YtZX9IL",
@@ -33170,7 +33170,7 @@
           "spotify_url": "https://open.spotify.com/album/6bp3WvyOFynXop1YtZX9IL",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / B2B: HTTP 429"
+          "tracklistError": "Kalim / B2B: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6fJNfOKkhkRoCsnyT5anHF",
@@ -33199,7 +33199,7 @@
           "spotify_url": "https://open.spotify.com/album/6fJNfOKkhkRoCsnyT5anHF",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / TOM BRADY: HTTP 429"
+          "tracklistError": "Kalim / TOM BRADY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7JdL0hc6u3xNElqdbECpdQ",
@@ -34200,7 +34200,12 @@
         "Tracklist BLICKYS: Kalim / BLICKYS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Seit Wann: Kalim / Seit Wann: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist partys, pain & pistolen: Kalim / partys, pain & pistolen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist outside: Kalim / outside: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist outside: Kalim / outside: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist GEISTER IN MEIN TRAPHOUSE: Kalim / GEISTER IN MEIN TRAPHOUSE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Mentalité RMX (feat. KALIM): Kalim / Mentalité RMX (feat. KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 16: Kalim / 16: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist B2B: Kalim / B2B: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TOM BRADY: Kalim / TOM BRADY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42211,5 +42216,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:01:01.817Z"
+  "updatedAt": "2026-12-25T16:01:10.257Z"
 }
