@@ -9409,6 +9409,7 @@
       "releases": [],
       "features": null,
       "errors": [
+        "Katalog: Jamin releases: HTTP 429",
         "Katalog: Jamin releases: HTTP 429"
       ],
       "primaryStatus": "error",
@@ -42186,5 +42187,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:48:55.682Z"
+  "updatedAt": "2026-12-25T15:54:19.433Z"
 }
