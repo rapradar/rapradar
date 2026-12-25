@@ -13603,13 +13603,37 @@
           "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
         }
       ],
-      "features": [],
+      "features": [
+        {
+          "title": "Pt'sco Healing",
+          "releaseDate": "2025-07-11",
+          "primaryArtist": "Gordo, Djy'PT",
+          "creditedAs": "Drake (co-credited artist)",
+          "sourceUrls": [
+            "https://www.beatport.com/release/ptsco-healing/5115482"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Offizieller Beatport-Release führt Drake, Gordo und Djy'PT als Künstler; als externe Kollaboration/Gastauftritt erfasst, nicht als Drake-Solo-Single."
+        },
+        {
+          "title": "Ya Hit",
+          "releaseDate": "2026-11-06",
+          "primaryArtist": "Future",
+          "creditedAs": "Future feat. Drake, Travis Scott & Loe Shimmy",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/ya-hit-feat-drake-travis-scott-loe-shimmy-single/6831506152",
+            "https://pitchfork.com/story/future-drake-and-travis-scott-join-forces-for-ya-hit/"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Future-Single mit offiziellem Drake-Feature; Release-Datum und Credits durch Apple Music und Pitchfork bestätigt."
+        }
+      ],
       "metrics": {
         "albumCount": 19,
         "epCount": 6,
         "albumTrackCount": 346,
         "standaloneSingleCount": 8,
-        "featureCount": 0,
+        "featureCount": 2,
         "tracksWithoutKworb": 346
       },
       "unresolved": [
@@ -13622,7 +13646,7 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null,
+      "lastResearchedAt": "2026-12-25",
       "catalogueLeads": [
         {
           "title": "So Far Gone",
