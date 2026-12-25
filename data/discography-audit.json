@@ -749,7 +749,7 @@
     },
     {
       "name": "Shindy",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -766,13 +766,51 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification.",
+        "Blüte 2 tracklist source found; check full release track count and Spotify release mapping."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Blüte 2",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/release/998c2eaf-f062-42c1-aa03-99cbc7bd1284"
+      ],
+      "tracklistEvidence": [
+        {
+          "release": "Blüte 2",
+          "source": "https://musicbrainz.org/release/998c2eaf-f062-42c1-aa03-99cbc7bd1284",
+          "tracks": [
+            "Runter&Hoch",
+            "Was bisher geschah",
+            "BlütePharma",
+            "1von1",
+            "F**kin' 1",
+            "Throw That Thang",
+            "Don't You Know",
+            "LFDY",
+            "Work Für Mich",
+            "Pimp Sport 2",
+            "His & Hers",
+            "Good Luv",
+            "YMM",
+            "On&On",
+            "Hinter den Kulissen",
+            "40 Tage"
+          ],
+          "status": "tracklist_found_verify_complete_release"
+        }
+      ]
     },
     {
       "name": "Kalim",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -789,9 +827,94 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Sechs Kronen",
+          "year": "2014",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Odyssee 579",
+          "year": "2016",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Thronfolger",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NULL AUF HUNDERT",
+          "year": "2019",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "MVP",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "T.O.T.Y.",
+          "year": "2021",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "B2B",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Partys, Pain & Pistolen",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NUR FÜR MEINE AUGEN",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Free Game",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "D.O.T.Y.",
+          "year": "2022",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "WATCH THE BODY DROP",
+          "year": "2024",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "RIP HELMUT GLOCK",
+          "year": "2024",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/a679c5e3-7e72-4d96-81aa-69b900e9aeef",
+        "https://musicbrainz.org/artist/a679c5e3-7e72-4d96-81aa-69b900e9aeef/releases"
+      ]
     },
     {
       "name": "Lolito",
@@ -1583,7 +1706,7 @@
     },
     {
       "name": "Reezy",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1600,9 +1723,93 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "feueremoji",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "tropfenemoji",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Teenager Forever",
+          "year": "2019",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Weisswein & Heartbreaks",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "LOYALTY OVER LOVE",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Mr. Misunderstood",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Born Spinner",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "RAHEEM",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NUR DAMIT DU WEISST 3",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NUR DAMIT DU WEISST",
+          "year": "2023",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NO ALBUM",
+          "year": "2024",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NUR DAMIT DU WEISST 2",
+          "year": "2025",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "HOT GYAL SUMMER",
+          "year": "2026",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+      ]
     },
     {
       "name": "PaulK",
@@ -1629,7 +1836,7 @@
     },
     {
       "name": "Amo",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1646,13 +1853,37 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Amo aller Amos",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "SSJ",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "SSJ2",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/aaccce5f-37d1-4242-979a-498482685ed7"
+      ]
     },
     {
       "name": "Aymen",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1669,9 +1900,80 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification.",
+        "Two Aymen release tracklists captured; exact release dates, album type, Spotify album IDs and cover links still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Aymen",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "GOLDJUNGE",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/release/403f22d5-51f2-451c-a1dd-e5f9584e8dca",
+        "https://musicbrainz.org/release/7f4eabd0-73e5-4dae-9896-bd8e9fb616a4"
+      ],
+      "tracklistEvidence": [
+        {
+          "release": "Aymen",
+          "source": "https://musicbrainz.org/release/403f22d5-51f2-451c-a1dd-e5f9584e8dca",
+          "tracks": [
+            "Intro",
+            "Lowlife",
+            "Lebenlang",
+            "Dunya",
+            "Marbella Freestyle",
+            "Plug",
+            "Wir sind Stars",
+            "Damals",
+            "Therapie",
+            "Heute mit mir",
+            "Tischtennisplatte",
+            "7 Mann System",
+            "30 mal am Tag",
+            "Capri Sun",
+            "Buge",
+            "Not machte Männer",
+            "Mama",
+            "Kilometerweit",
+            "Alte Schule",
+            "Outro"
+          ],
+          "status": "tracklist_found_release_date_not_confirmed"
+        },
+        {
+          "release": "GOLDJUNGE",
+          "source": "https://musicbrainz.org/release/7f4eabd0-73e5-4dae-9896-bd8e9fb616a4",
+          "tracks": [
+            "Chaba",
+            "Fair",
+            "Kein Limit",
+            "Nürnberg",
+            "Project X",
+            "Wempe",
+            "Wie viele Tränen",
+            "Probleme",
+            "Enemys",
+            "Toni M",
+            "Pateks",
+            "Für dich",
+            "2000 Mails",
+            "Lass sie reden",
+            "Drunk in Love"
+          ],
+          "status": "tracklist_found_release_date_not_confirmed"
+        }
+      ]
     },
     {
       "name": "Nimo",
@@ -2501,7 +2803,7 @@
     },
     {
       "name": "PARTYNEXTDOOR",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -2518,9 +2820,99 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "PARTYNEXTDOOR",
+          "year": "2013",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PARTYNEXTDOOR TWO",
+          "year": "2014",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PARTYNEXTDOOR 3 (P3)",
+          "year": "2016",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Seven Days",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PARTYMOBILE",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PARTYMOBILE (Chopped Not Slopped)",
+          "year": "2023",
+          "type": "album_remix",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PARTYNEXTDOOR 4 (P4)",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "$ome $exy $ongs 4 U",
+          "year": "2025",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PNDCOLOURS",
+          "year": "2014",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "COLOURS",
+          "year": "2017",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "COLOURS 2",
+          "year": "2017",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "PARTYPACK",
+          "year": "2020",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "COLOURS",
+          "year": "2021",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "L o s e M y M i n d",
+          "year": "2024",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/f23ef341-33bd-47c1-b83c-846a78581f05?all=1"
+      ]
     },
     {
       "name": "Chris Brown",
