@@ -45474,7 +45474,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7xeb7QPpnCoNiJd6wW4K6m",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / ITACHI FLOW (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7LvbY0nXDKaLh67P2AXV0B",
@@ -45498,7 +45499,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7LvbY0nXDKaLh67P2AXV0B",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / 2step (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4eBkCsDx9j3H9qW9KvRpMP",
@@ -45522,7 +45524,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4eBkCsDx9j3H9qW9KvRpMP",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Paris (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0VEuh3ku5EpMHrMYuGTSTR",
@@ -45541,8 +45544,198 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273b50f6ec6033e21f196af12cb",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0VEuh3ku5EpMHrMYuGTSTR",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0VEuh3ku5EpMHrMYuGTSTR",
+            "name": "LOYALTY OVER LOVE",
+            "release_date": "2022-04-29",
+            "total_tracks": 13,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b50f6ec6033e21f196af12cb",
+            "label": "Four Music/Two Sides",
+            "spotify_url": "https://open.spotify.com/album/0VEuh3ku5EpMHrMYuGTSTR",
+            "tracks": [
+              {
+                "id": "0ytuNeBYTV7rB7BQ1KVMaO",
+                "name": "KLEINER BROSKI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ytuNeBYTV7rB7BQ1KVMaO"
+              },
+              {
+                "id": "5yVhcpTvQYr4LooQ0dt4l4",
+                "name": "MANCHESTER",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5yVhcpTvQYr4LooQ0dt4l4"
+              },
+              {
+                "id": "5a4BwnoE6D5bRmhMvITk0u",
+                "name": "DILEMMA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5a4BwnoE6D5bRmhMvITk0u"
+              },
+              {
+                "id": "53XQrCu1yvhF7RyqpLuWxy",
+                "name": "NOCH EINMAL",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/53XQrCu1yvhF7RyqpLuWxy"
+              },
+              {
+                "id": "70qTHH9uOgAflbi0BROI9K",
+                "name": "LOYALTY OVER LOVE",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/70qTHH9uOgAflbi0BROI9K"
+              },
+              {
+                "id": "0HA1tuLjIqzDfOAmlqcO4o",
+                "name": "STICKS & SEEDS",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0HA1tuLjIqzDfOAmlqcO4o"
+              },
+              {
+                "id": "3G5xdMYPmILNVnQXJ8DdO6",
+                "name": "BITCH BACK",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3G5xdMYPmILNVnQXJ8DdO6"
+              },
+              {
+                "id": "2nkoFJcWeOJ6WXngWvfStK",
+                "name": "VORSICHT!",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2nkoFJcWeOJ6WXngWvfStK"
+              },
+              {
+                "id": "5dzX9mOWs3SIkq9LcjVMfA",
+                "name": "LASTSCHRIFT",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dzX9mOWs3SIkq9LcjVMfA"
+              },
+              {
+                "id": "01F24uRyIWAkvdUPFpzanr",
+                "name": "ITACHI FLOW",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01F24uRyIWAkvdUPFpzanr"
+              },
+              {
+                "id": "0s3hTAbFlN5ze9NfMudga0",
+                "name": "SORGEN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0s3hTAbFlN5ze9NfMudga0"
+              },
+              {
+                "id": "3b07AqzDt7mP59cfkengQR",
+                "name": "LIFE'S NE B****",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3b07AqzDt7mP59cfkengQR"
+              },
+              {
+                "id": "6lBCs4pyg9kO5GC3Wgc06K",
+                "name": "DIAMONDS AUS AFRIKA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6lBCs4pyg9kO5GC3Wgc06K"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116477382
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "3Q4UvtMtBQV2vlxP7yS0Tz",
@@ -45562,7 +45755,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3Q4UvtMtBQV2vlxP7yS0Tz",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / ITACHI FLOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7rIaWEhgDe2UgpWb5sqir0",
@@ -46419,7 +46613,11 @@
         "Tracklist DOCTOR: Reezy / DOCTOR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist PLAYA'S CIRCLE: Reezy / PLAYA'S CIRCLE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist MOODSWINGS: Reezy / MOODSWINGS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist UBER (feat. reezy): Reezy / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist UBER (feat. reezy): Reezy / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist ITACHI FLOW (DJ JEEZY REMIX): Reezy / ITACHI FLOW (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 2step (feat. reezy): Reezy / 2step (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Paris (feat. Luciano): Reezy / Paris (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist ITACHI FLOW: Reezy / ITACHI FLOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46435,5 +46633,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:16.983Z"
+  "updatedAt": "2026-12-25T16:08:25.235Z"
 }
