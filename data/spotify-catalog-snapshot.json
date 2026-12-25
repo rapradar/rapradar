@@ -47581,7 +47581,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "PARTYNEXTDOOR",
+      "spotifyArtistId": "2HPaUgqeutzr3jx5a9WyDV",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: PARTYNEXTDOOR releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:58.207Z"
+  "updatedAt": "2026-12-25T16:09:59.676Z"
 }
