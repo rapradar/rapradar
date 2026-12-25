@@ -37937,7 +37937,8 @@
       "releases": [],
       "features": null,
       "errors": [
-        "Katalog: Thizzy52 releases: HTTP 429"
+        "Katalog: Thizzy52 releases: HTTP 429",
+        "Katalog: Thizzy52 releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "error",
       "status": "error"
@@ -42306,5 +42307,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:47.726Z"
+  "updatedAt": "2026-12-25T16:03:49.379Z"
 }
