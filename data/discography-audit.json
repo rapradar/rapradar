@@ -12464,52 +12464,587 @@
               "kworbStatus": "not_matched"
             }
           ]
-        }
-      ],
-      "eps": [],
-      "standaloneSingles": [],
-      "features": [],
-      "metrics": {
-        "albumCount": 1,
-        "epCount": 0,
-        "albumTrackCount": 15,
-        "standaloneSingleCount": 0,
-        "featureCount": 0,
-        "tracksWithoutKworb": 15
-      },
-      "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited",
-        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification."
-      ],
-      "lastResearchedAt": null,
-      "catalogueLeads": [
+        },
         {
           "title": "PARTYNEXTDOOR",
-          "year": "2013",
+          "releaseDate": "2013-07-01",
           "type": "album",
-          "tracklistStatus": "not_retrieved"
+          "spotifyAlbumId": "3HAkHqZtXoyEH0Whnamswu",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/3HAkHqZtXoyEH0Whnamswu",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 10,
+          "sourceUrls": [
+            "https://open.spotify.com/album/3HAkHqZtXoyEH0Whnamswu",
+            "https://www.apple.com/"
+          ],
+          "notes": "Spotify album page confirms album ID, 10-track sequence and 1 July 2013 release. Tracklist cross-checked with contemporary release coverage. Spotify track IDs and Kworb matches still open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Welcome to the Party",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Wild Bitches",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Relax with Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Right Now",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Make a Mil",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Break from Toronto",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "TBH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Wus Good / Curious",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Over Here (feat. Drake)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Ballin'",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         },
         {
           "title": "PARTYNEXTDOOR TWO",
-          "year": "2014",
+          "releaseDate": "2014-07-29",
           "type": "album",
-          "tracklistStatus": "not_retrieved"
+          "spotifyAlbumId": "52SPzTxOUOS996NCHoGN0r",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/52SPzTxOUOS996NCHoGN0r",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 12,
+          "sourceUrls": [
+            "https://open.spotify.com/album/52SPzTxOUOS996NCHoGN0r",
+            "https://www.chartoo.com/apple-music/album/6814096442-partynextdoor-two"
+          ],
+          "notes": "Spotify release page confirms album ID, 12 tracks and 29 July 2014 date; Apple Music catalogue independently confirms track sequence. Spotify track IDs and Kworb matches still open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "East Liberty",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "SLS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Sex on the Beach",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Her Way",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Belong to the City",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Grown Woman",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "FWU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Recognize (feat. Drake)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Options",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Thirsty",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Bout It",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Muse",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         },
         {
           "title": "PARTYNEXTDOOR 3 (P3)",
-          "year": "2016",
+          "releaseDate": "2016-08-12",
           "type": "album",
-          "tracklistStatus": "not_retrieved"
+          "spotifyAlbumId": "0SHNfOiseNhplHWDy2PRrB",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/0SHNfOiseNhplHWDy2PRrB",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 16,
+          "sourceUrls": [
+            "https://open.spotify.com/album/0SHNfOiseNhplHWDy2PRrB",
+            "https://www.sonymusic.ca/press_release/partynextdoor-releases-partynextdoor-3-p3-10-year-edition"
+          ],
+          "notes": "Spotify original album page confirms exact 16-track sequence, album ID and 12 August 2016 release. 10-year edition is a separate expanded edition and requires separate edition/dedup review.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "High Hopes",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Don't Run",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Nobody",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Not Nice",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Only U",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Don't Know How",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Problems & Selfless",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Temptations",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Spiteful",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Joy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "You've Been Missed",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Transparency",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Brown Skin",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "1942",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Come and See Me (feat. Drake)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Nothing Easy to Please",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         },
         {
           "title": "Seven Days",
-          "year": "2017",
+          "releaseDate": "2017-09-29",
           "type": "album",
-          "tracklistStatus": "not_retrieved"
+          "spotifyAlbumId": "2epjwjOMvx6HE9EciJqDue",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2epjwjOMvx6HE9EciJqDue",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 7,
+          "sourceUrls": [
+            "https://open.spotify.com/album/2epjwjOMvx6HE9EciJqDue",
+            "https://hiphop.de/release/partynextdoor-seven-days"
+          ],
+          "notes": "Spotify and Apple Music/hiphop.de confirm seven-track sequence and 29 September 2017 release. Spotify track IDs and Kworb matches still open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Bad Intentions",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Never Played Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Damage (feat. Halsey)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Better Man (feat. Rick Ross)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Best Friends",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "The Right Way",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Love Me Again",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         },
+        {
+          "title": "PARTYNEXTDOOR 4 (P4)",
+          "releaseDate": "2024-04-26",
+          "type": "album",
+          "spotifyAlbumId": "3mpMvyPWtxJnL3vywQHH5K",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/3mpMvyPWtxJnL3vywQHH5K",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 14,
+          "sourceUrls": [
+            "https://open.spotify.com/album/3mpMvyPWtxJnL3vywQHH5K",
+            "https://www.sonymusic.ca/press_release/partynextdoor-releases-highly-anticipated-album-partynextdoor-4-p4"
+          ],
+          "notes": "Spotify and Sony Music confirm 14-track sequence and 26 April 2024 release. Track titles preserve stylized spacing shown on the release.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "C o n t r o l",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "L o s e M y M i n d",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "S t u c k I n M y W a y s",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "C h e e r s",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "M a k e I t T o T h e M o r n i n g",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "N o C h i l l",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "H e r O l d F r i e n d s",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "T h e R e t r e a t",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "F o r C e r t a i n",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "S o r r y, B u t I’ m O u t s i d e",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "R e a l W o m a n",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "A M o t h e r's P r a y e r",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "F a m i l y",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "R e s e n t m e n t",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
+      "eps": [
+        {
+          "title": "PARTYPACK",
+          "releaseDate": "2020-10-16",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 7,
+          "sourceUrls": [
+            "https://press.warnerrecords.com/sites/g/files/g2000014901/files/2022-07/PARTYNEXTDOOR-UNVEILS-PARTYPACK-ON-OVO-SOUND.pdf",
+            "https://www.chartoo.com/apple-music/album/1662164083-partypack"
+          ],
+          "notes": "Official Warner/OVO press release confirms 7-track collection and 16 October 2020 date; Record Store Day identifies the release as PARTYPACK EP. Spotify album ID still unresolved.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "PERSIAN RUGS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "WEST DISTRICT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "THINGS & SUCH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "CANDY (feat. Nipsey Hussle)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "CUFFED UP (feat. Quavo)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "DON'T DO IT FOR YOU NO MORE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "BUZZIN' (feat. Lil Yachty & Murda Beatz)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 6,
+        "epCount": 1,
+        "albumTrackCount": 81,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 81
+      },
+      "unresolved": [
+        "Check remaining releases and editions: PNDCOLOURS, COLOURS, COLOURS 2, COLOURS 10-year/alternate versions and PARTYMOBILE (Chopped Not Slopped); determine canonical discography classification.",
+        "Audit all standalone singles, original single dates and single-to-album history.",
+        "Audit all official guest features and songwriter/artist-credit appearances outside own releases.",
+        "Exact Spotify track IDs and Kworb mapping for all 75 currently listed album/EP tracks remain incomplete.",
+        "Review 10-year edition of PARTYNEXTDOOR 3 (P3) and deduplicate overlapping tracks for game pools."
+      ],
+      "lastResearchedAt": "2026-12-25",
+      "catalogueLeads": [
         {
           "title": "PARTYMOBILE",
           "year": "2020",
@@ -12520,12 +13055,6 @@
           "title": "PARTYMOBILE (Chopped Not Slopped)",
           "year": "2023",
           "type": "album_remix",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "PARTYNEXTDOOR 4 (P4)",
-          "year": "2024",
-          "type": "album",
           "tracklistStatus": "not_retrieved"
         },
         {
@@ -12549,12 +13078,6 @@
         {
           "title": "COLOURS 2",
           "year": "2017",
-          "type": "ep",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "PARTYPACK",
-          "year": "2020",
           "type": "ep",
           "tracklistStatus": "not_retrieved"
         },
