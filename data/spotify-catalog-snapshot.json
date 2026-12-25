@@ -43174,8 +43174,50 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273e054b02254bf66227ad52153",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0yMtB5zHyQIllZAOBphgdE",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0yMtB5zHyQIllZAOBphgdE",
+            "name": "Miami",
+            "release_date": "2026-01-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e054b02254bf66227ad52153",
+            "label": "NINETYNINE MUSIC x Good Kid Records x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/0yMtB5zHyQIllZAOBphgdE",
+            "tracks": [
+              {
+                "id": "0Ohuw01rSI3aVbxh2agxwh",
+                "name": "Miami",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Ohuw01rSI3aVbxh2agxwh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409384
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5W9bg1VCa3wHcotynbXQ6I",
@@ -43194,8 +43236,214 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a1c0b17a557a693e3dcd9e79",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5W9bg1VCa3wHcotynbXQ6I",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5W9bg1VCa3wHcotynbXQ6I",
+            "name": "PIANO REEZ - RED BULL SYMPHONIC",
+            "release_date": "2025-12-23",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a1c0b17a557a693e3dcd9e79",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/5W9bg1VCa3wHcotynbXQ6I",
+            "tracks": [
+              {
+                "id": "4j6yLJcHBmSdxnTFIgz4Cy",
+                "name": "ONE NIGHT IN PARIS/DEEP DOWN LIVE - RED BULL SYMPHONIC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4j6yLJcHBmSdxnTFIgz4Cy"
+              },
+              {
+                "id": "454pnqFjjelKb3Pk3oIwid",
+                "name": "GEFÜHL FÜR DIE ZEIT LIVE - RED BULL SYMPHONIC",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/454pnqFjjelKb3Pk3oIwid"
+              },
+              {
+                "id": "1z77XM8xjv3U45M2mpT31f",
+                "name": "1+1 LIVE - RED BULL SYMPHONIC",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1z77XM8xjv3U45M2mpT31f"
+              },
+              {
+                "id": "1ZBF9BUfhXGsPGQ1NAa4gZ",
+                "name": "LOVESTORY 2002 LIVE - RED BULL SYMPHONIC",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ZBF9BUfhXGsPGQ1NAa4gZ"
+              },
+              {
+                "id": "1IuJBQuUw5bOS1Yy0txhvu",
+                "name": "TRAPPER'S LULLABY LIVE - RED BULL SYMPHONIC",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1IuJBQuUw5bOS1Yy0txhvu"
+              },
+              {
+                "id": "5nqqONHsPCCZuGO7CrktSG",
+                "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5nqqONHsPCCZuGO7CrktSG"
+              },
+              {
+                "id": "5pHy7zzMOpvVaCN03LvAd6",
+                "name": "DOCTOR LIVE - RED BULL SYMPHONIC",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5pHy7zzMOpvVaCN03LvAd6"
+              },
+              {
+                "id": "2kq7wMFfNM14v37J0clcol",
+                "name": "ITACHI FLOW LIVE - RED BULL SYMPHONIC",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2kq7wMFfNM14v37J0clcol"
+              },
+              {
+                "id": "1WywyZtwgYNZxIotjVGdzz",
+                "name": "MANCHESTER LIVE - RED BULL SYMPHONIC",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1WywyZtwgYNZxIotjVGdzz"
+              },
+              {
+                "id": "7fFDYxlBN7cOI5x02n3CPu",
+                "name": "PHANTOM LIVE - RED BULL SYMPHONIC",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fFDYxlBN7cOI5x02n3CPu"
+              },
+              {
+                "id": "7KdObFYi0LUIpxVgAbUumD",
+                "name": "SHOOT LIVE - RED BULL SYMPHONIC",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7KdObFYi0LUIpxVgAbUumD"
+              },
+              {
+                "id": "1wsgkthxE1S0jRDBwtnjwl",
+                "name": "SANDMANN LIVE - RED BULL SYMPHONIC",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1wsgkthxE1S0jRDBwtnjwl"
+              },
+              {
+                "id": "6FL4fH2v9pIIP7decudoGl",
+                "name": "MOODSWINGS LIVE - RED BULL SYMPHONIC",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6FL4fH2v9pIIP7decudoGl"
+              },
+              {
+                "id": "012ApZuwMUbmFTiSBqWype",
+                "name": "KOORDINIEREN LIVE - RED BULL SYMPHONIC",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/012ApZuwMUbmFTiSBqWype"
+              },
+              {
+                "id": "07n8q1lwr3Gig5JlHj8WMf",
+                "name": "SABÍA QUE NO LIVE - RED BULL SYMPHONIC",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/07n8q1lwr3Gig5JlHj8WMf"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116476092
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "6ppu8TdVYdKlqYysOSJi64",
@@ -43215,7 +43463,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6ppu8TdVYdKlqYysOSJi64",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / MOODSWINGS LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5xbVVvmGHAJwQRjf9wi6iO",
@@ -43239,7 +43488,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5xbVVvmGHAJwQRjf9wi6iO",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / vroeg of laat: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1hj4w0S4FajvsLBLBUMLQa",
@@ -43259,7 +43509,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1hj4w0S4FajvsLBLBUMLQa",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4eDmkhKE7xHhe55TWAL2Xc",
@@ -45301,7 +45552,10 @@
         "Tracklist JORDAN BELFORT INTERLUDE: Reezy / JORDAN BELFORT INTERLUDE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Wach: Reezy / Wach: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist PIANO REEZ (SRT): Reezy / PIANO REEZ (SRT): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist FABRIZIO ROMANO: Reezy / FABRIZIO ROMANO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist FABRIZIO ROMANO: Reezy / FABRIZIO ROMANO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MOODSWINGS LIVE - RED BULL SYMPHONIC: Reezy / MOODSWINGS LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist vroeg of laat: Reezy / vroeg of laat: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: Reezy / LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -45317,5 +45571,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:06:45.266Z"
+  "updatedAt": "2026-12-25T16:06:53.730Z"
 }
