@@ -750,7 +750,737 @@
     {
       "name": "Shindy",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "NWA",
+          "releaseDate": "2013-07-12",
+          "type": "album",
+          "spotifyAlbumId": "1nU7MhSZDR9uJEFCMD8gHs",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1nU7MhSZDR9uJEFCMD8gHs",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/album/1nU7MhSZDR9uJEFCMD8gHs"
+          ],
+          "notes": "Spotify album page confirms 14-track release and order.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Arbeit ist out",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "NWA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Warum ich das mach...",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Ice-T",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Immer immer mehr",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Rentner",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Springfield",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Highschool Musical",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Kein Fick",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Lieblingslied",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Stress ohne Grund",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Martin Scorsese",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Oma",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Spiegelbild",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "trackCount": 14
+        },
+        {
+          "title": "CLA$$IC",
+          "releaseDate": "2015-11-06",
+          "type": "collaborative_album",
+          "spotifyAlbumId": "7JXqtxSJvV1QsBkdFtgmsL",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/7JXqtxSJvV1QsBkdFtgmsL",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/intl-de/album/7JXqtxSJvV1QsBkdFtgmsL"
+          ],
+          "notes": "Joint album with Bushido; Spotify confirms 14 tracks.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Brot brechen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "CLA$$IC",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "G$D",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Megalomanie",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Gravitation",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "$Onny",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Verlieren hassen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "FAZ",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Adel",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "$Hindy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Freier Fall nach oben",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Rap Leben",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Glänzen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Über alles",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "trackCount": 14
+        },
+        {
+          "title": "Drama",
+          "releaseDate": "2019-07-13",
+          "type": "album",
+          "spotifyAlbumId": "5MPQqTGXvf47GbMNHjlRnf",
+          "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/5MPQqTGXvf47GbMNHjlRnf",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/intl-de/album/5MPQqTGXvf47GbMNHjlRnf"
+          ],
+          "notes": "Spotify confirms 16 tracks and release date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Bietigheim Sunshine",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "EFH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Babyblau",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Dodi",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Oud - Interlude",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Raffaello",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Affalterbach",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Honigtopf",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Playerhater - Interlude",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Nautilus",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Babygirl",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Drama",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "MMM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Shoot",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Rapsuperstar - Interlude",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Rapsuperstar",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "trackCount": 16
+        },
+        {
+          "title": "In meiner Blüte",
+          "releaseDate": "2023-06-16",
+          "type": "album",
+          "spotifyAlbumId": "3nVrgHcTChGA9u40q4RfTv",
+          "spotifyAlbumUrl": "https://open.spotify.com/intl-de/album/3nVrgHcTChGA9u40q4RfTv",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/intl-de/album/3nVrgHcTChGA9u40q4RfTv"
+          ],
+          "notes": "Spotify confirms 16 tracks and release date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "IN MEINER BLÜTE (PROLOG)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "BAYERN FREESTYLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "GELD MACHEN JUNGE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "CENT'ANNI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "ALL EYEZ ON ME",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "CHRISTMAS AT HARRODS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "SEPTEMBER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "OLD MONEY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "STEPS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "KOSTA'S FREESTYLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "CANDY RAIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "GO TO CHURCH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "OMA'S HÄNDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "JOHANNES DER TÄUFER FREESTYLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "HOW COME?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "MÄRCHEN SCHREIBT DIE ZEIT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "trackCount": 16
+        },
+        {
+          "title": "<3 MY PEOPLE",
+          "releaseDate": "2025-07-17",
+          "type": "album",
+          "spotifyAlbumId": "4qgCdsO3IplVDjgVYjAhHx",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/4qgCdsO3IplVDjgVYjAhHx",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/album/4qgCdsO3IplVDjgVYjAhHx"
+          ],
+          "notes": "Spotify confirms 15 tracks and release date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "10 Sommer",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Sport & Diät",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Einfach nur reich",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Big Bro",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Stavros Skit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Prototyp",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Oberpfaffenhofen Freestyle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Physique",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Skims Hoes",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Superhot",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Get it On",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Habemus Papam",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "All About",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Kristallmatte Freestyle - Bonus Track",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Eichhörnchen Freestyle - Bonus Track",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "trackCount": 15
+        },
+        {
+          "title": "Blüte 2",
+          "releaseDate": "2026-12-03",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/bl%C3%BCte-2/6822764881",
+            "https://musicbrainz.org/release/998c2eaf-f062-42c1-aa03-99cbc7bd1284",
+            "https://open.spotify.com/intl-de/track/0PKqXUR1ihXKbUpBVqANZj"
+          ],
+          "notes": "Apple Music and MusicBrainz confirm 16 tracks, release date and order. Spotify album ID still unresolved; Spotify track pages confirm album assignment.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Runter&Hoch",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Was bisher geschah",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "BlütePharma",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "1von1",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "F**kin' 1",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Throw That Thang",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Don't You Know",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "LFDY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Work Für Mich",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Pimp Sport 2",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "His & Hers",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Good Luv",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "YMM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "On&On",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Hinter den Kulissen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "40 Tage",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "trackCount": 16
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
@@ -763,50 +1493,17 @@
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
+        "Other Shindy releases including NWA 2.0, FVCKB!TCHE$GETMONE¥ and DREAMS still need exact Spotify edition and full tracklist validation",
         "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited",
-        "Release-group list captured as research leads; editions, full tracklists, exact Spotify IDs, single chronology, features and Kworb matches still require verification.",
-        "Blüte 2 tracklist source found; check full release track count and Spotify release mapping."
+        "Feature appearances outside own albums not yet audited",
+        "Exact Spotify track IDs and Kworb mapping for all 92 album tracks not yet audited"
       ],
       "lastResearchedAt": null,
-      "catalogueLeads": [
-        {
-          "title": "Blüte 2",
-          "year": "2026",
-          "type": "album",
-          "tracklistStatus": "not_retrieved"
-        }
-      ],
+      "catalogueLeads": [],
       "catalogueLeadSources": [
         "https://musicbrainz.org/release/998c2eaf-f062-42c1-aa03-99cbc7bd1284"
       ],
-      "tracklistEvidence": [
-        {
-          "release": "Blüte 2",
-          "source": "https://musicbrainz.org/release/998c2eaf-f062-42c1-aa03-99cbc7bd1284",
-          "tracks": [
-            "Runter&Hoch",
-            "Was bisher geschah",
-            "BlütePharma",
-            "1von1",
-            "F**kin' 1",
-            "Throw That Thang",
-            "Don't You Know",
-            "LFDY",
-            "Work Für Mich",
-            "Pimp Sport 2",
-            "His & Hers",
-            "Good Luv",
-            "YMM",
-            "On&On",
-            "Hinter den Kulissen",
-            "40 Tage"
-          ],
-          "status": "tracklist_found_verify_complete_release"
-        }
-      ]
+      "tracklistEvidence": []
     },
     {
       "name": "Kalim",
