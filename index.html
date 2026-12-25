@@ -601,6 +601,20 @@ header .right{flex-wrap:nowrap;gap:8px}
 .game-choice small,#openSongTournament small{display:block;border:0!important;outline:0!important;box-shadow:none!important;background:transparent!important;padding:0!important;border-radius:0!important;}
 #openSongTournament{border:1px solid var(--line)!important;box-shadow:none!important;}
 @media(max-width:420px){.game-choice{gap:11px;padding:13px}.game-choice-art{width:48px;height:48px;flex-basis:48px}}
+
+/* Features: responsive release-card grid, independent of Spotify catalogue sync. */
+#artistFeatures[style*="block"]{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:13px;align-items:start}
+#artistFeatures>.mutednote{grid-column:1/-1;margin:0 0 2px}
+#artistFeatures>.section{min-width:0;margin:0;padding:13px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+#artistFeatures .sectionhead{display:flex;align-items:start;gap:8px;margin:0 0 9px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+#artistFeatures .sectionhead h3{font-size:13px;line-height:1.3}
+#artistFeatures .sectionhead small{flex:0 0 auto;text-align:right;font-size:9px}
+#artistFeatures .track{grid-template-columns:18px minmax(0,1fr) minmax(55px,auto);gap:7px;padding:8px 2px;background:transparent}
+#artistFeatures .track:first-of-type{border-top:0}
+#artistFeatures .track-open{border:0;background:transparent;color:var(--ink);padding:0;text-align:left;font:inherit;font-size:11px;font-weight:750;cursor:pointer}
+#artistFeatures .track small{overflow-wrap:anywhere}
+#artistFeatures .feature-collab-album{border-top:1px solid var(--line);padding:10px 2px}
+@media(max-width:680px){#artistFeatures[style*="block"]{grid-template-columns:1fr;gap:10px}#artistFeatures>.section{padding:12px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
