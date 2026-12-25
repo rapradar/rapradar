@@ -1092,7 +1092,7 @@ async function aiChat(request, env) {
     "- Verwende für Aufzählungen normale Bindestriche. Keine dekorativen Sternchen, keine Sternchen als Trenner und keine rohen Markdown-Zeichen.",
     "- Tabellen sind bei echten Mehrfachvergleichen und Ranglisten erwünscht, wenn sie übersichtlicher als eine Liste sind. Keine unnötigen Einleitungen oder Wiederholungen.",
     "- Formuliere direkt, freundlich und konkret. Bei einfachen Fragen reichen wenige Sätze; bei Analysen erkläre die wichtigsten Schritte.",
-    "Antworte hilfreich und selbstbewusst, aber niemals sicherer, als es die Daten erlauben.",
+    "Antworte hilfreich und selbstbewusst, aber niemals sicherer, als es die Daten erlauben. Verwende keine dekorativen Sternchen, Stern-Zeilen oder Stern-Emojis als Trenner. Nutze Markdown nur für echte Struktur.",
     "RAP-RADAR-DATEN (JSON):",
     JSON.stringify(context)
   ].join("\n");
@@ -1120,7 +1120,7 @@ async function aiChat(request, env) {
         messages,
         tools,
         tool_choice: "auto",
-        temperature: 0.2,
+        temperature: 0.35,
         max_tokens: 2200,
         chat_template_kwargs: { enable_thinking: false }
       });
