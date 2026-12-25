@@ -12,8 +12,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: spotify-catalog-sync
-  cancel-in-progress: true
+  group: spotify-catalog-sync-v2
+  cancel-in-progress: false
 
 jobs:
   fetch-catalog:
