@@ -47515,7 +47515,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Summer Cem",
+      "spotifyArtistId": "697ZbUKLJSEWWhtayAGxBY",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Summer Cem releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:48.979Z"
+  "updatedAt": "2026-12-25T16:09:50.389Z"
 }
