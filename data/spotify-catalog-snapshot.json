@@ -46743,7 +46743,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7F9YMd2T005VpmhOTvrQx8",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / vibe: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6UNEBU6Oyw9UQOjjfo47yR",
@@ -46762,8 +46763,150 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2736d49872a0bcc4d1854cc915a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6UNEBU6Oyw9UQOjjfo47yR",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "6UNEBU6Oyw9UQOjjfo47yR",
+            "name": "tropfenemoji",
+            "release_date": "2018-03-23",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736d49872a0bcc4d1854cc915a",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/6UNEBU6Oyw9UQOjjfo47yR",
+            "tracks": [
+              {
+                "id": "7kk1aWFGHR19tteYEqT1Cg",
+                "name": "testament 1995",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kk1aWFGHR19tteYEqT1Cg"
+              },
+              {
+                "id": "4GNPUz13jE7adlMYayWYxE",
+                "name": "lovestory 2002",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4GNPUz13jE7adlMYayWYxE"
+              },
+              {
+                "id": "5KahRlDEXnIhfbNcSprVpm",
+                "name": "déjà vu 1997",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5KahRlDEXnIhfbNcSprVpm"
+              },
+              {
+                "id": "2ZeaZGtDfN0pX7mKZEW7PZ",
+                "name": "beverly hills interlude 1999",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ZeaZGtDfN0pX7mKZEW7PZ"
+              },
+              {
+                "id": "5DL9pvlkmDsGulZP905VzD",
+                "name": "beverly hills 2000",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DL9pvlkmDsGulZP905VzD"
+              },
+              {
+                "id": "530sDwp2yp7Xv6XfViZ4Lp",
+                "name": "hundertachtunddreißig 2020",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/530sDwp2yp7Xv6XfViZ4Lp"
+              },
+              {
+                "id": "5bEVt2avaMIARsjcz26A5B",
+                "name": "outrun 1980",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5bEVt2avaMIARsjcz26A5B"
+              },
+              {
+                "id": "0pxX0cQLz3yUno1Te4Y6xz",
+                "name": "wolken 0000",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0pxX0cQLz3yUno1Te4Y6xz"
+              },
+              {
+                "id": "0QudE5K5cdv4kDf3HuoZ5j",
+                "name": "poptarts 1982",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0QudE5K5cdv4kDf3HuoZ5j"
+              },
+              {
+                "id": "6zI2w6ynmtLha3GQ7zihZ3",
+                "name": "für immer 2017",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6zI2w6ynmtLha3GQ7zihZ3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116477893
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2vR0teavYQN0tI2dsB4e85",
@@ -46783,7 +46926,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2vR0teavYQN0tI2dsB4e85",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / poptarts 1982: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "63tc3SSkBDOPG54hiHHCzR",
@@ -46803,7 +46947,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/63tc3SSkBDOPG54hiHHCzR",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / testament 1995: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0huFvkNBBHgyPMKnni7UT7",
@@ -46822,8 +46967,162 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a49c0d3bf7016849e044235c",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0huFvkNBBHgyPMKnni7UT7",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0huFvkNBBHgyPMKnni7UT7",
+            "name": "feueremoji",
+            "release_date": "2018-03-16",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a49c0d3bf7016849e044235c",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/0huFvkNBBHgyPMKnni7UT7",
+            "tracks": [
+              {
+                "id": "1g7nB0rzYj562j1iTKUNhi",
+                "name": "zombies",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1g7nB0rzYj562j1iTKUNhi"
+              },
+              {
+                "id": "2hdDDgHHyxPoZ9Y1BeAStw",
+                "name": "john schnee",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2hdDDgHHyxPoZ9Y1BeAStw"
+              },
+              {
+                "id": "7Fwu9EcTPeYCPLJm40ocCX",
+                "name": "neptunes",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Fwu9EcTPeYCPLJm40ocCX"
+              },
+              {
+                "id": "6SDoe65cQ0ryAmX274hSd1",
+                "name": "ich hab keys",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6SDoe65cQ0ryAmX274hSd1"
+              },
+              {
+                "id": "63lizoMe7K4k8uKanfi9uI",
+                "name": "high class street fashion",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/63lizoMe7K4k8uKanfi9uI"
+              },
+              {
+                "id": "20CdUg4T4nVqXEkCCG1CUn",
+                "name": "osaft (feat. Bausa)",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/20CdUg4T4nVqXEkCCG1CUn"
+              },
+              {
+                "id": "644yLzg4sgOROqfh6t6qyh",
+                "name": "ich mach das nicht",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/644yLzg4sgOROqfh6t6qyh"
+              },
+              {
+                "id": "2eqnyo9qkH6S1C4X9Bc1b9",
+                "name": "hollywood",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2eqnyo9qkH6S1C4X9Bc1b9"
+              },
+              {
+                "id": "5FyO3dztFzztrjwmuoNa7O",
+                "name": "paranoia (feat. Bausa & Nihan)",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  },
+                  {
+                    "id": "2udpliAaHH5J7omnvBMyjF",
+                    "name": "Nihan"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5FyO3dztFzztrjwmuoNa7O"
+              },
+              {
+                "id": "1xgk8BFotBe608e9VNsweS",
+                "name": "4 Herzen",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xgk8BFotBe608e9VNsweS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116477921
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "6XFMMPrgVmoVzd24C791on",
@@ -47051,7 +47350,10 @@
         "Tracklist PMW: Reezy / PMW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist FRANKFURT CITY BLUES: Reezy / FRANKFURT CITY BLUES: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Chilln (Alles Gold Session): Reezy / Chilln (Alles Gold Session): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Chilln: Reezy / Chilln: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Chilln: Reezy / Chilln: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist vibe: Reezy / vibe: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist poptarts 1982: Reezy / poptarts 1982: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist testament 1995: Reezy / testament 1995: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -47067,5 +47369,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:09:06.994Z"
+  "updatedAt": "2026-12-25T16:09:15.160Z"
 }
