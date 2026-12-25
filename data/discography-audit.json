@@ -5190,14 +5190,16 @@
             }
           ],
           "coverArtStatus": "artwork_confirmed_on_arktide_and_qobuz",
-          "coverArtSourceUrl": "https://arktide.com/artist/yc",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AZVwLO6263FfehF9h12p-gM8pGFyRg50RCPpVilow6zJJw_XiskYW5BCVmafcAK73FWkqgp3yP0s_Cg1CZjPhKfdgMbhwdAKDG3frEN59hWP",
           "spotifyAlbumUrl": null,
           "spotifyAlbumId": null,
           "tracklistVerificationSources": [
             "https://www.qobuz.com/nz-en/album/see-why-yc/fimpuc569uyla",
             "https://music.apple.com/us/album/see-why-ep/1845701669",
             "https://www.albumoftheyear.org/album/1513190-yc-see-why.php"
-          ]
+          ],
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AZVwLO6263FfehF9h12p-gM8pGFyRg50RCPpVilow6zJJw_XiskYW5BCVmafcAK73FWkqgp3yP0s_Cg1CZjPhKfdgMbhwdAKDG3frEN59hWP",
+          "coverArtSource": "Arktide public artwork image"
         }
       ],
       "standaloneSingles": [
@@ -5217,7 +5219,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AeakOpYEqIoTOl_OmwmJxE3k-fvi8mZ1IsU3t2I2837HFkC7coE8FRPLFwmA4Og1op_lm2rcADqsHvxxlsBd0WGKccMtYs2jSdw0wv7nMg5B",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AeakOpYEqIoTOl_OmwmJxE3k-fvi8mZ1IsU3t2I2837HFkC7coE8FRPLFwmA4Og1op_lm2rcADqsHvxxlsBd0WGKccMtYs2jSdw0wv7nMg5B"
         },
         {
           "title": "Schicki Micki",
@@ -5232,7 +5237,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AXWtm3SKXcicuvmcgN2C4QQg5XrsfOtbUdjrY6fOgA35cI0jAU2j2-YkrZgyrQfG0fbUIfJFgGkth5w7mXbjggnX_XlgsGj3SOUTLi9vw-RS",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AXWtm3SKXcicuvmcgN2C4QQg5XrsfOtbUdjrY6fOgA35cI0jAU2j2-YkrZgyrQfG0fbUIfJFgGkth5w7mXbjggnX_XlgsGj3SOUTLi9vw-RS"
         },
         {
           "title": "Legday",
@@ -5250,7 +5258,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AfFHr7I77gmHvKkl4WGM9LaxG2heBICEcfYCBLYlKl8rhVjnoAEU-OxwAXfWRLNyMOEPZesYWXRF7uaGFwTkvj9ueEzZYhzRIRHrUejCN1JC",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AfFHr7I77gmHvKkl4WGM9LaxG2heBICEcfYCBLYlKl8rhVjnoAEU-OxwAXfWRLNyMOEPZesYWXRF7uaGFwTkvj9ueEzZYhzRIRHrUejCN1JC"
         },
         {
           "title": "Head n' Shoulders",
@@ -5268,7 +5279,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AaCl8Fv0XN9are5N5F9zvP2o6wdnXSknWu87d2-iZSgy0Y-Mwm6wbOneFTjk3_j6IUIXyN0Gd9Gds38W68WdRbP8Z_QRk-KLHZ628BDWBzhK",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AaCl8Fv0XN9are5N5F9zvP2o6wdnXSknWu87d2-iZSgy0Y-Mwm6wbOneFTjk3_j6IUIXyN0Gd9Gds38W68WdRbP8Z_QRk-KLHZ628BDWBzhK"
         },
         {
           "title": "Swang",
@@ -5286,7 +5300,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/ARBIFc5U3G6i8fFKPOs9eOSCwH0HDXUJvvZbLi8sGlDuJLwyfMUz-P647FFzQH961xmuDrf5IXyhK_53uCIaNpMCsoMy2fVwZZs54fX5NNgk",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/ARBIFc5U3G6i8fFKPOs9eOSCwH0HDXUJvvZbLi8sGlDuJLwyfMUz-P647FFzQH961xmuDrf5IXyhK_53uCIaNpMCsoMy2fVwZZs54fX5NNgk"
         },
         {
           "title": "Jump!",
@@ -5304,7 +5321,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AeGwnNr8_PbSBJwsgOFrQq2Gemoh26faxhq6spwIUXykvmvN1qu52DM2jFvbgvl-dCmrqzZ8A9yk9gAQRGDVl4WUuaDeGvqKUwY1TuewWROg",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AeGwnNr8_PbSBJwsgOFrQq2Gemoh26faxhq6spwIUXykvmvN1qu52DM2jFvbgvl-dCmrqzZ8A9yk9gAQRGDVl4WUuaDeGvqKUwY1TuewWROg"
         },
         {
           "title": "Detroit",
@@ -5322,7 +5342,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AeAJV1HzaXMtU9tYT0rLFuxl7wDxLi9zHQh6ngFSM-v4dDg__2SHTtF6lcsGMxFbATY_ZTZHNFX0Z3Y-aUzBnB53K8SA3s780L29KjMww4Tu",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AeAJV1HzaXMtU9tYT0rLFuxl7wDxLi9zHQh6ngFSM-v4dDg__2SHTtF6lcsGMxFbATY_ZTZHNFX0Z3Y-aUzBnB53K8SA3s780L29KjMww4Tu"
         },
         {
           "title": "Hennessy",
@@ -5340,7 +5363,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AUnUmzBpRJczMFZK70Pzv1eIvCxk61S4gIXgH13_0XuIwfQCB0OStUaU6MyNPOT9ww9bDMtrGM0b5D9oDKOQ_ZUDpKe3wZvWhQ5TrzLMUWcy",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AUnUmzBpRJczMFZK70Pzv1eIvCxk61S4gIXgH13_0XuIwfQCB0OStUaU6MyNPOT9ww9bDMtrGM0b5D9oDKOQ_ZUDpKe3wZvWhQ5TrzLMUWcy"
         },
         {
           "title": "Shake",
@@ -5358,7 +5384,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AaBh0ffqNwmbRdSpq6zCA3Fcnak_kNrmVwS0ku4O2f0ZKGz5l73s_2ARFwsoX7bXRX1qQhxoNQUl0NgwFhEoepUcQUHiMyeqNiDQiaBakt5H",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AaBh0ffqNwmbRdSpq6zCA3Fcnak_kNrmVwS0ku4O2f0ZKGz5l73s_2ARFwsoX7bXRX1qQhxoNQUl0NgwFhEoepUcQUHiMyeqNiDQiaBakt5H"
         },
         {
           "title": "Rick",
@@ -5376,7 +5405,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AS5hDUyBGrnvvDlDI6bshtC0W26iDM7CNxojjtk6NcA0aEn0M-NaTAUWo4tXzQ3Nly1U7vTHhTt2Ld96TcYXsMjEALgrH-vCyFys1e7BGLBX",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AS5hDUyBGrnvvDlDI6bshtC0W26iDM7CNxojjtk6NcA0aEn0M-NaTAUWo4tXzQ3Nly1U7vTHhTt2Ld96TcYXsMjEALgrH-vCyFys1e7BGLBX"
         },
         {
           "title": "Xalaz",
@@ -5394,7 +5426,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AfKtWTKx8dGgiSKmDhRN7Mg3yxxTPUQ_BRKtpb_6OhcBEdF5VwTBAU02wATLEzGFEKPC6MhxeRmM42AX-r4-tkfX-pEkJvBj3a9YnsosZHk_",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AfKtWTKx8dGgiSKmDhRN7Mg3yxxTPUQ_BRKtpb_6OhcBEdF5VwTBAU02wATLEzGFEKPC6MhxeRmM42AX-r4-tkfX-pEkJvBj3a9YnsosZHk_"
         },
         {
           "title": "Was wäre wenn?",
@@ -5412,7 +5447,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AXKEfkeKT9VaQJDa2tucyJ5qVgXZEvjtoPJFoouL11iEyB4YEHNxX5arXnaQfv8w2FLd0CGl1iVWwy32LuxH14nqe0j92Wv83LpEKXK70SJq",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AXKEfkeKT9VaQJDa2tucyJ5qVgXZEvjtoPJFoouL11iEyB4YEHNxX5arXnaQfv8w2FLd0CGl1iVWwy32LuxH14nqe0j92Wv83LpEKXK70SJq"
         },
         {
           "title": "Cut it",
@@ -5430,7 +5468,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AQwvaUPSJCDHIbvC8nJfsoSXgI1_1Iuv5sUYemE0A0iubwROFOFUIBRBWxZYfr_TZkWSfRwv3ZoCg-TREe1tGLCeEAJrSWng9pqlSyOBYwx8",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AQwvaUPSJCDHIbvC8nJfsoSXgI1_1Iuv5sUYemE0A0iubwROFOFUIBRBWxZYfr_TZkWSfRwv3ZoCg-TREe1tGLCeEAJrSWng9pqlSyOBYwx8"
         },
         {
           "title": "GT",
@@ -5448,7 +5489,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AVpzGvGtFhivrgTqs5CNGmjmHFm81Wz0cW3qoApi_RW0jSLkpKwEm7_3csyTYCmiAaAyqviMbIkfYetBLoStvPxPsK6IJ0uzDT2pBuiVwcNT",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AVpzGvGtFhivrgTqs5CNGmjmHFm81Wz0cW3qoApi_RW0jSLkpKwEm7_3csyTYCmiAaAyqviMbIkfYetBLoStvPxPsK6IJ0uzDT2pBuiVwcNT"
         },
         {
           "title": "Hentai",
@@ -5466,7 +5510,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/ARsq8qoWEj7aWxDIF-2e9wD84UCOXZZl4mi-aPJdt4p469XVRj93mELT6a65YNNWDraaR7_niWfuNjBcwI-_ZhkV9I6cK4woFACmNYpQkcYg",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/ARsq8qoWEj7aWxDIF-2e9wD84UCOXZZl4mi-aPJdt4p469XVRj93mELT6a65YNNWDraaR7_niWfuNjBcwI-_ZhkV9I6cK4woFACmNYpQkcYg"
         },
         {
           "title": "Power",
@@ -5484,7 +5531,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AbfyhKMfnLhxMylgIM3-SH8q775IoeFmSASJAjWcl8Uiiy2LKQVayXZYzcIW0phfE2y7sBzzrUqs8wn_gQ2N7Ckizwjd_HEcgkm-yda5Ke6h",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AbfyhKMfnLhxMylgIM3-SH8q775IoeFmSASJAjWcl8Uiiy2LKQVayXZYzcIW0phfE2y7sBzzrUqs8wn_gQ2N7Ckizwjd_HEcgkm-yda5Ke6h"
         },
         {
           "title": "Mason",
@@ -5502,7 +5552,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AbMHN2fJl7eM-JDCEp3VurPMtTY7oGrTcdp3Dl9lUnqIjB53VhkoUlr-4k0VKxNeHtD9yBnekuzSKYfvCJqQuTep1y7U48vQs4hDA00O2HJT",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AbMHN2fJl7eM-JDCEp3VurPMtTY7oGrTcdp3Dl9lUnqIjB53VhkoUlr-4k0VKxNeHtD9yBnekuzSKYfvCJqQuTep1y7U48vQs4hDA00O2HJT"
         },
         {
           "title": "Ohne dich",
