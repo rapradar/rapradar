@@ -42398,7 +42398,2838 @@
       "catalogComplete": false,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T16:06:29.580Z"
+    },
+    {
+      "name": "Reezy",
+      "spotifyArtistId": "1ul8iLt2WnFe2UIyovjg7q",
+      "releases": [
+        {
+          "id": "3AXsJriSInji6DhiulHDzg",
+          "name": "NUR DAMIT DU WEISST 3",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-10-16",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732e9dde12199050c58718ae1f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3AXsJriSInji6DhiulHDzg",
+          "tracklist": {
+            "id": "3AXsJriSInji6DhiulHDzg",
+            "name": "NUR DAMIT DU WEISST 3",
+            "release_date": "2026-10-16",
+            "total_tracks": 16,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732e9dde12199050c58718ae1f",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/3AXsJriSInji6DhiulHDzg",
+            "tracks": [
+              {
+                "id": "73CCfOobQA2QRbdLfBzLqY",
+                "name": "OD OD",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/73CCfOobQA2QRbdLfBzLqY"
+              },
+              {
+                "id": "48PO8RadXwO8QUF4GiaTT0",
+                "name": "SPICY MARGARITA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/48PO8RadXwO8QUF4GiaTT0"
+              },
+              {
+                "id": "0pyqRUPkETCNB9NOVhP6Ry",
+                "name": "NINA / FUMBLE",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0pyqRUPkETCNB9NOVhP6Ry"
+              },
+              {
+                "id": "6kak4YXAh3Dh4u4IrIGshP",
+                "name": "TOSEINA SPRITE",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6kak4YXAh3Dh4u4IrIGshP"
+              },
+              {
+                "id": "3iPfgKH4aS21ctZuqSqNFp",
+                "name": "C.A.P. / FO SHO SHO",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3iPfgKH4aS21ctZuqSqNFp"
+              },
+              {
+                "id": "296wVLknGIkamFOkqQwqaO",
+                "name": "DAVE CHAPPELLE",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/296wVLknGIkamFOkqQwqaO"
+              },
+              {
+                "id": "7sJmzp1mBGqLtQ809Xv1Gn",
+                "name": "RIDE OR DIE",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7sJmzp1mBGqLtQ809Xv1Gn"
+              },
+              {
+                "id": "3ZOrLFqZWO7cutK5ETfY19",
+                "name": "THE MARATHON",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ZOrLFqZWO7cutK5ETfY19"
+              },
+              {
+                "id": "1ABKBRsiJ8bSToQc2yM5Rr",
+                "name": "PUSH IT",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ABKBRsiJ8bSToQc2yM5Rr"
+              },
+              {
+                "id": "7qn3hrtW4f3LtR6g4yI905",
+                "name": "TIEFER ALS UNTEN",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qn3hrtW4f3LtR6g4yI905"
+              },
+              {
+                "id": "2QRMZirS3csQz0tekU5wJi",
+                "name": "MAÑAN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2QRMZirS3csQz0tekU5wJi"
+              },
+              {
+                "id": "1DBJSsM5g3U7D1jCbrpBf4",
+                "name": "CAKE",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1DBJSsM5g3U7D1jCbrpBf4"
+              },
+              {
+                "id": "5dTECee2zufblXtLpqTc0U",
+                "name": "FINE SHYT",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dTECee2zufblXtLpqTc0U"
+              },
+              {
+                "id": "6qsofG7eiiyjdxDqFIhqnU",
+                "name": "OUT OF SIGHT",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6qsofG7eiiyjdxDqFIhqnU"
+              },
+              {
+                "id": "6sEVDbG10AFdxWkINuvr30",
+                "name": "ARE U REALLY WIMMEE",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6sEVDbG10AFdxWkINuvr30"
+              },
+              {
+                "id": "4e8hfgj8fG9Lf1j31TXeZL",
+                "name": "SLIM SHADY CRAZY",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4e8hfgj8fG9Lf1j31TXeZL"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116476168
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7Erm1ZwzWeyyvDs0KMK6ha",
+          "name": "RAHEEM",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-08-14",
+          "release_date_precision": "day",
+          "total_tracks": 18,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730d5113c7e679485c0a77f87d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7Erm1ZwzWeyyvDs0KMK6ha",
+          "tracklist": {
+            "id": "7Erm1ZwzWeyyvDs0KMK6ha",
+            "name": "RAHEEM",
+            "release_date": "2026-08-14",
+            "total_tracks": 18,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730d5113c7e679485c0a77f87d",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/7Erm1ZwzWeyyvDs0KMK6ha",
+            "tracks": [
+              {
+                "id": "4xltR68cjUkYyjuYK09ESR",
+                "name": "RAHEEM",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4xltR68cjUkYyjuYK09ESR"
+              },
+              {
+                "id": "78zfEx29bFNukvAbOL9ji6",
+                "name": "PIANO REEZ (SRT)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/78zfEx29bFNukvAbOL9ji6"
+              },
+              {
+                "id": "18ZiYCDED8mXyYJsPkDZ9X",
+                "name": "OOOO",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/18ZiYCDED8mXyYJsPkDZ9X"
+              },
+              {
+                "id": "25uqJoHLhLzdXhqq3NbnBa",
+                "name": "BRITNEY SPEARS",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/25uqJoHLhLzdXhqq3NbnBa"
+              },
+              {
+                "id": "04QpPYeNuLFOQINPeCm0y2",
+                "name": "GORDON RAMSAY",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/04QpPYeNuLFOQINPeCm0y2"
+              },
+              {
+                "id": "6FGWjURuQZpknLmjtiRHdu",
+                "name": "JORDAN BELFORT INTERLUDE",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6FGWjURuQZpknLmjtiRHdu"
+              },
+              {
+                "id": "6djMJAWLDqsphM5wj1cF5T",
+                "name": "ZAHA HADID",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6djMJAWLDqsphM5wj1cF5T"
+              },
+              {
+                "id": "4HbTFe3xR761mJfWWyJgvN",
+                "name": "JANE BIRKIN",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4HbTFe3xR761mJfWWyJgvN"
+              },
+              {
+                "id": "37qC0FoCH5fJBKblANO1CC",
+                "name": "GREAT GATSBY",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/37qC0FoCH5fJBKblANO1CC"
+              },
+              {
+                "id": "1mVX11uX7kicMjRqmmkzOp",
+                "name": "MONEYTREES",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "2PVHjhJWIKgb2yfBTmQerg",
+                    "name": "Delara"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1mVX11uX7kicMjRqmmkzOp"
+              },
+              {
+                "id": "1S7kQjUJFKBaZ81bTHF81d",
+                "name": "BETTY BOO",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1S7kQjUJFKBaZ81bTHF81d"
+              },
+              {
+                "id": "27yfgVBtEjTCbGqtPyR7tW",
+                "name": "ROSEWOOD INTERLUDE",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/27yfgVBtEjTCbGqtPyR7tW"
+              },
+              {
+                "id": "3RVKxJfYXnTNJmAVieUV1O",
+                "name": "VICTORIA'S SECRET",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3RVKxJfYXnTNJmAVieUV1O"
+              },
+              {
+                "id": "6jJiRYZo1k1xX6W8JywK31",
+                "name": "FABRIZIO ROMANO",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jJiRYZo1k1xX6W8JywK31"
+              },
+              {
+                "id": "2fPuplSUALwas2hf3Uvm5I",
+                "name": "ARDA SAATÇI",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2fPuplSUALwas2hf3Uvm5I"
+              },
+              {
+                "id": "5P5nTC3OovadECmudMF7GC",
+                "name": "KARIM BENZEMA",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5P5nTC3OovadECmudMF7GC"
+              },
+              {
+                "id": "2yIB1tZ9iAiUm7CaNaCg5J",
+                "name": "7OO PFERDE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2yIB1tZ9iAiUm7CaNaCg5J"
+              },
+              {
+                "id": "7lw1JzP4J3ghxuwnw1s8MG",
+                "name": "UP SEHEN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7lw1JzP4J3ghxuwnw1s8MG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116476159
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7GsKv3Qm0Q0TiaXwJbtxGP",
+          "name": "COMEBACCC",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27389b1a8d8fe1b542408493b28",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7GsKv3Qm0Q0TiaXwJbtxGP",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / COMEBACCC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        },
+        {
+          "id": "1OYcQIq1EfcKpC9prOhcH5",
+          "name": "ARDA SAATÇI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735c23e08b661172ecb78fe08b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1OYcQIq1EfcKpC9prOhcH5",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / ARDA SAATÇI: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        },
+        {
+          "id": "5v1rBZVxgYRk0vVSZfSxDh",
+          "name": "JORDAN BELFORT INTERLUDE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732679880882c20b59b88b7d21",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5v1rBZVxgYRk0vVSZfSxDh",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / JORDAN BELFORT INTERLUDE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        },
+        {
+          "id": "6MPAjfI5jiGaxj4mXXDvP1",
+          "name": "BRITNEY SPEARS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c59cb5282a584288e2ab5b15",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6MPAjfI5jiGaxj4mXXDvP1",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4DhRuriyYCsegMVxUmy854",
+          "name": "Wach",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "18ISxWwWjV6rPLoVCXf1dz",
+              "name": "RIN"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27316ca65db4eaea1843a03328a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4DhRuriyYCsegMVxUmy854",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4DwlD841aeDpBPFZwMTN5J",
+          "name": "PIANO REEZ (SRT)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733b5fb3cf18e0c34012312365",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4DwlD841aeDpBPFZwMTN5J",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1Kwpn9m7a5vkTR7ctmIoIa",
+          "name": "FABRIZIO ROMANO",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fd13cef8ba67b77fda8e4bc5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Kwpn9m7a5vkTR7ctmIoIa",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1gZnyeKKtJybOccFOrW3O2",
+          "name": "700 PFERDE / UP SEHEN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-02-15",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27314b258e11647c71a311314d7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1gZnyeKKtJybOccFOrW3O2",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0yMtB5zHyQIllZAOBphgdE",
+          "name": "Miami",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e054b02254bf66227ad52153",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0yMtB5zHyQIllZAOBphgdE",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5W9bg1VCa3wHcotynbXQ6I",
+          "name": "PIANO REEZ - RED BULL SYMPHONIC",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-12-23",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a1c0b17a557a693e3dcd9e79",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5W9bg1VCa3wHcotynbXQ6I",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6ppu8TdVYdKlqYysOSJi64",
+          "name": "MOODSWINGS LIVE - RED BULL SYMPHONIC",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-21",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273273e9d409ac08f7c6c8e322a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6ppu8TdVYdKlqYysOSJi64",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5xbVVvmGHAJwQRjf9wi6iO",
+          "name": "vroeg of laat",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6OQggpm01CmAB717TKtDCr",
+              "name": "Dopebwoy"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732036c59c003d15478dea59f8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5xbVVvmGHAJwQRjf9wi6iO",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1hj4w0S4FajvsLBLBUMLQa",
+          "name": "LOVESTORY 2002 LIVE - RED BULL SYMPHONIC",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-14",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732609f8f0f6dce009915ba641",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1hj4w0S4FajvsLBLBUMLQa",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4eDmkhKE7xHhe55TWAL2Xc",
+          "name": "DOCTOR LIVE - RED BULL SYMPHONIC",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-07",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735c04a577b2a1b9631e11b2d1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4eDmkhKE7xHhe55TWAL2Xc",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2K58HeHNwX6wsHrbgumlWv",
+          "name": "RAUCH",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733fe83e29ce944a4f3b25c2ee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2K58HeHNwX6wsHrbgumlWv",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6GqkjlZ4tLyye5KyZj9QIN",
+          "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738a11979aa15eda362932c2e2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6GqkjlZ4tLyye5KyZj9QIN",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "24Oq72JnkdXeUgxZhKRxFr",
+          "name": "NUR DAMIT DU WEISST 2",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-09-07",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f4171b1206a13026cb602187",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/24Oq72JnkdXeUgxZhKRxFr",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "04p6W318hkCTz3SNUqtsP8",
+          "name": "BORN SPINNER",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-08-08",
+          "release_date_precision": "day",
+          "total_tracks": 17,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27309478ca8b6defe868b5bc32b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/04p6W318hkCTz3SNUqtsP8",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2F0qN01HIyAlTUJw2oYLzS",
+          "name": "BORN SPINNER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "4Xi6LSfFqv26XgP9NKN26U",
+              "name": "AJ Tracey"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273637745ab386c70b3330483b6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2F0qN01HIyAlTUJw2oYLzS",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2sOpURo0TdgHpyoQxA67sx",
+          "name": "888",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "3GBBxBdoolb0B5YizZq9bF",
+              "name": "Eno"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27313ebe9cc01e75285e185513f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2sOpURo0TdgHpyoQxA67sx",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "65ijsTDn3s79szZs096u95",
+          "name": "REWIND",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "13bDjug9N0pyv3ZUINjkDV",
+              "name": "Bausa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27330895495e5804618dcfb2062",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/65ijsTDn3s79szZs096u95",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7KYwwV8y6KiffiOeIHaIiJ",
+          "name": "TWINS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738ed74d6e8eb552e064b963c4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7KYwwV8y6KiffiOeIHaIiJ",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2THT4i4zVbTvwoF0sLREOH",
+          "name": "GANGSTAAA (GLS CLASS)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735ffa8a8acf54b9418e2e3de4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2THT4i4zVbTvwoF0sLREOH",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3BELR2rzU6HU14t2cShe3Z",
+          "name": "TRAPPER'S LULLABY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c84675010d03afbf1b533e02",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3BELR2rzU6HU14t2cShe3Z",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "35sfwMX2EbFVceHagujitI",
+          "name": "LNL",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0TYQ05lXLfIhBrlAvId3sX",
+              "name": "TRIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f96302b3fdb8d6f69ee84430",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/35sfwMX2EbFVceHagujitI",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2g4OdxufIvT7n1QyJhosWC",
+          "name": "CONNECTED",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+              "name": "RAF Camora"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eea448d4015be4f9d5683206",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2g4OdxufIvT7n1QyJhosWC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3LEXlCtTNzNkfJINtmHRez",
+          "name": "DALÉ / FUNKEL",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-05-02",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e2479a7656eba8ce1401ff6d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3LEXlCtTNzNkfJINtmHRez",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0oZq7hPUvt8RU882s0Vvzt",
+          "name": "FULL IN LOVE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273406f4acdbee57d65427f2e81",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0oZq7hPUvt8RU882s0Vvzt",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0E1phazz9cE7HgD4UlduN7",
+          "name": "BUSS IT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ea0b6a5dc3f2777d7bb212d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0E1phazz9cE7HgD4UlduN7",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6UbxIND0V7MdF0RtoVRo5p",
+          "name": "THOUGHTS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27388c4ca362a2ff5f332b1df9c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6UbxIND0V7MdF0RtoVRo5p",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1ymHEMZY8GHjwlqfw3srQx",
+          "name": "SKELLY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27335a075edb813bdf8333ad920",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1ymHEMZY8GHjwlqfw3srQx",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "71ZyKJJR0jHm0rsCB6SMsX",
+          "name": "SABÍA QUE NO - Acoustic",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-01-26",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c0b601c81b3532fb4a556d2c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/71ZyKJJR0jHm0rsCB6SMsX",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4WszholwoxRZHWYkRgsXKs",
+          "name": "SABÍA QUE NO",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27340ca5a231a7770420870433a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4WszholwoxRZHWYkRgsXKs",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3DXbRemwBJTQ8cPybFBLXp",
+          "name": "money",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4moOyBAkXsIAbF3pplCtv8",
+              "name": "oddworld"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "4gJT0OnBISFA5CPMNYBGIE",
+              "name": "OG Keemo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731ec1d2f092b522b68148e52a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3DXbRemwBJTQ8cPybFBLXp",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2S3htTzucS6DSv2nVgFxSw",
+          "name": "aufwachen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7qMDCTsnaGWM9h8rqTnk0q",
+              "name": "Levin Liam"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bacdb1ae012a4046e18290a9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2S3htTzucS6DSv2nVgFxSw",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "28nqaMECN0LOViFTAub8jz",
+          "name": "NO ALBUM",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-09-25",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27320c8487e40a8f067f57b9dd0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/28nqaMECN0LOViFTAub8jz",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1tjUSYlDhuYFV4EUWhQWMb",
+          "name": "MYLOOOVE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "6yfgM1rkLSenhFIW3iV9hm",
+              "name": "OZ"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734ae569df1aae34d4bed2cda2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1tjUSYlDhuYFV4EUWhQWMb",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1HSwhh2OtINcZNFU6OG2FL",
+          "name": "ALTE BILDER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3PeXrPTDFpmBfdfBR8nDAj",
+              "name": "6PM RECORDS"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a49d9caa19e5693402fb3cc8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1HSwhh2OtINcZNFU6OG2FL",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7tUvIAn3qRXfmAF4zTZL9C",
+          "name": "DSCHUNGEL",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273230a935865e3e9fbbfab3769",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7tUvIAn3qRXfmAF4zTZL9C",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1MyWtUtvRizbV1EuodzkDV",
+          "name": "WOLLTEN FREI SEIN (feat. reezy)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1Wic7dyEeEpQXDBbDf6HKm",
+              "name": "HoodBlaq"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c82eea581d61e7f4dda08674",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1MyWtUtvRizbV1EuodzkDV",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6pYc76nLsHN88GAqb8dHf4",
+          "name": "OPUS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739f6ffb9b7750bfb906b5c9ba",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6pYc76nLsHN88GAqb8dHf4",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6nGT1IJDT0I5t0OpX2Z1Pd",
+          "name": "FEUER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0TYQ05lXLfIhBrlAvId3sX",
+              "name": "TRIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273297f10d4ecc068fc3e7b34a4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6nGT1IJDT0I5t0OpX2Z1Pd",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5qgarwVspF0Zd43gg1BO2l",
+          "name": "BIG BOY MAYBACH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738b0ac0af74840781c9af9ca0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5qgarwVspF0Zd43gg1BO2l",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "54alTuwBmFcETv9XTvlPka",
+          "name": "LASS MICH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "0TYQ05lXLfIhBrlAvId3sX",
+              "name": "TRIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa21e7f8dc3ed867c6f617d3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/54alTuwBmFcETv9XTvlPka",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3q0D6xff7bLYN4HWfqwpxi",
+          "name": "Toast 🍸",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6rqlONGmPuP2wJVSfliLBI",
+              "name": "Peter Fox"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27373e3fd74566613188758ee63",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3q0D6xff7bLYN4HWfqwpxi",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2gwcLxt9EWRoFltgOeK4m5",
+          "name": "PRETTY LIL SHAWTY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27368fbd2a84cbfa72ab8dd9d62",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2gwcLxt9EWRoFltgOeK4m5",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2dCWaZMqXEfYxhTPakyJxb",
+          "name": "PENNY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "5gs4Sm2WQUkcGeikMcVHbh",
+              "name": "Hamza"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735f8b4df12e882d4a6c96e57a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2dCWaZMqXEfYxhTPakyJxb",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2IcOiv7iBqo6P5nL8qtLHu",
+          "name": "IN & OUT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cba3ee21b94fbd56e8c2864e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2IcOiv7iBqo6P5nL8qtLHu",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3gCZs2xQkWSTnNfWCdydgR",
+          "name": "SHOOT (DJ JEEZY REMIX)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-11-03",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a137e97900bec8956892e408",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3gCZs2xQkWSTnNfWCdydgR",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7iOXBL51ctIv8T942DpCkD",
+          "name": "WE THE HOTTEST IN HERE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27398615bfe6c283d94fe9b995c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7iOXBL51ctIv8T942DpCkD",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6gdbVpfbiKncFzJY6M6EqV",
+          "name": "NUR DAMIT DU WEISST",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-10-20",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cc9856e61da32a6aa8c5b0e4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6gdbVpfbiKncFzJY6M6EqV",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1CtEOyob5EJTJN4HjLNFne",
+          "name": "TRACKIES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-08-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3PeXrPTDFpmBfdfBR8nDAj",
+              "name": "6PM RECORDS"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "5K8xEsO2oPspkkkdpTBQWo",
+              "name": "Stickle"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736956fb857d4c00c92fdfb48f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CtEOyob5EJTJN4HjLNFne",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7yF3OR77ruLLiikGzvKvdU",
+          "name": "Right now",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "697ZbUKLJSEWWhtayAGxBY",
+              "name": "Faroon"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a16b2b93c99204b899d8ab0b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7yF3OR77ruLLiikGzvKvdU",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5toHkr2eL5jOjJ6GuOQTET",
+          "name": "MR. MISUNDERSTOOD",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2023-05-12",
+          "release_date_precision": "day",
+          "total_tracks": 20,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739e9910bc181b9eb486c7aed3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5toHkr2eL5jOjJ6GuOQTET",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5RHvUR02b3rJ6ooIrxApLv",
+          "name": "BABY DU WEISST",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "76dRoxKtDwYkgCQePok9cU",
+              "name": "Miksu / Macloud"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736db6f7fedb0fe62dbf0e8f61",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5RHvUR02b3rJ6ooIrxApLv",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4vyLq81eCLym8QJtOrtTVP",
+          "name": "EXPENSIVE SHIT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27325f60189cbc3ad7e8b8861f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4vyLq81eCLym8QJtOrtTVP",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5a7ajqlss9mu0BMrkWOBRC",
+          "name": "BETTER DAYZ (feat. reezy)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-04-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3drqpTL4sQOckmAfF9i1wg",
+              "name": "Summer Cem"
+            },
+            {
+              "id": "6QJo3m62pMHNWqSwgwt2qz",
+              "name": "Geenaro & Ghana Beats"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739753aa6f337f9fdd03fa9a39",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5a7ajqlss9mu0BMrkWOBRC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "41yj6vtmDMGb3MBan4Kdjm",
+          "name": "Bend Over Remix (feat. reezy)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-04-07",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273898faa206bb983d9fad37390",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/41yj6vtmDMGb3MBan4Kdjm",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4zFoohHusRIEUKY6f3OimL",
+          "name": "SHOOT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273293396ad644e8fd5ebea6b3a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4zFoohHusRIEUKY6f3OimL",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3Jo397Nn0C3e4jtDDyFire",
+          "name": "DOCTOR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273baa46d52d6510e6c5b97b7c3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Jo397Nn0C3e4jtDDyFire",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0rE1mS53R8ACLjHbeQKCNl",
+          "name": "PLAYA'S CIRCLE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-01-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8b602cc22f1e7f91946640a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0rE1mS53R8ACLjHbeQKCNl",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1JmOPy1AJAXUngbYeScjBS",
+          "name": "MOODSWINGS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c5cd13707d892d42729bf66e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1JmOPy1AJAXUngbYeScjBS",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6rE5errMqargWX71B3yYwU",
+          "name": "UBER (feat. reezy)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27364e4382c223c1e88a81e2857",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6rE5errMqargWX71B3yYwU",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7xeb7QPpnCoNiJd6wW4K6m",
+          "name": "ITACHI FLOW (DJ JEEZY REMIX)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-08-19",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738d0258d04f3075e4c48989fd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7xeb7QPpnCoNiJd6wW4K6m",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7LvbY0nXDKaLh67P2AXV0B",
+          "name": "2step (feat. reezy)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-05-18",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "6eUKZXaKkcviH0Ku9w2n3V",
+              "name": "Ed Sheeran"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733585812b61d6af2530267138",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7LvbY0nXDKaLh67P2AXV0B",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4eBkCsDx9j3H9qW9KvRpMP",
+          "name": "Paris (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-05-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273897bf0ed644a170ae0dd213d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4eBkCsDx9j3H9qW9KvRpMP",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0VEuh3ku5EpMHrMYuGTSTR",
+          "name": "LOYALTY OVER LOVE",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2022-04-29",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b50f6ec6033e21f196af12cb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0VEuh3ku5EpMHrMYuGTSTR",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3Q4UvtMtBQV2vlxP7yS0Tz",
+          "name": "ITACHI FLOW",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-02-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273826637c34877561d96fadca5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Q4UvtMtBQV2vlxP7yS0Tz",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7rIaWEhgDe2UgpWb5sqir0",
+          "name": "LOYALTY OVER LOVE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-01-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27348c00759cb861edc244ba01a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7rIaWEhgDe2UgpWb5sqir0",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4UBMo8t7J8O6W0z7OwMge3",
+          "name": "DOLLARS & ISYANS (feat. Scorpion Gang)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            },
+            {
+              "id": "3drqpTL4sQOckmAfF9i1wg",
+              "name": "Summer Cem"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739bceb491930bc9af90a97e55",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4UBMo8t7J8O6W0z7OwMge3",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1O89zYUjoMc9QkMB9zSM4F",
+          "name": "NOCH EINMAL",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-08-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "76dRoxKtDwYkgCQePok9cU",
+              "name": "Miksu / Macloud"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aea1c7f3cea63c2f8be1d192",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1O89zYUjoMc9QkMB9zSM4F",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4knToCIyYnC7INdbKTQyXc",
+          "name": "MANCHESTER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-04-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730423a24e1af79342f9bbd498",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4knToCIyYnC7INdbKTQyXc",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2AtcHI6I8mItVHdkGxUpzC",
+          "name": "Trap Billie Jean",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "697ZbUKLJSEWWhtayAGxBY",
+              "name": "Faroon"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dcb4a3d9f21f87956250bb5a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2AtcHI6I8mItVHdkGxUpzC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3yVqQzmYx6QoaZac1rjJgL",
+          "name": "TRANCE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-11-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b5acfda6d99268fcf75a70c8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3yVqQzmYx6QoaZac1rjJgL",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "25Jy349Z28BwGSpASY0rwC",
+          "name": "Overnight",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-10-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2gtmbs0Uas9TBSMqkA4zjE",
+              "name": "Data Luv"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733e8eb704412529b44ab51c86",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/25Jy349Z28BwGSpASY0rwC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3uxhPQw6gcLX2HnvvKnEDv",
+          "name": "WEISSWEIN & HEARTBREAKS",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-09-18",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27334791bcbfa364011c91c1e06",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3uxhPQw6gcLX2HnvvKnEDv",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5lFYrEJiNHgmkIXnkb9R5q",
+          "name": "BAD",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734dcb572cab2c9e54c594955f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5lFYrEJiNHgmkIXnkb9R5q",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6ZsKgtfnTjMANi6fB0ceIq",
+          "name": "CHROME HEARTS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736367bee4984e7503d6d4cede",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6ZsKgtfnTjMANi6fB0ceIq",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2kEsvad9dq9ACRlv41LhOG",
+          "name": "Details",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3pjq2pDV9RR6VY55wBjVnp",
+              "name": "Dardan"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cca3d402437258adcacf0437",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2kEsvad9dq9ACRlv41LhOG",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "54UuaOUWi0HLSvqbRYxxWl",
+          "name": "M4A1",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2gSIgsQWEHbWvOiFvhvx3g",
+              "name": "OMG"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737857c64c8032ed220443782c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/54UuaOUWi0HLSvqbRYxxWl",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4lFgJJVND3DYX13YEtJNPR",
+          "name": "SANDMANN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "13bDjug9N0pyv3ZUINjkDV",
+              "name": "Bausa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fad9f581bc0bd003602515ca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4lFgJJVND3DYX13YEtJNPR",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3nk9siJYbwoo60Ci1H5vo3",
+          "name": "EXCEL",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734861205417e5f006ea23ad84",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3nk9siJYbwoo60Ci1H5vo3",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "5VPA3C506wVcgmUHSvzlMN",
+          "name": "QUENTIN QUARANTINO",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2020-04-22",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733321c96c7dc092662dbf7f70",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5VPA3C506wVcgmUHSvzlMN",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "01AhIY68Np21fyaam9Nei5",
+          "name": "MY LITTLE SUNSHINE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-01-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731ea94cabb5ea9152983c4802",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/01AhIY68Np21fyaam9Nei5",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6bnioLwx2iB2HP2wSvg4BC",
+          "name": "PHANTOM (feat. Summer Cem)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-10-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d46fd02141f17e3e36da96ca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6bnioLwx2iB2HP2wSvg4BC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3vTWydH1xlZS2kXfPlO9JN",
+          "name": "100k",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732072cd49220ca7341da32c7b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3vTWydH1xlZS2kXfPlO9JN",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "3hDYac5U72o7ZyFeBq490h",
+          "name": "TEENAGER FOREVER",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2019-03-22",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9378e583691b76eead32f45",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3hDYac5U72o7ZyFeBq490h",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7Ji0lp2xlTt7D9pVwBkaKu",
+          "name": "PARANOIA2 (feat. Bausa)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-02-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733b1d86ed13a2ed74d19f194d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7Ji0lp2xlTt7D9pVwBkaKu",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1qzngihMunU0NxU7Qz9UZm",
+          "name": "GEFÜHL FÜR DIE ZEIT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-01-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273636dc281f5c2c8c834c55c00",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1qzngihMunU0NxU7Qz9UZm",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "03jdlJNqAqrwf8UWz4lmu7",
+          "name": "PMW",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-12-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273034213f52e8be99227ceee62",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/03jdlJNqAqrwf8UWz4lmu7",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6ApnTGvX6HrkszeyX6X7Da",
+          "name": "FRANKFURT CITY BLUES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-11-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad80b97a6a5e2a4c52b90dd7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6ApnTGvX6HrkszeyX6X7Da",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "37yQGZtPyAzPrPKQx2W2u9",
+          "name": "Chilln (Alles Gold Session)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-10-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6htMzIeVHLO2pKFENGWq5p",
+              "name": "Rola"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27349d6aef8b8ada4447da5bec2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/37yQGZtPyAzPrPKQx2W2u9",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0A5yIPRbIVICdo1YfZ5V00",
+          "name": "Chilln",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-09-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6htMzIeVHLO2pKFENGWq5p",
+              "name": "Rola"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "4Uv8NLf2mhncUI2CTkadHb",
+              "name": "Rola x reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cec6bff34beb9b5806490dcf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0A5yIPRbIVICdo1YfZ5V00",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7F9YMd2T005VpmhOTvrQx8",
+          "name": "vibe",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-06-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "0LO0TMeNpSpHtpddtiliRm",
+              "name": "Minhtendo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273688d0df75d53e57c9f3fdf17",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7F9YMd2T005VpmhOTvrQx8",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6UNEBU6Oyw9UQOjjfo47yR",
+          "name": "tropfenemoji",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2018-03-23",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d49872a0bcc4d1854cc915a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6UNEBU6Oyw9UQOjjfo47yR",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "2vR0teavYQN0tI2dsB4e85",
+          "name": "poptarts 1982",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-03-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273999f87e86b6cee49ee08e804",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2vR0teavYQN0tI2dsB4e85",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "63tc3SSkBDOPG54hiHHCzR",
+          "name": "testament 1995",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-03-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731f1fdadc2e477d62b590262d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/63tc3SSkBDOPG54hiHHCzR",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "0huFvkNBBHgyPMKnni7UT7",
+          "name": "feueremoji",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2018-03-16",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a49c0d3bf7016849e044235c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0huFvkNBBHgyPMKnni7UT7",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6XFMMPrgVmoVzd24C791on",
+          "name": "osaft (feat. Bausa)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-02-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738d36207409629234e7921169",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6XFMMPrgVmoVzd24C791on",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "6hwEvfo7RBlFvzzFLTvyVw",
+          "name": "déjà vu 1997",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-01-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27322c5bed8a69108b7637fe4c5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6hwEvfo7RBlFvzzFLTvyVw",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "7mpFdFfWUVm5ym5Gj3rbil",
+          "name": "4 Herzen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-09-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27331e47772c1d4c8e55348666d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7mpFdFfWUVm5ym5Gj3rbil",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "698OzJDjDUkVG2ywlGYFGV",
+          "name": "Satellit",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-05-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273500348274e5e21984a0fd59d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/698OzJDjDUkVG2ywlGYFGV",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1Gd13GsUUmFjo7Ri9Ev0zC",
+          "name": "Call It a Day",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-04-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cf3b1cf578226d79382490ca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Gd13GsUUmFjo7Ri9Ev0zC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "1CINMV1M8UDSKrRgraj108",
+          "name": "Hustlin Flow",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-03-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "23qSMYgeDsJv22G2rNLVgy",
+              "name": "Euroz"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27327da776ccff9342632484030",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CINMV1M8UDSKrRgraj108",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        },
+        {
+          "id": "4JCbzJRO6s5G7u4eT1hIBC",
+          "name": "maison martin margiela's",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2016-11-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27350b247705a10feecbc694c8a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4JCbzJRO6s5G7u4eT1hIBC",
+          "tracklist": null,
+          "tracklistStatus": "pending"
+        }
+      ],
+      "features": null,
+      "errors": [
+        "Tracklist COMEBACCC: Reezy / COMEBACCC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist ARDA SAATÇI: Reezy / ARDA SAATÇI: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist JORDAN BELFORT INTERLUDE: Reezy / JORDAN BELFORT INTERLUDE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "started",
+      "status": "started",
+      "artist": {
+        "id": "1ul8iLt2WnFe2UIyovjg7q",
+        "name": "reezy",
+        "spotify_url": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebaa1e98c722f75ed326ed23fb",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:06:29.580Z"
+  "updatedAt": "2026-12-25T16:06:36.965Z"
 }
