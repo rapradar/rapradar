@@ -6100,17 +6100,294 @@
     {
       "name": "Boondawg",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "KULT",
+          "releaseDate": "2024",
+          "type": "album",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1?",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.qobuz.com/de-de/album/kult-boondawg/jyf56u20sjkta",
+            "https://shop.ivy-ivy.de/products/boondawg-kult-lp-colored"
+          ],
+          "notes": "Qobuz and official vinyl retailer agree on 12-track order; year confirmed as 2024.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "KULT INTRO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "ZAHLTAG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "HOMERUN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "TONY STARK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "NRW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "WARTE MAL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "HOLY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "TAGTRAUM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "DU SAGST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "GHETTO GOSPEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "WAHRHEIT BESTE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "BLU RAY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "SAY LESS",
+          "releaseDate": "2023-11-24",
+          "type": "album",
+          "spotifyAlbumId": "1IIUr3VeycdEm8O201gGBC",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1IIUr3VeycdEm8O201gGBC",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/album/1IIUr3VeycdEm8O201gGBC",
+            "https://audiomack.com/boondawg/album/say-less-bonus-1"
+          ],
+          "notes": "Spotify confirms original 12-track album and release date. Audiomack Bonus edition is an expanded version, not counted as a separate base album.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Neugeboren",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Say Less",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Sourire Soldiers",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Water Freestyle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Some2Prove / Tea Time",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Camouflage",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Gone",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Prada Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Too Many",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Zu Viel",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Close",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Say More",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "DONT TRY THIS AT HOME",
+          "releaseDate": "2025-08-29",
+          "type": "album",
+          "spotifyAlbumId": "34Px3Z7ut9gBJhCsDsasJE",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/34Px3Z7ut9gBJhCsDsasJE",
+            "https://music.amazon.com.au/albums/B0FMFNTXPJ",
+            "https://music.apple.com/us/album/dont-try-this-at-home/1833224186"
+          ],
+          "notes": "Spotify and Amazon Music confirm all nine tracks and sequence; Apple Music confirms release date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "HASS ODER LIEB ES",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "STOP",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "JUST DO IT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "FRONTPAGE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "INTERLUDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "RIC FLAIR",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "STERBEN UM ZU LEBEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "BOOK BAG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "SIR",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 3,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 33,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 33
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -8230,18 +8507,181 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "Certified Lover Boy",
+          "releaseDate": "2021-09-03",
+          "type": "album",
+          "spotifyAlbumId": "3SpBlxme9WbeQdI9kx7KAV",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/3SpBlxme9WbeQdI9kx7KAV",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/3SpBlxme9WbeQdI9kx7KAV",
+            "https://kommunikasjon.ntb.no/pressemelding/17914968/drake-slipper-nytt-album-certified-lover-boy?publisherId=6987388",
+            "https://www.allmusic.com/album/mw0003581734"
+          ],
+          "notes": "Spotify and Universal Music press release confirm 21-track sequence and 3 September 2021 release.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Champagne Poetry",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Papi’s Home",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Girls Want Girls",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "In The Bible",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Love All",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Fair Trade",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Way 2 Sexy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "TSU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "N 2 Deep",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Pipe Down",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Yebba’s Heartbreak",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "No Friends In The Industry",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Knife Talk",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "7am On Bridle Path",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Race My Mind",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Fountains",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "Get Along Better",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "You Only Live Twice",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "IMY2",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "F*****g Fans",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "The Remorse",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 3,
+        "albumCount": 4,
         "epCount": 0,
-        "albumTrackCount": 43,
+        "albumTrackCount": 64,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 43
+        "tracksWithoutKworb": 64
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
