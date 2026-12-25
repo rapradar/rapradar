@@ -36394,7 +36394,1423 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "YC",
+      "spotifyArtistId": "2F0M1eZ2BZFNFPCq3eKCtA",
+      "releases": [
+        {
+          "id": "4n5hcnl80zpVZ43GVorGmm",
+          "name": "Ohne dich",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27345f37fe3d11a6081208a18b6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4n5hcnl80zpVZ43GVorGmm",
+          "tracklist": {
+            "id": "4n5hcnl80zpVZ43GVorGmm",
+            "name": "Ohne dich",
+            "release_date": "2026-12-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27345f37fe3d11a6081208a18b6",
+            "label": "Yc & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/4n5hcnl80zpVZ43GVorGmm",
+            "tracks": [
+              {
+                "id": "17KRCCXOwSTqthoyKxKo1R",
+                "name": "Ohne dich",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17KRCCXOwSTqthoyKxKo1R"
+              },
+              {
+                "id": "1U3WmuqcK4dkYbbCp9Vusw",
+                "name": "Mason",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1U3WmuqcK4dkYbbCp9Vusw"
+              },
+              {
+                "id": "6gTJNnCKPTCf2SwNxpFe20",
+                "name": "Hentai",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6gTJNnCKPTCf2SwNxpFe20"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410128
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2mQHnlSXP2wJpPbhstlsoF",
+          "name": "Mason",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-10-29",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b1b1527934fbde5ddb4e309a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2mQHnlSXP2wJpPbhstlsoF",
+          "tracklist": {
+            "id": "2mQHnlSXP2wJpPbhstlsoF",
+            "name": "Mason",
+            "release_date": "2026-10-29",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1b1527934fbde5ddb4e309a",
+            "label": "Yc & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2mQHnlSXP2wJpPbhstlsoF",
+            "tracks": [
+              {
+                "id": "4wbPGovnUk255mhPDMaxkc",
+                "name": "Mason",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4wbPGovnUk255mhPDMaxkc"
+              },
+              {
+                "id": "732N3dBxrYMor9urGKNps6",
+                "name": "Power",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/732N3dBxrYMor9urGKNps6"
+              },
+              {
+                "id": "0gOW5kkirHjqiAU7eQZy7R",
+                "name": "Hentai",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0gOW5kkirHjqiAU7eQZy7R"
+              },
+              {
+                "id": "1lOoUvaDU5P6ZOWDoELtmL",
+                "name": "GT",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1lOoUvaDU5P6ZOWDoELtmL"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410350
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "059kOz7xZ6pE9ihwfh4k9E",
+          "name": "Power",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-09-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738c0861a8943061ec771c9046",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/059kOz7xZ6pE9ihwfh4k9E",
+          "tracklist": {
+            "id": "059kOz7xZ6pE9ihwfh4k9E",
+            "name": "Power",
+            "release_date": "2026-09-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738c0861a8943061ec771c9046",
+            "label": "Yc & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/059kOz7xZ6pE9ihwfh4k9E",
+            "tracks": [
+              {
+                "id": "4qn9LE9MiWRRVo9FgjeGeN",
+                "name": "Power",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4qn9LE9MiWRRVo9FgjeGeN"
+              },
+              {
+                "id": "6VBbRsxcD3iDrqAOxUHe0B",
+                "name": "Hentai",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6VBbRsxcD3iDrqAOxUHe0B"
+              },
+              {
+                "id": "2V2YMsIoxQVtjeWZAHb32K",
+                "name": "GT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2V2YMsIoxQVtjeWZAHb32K"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410113
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3XQ1DXTYwaITmnMX0Vxu3t",
+          "name": "Hentai",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-08-27",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273093d5e99488ad2dedca74b24",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3XQ1DXTYwaITmnMX0Vxu3t",
+          "tracklist": {
+            "id": "3XQ1DXTYwaITmnMX0Vxu3t",
+            "name": "Hentai",
+            "release_date": "2026-08-27",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273093d5e99488ad2dedca74b24",
+            "label": "Yc & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3XQ1DXTYwaITmnMX0Vxu3t",
+            "tracks": [
+              {
+                "id": "7kcY3lmX8sKh8CbAj1k1cK",
+                "name": "Hentai",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kcY3lmX8sKh8CbAj1k1cK"
+              },
+              {
+                "id": "0h6FME2HIMSw2phSyKVPKW",
+                "name": "GT",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0h6FME2HIMSw2phSyKVPKW"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410896
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2WlOoIJ2VrLTM6bf1EWWWr",
+          "name": "GT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27386ed322c58c376221f357fd5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2WlOoIJ2VrLTM6bf1EWWWr",
+          "tracklist": {
+            "id": "2WlOoIJ2VrLTM6bf1EWWWr",
+            "name": "GT",
+            "release_date": "2026-07-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27386ed322c58c376221f357fd5",
+            "label": "Yc & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2WlOoIJ2VrLTM6bf1EWWWr",
+            "tracks": [
+              {
+                "id": "21zXAg7G125fwqWfU2YnXC",
+                "name": "GT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21zXAg7G125fwqWfU2YnXC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410910
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2TpK6jJ7O2qI1iHfqkGdzv",
+          "name": "Cut it",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273837ba92bc61a3dc517492f8f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2TpK6jJ7O2qI1iHfqkGdzv",
+          "tracklist": {
+            "id": "2TpK6jJ7O2qI1iHfqkGdzv",
+            "name": "Cut it",
+            "release_date": "2026-05-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273837ba92bc61a3dc517492f8f",
+            "label": "Yc & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2TpK6jJ7O2qI1iHfqkGdzv",
+            "tracks": [
+              {
+                "id": "1mjFSxGmeeVwxQuxWTUeiM",
+                "name": "Cut it",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1mjFSxGmeeVwxQuxWTUeiM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410925
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ecZith0iUXabrG65ZypTd",
+          "name": "Was wäre wenn?",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-04-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f020fb356a380a49c3272753",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ecZith0iUXabrG65ZypTd",
+          "tracklist": {
+            "id": "0ecZith0iUXabrG65ZypTd",
+            "name": "Was wäre wenn?",
+            "release_date": "2026-04-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f020fb356a380a49c3272753",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/0ecZith0iUXabrG65ZypTd",
+            "tracks": [
+              {
+                "id": "6QC8Y1P2UnjDJh5Z8BP5MN",
+                "name": "Was wäre wenn?",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6QC8Y1P2UnjDJh5Z8BP5MN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411673
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "26D652CYIrNejDCUCGyzpF",
+          "name": "Xalaz",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ba47d85d722d4f50ee44e6d2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/26D652CYIrNejDCUCGyzpF",
+          "tracklist": {
+            "id": "26D652CYIrNejDCUCGyzpF",
+            "name": "Xalaz",
+            "release_date": "2026-03-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ba47d85d722d4f50ee44e6d2",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/26D652CYIrNejDCUCGyzpF",
+            "tracks": [
+              {
+                "id": "0sDIf1TRUDEtrlNI2NNk7w",
+                "name": "Xalaz",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0sDIf1TRUDEtrlNI2NNk7w"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411463
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7AxvrmqHFKrZ91Fn1UyZa2",
+          "name": "Rick",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736c5b54061280a9ea3199760d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7AxvrmqHFKrZ91Fn1UyZa2",
+          "tracklist": {
+            "id": "7AxvrmqHFKrZ91Fn1UyZa2",
+            "name": "Rick",
+            "release_date": "2026-02-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736c5b54061280a9ea3199760d",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/7AxvrmqHFKrZ91Fn1UyZa2",
+            "tracks": [
+              {
+                "id": "2g5MPiUngxnR43MH1EVDSw",
+                "name": "Rick",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2g5MPiUngxnR43MH1EVDSw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411501
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1QZa5dQUcM5x3u1kYygCos",
+          "name": "See Why¿",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-24",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27323f1f3e05f76b35d905a7471",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1QZa5dQUcM5x3u1kYygCos",
+          "tracklist": {
+            "id": "1QZa5dQUcM5x3u1kYygCos",
+            "name": "See Why¿",
+            "release_date": "2025-10-24",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27323f1f3e05f76b35d905a7471",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/1QZa5dQUcM5x3u1kYygCos",
+            "tracks": [
+              {
+                "id": "6s0OMY745J8ZJZOnybTUBI",
+                "name": "Bruce Willis",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6s0OMY745J8ZJZOnybTUBI"
+              },
+              {
+                "id": "4r7rMCe4aySCMRkULTyD7G",
+                "name": "Ich will",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4r7rMCe4aySCMRkULTyD7G"
+              },
+              {
+                "id": "2euCqOQkiphI6Z8eKxUsDs",
+                "name": "OG",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2euCqOQkiphI6Z8eKxUsDs"
+              },
+              {
+                "id": "6pUYs7rhIUfZBnO9113kV3",
+                "name": "Promises",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6pUYs7rhIUfZBnO9113kV3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412255
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "147jJJM5Qf7woiQvUThChf",
+          "name": "Shake",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737735e95c16f966bfff5da08a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/147jJJM5Qf7woiQvUThChf",
+          "tracklist": {
+            "id": "147jJJM5Qf7woiQvUThChf",
+            "name": "Shake",
+            "release_date": "2025-09-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737735e95c16f966bfff5da08a",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/147jJJM5Qf7woiQvUThChf",
+            "tracks": [
+              {
+                "id": "6hSOdY15SDS6c3hAAnDMD4",
+                "name": "Shake",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6hSOdY15SDS6c3hAAnDMD4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412208
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "52IaEzXz8U94P5FiuYhrrI",
+          "name": "Hennessy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732b74e5a630f5b94b0c28c67b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/52IaEzXz8U94P5FiuYhrrI",
+          "tracklist": {
+            "id": "52IaEzXz8U94P5FiuYhrrI",
+            "name": "Hennessy",
+            "release_date": "2025-09-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732b74e5a630f5b94b0c28c67b",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/52IaEzXz8U94P5FiuYhrrI",
+            "tracks": [
+              {
+                "id": "7AoFFLyeCsUJ4xsxGMUbI5",
+                "name": "Hennessy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7AoFFLyeCsUJ4xsxGMUbI5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412285
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "18aoMcfmHIbkQ3H6WlKYbq",
+          "name": "JUST DO IT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ccd8122701cfb0da35fc95d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/18aoMcfmHIbkQ3H6WlKYbq",
+          "tracklist": {
+            "id": "18aoMcfmHIbkQ3H6WlKYbq",
+            "name": "JUST DO IT",
+            "release_date": "2025-06-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ccd8122701cfb0da35fc95d9",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/18aoMcfmHIbkQ3H6WlKYbq",
+            "tracks": [
+              {
+                "id": "5UdQHoG6NMd53lZqGpug9j",
+                "name": "JUST DO IT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5UdQHoG6NMd53lZqGpug9j"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412877
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3DzgLwGdsLZHXngAGXUKpN",
+          "name": "Detroit",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a50a2c6977cfa375d3b602a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3DzgLwGdsLZHXngAGXUKpN",
+          "tracklist": {
+            "id": "3DzgLwGdsLZHXngAGXUKpN",
+            "name": "Detroit",
+            "release_date": "2025-05-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a50a2c6977cfa375d3b602a",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3DzgLwGdsLZHXngAGXUKpN",
+            "tracks": [
+              {
+                "id": "7spG1hR99gCB43DaEcq9VC",
+                "name": "Detroit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7spG1hR99gCB43DaEcq9VC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412816
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2xTf6AieEKfCrEwkSe2rUo",
+          "name": "Jump!",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734469045b4058d9c4cfa3edf1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2xTf6AieEKfCrEwkSe2rUo",
+          "tracklist": {
+            "id": "2xTf6AieEKfCrEwkSe2rUo",
+            "name": "Jump!",
+            "release_date": "2025-04-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734469045b4058d9c4cfa3edf1",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2xTf6AieEKfCrEwkSe2rUo",
+            "tracks": [
+              {
+                "id": "2wv3xS1SN088VJX2xVf0Ft",
+                "name": "Jump!",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2wv3xS1SN088VJX2xVf0Ft"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412893
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5rjZv1M3SwhHoVoyQWqMxJ",
+          "name": "Swang",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-03-07",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273274142ac6a20d19bf3be4275",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5rjZv1M3SwhHoVoyQWqMxJ",
+          "tracklist": {
+            "id": "5rjZv1M3SwhHoVoyQWqMxJ",
+            "name": "Swang",
+            "release_date": "2025-03-07",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273274142ac6a20d19bf3be4275",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/5rjZv1M3SwhHoVoyQWqMxJ",
+            "tracks": [
+              {
+                "id": "4mEfAkrZ3RojZLHmKEyNT0",
+                "name": "Swang",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4mEfAkrZ3RojZLHmKEyNT0"
+              },
+              {
+                "id": "3CgBjXWMG9LpEwAa3bGFA2",
+                "name": "Head n' Shoulders, pt.II",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                    "name": "Nemzzz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3CgBjXWMG9LpEwAa3bGFA2"
+              },
+              {
+                "id": "59KyRq1F8RAtTneEWAfdqY",
+                "name": "Legday",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/59KyRq1F8RAtTneEWAfdqY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413491
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3GDJwHLrsp3XxytW5BEWGW",
+          "name": "Head n' Shoulders, pt.II",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            },
+            {
+              "id": "3DHtfeD4PsmR9YGhCP4VF7",
+              "name": "Nemzzz"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a09da4347df36526c56c6032",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3GDJwHLrsp3XxytW5BEWGW",
+          "tracklist": {
+            "id": "3GDJwHLrsp3XxytW5BEWGW",
+            "name": "Head n' Shoulders, pt.II",
+            "release_date": "2024-12-06",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              },
+              {
+                "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                "name": "Nemzzz"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a09da4347df36526c56c6032",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3GDJwHLrsp3XxytW5BEWGW",
+            "tracks": [
+              {
+                "id": "7c5ne5Au1cXjV8YJY9spqa",
+                "name": "Head n' Shoulders, pt.II",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                    "name": "Nemzzz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7c5ne5Au1cXjV8YJY9spqa"
+              },
+              {
+                "id": "4lto7vlwu0NDz1W1I6cOfU",
+                "name": "Head n' Shoulders",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4lto7vlwu0NDz1W1I6cOfU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413456
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7wfHFpdwWR7rvtB4SzYgqD",
+          "name": "Head n' Shoulders",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-11-15",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731ee4365fd84ec7c1a94204a5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7wfHFpdwWR7rvtB4SzYgqD",
+          "tracklist": {
+            "id": "7wfHFpdwWR7rvtB4SzYgqD",
+            "name": "Head n' Shoulders",
+            "release_date": "2024-11-15",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731ee4365fd84ec7c1a94204a5",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/7wfHFpdwWR7rvtB4SzYgqD",
+            "tracks": [
+              {
+                "id": "3zmksQ4fThZuadjqd6yZmm",
+                "name": "Head n' Shoulders",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3zmksQ4fThZuadjqd6yZmm"
+              },
+              {
+                "id": "1ITCW6YrLbo4SoPY9Ndjv1",
+                "name": "Legday",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ITCW6YrLbo4SoPY9Ndjv1"
+              },
+              {
+                "id": "22PyI14CYTCwLPdZ2CTkPs",
+                "name": "Pro7",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/22PyI14CYTCwLPdZ2CTkPs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413471
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5pyLUsxOk99ZCv5vsY4PbG",
+          "name": "Legday",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-09-20",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27361fa3cb6279f72edd10d2515",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5pyLUsxOk99ZCv5vsY4PbG",
+          "tracklist": {
+            "id": "5pyLUsxOk99ZCv5vsY4PbG",
+            "name": "Legday",
+            "release_date": "2024-09-20",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27361fa3cb6279f72edd10d2515",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/5pyLUsxOk99ZCv5vsY4PbG",
+            "tracks": [
+              {
+                "id": "4t5R2HYfG6mPMDz12Hnvvu",
+                "name": "Legday",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4t5R2HYfG6mPMDz12Hnvvu"
+              },
+              {
+                "id": "2VEUusdv94Qw7PIxIw17jl",
+                "name": "Schicki Micki",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VEUusdv94Qw7PIxIw17jl"
+              },
+              {
+                "id": "1JN4VC9NfcrDaQZq3EvQzY",
+                "name": "Pro7",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1JN4VC9NfcrDaQZq3EvQzY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414087
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7ADtLTzOo5It9yLS9sMl3g",
+          "name": "Schicki Micki",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            },
+            {
+              "id": "4jttO6E7njGWy1AbSm714O",
+              "name": "Amo49"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cfcb50e7c8bc782d166076b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7ADtLTzOo5It9yLS9sMl3g",
+          "tracklist": {
+            "id": "7ADtLTzOo5It9yLS9sMl3g",
+            "name": "Schicki Micki",
+            "release_date": "2024-06-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              },
+              {
+                "id": "4jttO6E7njGWy1AbSm714O",
+                "name": "Amo49"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cfcb50e7c8bc782d166076b9",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/7ADtLTzOo5It9yLS9sMl3g",
+            "tracks": [
+              {
+                "id": "0Yr7w9U8NTANzLewdnccv6",
+                "name": "Schicki Micki",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Yr7w9U8NTANzLewdnccv6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414053
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2gJLzpqejWN0znLVlI4HJF",
+          "name": "Pro7",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731eda69b8c625d2cc27fc360b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2gJLzpqejWN0znLVlI4HJF",
+          "tracklist": {
+            "id": "2gJLzpqejWN0znLVlI4HJF",
+            "name": "Pro7",
+            "release_date": "2024-01-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731eda69b8c625d2cc27fc360b",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2gJLzpqejWN0znLVlI4HJF",
+            "tracks": [
+              {
+                "id": "1YmHOcjmp69C0bAxYtfhH5",
+                "name": "Pro7",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1YmHOcjmp69C0bAxYtfhH5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414056
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "partial",
+      "status": "partial",
+      "artist": {
+        "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+        "name": "Yc",
+        "spotify_url": "https://open.spotify.com/artist/2F0M1eZ2BZFNFPCq3eKCtA",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebdaddadc2b3c0dc3ac24ecc32",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": false,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T15:24:21.522Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:24:14.663Z"
+  "updatedAt": "2026-12-25T15:24:21.522Z"
 }
