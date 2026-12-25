@@ -33918,7 +33918,7 @@
           "spotify_url": "https://open.spotify.com/album/3fDr2grkA4n7BaXgPbXNtK",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Lowrider: HTTP 429"
+          "tracklistError": "Kalim / Lowrider: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4HqGJSH5WQoSwMPkKqptHj",
@@ -33939,7 +33939,7 @@
           "spotify_url": "https://open.spotify.com/album/4HqGJSH5WQoSwMPkKqptHj",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / sig sauer: HTTP 429"
+          "tracklistError": "Kalim / sig sauer: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0G8Zuo5DOfBnAaGolV9HhA",
@@ -33960,7 +33960,7 @@
           "spotify_url": "https://open.spotify.com/album/0G8Zuo5DOfBnAaGolV9HhA",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / bis um 3: HTTP 429"
+          "tracklistError": "Kalim / bis um 3: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1x3V4Iy3HBh4CVMrtBtYKT",
@@ -33981,7 +33981,7 @@
           "spotify_url": "https://open.spotify.com/album/1x3V4Iy3HBh4CVMrtBtYKT",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / mbappé: HTTP 429"
+          "tracklistError": "Kalim / mbappé: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1KkXtKWF1IzJ0nUpgFypk7",
@@ -34002,7 +34002,7 @@
           "spotify_url": "https://open.spotify.com/album/1KkXtKWF1IzJ0nUpgFypk7",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / kilo: HTTP 429"
+          "tracklistError": "Kalim / kilo: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "573bPDtEECmgpsgMRHj3nQ",
@@ -34235,7 +34235,12 @@
         "Tracklist DROPTOP: Kalim / DROPTOP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist LIT: Kalim / LIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist DOPEBOY: Kalim / DOPEBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist SKRR: Kalim / SKRR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist SKRR: Kalim / SKRR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Lowrider: Kalim / Lowrider: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist sig sauer: Kalim / sig sauer: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist bis um 3: Kalim / bis um 3: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist mbappé: Kalim / mbappé: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist kilo: Kalim / kilo: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42246,5 +42251,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:02:00.483Z"
+  "updatedAt": "2026-12-25T16:02:08.875Z"
 }
