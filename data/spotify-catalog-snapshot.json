@@ -33692,7 +33692,7 @@
           "spotify_url": "https://open.spotify.com/album/66hYvqzvKX7fVNr3CqfxZD",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / FLYY: HTTP 429"
+          "tracklistError": "Kalim / FLYY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7Gc06iucbv9AVHVLTLQL0d",
@@ -33713,7 +33713,7 @@
           "spotify_url": "https://open.spotify.com/album/7Gc06iucbv9AVHVLTLQL0d",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / BOUNCE: HTTP 429"
+          "tracklistError": "Kalim / BOUNCE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5PM1vWSeLzP22UvaZ7cvXI",
@@ -33734,7 +33734,7 @@
           "spotify_url": "https://open.spotify.com/album/5PM1vWSeLzP22UvaZ7cvXI",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / PAIN: HTTP 429"
+          "tracklistError": "Kalim / PAIN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4jnyzm6bGOLXlBzsOA0wrh",
@@ -33763,7 +33763,7 @@
           "spotify_url": "https://open.spotify.com/album/4jnyzm6bGOLXlBzsOA0wrh",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429"
+          "tracklistError": "Kalim / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "14AjrggwQc9jLR9KOy4a20",
@@ -33784,7 +33784,7 @@
           "spotify_url": "https://open.spotify.com/album/14AjrggwQc9jLR9KOy4a20",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / MVP: HTTP 429"
+          "tracklistError": "Kalim / MVP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5RpFXMBuxZvmMv4o2lDjdl",
@@ -34225,7 +34225,12 @@
         "Tracklist BLEIB' ÜBER NACHT (feat. Luciano): Kalim / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist BLUEPRINT: Kalim / BLUEPRINT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist OZEAN: Kalim / OZEAN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist SAVAGE: Kalim / SAVAGE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist SAVAGE: Kalim / SAVAGE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist FLYY: Kalim / FLYY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BOUNCE: Kalim / BOUNCE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist PAIN: Kalim / PAIN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Kalim / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MVP: Kalim / MVP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42236,5 +42241,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:01:43.803Z"
+  "updatedAt": "2026-12-25T16:01:52.147Z"
 }
