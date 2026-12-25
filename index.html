@@ -1301,8 +1301,8 @@ async function loadAlbums(a,chosenArtistId=null){
   const primaryArtistId=catalog.artist?.id||savedId||"";
   const isPrimaryRelease=item=>{
    if(!item?.id||!item?.name)return false;
-   if(item.album_type==="compilation"||item.rr_type==="Compilation"||/^Feature\\b/i.test(item.rr_type||""))return false;
-   if(/(?:mega\\s*sommer|sommer\\s*hits|playlist|best\\s*of|various\\s*artists)/i.test(item.name))return false;
+   if(item.album_type==="compilation"||item.rr_type==="Compilation"||/^Feature\b/i.test(item.rr_type||""))return false;
+   if(/(?:mega\s*sommer|sommer\s*hits|playlist|best\s*of|various\s*artists)/i.test(item.name))return false;
    const credits=item.artists||[];
    if(primaryArtistId&&credits.length&&!credits.some(credit=>credit.id===primaryArtistId))return false;
    return true;
@@ -2566,7 +2566,7 @@ function rrApplyLanguage(lang){
  while((node=walker.nextNode())){
   const raw=node.nodeValue,trimmed=raw.trim();if(!trimmed)continue;
   const translated=lang==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
-  if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
+  if(translated){const lead=raw.match(/^\s*/)?.[0]||"",tail=raw.match(/\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
  }
  const btn=$("languageToggle");if(btn){btn.textContent=lang.toUpperCase();btn.title=lang==="de"?"Switch to English":"Auf Deutsch wechseln";}const refresh=$("refresh");if(refresh){refresh.title=lang==="de"?"Gesamte Website neu laden":"Reload the entire website";refresh.setAttribute("aria-label",refresh.title);}
 }
@@ -2578,13 +2578,13 @@ function rrTranslateAdded(root){
  while((node=walker.nextNode())){
   const raw=node.nodeValue,trimmed=raw.trim();if(!trimmed)continue;
   const translated=rrLanguage==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
-  if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
+  if(translated){const lead=raw.match(/^\s*/)?.[0]||"",tail=raw.match(/\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
  }
 }
 new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(node=>{
  if(node.nodeType===Node.TEXT_NODE){
   const raw=node.nodeValue,trimmed=raw.trim();const translated=rrLanguage==="en"?RR_I18N[trimmed]:Object.keys(RR_I18N).find(k=>RR_I18N[k]===trimmed);
-  if(translated){const lead=raw.match(/^\\s*/)?.[0]||"",tail=raw.match(/\\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
+  if(translated){const lead=raw.match(/^\s*/)?.[0]||"",tail=raw.match(/\s*$/)?.[0]||"";node.nodeValue=lead+translated+tail;}
  }else if(node.nodeType===Node.ELEMENT_NODE)rrTranslateAdded(node);
 }))).observe(document.body,{childList:true,subtree:true});
 document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el=>{
