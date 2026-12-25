@@ -1731,7 +1731,24 @@ function hlScheduleQueueRefill(){
  hlQueueRefillTimer=setTimeout(()=>{hlQueueRefillTimer=null;if(!hlOver)hlBuildPreparedQueue(HL_QUEUE_TARGET).catch(()=>{});},0);
 }
 function hlNextRight(){
- const chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();if(!chosen)return null;
+ let chosen=null;
+ // In song mode, the previous right-hand song becomes the next left-hand song.
+ // Select only a new opponent; preserve the exact Spotify ID and stream value.
+ if(hlMode==="single"&&hlRight){
+  const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);
+  const recent=new Set((state.recentSongs||[]).filter(id=>String(id)!==String(carried.id)).slice(-5));
+  let candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!recent.has(String(item.id))&&!played.has(hlPairKey(carried,item)));
+  if(!candidates.length)candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
+  if(candidates.length){
+   const opponent=candidates[Math.floor(Math.random()*candidates.length)],key=hlPairKey(carried,opponent);
+   // A prebuilt pair may already reserve this exact duel; remove it from the queue.
+   const queuedIndex=hlPreparedQueue.findIndex(pair=>hlPairKey(pair[0],pair[1])===key);
+   if(queuedIndex>=0)hlPreparedQueue.splice(queuedIndex,1);
+   chosen=[carried,opponent,key];
+  }
+ }
+ if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();
+ if(!chosen)return null;
  hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);
  hlScheduleQueueRefill();return hlRight;
 }
@@ -1978,18 +1995,22 @@ async function hlLoadAlbumPool(){
  return {pool:uniquePool,skipped,audit};
 }
 async function hlEnrichItem(item){
- if(!item||item.kind==="album"||hlTrackInfoCache.has(item.id))return item;
+ if(!item||item.kind==="album"||item.cover||hlTrackInfoCache.has(item.id))return item;
  try{
   const data=await api("/api/track?id="+encodeURIComponent(item.id));
+  // Spotify metadata is used only to obtain artwork. Never replace the Kworb
+  // title/artist asynchronously: that could pair another title with this row's streams.
   item.cover=data.album?.image||null;
-  if(data.name)item.title=data.name;
-  if(data.artists?.length)item.artist=data.artists.map(x=>x.name).join(", ");
   hlTrackInfoCache.set(item.id,item);
+  if(item.cover){
+   const preload=new Image();preload.src=item.cover;
+   if(typeof preload.decode==="function")await preload.decode().catch(()=>{});
+  }
  }catch(_){}
  return item;
 }
 function hlDisplayNumber(n){return Number(n||0).toLocaleString("de-DE");}
-async function hlRenderCard(side,item){
+function hlRenderCard(side,item){
  const cover=$(side==="left"?"gameLeftCover":"gameRightCover");
  const artist=$(side==="left"?"gameLeftArtist":"gameRightArtist");
  const title=$(side==="left"?"gameLeftTitle":"gameRightTitle");
@@ -1998,14 +2019,6 @@ async function hlRenderCard(side,item){
  artist.textContent=item.artist+(item.kind==="album"?" · "+(item.releaseType||"Album")+(item.releaseDate?" · "+String(item.releaseDate).slice(0,4):""):"");
  title.textContent=item.title;
  streams.textContent=side==="left"?hlDisplayNumber(item.streams)+(item.kind==="album"&&item.partial?"*":""):"?";
- if(item.kind==="single"&&(item.feature||!item.cover)){
-  hlEnrichItem(item).then(()=>{
-   if(!cover.isConnected)return;
-   if(item.cover)cover.innerHTML='<img src="'+esc(item.cover)+'" alt="'+esc(item.title)+' Cover" loading="eager" decoding="async">';
-   if(item.title)title.textContent=item.title;
-   if(item.artist)artist.textContent=item.artist;
-  });
- }
 }
 async function hlShowPair(){
  if(!hlLeft||!hlRight)return;
@@ -2020,7 +2033,8 @@ async function hlShowPair(){
  };
  renderMissingTracks(missing,hlLeft);
  renderMissingTracks(rightMissing,hlRight);
- await Promise.all([hlRenderCard("left",hlLeft),hlRenderCard("right",hlRight)]);
+ if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)]);
+ hlRenderCard("left",hlLeft);hlRenderCard("right",hlRight);
  $("gameStreak").textContent=String(hlStreak);
  $("gameHighscore").textContent=String(hlBest);
  $("gameRightStreams").textContent="?";
