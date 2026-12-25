@@ -12957,6 +12957,169 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "$ome $exy $ongs 4 U",
+          "releaseDate": "2025-02-14",
+          "type": "collaborative_album",
+          "spotifyAlbumId": "2v6x8JNW3DdI0IBkKdrBvt",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2v6x8JNW3DdI0IBkKdrBvt",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 21,
+          "sourceUrls": [
+            "https://open.spotify.com/album/2v6x8JNW3DdI0IBkKdrBvt",
+            "https://www.sonymusic.ca/press_release/partynextdoor-drake-release-new-album-4u-ome-exy-ongs-4-u"
+          ],
+          "notes": "Joint PARTYNEXTDOOR & Drake album. Spotify confirms the 21-track sequence; Sony Music confirms release week and joint-project status. Track credits vary by track; keep album attribution and track-level credits separate. Spotify track IDs and Kworb matches still open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "CN TOWER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "MOTH BALLS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "SOMETHING ABOUT YOU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "CRYING IN CHANEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "SPIDER-MAN SUPERMAN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "DEEPER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "SMALL TOWN FAME",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "PIMMIE'S DILEMMA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "BRIAN STEEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "GIMME A HUG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "RAINING IN HOUSTON",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "LASERS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "MEET YOUR PADRE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "NOKIA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "DIE TRYING",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "SOMEBODY LOVES ME",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "CELIBACY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "OMW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "GLORIOUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "WHEN HE'S GONE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "GREEDY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [
@@ -13024,24 +13187,228 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "PNDCOLOURS",
+          "releaseDate": "2014-12-03",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 4,
+          "sourceUrls": [
+            "https://archive.illroots.com/listen/partynextdoor-pndcolors",
+            "https://www.myheimat.de/wickede/c-kultur/partynextdoor-kuendigen-pndcolours-ep-an_a2653371"
+          ],
+          "notes": "Original four-track PNDCOLOURS EP, first released in December 2014; tracklist and date cross-checked against contemporary coverage. Later streaming reissue and overlap with COLOURS versions require edition/dedup treatment.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "LET'S GET MARRIED",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "GIRL FROM OAKLAND",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "JUS KNOW (feat. Travis Scott)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "DON'T WORRY (feat. Ca$h Out)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "COLOURS",
+          "releaseDate": "2017-06-02",
+          "type": "ep",
+          "spotifyAlbumId": "2Uyia7M6Hv8XmhMSEbpfgm",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2Uyia7M6Hv8XmhMSEbpfgm",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 8,
+          "sourceUrls": [
+            "https://open.spotify.com/album/2Uyia7M6Hv8XmhMSEbpfgm",
+            "https://www.warnerrecords.com/products/colours-lp"
+          ],
+          "notes": "Eight-track double-EP release combining original COLOURS and COLOURS 2 material; Spotify page confirms track order. This overlaps with the separately listed PNDCOLOURS and COLOURS 2 projects and must be deduplicated in games.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "LET'S GET MARRIED",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "GIRL FROM OAKLAND",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "JUS KNOW (feat. Travis Scott)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "DON'T WORRY (feat. Ca$h Out)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "PEACE OF MIND",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "FREAK IN YOU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "LOW BATTERY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "RENDEZVOUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "COLOURS 2",
+          "releaseDate": "2017-06-02",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 4,
+          "sourceUrls": [
+            "https://www.allmusic.com/album/colours-2-mw0003061395",
+            "https://music.apple.com/us/album/colours-2-ep/1662160871"
+          ],
+          "notes": "Four-track sequel EP and release date confirmed by Apple Music and AllMusic. Tracks also appear on the combined eight-track COLOURS release; deduplicate in game pools.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "PEACE OF MIND",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "FREAK IN YOU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "LOW BATTERY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "RENDEZVOUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "L o s e M y M i n d",
+          "releaseDate": "2024-04-11",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 4,
+          "sourceUrls": [
+            "https://tidal.com/track/357058788",
+            "https://music.apple.com/us/artist/partynextdoor/666648192"
+          ],
+          "notes": "Four-track EP released 11 April 2024; Tidal track listing confirms contents. All four tracks also appear on PARTYNEXTDOOR 4 (P4), so this is release history, not four extra unique game tracks.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "L o s e M y M i n d",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "R e a l W o m a n",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "R e s e n t m e n t",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "H e r O l d F r i e n d s",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 6,
-        "epCount": 1,
-        "albumTrackCount": 81,
+        "albumCount": 7,
+        "epCount": 5,
+        "albumTrackCount": 122,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 81
+        "tracksWithoutKworb": 122
       },
       "unresolved": [
-        "Check remaining releases and editions: PNDCOLOURS, COLOURS, COLOURS 2, COLOURS 10-year/alternate versions and PARTYMOBILE (Chopped Not Slopped); determine canonical discography classification.",
-        "Audit all standalone singles, original single dates and single-to-album history.",
+        "Check remaining releases and editions: PARTYMOBILE (Chopped Not Slopped), PARTYNEXTDOOR 3 (P3) [10-YEAR EDITION], and any alternate/reissue versions; determine canonical catalogue classification and exact tracklists.",
+        "Audit all standalone singles, original single dates and single-to-album history; MusicBrainz identifies further candidates including Dreamin, Her Old Friends, R e s e n t m e n t, R e a l W o m a n, SOMEBODY LOVES ME PT. 2 and guest singles.",
         "Audit all official guest features and songwriter/artist-credit appearances outside own releases.",
-        "Exact Spotify track IDs and Kworb mapping for all 75 currently listed album/EP tracks remain incomplete.",
-        "Review 10-year edition of PARTYNEXTDOOR 3 (P3) and deduplicate overlapping tracks for game pools."
+        "Exact Spotify track IDs and Kworb mapping for all 106 currently listed album/EP track entries remain incomplete.",
+        "Deduplicate PNDCOLOURS, COLOURS, COLOURS 2, COLOURS 2021 streaming reissue, L o s e M y M i n d EP and album versions by exact Spotify track IDs before calculating game pools."
       ],
       "lastResearchedAt": "2026-12-25",
       "catalogueLeads": [
@@ -13055,42 +13422,6 @@
           "title": "PARTYMOBILE (Chopped Not Slopped)",
           "year": "2023",
           "type": "album_remix",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "$ome $exy $ongs 4 U",
-          "year": "2025",
-          "type": "collaborative_album",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "PNDCOLOURS",
-          "year": "2014",
-          "type": "ep",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "COLOURS",
-          "year": "2017",
-          "type": "ep",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "COLOURS 2",
-          "year": "2017",
-          "type": "ep",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "COLOURS",
-          "year": "2021",
-          "type": "ep",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "L o s e M y M i n d",
-          "year": "2024",
-          "type": "ep",
           "tracklistStatus": "not_retrieved"
         }
       ],
