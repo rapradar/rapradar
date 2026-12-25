@@ -1,0 +1,1028 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Auditable research ledger for the RAP RADAR catalogue. This is not a claim that the 39-artist discography is complete.",
+  "generatedAt": "2026-12-25",
+  "artists": [
+    {
+      "name": "CAVE",
+      "status": "partial",
+      "albums": [
+        {
+          "title": "DEMO",
+          "releaseDate": "2026-11-06",
+          "type": "album",
+          "spotifyAlbumId": "46FWZxUy28ALTvmP2jkBWQ",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/46FWZxUy28ALTvmP2jkBWQ",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 15,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "TOTTI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "3 ENGEL FÜR CAVE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "STRASSE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "MARIA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "MIU MIU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "WÄSCHEKORB",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "CASA CUBA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "TREPPENHAUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "KODEX",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "MAHALLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "LIDSCHATTEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "DAMALS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "HAUS MIT BOOT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "ATLET/SUNSET",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "DAYE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/46FWZxUy28ALTvmP2jkBWQ",
+            "https://music.amazon.de/albums/B0GT5L6R4Q",
+            "https://music.apple.com/us/album/demo/1886415488",
+            "https://www.rapreleased.com/album/cave-demo"
+          ],
+          "notes": "15-track release and order cross-checked across Spotify, Amazon Music, Apple Music and Rap Released. Spotify track IDs and Kworb matches still need exact mapping. This album alone does not complete CAVE's discography."
+        }
+      ],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 1,
+        "epCount": 0,
+        "albumTrackCount": 15,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 15
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": "2026-12-25"
+    },
+    {
+      "name": "Ché Salah",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Dorian",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Jamin",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Jazeek",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Kane",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Milano",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Saliou",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Shindy",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Kalim",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Lolito",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Sean OK",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Pashanim",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Noe Jr",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Sosa La M",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "YC",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Thizzy52",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Luciano",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Reezy",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "PaulK",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Amo",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Aymen",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Nimo",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Boondawg",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Benno!",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Pajel",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Pepino",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Marlo",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Idolinjo",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Billa Joe",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Faroon",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Summer Cem",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Sampagne",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Dardan",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Azet",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Drake",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Don Toliver",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "PARTYNEXTDOOR",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    },
+    {
+      "name": "Chris Brown",
+      "status": "not_started",
+      "albums": [],
+      "eps": [],
+      "standaloneSingles": [],
+      "features": [],
+      "metrics": {
+        "albumCount": 0,
+        "epCount": 0,
+        "albumTrackCount": 0,
+        "standaloneSingleCount": 0,
+        "featureCount": 0,
+        "tracksWithoutKworb": 0
+      },
+      "unresolved": [
+        "Full album/EP catalogue not yet audited",
+        "Singles and original single release dates not yet audited",
+        "Feature appearances not yet audited",
+        "Exact Spotify track IDs and Kworb mapping not yet audited"
+      ],
+      "lastResearchedAt": null
+    }
+  ]
+}
