@@ -47526,7 +47526,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Sampagne",
+      "spotifyArtistId": "3drqpTL4sQOckmAfF9i1wg",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Sampagne releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:50.389Z"
+  "updatedAt": "2026-12-25T16:09:51.849Z"
 }
