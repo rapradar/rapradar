@@ -15,12 +15,21 @@ async function get(url, label, timeoutMs = 90000, attempts = 3) {
       catch { throw new Error(label + ": ungültige JSON-Antwort HTTP " + res.status + " " + raw.slice(0, 200)); }
       if (res.ok) return data;
       if (res.status !== 429 && res.status < 500) throw new Error(label + ": HTTP " + res.status + " " + (data.error || raw.slice(0, 200)));
-      const retry = Math.min(180000, Math.max(Number(res.headers.get("Retry-After") || 0) * 1000, 20000 * (2 ** n)));
-      console.log("Rate limit / Serverfehler", label, "HTTP", res.status, "Retry", n + 1, "in", retry, "ms");
-      last = new Error(label + ": HTTP " + res.status);
+      const reason = data.reason || data.code || null;
+      last = new Error(label + ": HTTP " + res.status + (reason ? " (" + reason + ")" : "") + (data.error ? " – " + data.error : ""));
+      last.status = res.status;
+      last.code = reason;
+      if (reason === "QUOTA_EXCEEDED") {
+        console.log("Spotify-App-Kontingent ausgeschöpft; Abruf wird pausiert:", label, data.error || "");
+        throw last;
+      }
+      const retrySeconds = Math.max(Number(res.headers.get("Retry-After") || 0), Number(data.retryAfter || 0));
+      const retry = Math.min(900000, Math.max(retrySeconds * 1000, 30000 * (2 ** n)));
+      console.log("Rate limit / Serverfehler", label, "HTTP", res.status, reason || "", "Retry", n + 1, "in", retry, "ms");
       if (n + 1 < attempts) await sleep(retry);
     } catch (e) {
       last = e;
+      if (e.code === "QUOTA_EXCEEDED") throw e;
       console.log("Request-Fehler", label, "Versuch", n + 1, ":", e.message);
       if (n + 1 < attempts) await sleep(3000 * (n + 1));
     }
