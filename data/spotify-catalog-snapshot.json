@@ -17663,10 +17663,27 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "7g8mQetiw4nzFyy0i9RTvf",
+          "name": "Kane",
+          "spotify_url": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 0,
+        "albums": [],
+        "collaboration_albums": [],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148639071,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "7g8mQetiw4nzFyy0i9RTvf",
         "name": "Kane",
@@ -17678,8 +17695,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 3,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:53:08.595Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:53:08.595Z",
+      "retrievedAt": "2026-12-25T16:10:09.745Z"
     },
     {
       "name": "Milano",
@@ -47830,5 +47848,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:08.036Z"
+  "updatedAt": "2026-12-25T16:10:09.745Z"
 }
