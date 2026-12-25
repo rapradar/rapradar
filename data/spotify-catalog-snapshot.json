@@ -36485,7 +36485,8 @@
       "releases": [],
       "features": null,
       "errors": [
-        "Katalog: Pashanim releases: HTTP 429"
+        "Katalog: Pashanim releases: HTTP 429",
+        "Katalog: Pashanim releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "error",
       "status": "error"
@@ -42303,5 +42304,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:40.968Z"
+  "updatedAt": "2026-12-25T16:03:42.805Z"
 }
