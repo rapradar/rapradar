@@ -73,7 +73,7 @@ assert.ok(html.includes('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)'
 assert.ok(html.includes("TIPPE DIREKT AUF DEN SONG") && tournament.includes("st-artist-expand"), "Song Battle must support direct picks and expandable artist credits");
 assert.ok(html.includes('id="stChampionContinue"') && html.includes('id="stTournamentBracket"') && html.includes('id="stChampionConfetti"'), "Song Battle winner reveal and bracket flow must exist");
 assert.ok(tournament.includes('minimum=Math.min(count,8)') && tournament.includes('artistMap=new Map()'), "Legacy artist-diversity selector must remain covered");
-assert.ok(tournament.includes('core.shuffle(result.pool).slice(0,targetSize)'), "All random categories must shuffle the verified participant pool");
+assert.ok(tournament.includes('stPickVariedSongs(singles,targetSize,stScope==="allSingles")') && tournament.includes('const sorted=core.shuffle(buckets).sort((a,b)=>String(a.album.release_date||"").localeCompare(String(b.album.release_date||"")))'), "Random song pools must balance artists, avoid recent songs and mix older/newer releases");
 console.log("Song Battle mobile duel layout, artist diversity and winner reveal: PASS");
 
 assert.ok(tournament.includes("stRefreshArtistSongCounts") && tournament.includes("stCountForSelectedAlbums"), "Song Battle must count songs for selected artists and albums");
