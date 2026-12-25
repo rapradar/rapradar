@@ -2739,17 +2739,149 @@
     {
       "name": "Sean OK",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "NUMMER 1",
+          "releaseDate": "2026-05-08",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 7,
+          "sourceUrls": [
+            "https://music.amazon.de/albums/B0GY2C37RY",
+            "https://music.apple.com/us/album/nummer-1/6767382986"
+          ],
+          "notes": "Amazon Music and Apple Music agree on seven tracks and date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Nummer 1",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Tape",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Mit Dir",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Pretty Baby",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Chanel",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "111 (Skit)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Sternenhimmel",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "XXX TAPES",
+          "releaseDate": "2026-12-18",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 7,
+          "sourceUrls": [
+            "https://open.spotify.com/track/2gXV29nvHckkdIwnXjnwMR",
+            "https://music.amazon.de/albums/B0HRLJQ381",
+            "https://audiomack.com/sean-ok/album/xxx-tapes"
+          ],
+          "notes": "Spotify track page, Amazon Music and Audiomack agree on seven-track album and sequence.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Freak",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Mercedes",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "One Night in Paris",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "XXX (SKIT)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Was du willst",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Rainshower",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Nummer 1 (Piano Version) - Acoustic",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 2,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 14,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 14
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -3622,16 +3754,194 @@
       "name": "Reezy",
       "status": "partial",
       "albums": [],
-      "eps": [],
-      "standaloneSingles": [],
+      "eps": [
+        {
+          "title": "NO ALBUM",
+          "releaseDate": "2024-09-25",
+          "type": "ep",
+          "spotifyAlbumId": "28nqaMECN0LOViFTAub8jz",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/28nqaMECN0LOViFTAub8jz",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 5,
+          "sourceUrls": [
+            "https://open.spotify.com/album/28nqaMECN0LOViFTAub8jz",
+            "https://musicbrainz.org/release/42fffe1e-3220-4599-8dbf-332dd3b3130e",
+            "https://music.apple.com/us/album/no-album-ep/1769637132"
+          ],
+          "notes": "Spotify, MusicBrainz and Apple Music agree on 5-track sequence and date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "DSCHUNGEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "MYLOOOVE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "SIDEQUEST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "INVEST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "OPUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "Takeover, Vol. 2",
+          "releaseDate": "2022-01-21",
+          "type": "ep",
+          "spotifyAlbumId": "6H2eJJwpPdOx6IQXBBSws8",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/6H2eJJwpPdOx6IQXBBSws8",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 4,
+          "sourceUrls": [
+            "https://open.spotify.com/album/6H2eJJwpPdOx6IQXBBSws8"
+          ],
+          "notes": "Spotify confirms four tracks, release date and order.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "BANDZE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Baddie Alert",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Too Turnt",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Want Some",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
+      "standaloneSingles": [
+        {
+          "title": "Gefühl Für Die Zeit",
+          "releaseDate": "2019",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "My Little Sunshine",
+          "releaseDate": "2020",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "Excel",
+          "releaseDate": "2020",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "Quentin Quarantino",
+          "releaseDate": "2020",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "Chrome Hearts",
+          "releaseDate": "2020",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "In & Out",
+          "releaseDate": "2024",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "Skelly",
+          "releaseDate": "2025",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "700 Pferde / Up sehen",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        },
+        {
+          "title": "Fabrizio Romano",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz release-group listing; exact Spotify track and day not yet matched."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
-        "standaloneSingleCount": 0,
+        "epCount": 2,
+        "albumTrackCount": 9,
+        "standaloneSingleCount": 9,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 9
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -5646,16 +5956,158 @@
       "name": "Pepino",
       "status": "not_started",
       "albums": [],
-      "eps": [],
-      "standaloneSingles": [],
+      "eps": [
+        {
+          "title": "digits",
+          "releaseDate": "2026-07-30",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 6,
+          "sourceUrls": [
+            "https://musicbrainz.org/release/d8ae752e-f388-4975-b80e-ec9a6ff00302",
+            "https://music.apple.com/us/album/digits-ep/6783359567",
+            "https://music.amazon.com/albums/B0H6GG1TYD"
+          ],
+          "notes": "MusicBrainz, Apple Music and Amazon Music agree on all six tracks and release date.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "pep",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "digits",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "dele alli",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "backstage",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "spraytan",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "manchmal",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
+      "standaloneSingles": [
+        {
+          "title": "optik",
+          "releaseDate": "2025",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2025 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "fineshyt",
+          "releaseDate": "2025",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2025 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "step",
+          "releaseDate": "2025",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2025 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "osdorf",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2026 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "freshfly",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2026 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "immer noch",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2026 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "geldsport",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2026 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "profit",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2026 single; exact day and Spotify ID not yet checked."
+        },
+        {
+          "title": "4k",
+          "releaseDate": "2026",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/15014d73-d56b-4045-8ea4-3a49bf0f5eaa?all=1"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "MusicBrainz lists this as a 2026 single; exact day and Spotify ID not yet checked."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
-        "standaloneSingleCount": 0,
+        "epCount": 1,
+        "albumTrackCount": 6,
+        "standaloneSingleCount": 9,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 6
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
