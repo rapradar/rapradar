@@ -70,6 +70,15 @@ const checkpoint = async (label) => {
   execFileSync("git", ["push", "origin", "HEAD:main"], { stdio: "inherit" });
   console.log("REMOTE CHECKPOINT SAVED:", label);
 };
+// Quota-related failures from earlier runs are retryable, not artist/catalogue failures.
+for (const row of snap.artists) {
+  if (row.primaryStatus === "error" && (row.errors || []).some(e => /QUOTA_EXCEEDED|HTTP 429|Kontingent/i.test(e))) {
+    row.primaryStatus = "pending";
+    row.status = "pending";
+    row.pauseReason = "Spotify quota; retry when available";
+  }
+}
+let quotaPaused = false;
 await save();
 
 const health = await get(API + "/api/health", "Worker health", 30000, 2);
@@ -116,35 +125,60 @@ for (let i = 0; i < artists.length; i++) {
         rel.tracklistStatus = details.tracks && details.tracks.length >= Number(details.total_tracks || rel.total_tracks || 0) ? "complete" : "incomplete";
         delete rel.tracklistError;
       } catch (e) {
-        rel.tracklistStatus = "error";
-        rel.tracklistError = e.message;
-        row.errors.push("Tracklist " + rel.name + ": " + e.message);
+        if (e.code === "QUOTA_EXCEEDED") {
+          quotaPaused = true;
+          rel.tracklistStatus = "pending";
+          rel.tracklistError = e.message;
+          console.log("Kontingentpause bei", a.name, "/", rel.name);
+        } else {
+          rel.tracklistStatus = "error";
+          rel.tracklistError = e.message;
+          row.errors.push("Tracklist " + rel.name + ": " + e.message);
+        }
       }
       if ((j + 1) % 5 === 0 || j === row.releases.length - 1) {
         const index = snap.artists.findIndex(x => x.spotifyArtistId === a.id);
         if (index >= 0) snap.artists[index] = row; else snap.artists.push(row);
-        await checkpoint(a.name + " release " + (j + 1) + "/" + row.releases.length);
+        await save();
+        console.log("LOCAL CHECKPOINT:", a.name, j + 1, "/", row.releases.length);
       }
+      if (quotaPaused) break;
       console.log("  Tracklists", j + 1, "/", row.releases.length, rel.tracklistStatus);
       await sleep(1200);
     }
-    const allTracksComplete = row.releases.every(r => r.tracklistStatus === "complete");
-    row.primaryStatus = row.catalogComplete && allTracksComplete ? "complete" : "partial";
-    row.status = row.primaryStatus;
-    row.featuresStatus = row.featuresStatus || "pending";
-    row.primaryRetrievedAt = new Date().toISOString();
+    if (quotaPaused) {
+      row.primaryStatus = "partial";
+      row.status = "paused";
+      row.pauseReason = "QUOTA_EXCEEDED";
+    } else {
+      const allTracksComplete = row.releases.every(r => r.tracklistStatus === "complete");
+      row.primaryStatus = row.catalogComplete && allTracksComplete ? "complete" : "partial";
+      row.status = row.primaryStatus;
+      row.featuresStatus = row.featuresStatus || "pending";
+      row.primaryRetrievedAt = new Date().toISOString();
+    }
   } catch (e) {
-    row.primaryStatus = "error";
-    row.status = "error";
-    row.errors.push("Katalog: " + e.message);
+    if (e.code === "QUOTA_EXCEEDED") {
+      quotaPaused = true;
+      row.primaryStatus = row.releases.length ? "partial" : "pending";
+      row.status = "paused";
+      row.pauseReason = "QUOTA_EXCEEDED";
+      console.log("Spotify-Kontingent erreicht; restliche Künstler bleiben unangetastet.");
+    } else {
+      row.primaryStatus = "error";
+      row.status = "error";
+      row.errors.push("Katalog: " + e.message);
+    }
   }
   const index = snap.artists.findIndex(x => x.spotifyArtistId === a.id);
   if (index >= 0) snap.artists[index] = row; else snap.artists.push(row);
   await checkpoint(a.name + " primary");
   console.log("  Gespeichert:", row.primaryStatus, row.releases.length, "Releases");
+  if (quotaPaused) break;
 }
 
 // Phase 2: scan features only after all primary catalogues have been checkpointed.
+if (!quotaPaused) {
 snap.phase = "features";
 await save();
 for (let i = 0; i < artists.length; i++) {
@@ -159,13 +193,22 @@ for (let i = 0; i < artists.length; i++) {
     row.featuresStatus = row.features.appears_on_complete === true &&
       Number(row.features.tracklists_incomplete || 0) === 0 ? "complete" : "partial";
   } catch (e) {
-    row.featuresStatus = "error";
-    row.errors.push("Features: " + e.message);
+    if (e.code === "QUOTA_EXCEEDED") {
+      quotaPaused = true;
+      row.featuresStatus = "pending";
+      row.pauseReason = "QUOTA_EXCEEDED";
+      console.log("Feature-Scan pausiert: Spotify-Kontingent ausgeschöpft.");
+    } else {
+      row.featuresStatus = "error";
+      row.errors.push("Features: " + e.message);
+    }
   }
   row.status = row.primaryStatus === "complete" && row.featuresStatus === "complete" ? "retrieved" : "partial";
   row.retrievedAt = new Date().toISOString();
   await checkpoint(a.name + " features");
   console.log("  Features:", row.featuresStatus, row.features?.found_tracks ?? "nicht verfügbar");
+  if (quotaPaused) break;
+}
 }
 
 snap.summary = {
@@ -173,6 +216,7 @@ snap.summary = {
   primaryComplete: snap.artists.filter(x => x.primaryStatus === "complete").length,
   primaryPartial: snap.artists.filter(x => x.primaryStatus === "partial").length,
   primaryFailed: snap.artists.filter(x => x.primaryStatus === "error").length,
+  primaryPaused: snap.artists.filter(x => x.status === "paused" || x.primaryStatus === "pending").length,
   featuresComplete: snap.artists.filter(x => x.featuresStatus === "complete").length,
   featuresPartial: snap.artists.filter(x => x.featuresStatus === "partial").length,
   featuresFailed: snap.artists.filter(x => x.featuresStatus === "error").length,
@@ -181,7 +225,7 @@ snap.summary = {
   incompleteTracklists: snap.artists.reduce((n, x) => n + x.releases.filter(r => r.tracklistStatus !== "complete").length, 0),
   verifiedFeatureTracks: snap.artists.reduce((n, x) => n + Number(x.features?.found_tracks || 0), 0)
 };
-snap.phase = "finished";
+snap.phase = quotaPaused ? "paused_quota" : "finished";
 await save();
 console.log("SUMMARY", JSON.stringify(snap.summary));
-if (snap.summary.primaryComplete !== 39 || snap.summary.featuresComplete !== 39) process.exitCode = 1;
+if (!quotaPaused && (snap.summary.primaryComplete !== 39 || snap.summary.featuresComplete !== 39)) process.exitCode = 1;
