@@ -6118,7 +6118,36 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "DONT TRY THIS AT HOME",
+          "year": 2025,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/dont-try-this-at-home/1833224186",
+            "https://www.nrw-kultur.de/foerderung/katalogprogramme/popnrw-live/boondawg"
+          ],
+          "note": "Apple Music confirms 9-track album, released 2025-08-29. Tracklist not exposed in current source result; not inserted as a complete release."
+        },
+        {
+          "title": "KULT",
+          "year": 2024,
+          "sourceUrls": [
+            "https://music.apple.com/us/artist/boondawg/1353759301",
+            "https://musicbrainz.org/artist/0bb3e847-6b80-4324-82f7-aa8ac9fb6e78?all=1"
+          ],
+          "note": "Apple Music and MusicBrainz confirm album; tracklist still needs independent verification."
+        },
+        {
+          "title": "Say Less",
+          "year": 2023,
+          "sourceUrls": [
+            "https://www.nrw-kultur.de/foerderung/katalogprogramme/popnrw-live/boondawg",
+            "https://www.michaelrussgmbh.de/presse/boondawg/"
+          ],
+          "note": "Official culture and promoter bios identify debut mixtape; determine classification and complete tracklist."
+        }
+      ]
     },
     {
       "name": "Benno!",
@@ -8773,17 +8802,221 @@
     {
       "name": "Chris Brown",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "BROWN",
+          "releaseDate": "2026-05-08",
+          "type": "album",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.sonymusic.ca/press_release/two-time-grammy-winning-global-superstar-chris-brown-releases-12th-solo-studio-album",
+            "https://music.apple.com/us/album/brown/1895772091",
+            "https://studio.even.biz/press/chris-brown-x-even-studio"
+          ],
+          "notes": "Sony Music press release and Apple Music confirm 27 tracks and 8 May 2026 release. EVEN Studio provides independent tracklist cross-check.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Leave Me Alone",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Obvious",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Honey Pack",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "It Depends",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Fallin'",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Hate Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Call Your Name",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "For The Moment",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Fuck and Party",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Red Rum",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "It's Not You It's Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Cry For Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Say Nothin'",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Slow Jamz",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Perfect Timing",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "In My Head",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "What's Love",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "Something In The Water",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "Won't Let Me Leave",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "#BODYGOALS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "Colours",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 22,
+              "title": "Skin To Skin",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 23,
+              "title": "Theme Song",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 24,
+              "title": "Your Time",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 25,
+              "title": "It's Personal",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 26,
+              "title": "Holy Blindfold",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 27,
+              "title": "Present",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 27,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 27
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
