@@ -11834,7 +11834,11 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "39KEQQAG9JhIt71g9NEVhh",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/39KEQQAG9JhIt71g9NEVhh",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Summer Cem",
@@ -12067,7 +12071,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/11f4adc5-afc5-4b6b-b6dd-f2c0aeb578f4"
-      ]
+      ],
+      "spotifyArtistId": "697ZbUKLJSEWWhtayAGxBY",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/697ZbUKLJSEWWhtayAGxBY",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Sampagne",
@@ -12225,7 +12233,11 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "3drqpTL4sQOckmAfF9i1wg",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/3drqpTL4sQOckmAfF9i1wg",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Dardan",
@@ -12642,7 +12654,11 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "7vohy1W7YNLxHynG44UFjS",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/7vohy1W7YNLxHynG44UFjS",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Drake",
@@ -15658,7 +15674,11 @@
       "catalogueLeadSources": [
         "https://www.allmusic.com/artist/drake-mn0001035294/discography",
         "https://www.drizzypedia.com/releases/"
-      ]
+      ],
+      "spotifyArtistId": "3TVXtAsR1Inumwj472S9r4",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Don Toliver",
@@ -15863,7 +15883,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/a0723a3c-4135-438e-85c5-012712144ede"
-      ]
+      ],
+      "spotifyArtistId": "4Gso3d4CscCijv0lmajZWs",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "PARTYNEXTDOOR",
@@ -17022,7 +17046,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/f23ef341-33bd-47c1-b83c-846a78581f05?all=1"
-      ]
+      ],
+      "spotifyArtistId": "2HPaUgqeutzr3jx5a9WyDV",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Chris Brown",
@@ -22263,7 +22291,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/c234fa42-e6a6-443e-937e-2f4b073538a3"
-      ]
+      ],
+      "spotifyArtistId": "7bXgB6jMjp9ATFy66eO08Z",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     }
   ]
 }
