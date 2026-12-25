@@ -47405,7 +47405,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Aymen",
+      "spotifyArtistId": "28TqrmNSPiKo5w3WVb3A3N",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Aymen releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:33.455Z"
+  "updatedAt": "2026-12-25T16:09:35.182Z"
 }
