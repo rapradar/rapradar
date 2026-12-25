@@ -18479,13 +18479,25 @@
           ]
         }
       ],
-      "standaloneSingles": [],
+      "standaloneSingles": [
+        {
+          "title": "It Depends (The Remix) [feat. Bryson Tiller & USHER]",
+          "releaseDate": "2025-10-17",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/it-depends-the-remix-feat-bryson-tiller-usher-single/1846136477",
+            "https://www.beatport.com/release/it-depends-the-remix/5504156",
+            "https://www.audiomack.com/chris-brown/song/it-depends-the-remix-6788540"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Eigenständige Remix-Single, offiziell über Chris Brown Entertainment/RCA veröffentlicht. Apple Music, Beatport und Audiomack bestätigen Titel, Credits und Datum; nicht auf den regulären Albumtrackpool doppeln."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 19,
         "epCount": 2,
         "albumTrackCount": 437,
-        "standaloneSingleCount": 0,
+        "standaloneSingleCount": 1,
         "featureCount": 0,
         "tracksWithoutKworb": 437
       },
