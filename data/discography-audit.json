@@ -5527,7 +5527,13 @@
             "https://open.spotify.com/album/3GDJwHLrsp3XxytW5BEWGW"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Two-track single package; Yc is a lead artist alongside Nemzzz. Not counted as solo single."
+          "notes": "Two-track single package; Yc is a lead artist alongside Nemzzz. Not counted as solo single.",
+          "spotifyTrackId": "7c5ne5Au1cXjV8YJY9spqa",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7c5ne5Au1cXjV8YJY9spqa",
+          "kworbStreams": 19389800,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
         },
         {
           "title": "Fancy Shit",
@@ -5538,8 +5544,14 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
             "https://hitparade.ch/showinterpret.asp?interpret=Yc"
           ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Official co-credit on Luciano release; Spotify track ID and exact release URL still to be resolved."
+          "verificationStatus": "cross_checked",
+          "notes": "Official co-credit on Luciano release; Spotify track ID and exact release URL still to be resolved.",
+          "spotifyTrackId": "01zBgMYMVYWIJTNnmDHHgx",
+          "spotifyTrackUrl": "https://open.spotify.com/track/01zBgMYMVYWIJTNnmDHHgx",
+          "kworbStreams": 7578253,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
         },
         {
           "title": "JUST DO IT",
@@ -5551,7 +5563,13 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Official guest appearance; Spotify track ID still to be resolved."
+          "notes": "Official guest appearance; Spotify track ID still to be resolved.",
+          "spotifyTrackId": "5UdQHoG6NMd53lZqGpug9j",
+          "spotifyTrackUrl": "https://open.spotify.com/track/5UdQHoG6NMd53lZqGpug9j",
+          "kworbStreams": 2645947,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
         },
         {
           "title": "MAÑAN",
@@ -5562,8 +5580,14 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
             "https://open.spotify.com/embed/artist/2F0M1eZ2BZFNFPCq3eKCtA"
           ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Official co-credit; Spotify track ID and exact release URL still to be resolved."
+          "verificationStatus": "cross_checked",
+          "notes": "Official co-credit; Spotify track ID and exact release URL still to be resolved.",
+          "spotifyTrackId": "2QRMZirS3csQz0tekU5wJi",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2QRMZirS3csQz0tekU5wJi",
+          "kworbStreams": 1179582,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
         }
       ],
       "metrics": {
