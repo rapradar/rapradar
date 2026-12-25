@@ -7266,26 +7266,315 @@
             "https://trackify.am/album/01XhLe4adlbjOEwPWYuxDJ"
           ],
           "notes": "9-track order and date cross-checked against Qobuz, Rap Released and Trackify; Spotify album ID and artwork verified from Trackify's Spotify album link/artwork. Eight Spotify track IDs are individually linked from Trackify track pages; NIMM EIN HIT still lacks an individually verified track URL. Kworb page available for PaulK does not currently list BONN NUIT tracks, so all Kworb values remain null rather than guessed."
+        },
+        {
+          "title": "DIAMANT IM DRECK",
+          "releaseDate": "2023-11-24",
+          "type": "album",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "INTRO (OMA'S BOLOGNESE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "13. STOCK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "ZEIT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "VON DROPBOX ZU HYPE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "SEPTEMBER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "TOP OF THE MOUNTAIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "GLAS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "BERTHA-VON-SUTTNER-PLATZ",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "PRAISE TO THE MOST HIGH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "LOVE AT FIRST SIGHT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "TIGER EYES",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "BBB",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "HUNNIDS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "FACTS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "OUTRO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "coverArtUrl": "https://m.media-amazon.com/images/I/415Qo3gW1yL.jpg",
+          "coverArtSource": "Amazon Music album artwork",
+          "coverArtSourceUrl": "https://music.amazon.com/en-cl/albums/B0CJPDCNS3",
+          "sourceUrls": [
+            "https://music.amazon.com/en-cl/albums/B0CJPDCNS3",
+            "https://music.apple.com/us/album/diamant-im-dreck/1708750720",
+            "https://volt.fm/album/23138537/diamant-im-dreck-by-paulk"
+          ],
+          "tracklistVerificationSources": [
+            "https://music.amazon.com/en-cl/albums/B0CJPDCNS3",
+            "https://volt.fm/album/23138537/diamant-im-dreck-by-paulk"
+          ],
+          "notes": "15-track order and release date confirmed by Amazon Music and Apple Music; Volt.fm independently confirms tracklist. Spotify album/track IDs and Kworb matches still open.",
+          "trackCount": 15,
+          "tracklistStatus": "cross_checked"
+        },
+        {
+          "title": "DROWN IM TRAUM",
+          "releaseDate": "2025-04-25",
+          "type": "album",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "DROWN IM TRAUM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "PLOTTWIST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "GELD MACHEN EINFACH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "INTERLUDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "FULL IN LOVE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "BACK2BACK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "GOOSEBUMPS (OL'DAYS)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "ADHD",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "DEZEMBER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "OUTRO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "coverArtUrl": null,
+          "coverArtSource": "Cover source verified; direct artwork URL not yet captured",
+          "coverArtSourceUrl": "https://www.qobuz.com/ie-en/album/drown-im-traum-paulk/qx7lb9lcric2a",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/drown-im-traum/1806331362",
+            "https://music.amazon.de/albums/B0F3JSD9KX",
+            "https://www.qobuz.com/ie-en/album/drown-im-traum-paulk/qx7lb9lcric2a",
+            "https://www.youtube.com/watch?v=0FD-5MI3Nbg"
+          ],
+          "tracklistVerificationSources": [
+            "https://www.qobuz.com/ie-en/album/drown-im-traum-paulk/qx7lb9lcric2a",
+            "https://music.amazon.de/albums/B0F3JSD9KX",
+            "https://www.youtube.com/watch?v=0FD-5MI3Nbg"
+          ],
+          "notes": "10-track order and date cross-checked against Qobuz, Amazon Music, Apple Music and official album snippet. Spotify IDs, Kworb matches and direct cover image URL remain open.",
+          "trackCount": 10,
+          "tracklistStatus": "cross_checked"
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "title": "KALTER WESTEN",
+          "releaseDate": "2024-07-19",
+          "type": "ep",
+          "trackCount": 6,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "50K INTRO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "TNF",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "3 JOINTS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "NIE IM CLUB",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "HELL OF A NIGHT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "LASS MICH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "tracklistStatus": "cross_checked",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/kalter-westen-ep/1756166871",
+            "https://www.qobuz.com/ie-en/album/kalter-westen-paulk/axmmazlq9emwb",
+            "https://open.spotify.com/track/7w6oPEKbL2yhYqdG6L9U1n"
+          ],
+          "tracklistVerificationSources": [
+            "https://www.qobuz.com/ie-en/album/kalter-westen-paulk/axmmazlq9emwb",
+            "https://music.apple.com/us/album/kalter-westen-ep/1756166871"
+          ],
+          "coverArtUrl": null,
+          "coverArtSource": "Cover not yet captured as direct image URL",
+          "coverArtSourceUrl": "https://music.apple.com/us/album/kalter-westen-ep/1756166871",
+          "notes": "6-track order, release date and EP type confirmed by Apple Music and Qobuz. Spotify album/track IDs, Kworb matches and direct cover image URL remain open."
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 2,
-        "epCount": 0,
-        "albumTrackCount": 16,
+        "albumCount": 4,
+        "epCount": 1,
+        "albumTrackCount": 47,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 16,
-        "tracksWithoutSpotifyId": 8
+        "tracksWithoutKworb": 47,
+        "tracksWithoutSpotifyId": 39
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited",
-        "Vollständige PaulK-Diskografieprüfung offen: DROWN IM TRAUM, DIAMANT IM DRECK, KALTER WESTEN EP, Singles und Features verifizieren; BONN NUIT Track 4 Spotify-ID und alle 9 Kworb-Werte offen."
+        "Vollständige PaulK-Diskografieprüfung offen: DROWN IM TRAUM, DIAMANT IM DRECK, KALTER WESTEN EP, Singles und Features verifizieren; BONN NUIT Track 4 Spotify-ID und alle 9 Kworb-Werte offen.",
+        "PaulK: Spotify-IDs und Kworb-Streams für BONN CHANCE, DIAMANT IM DRECK, DROWN IM TRAUM und KALTER WESTEN offen; Cover-Direktlinks für DROWN IM TRAUM und KALTER WESTEN offen; Singles/Features noch nicht vollständig abgeglichen."
       ],
       "lastResearchedAt": "2026-12-25"
     },
