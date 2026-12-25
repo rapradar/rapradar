@@ -6787,7 +6787,2622 @@
       "supplementaryReleasesAdded": 0,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:52:18.031Z"
+    },
+    {
+      "name": "Dorian",
+      "spotifyArtistId": "3Wxidvy1joh0HaRNyvpIdb",
+      "releases": [
+        {
+          "id": "449YCgCEULPNLPMkDS2cJX",
+          "name": "Angst vor dir",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-12-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734b1385687be3bf48cfa560bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/449YCgCEULPNLPMkDS2cJX",
+          "tracklist": {
+            "id": "449YCgCEULPNLPMkDS2cJX",
+            "name": "Angst vor dir",
+            "release_date": "2026-12-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734b1385687be3bf48cfa560bf",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/449YCgCEULPNLPMkDS2cJX",
+            "tracks": [
+              {
+                "id": "3JC3QSbOxrzKPrMtco891Z",
+                "name": "Angst vor dir",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3JC3QSbOxrzKPrMtco891Z"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148625795
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "37xBFuZmLxrVrHPkUEwWmm",
+          "name": "Meer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6d3WB9AktZVDEzWD8PxNCv",
+              "name": "Bora"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733622b1c85b1d7cfb731a334e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/37xBFuZmLxrVrHPkUEwWmm",
+          "tracklist": {
+            "id": "37xBFuZmLxrVrHPkUEwWmm",
+            "name": "Meer",
+            "release_date": "2026-08-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6d3WB9AktZVDEzWD8PxNCv",
+                "name": "Bora"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733622b1c85b1d7cfb731a334e",
+            "label": "Bora",
+            "spotify_url": "https://open.spotify.com/album/37xBFuZmLxrVrHPkUEwWmm",
+            "tracks": [
+              {
+                "id": "6jiZ912n9xWLwb9GUhH68h",
+                "name": "Meer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6d3WB9AktZVDEzWD8PxNCv",
+                    "name": "Bora"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jiZ912n9xWLwb9GUhH68h"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148625631
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5ZWAwhxGUcOkSphDbiwX8h",
+          "name": "Blue Jeans",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273de6ffe618fe9433d69072b87",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5ZWAwhxGUcOkSphDbiwX8h",
+          "tracklist": {
+            "id": "5ZWAwhxGUcOkSphDbiwX8h",
+            "name": "Blue Jeans",
+            "release_date": "2026-07-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273de6ffe618fe9433d69072b87",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/5ZWAwhxGUcOkSphDbiwX8h",
+            "tracks": [
+              {
+                "id": "4OgApKdKrmmphbNoSprNpo",
+                "name": "Blue Jeans",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4OgApKdKrmmphbNoSprNpo"
+              },
+              {
+                "id": "4DqCNbLi6h7UgHIHht4MqT",
+                "name": "Sie darf das",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4DqCNbLi6h7UgHIHht4MqT"
+              },
+              {
+                "id": "6QHx93aOJS0pHVrWM3Q1lN",
+                "name": "Drama",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6QHx93aOJS0pHVrWM3Q1lN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148625576
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7kfejqIbZNpbwqwUe4sm5E",
+          "name": "Sie darf das",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731d60a5a649014f8da7d25de3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7kfejqIbZNpbwqwUe4sm5E",
+          "tracklist": {
+            "id": "7kfejqIbZNpbwqwUe4sm5E",
+            "name": "Sie darf das",
+            "release_date": "2026-04-24",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731d60a5a649014f8da7d25de3",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/7kfejqIbZNpbwqwUe4sm5E",
+            "tracks": [
+              {
+                "id": "5sAyTbPb4m5qCjUeaHOR0E",
+                "name": "Sie darf das",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5sAyTbPb4m5qCjUeaHOR0E"
+              },
+              {
+                "id": "32TNo4N9EhqnzBanOWSlm3",
+                "name": "Drama",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/32TNo4N9EhqnzBanOWSlm3"
+              },
+              {
+                "id": "0zZzmCXo5jpd9ZQamNx6f1",
+                "name": "Sehnsucht",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0zZzmCXo5jpd9ZQamNx6f1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626386
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2kjaimxZXhgRqmGFySn2Kn",
+          "name": "Drama",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f8a5cd457d7704263a0de7f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2kjaimxZXhgRqmGFySn2Kn",
+          "tracklist": {
+            "id": "2kjaimxZXhgRqmGFySn2Kn",
+            "name": "Drama",
+            "release_date": "2026-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f8a5cd457d7704263a0de7f3",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2kjaimxZXhgRqmGFySn2Kn",
+            "tracks": [
+              {
+                "id": "4eNQ2hp4XWtMGDTcdG0xTy",
+                "name": "Drama",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4eNQ2hp4XWtMGDTcdG0xTy"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626350
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0noQsWzkwjjsrIhGu9kUWP",
+          "name": "Sehnsucht",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c159c27ff51bf19976380e00",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0noQsWzkwjjsrIhGu9kUWP",
+          "tracklist": {
+            "id": "0noQsWzkwjjsrIhGu9kUWP",
+            "name": "Sehnsucht",
+            "release_date": "2026-02-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c159c27ff51bf19976380e00",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/0noQsWzkwjjsrIhGu9kUWP",
+            "tracks": [
+              {
+                "id": "1eFsgzBlLNKrOcJfnNbDLp",
+                "name": "Sehnsucht",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1eFsgzBlLNKrOcJfnNbDLp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626345
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2YkTzSnKZ7Ri6OqUopVUxa",
+          "name": "Gold & Eis",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-14",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273950901a75ca8eb9f7c45711d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa",
+          "tracklist": {
+            "id": "2YkTzSnKZ7Ri6OqUopVUxa",
+            "name": "Gold & Eis",
+            "release_date": "2025-11-14",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273950901a75ca8eb9f7c45711d",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa",
+            "tracks": [
+              {
+                "id": "6IBgJ6GAEYTGWo4rk2rg6N",
+                "name": "Gold & Eis",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IBgJ6GAEYTGWo4rk2rg6N"
+              },
+              {
+                "id": "55mq1tcA2QlxKaUFzZugpt",
+                "name": "Griechenland",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/55mq1tcA2QlxKaUFzZugpt"
+              },
+              {
+                "id": "6K2eRKqGcg1T0C92LOe3rP",
+                "name": "Ohren zu",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6K2eRKqGcg1T0C92LOe3rP"
+              },
+              {
+                "id": "0g9uEdYmS3puWElndWXT41",
+                "name": "ULALA",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0g9uEdYmS3puWElndWXT41"
+              },
+              {
+                "id": "5kiTAjOKF3Zx7GwwytZrL8",
+                "name": "Lass es sein",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5kiTAjOKF3Zx7GwwytZrL8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626927
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3B4zZD7VNrh1EIha3ly6yB",
+          "name": "ULALA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738cd66a5938173d06d49479e5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3B4zZD7VNrh1EIha3ly6yB",
+          "tracklist": {
+            "id": "3B4zZD7VNrh1EIha3ly6yB",
+            "name": "ULALA",
+            "release_date": "2025-10-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738cd66a5938173d06d49479e5",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3B4zZD7VNrh1EIha3ly6yB",
+            "tracks": [
+              {
+                "id": "2HUPQtc9pIv3JEXoNHdCCt",
+                "name": "ULALA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2HUPQtc9pIv3JEXoNHdCCt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626945
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3009QCuZMqUkTiEn2krK11",
+          "name": "Lass es sein",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27328a54886aa6ec176561dfcd2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3009QCuZMqUkTiEn2krK11",
+          "tracklist": {
+            "id": "3009QCuZMqUkTiEn2krK11",
+            "name": "Lass es sein",
+            "release_date": "2025-09-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27328a54886aa6ec176561dfcd2",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3009QCuZMqUkTiEn2krK11",
+            "tracks": [
+              {
+                "id": "4kZRACXhg2mT8OA0O1TeFh",
+                "name": "Lass es sein",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4kZRACXhg2mT8OA0O1TeFh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148626955
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7piYEnPzSyG7QemteVOGfL",
+          "name": "Liebe & Beton",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "3lXz8nwBGa8sY893p3AnO2",
+              "name": "Mufasa069"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d456905439e9a62d0aec35e5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7piYEnPzSyG7QemteVOGfL",
+          "tracklist": {
+            "id": "7piYEnPzSyG7QemteVOGfL",
+            "name": "Liebe & Beton",
+            "release_date": "2025-08-28",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "3lXz8nwBGa8sY893p3AnO2",
+                "name": "Mufasa069"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d456905439e9a62d0aec35e5",
+            "label": "ICON",
+            "spotify_url": "https://open.spotify.com/album/7piYEnPzSyG7QemteVOGfL",
+            "tracks": [
+              {
+                "id": "0JUNqew92B5ewb2XtgTq47",
+                "name": "Liebe & Beton",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "3lXz8nwBGa8sY893p3AnO2",
+                    "name": "Mufasa069"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0JUNqew92B5ewb2XtgTq47"
+              },
+              {
+                "id": "7EWXAxt7OUlHkvgks298TJ",
+                "name": "W & H",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "51cciWfdKmXvgWej80Yqfb",
+                    "name": "Masra"
+                  },
+                  {
+                    "id": "4UXV9jTkL3Iqg1n5kJf4p3",
+                    "name": "CALI"
+                  },
+                  {
+                    "id": "3UW3ApBXHUMSZ4vOdLCHfi",
+                    "name": "Dinaro"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7EWXAxt7OUlHkvgks298TJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627512
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2iiiAMoHyW3JsKpeSl664D",
+          "name": "OMG",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "474Q0FLKeKJZpGZgvo8QdD",
+              "name": "CALO"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27387a75413c8c1409683e07bf8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2iiiAMoHyW3JsKpeSl664D",
+          "tracklist": {
+            "id": "2iiiAMoHyW3JsKpeSl664D",
+            "name": "OMG",
+            "release_date": "2025-07-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "474Q0FLKeKJZpGZgvo8QdD",
+                "name": "CALO"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27387a75413c8c1409683e07bf8",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2iiiAMoHyW3JsKpeSl664D",
+            "tracks": [
+              {
+                "id": "3B020ocRwWaRiloeKJttHE",
+                "name": "OMG",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "474Q0FLKeKJZpGZgvo8QdD",
+                    "name": "CALO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3B020ocRwWaRiloeKJttHE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627492
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6XwAyrkaohcu8xJb5KLjRW",
+          "name": "PORTOFINO",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2SSMKpG9gJLqvXS8mZqlHn",
+              "name": "Arlinda"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731375bea10b46bb03125f8625",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6XwAyrkaohcu8xJb5KLjRW",
+          "tracklist": {
+            "id": "6XwAyrkaohcu8xJb5KLjRW",
+            "name": "PORTOFINO",
+            "release_date": "2025-06-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                "name": "Arlinda"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731375bea10b46bb03125f8625",
+            "label": "IIICON-MUSIC",
+            "spotify_url": "https://open.spotify.com/album/6XwAyrkaohcu8xJb5KLjRW",
+            "tracks": [
+              {
+                "id": "6tKRCnN9XKnEOaiUMRydPP",
+                "name": "PORTOFINO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6tKRCnN9XKnEOaiUMRydPP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627503
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2b8XlvgkeViOckMskqiTKs",
+          "name": "Ghetto",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733bf76d7d00d8d4eafd3a48bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2b8XlvgkeViOckMskqiTKs",
+          "tracklist": {
+            "id": "2b8XlvgkeViOckMskqiTKs",
+            "name": "Ghetto",
+            "release_date": "2025-05-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733bf76d7d00d8d4eafd3a48bf",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/2b8XlvgkeViOckMskqiTKs",
+            "tracks": [
+              {
+                "id": "0nJkJ1p1VoNueq5HWfeiBg",
+                "name": "Ghetto",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0nJkJ1p1VoNueq5HWfeiBg"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148627971
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1DHtwur7UC8udZlrcEkEEY",
+          "name": "Knock Knock",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "2oOZnan3LTQbqc0uGajGY1",
+              "name": "Biggie68"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27359a945cde85d0f449c20e89a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1DHtwur7UC8udZlrcEkEEY",
+          "tracklist": {
+            "id": "1DHtwur7UC8udZlrcEkEEY",
+            "name": "Knock Knock",
+            "release_date": "2025-05-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "2oOZnan3LTQbqc0uGajGY1",
+                "name": "Biggie68"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27359a945cde85d0f449c20e89a",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/1DHtwur7UC8udZlrcEkEEY",
+            "tracks": [
+              {
+                "id": "4jCI4exnxKlEV2a71xrp92",
+                "name": "Knock Knock",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "2oOZnan3LTQbqc0uGajGY1",
+                    "name": "Biggie68"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4jCI4exnxKlEV2a71xrp92"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148628053
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0HJKBM9vhu9XPpwlc8vJFj",
+          "name": "Vorbei",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "2SSMKpG9gJLqvXS8mZqlHn",
+              "name": "Arlinda"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b1f84743116f35b8fa191d85",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0HJKBM9vhu9XPpwlc8vJFj",
+          "tracklist": {
+            "id": "0HJKBM9vhu9XPpwlc8vJFj",
+            "name": "Vorbei",
+            "release_date": "2025-05-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                "name": "Arlinda"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1f84743116f35b8fa191d85",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/0HJKBM9vhu9XPpwlc8vJFj",
+            "tracks": [
+              {
+                "id": "2slDQy0BVS3D54R8A1SFmJ",
+                "name": "Vorbei",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "76Q0JmDKLtP19IwAHbKMC7",
+                    "name": "Kavo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2slDQy0BVS3D54R8A1SFmJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148628169
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1GybLlD3VSjAwvjDyvwntt",
+          "name": "Heimweh",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "0H1pP8C4zaVSilRjiRa2Wy",
+              "name": "D1NO"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735059ca4c05b7cdfeb554604a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1GybLlD3VSjAwvjDyvwntt",
+          "tracklist": {
+            "id": "1GybLlD3VSjAwvjDyvwntt",
+            "name": "Heimweh",
+            "release_date": "2025-05-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "0H1pP8C4zaVSilRjiRa2Wy",
+                "name": "D1NO"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735059ca4c05b7cdfeb554604a",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/1GybLlD3VSjAwvjDyvwntt",
+            "tracks": [
+              {
+                "id": "4F0M3RhxWTK5z6IruIRMDk",
+                "name": "Heimweh",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "0H1pP8C4zaVSilRjiRa2Wy",
+                    "name": "D1NO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4F0M3RhxWTK5z6IruIRMDk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148628786
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "663f8lUOIiRT7dnZE6LH74",
+          "name": "Scusa",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "6TqHWporEvKAPW4jtZXBCH",
+              "name": "Albozz"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b2f561437c41400ca3bd4923",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/663f8lUOIiRT7dnZE6LH74",
+          "tracklist": {
+            "id": "663f8lUOIiRT7dnZE6LH74",
+            "name": "Scusa",
+            "release_date": "2025-04-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "6TqHWporEvKAPW4jtZXBCH",
+                "name": "Albozz"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b2f561437c41400ca3bd4923",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/663f8lUOIiRT7dnZE6LH74",
+            "tracks": [
+              {
+                "id": "5mRz5Jx4o5GjrMkTla5NbO",
+                "name": "Scusa",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5mRz5Jx4o5GjrMkTla5NbO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148628741
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1lFL7EAPz3lIrnlN3QT4so",
+          "name": "Azizam",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bb29f1cf217a14445d5656f4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1lFL7EAPz3lIrnlN3QT4so",
+          "tracklist": {
+            "id": "1lFL7EAPz3lIrnlN3QT4so",
+            "name": "Azizam",
+            "release_date": "2025-04-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bb29f1cf217a14445d5656f4",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/1lFL7EAPz3lIrnlN3QT4so",
+            "tracks": [
+              {
+                "id": "1ukVs80s5NfjjiN7zBiPHs",
+                "name": "Azizam",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ukVs80s5NfjjiN7zBiPHs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148628721
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1uX2F0C2uf1Z2DAZhLNUBC",
+          "name": "Nightlife",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "1SZGRKKfKBRRX9qjZkZlsa",
+              "name": "Moel030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9b45366b9a388d64dab681c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1uX2F0C2uf1Z2DAZhLNUBC",
+          "tracklist": {
+            "id": "1uX2F0C2uf1Z2DAZhLNUBC",
+            "name": "Nightlife",
+            "release_date": "2025-03-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "1SZGRKKfKBRRX9qjZkZlsa",
+                "name": "Moel030"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f9b45366b9a388d64dab681c",
+            "label": "ICON Music",
+            "spotify_url": "https://open.spotify.com/album/1uX2F0C2uf1Z2DAZhLNUBC",
+            "tracks": [
+              {
+                "id": "5vK7pkd3bsasMCrumyvmPO",
+                "name": "Nightlife",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "1SZGRKKfKBRRX9qjZkZlsa",
+                    "name": "Moel030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5vK7pkd3bsasMCrumyvmPO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148629307
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6GDGPiTg4dewRS82S6wfnD",
+          "name": "Tirana",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "6DGJCqeSYkItszdXCTR4dP",
+              "name": "ILO"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6197ecb500c6b6ce7941da1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6GDGPiTg4dewRS82S6wfnD",
+          "tracklist": {
+            "id": "6GDGPiTg4dewRS82S6wfnD",
+            "name": "Tirana",
+            "release_date": "2025-03-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "6DGJCqeSYkItszdXCTR4dP",
+                "name": "ILO"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6197ecb500c6b6ce7941da1",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/6GDGPiTg4dewRS82S6wfnD",
+            "tracks": [
+              {
+                "id": "1HkavfQgpDzvsA5LpEPgiL",
+                "name": "Tirana",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6DGJCqeSYkItszdXCTR4dP",
+                    "name": "ILO"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1HkavfQgpDzvsA5LpEPgiL"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148629620
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4IRgn5RhkOOMLe74fAYdsg",
+          "name": "Hayabusa II",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "7mqvHkHL59doScEPt7mo6Q",
+              "name": "Kubik"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d6a7b111ade36371bc1a460",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4IRgn5RhkOOMLe74fAYdsg",
+          "tracklist": {
+            "id": "4IRgn5RhkOOMLe74fAYdsg",
+            "name": "Hayabusa II",
+            "release_date": "2024-12-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "7mqvHkHL59doScEPt7mo6Q",
+                "name": "Kubik"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736d6a7b111ade36371bc1a460",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/4IRgn5RhkOOMLe74fAYdsg",
+            "tracks": [
+              {
+                "id": "5D4X9iiA5k19Ypagv4wHKh",
+                "name": "Hayabusa II",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "7mqvHkHL59doScEPt7mo6Q",
+                    "name": "Kubik"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5D4X9iiA5k19Ypagv4wHKh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148629325
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2xaKbr2n7CWNDAz1uBtxF0",
+          "name": "Pistolé",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "7DRXTzoyqCSaiQCL1RHUPB",
+              "name": "Abdel"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273602409ad22460364d5531d87",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2xaKbr2n7CWNDAz1uBtxF0",
+          "tracklist": {
+            "id": "2xaKbr2n7CWNDAz1uBtxF0",
+            "name": "Pistolé",
+            "release_date": "2024-11-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "7DRXTzoyqCSaiQCL1RHUPB",
+                "name": "Abdel"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273602409ad22460364d5531d87",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/2xaKbr2n7CWNDAz1uBtxF0",
+            "tracks": [
+              {
+                "id": "5m0cJy8wTrItacpLEMQ6DP",
+                "name": "Pistolé",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "7DRXTzoyqCSaiQCL1RHUPB",
+                    "name": "Abdel"
+                  },
+                  {
+                    "id": "3k5fmZ4mSIJM5NP93dEt3L",
+                    "name": "Eazim"
+                  },
+                  {
+                    "id": "1pBccbv3v7UcYXaqvfMl59",
+                    "name": "Obby"
+                  },
+                  {
+                    "id": "7mqvHkHL59doScEPt7mo6Q",
+                    "name": "Kubik"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "2INm4LtQ2hL7qsmmnSFk8D",
+                    "name": "RAQI"
+                  },
+                  {
+                    "id": "4bHlhQEG86ZD8Rq9vkZxoU",
+                    "name": "Big Cemo"
+                  },
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5m0cJy8wTrItacpLEMQ6DP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148630162
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "142KebaIfObLAGZOOVhoop",
+          "name": "Ku Je",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "6oBUbmcPBuNthLo32RYCeb",
+              "name": "DJ Launano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739cb78e1b1dbd5f8a3dcf41f8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/142KebaIfObLAGZOOVhoop",
+          "tracklist": {
+            "id": "142KebaIfObLAGZOOVhoop",
+            "name": "Ku Je",
+            "release_date": "2024-06-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "6oBUbmcPBuNthLo32RYCeb",
+                "name": "DJ Launano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739cb78e1b1dbd5f8a3dcf41f8",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/142KebaIfObLAGZOOVhoop",
+            "tracks": [
+              {
+                "id": "5zd4sPHMyNvdNbpODuUiTt",
+                "name": "Ku Je",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "6oBUbmcPBuNthLo32RYCeb",
+                    "name": "DJ Launano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5zd4sPHMyNvdNbpODuUiTt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148630148
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2R95LT7UQT0OnqgHjRaoEY",
+          "name": "Criminal",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-05-03",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ea3c9278171bef1096bb378c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2R95LT7UQT0OnqgHjRaoEY",
+          "tracklist": {
+            "id": "2R95LT7UQT0OnqgHjRaoEY",
+            "name": "Criminal",
+            "release_date": "2024-05-03",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea3c9278171bef1096bb378c",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2R95LT7UQT0OnqgHjRaoEY",
+            "tracks": [
+              {
+                "id": "21qAuBs5OboGxmafgFtMBH",
+                "name": "Criminal",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21qAuBs5OboGxmafgFtMBH"
+              },
+              {
+                "id": "39UeOfDB6DPMkxXQ3ysQzx",
+                "name": "Te Dua",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/39UeOfDB6DPMkxXQ3ysQzx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148630224
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "36Er2uJZAIgoGcDi8tpGOL",
+          "name": "Dunya",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-01-26",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736dcafd413773b22f08c79bc8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/36Er2uJZAIgoGcDi8tpGOL",
+          "tracklist": {
+            "id": "36Er2uJZAIgoGcDi8tpGOL",
+            "name": "Dunya",
+            "release_date": "2024-01-26",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736dcafd413773b22f08c79bc8",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/36Er2uJZAIgoGcDi8tpGOL",
+            "tracks": [
+              {
+                "id": "24VIE8Nus4IW6CRXLdo0xU",
+                "name": "Dunya",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/24VIE8Nus4IW6CRXLdo0xU"
+              },
+              {
+                "id": "2ZJl6wKzn99pmBRxHkSpCY",
+                "name": "Te Dua",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ZJl6wKzn99pmBRxHkSpCY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148630840
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2O827Qmjyjfqmt6uCCaYDz",
+          "name": "Te Dua",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-11-17",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739685d2a69d5bece500bca588",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2O827Qmjyjfqmt6uCCaYDz",
+          "tracklist": {
+            "id": "2O827Qmjyjfqmt6uCCaYDz",
+            "name": "Te Dua",
+            "release_date": "2023-11-17",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739685d2a69d5bece500bca588",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/2O827Qmjyjfqmt6uCCaYDz",
+            "tracks": [
+              {
+                "id": "1bztDrNjOIyNyVByg5tET9",
+                "name": "Te Dua",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1bztDrNjOIyNyVByg5tET9"
+              },
+              {
+                "id": "6Xwz075tSs3Ej5prbNdf2T",
+                "name": "Te Dua - Jersey Mix",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Xwz075tSs3Ej5prbNdf2T"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148630919
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7rqvXIfyHjhWnni51gA3fD",
+          "name": "Entspannung",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731027642ec445dc4b95c528f4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7rqvXIfyHjhWnni51gA3fD",
+          "tracklist": {
+            "id": "7rqvXIfyHjhWnni51gA3fD",
+            "name": "Entspannung",
+            "release_date": "2023-07-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731027642ec445dc4b95c528f4",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/7rqvXIfyHjhWnni51gA3fD",
+            "tracks": [
+              {
+                "id": "7marjwafR5XCEOtGsQk7yj",
+                "name": "Entspannung",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7marjwafR5XCEOtGsQk7yj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148630816
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Ow6iLOZMu3DvsOQyQroqc",
+          "name": "Maria",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-06-23",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7cuo0m2sTg2Pc65nc6vZTb",
+              "name": "IBRA"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d89d84d8e1adc38986516bf5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Ow6iLOZMu3DvsOQyQroqc",
+          "tracklist": {
+            "id": "4Ow6iLOZMu3DvsOQyQroqc",
+            "name": "Maria",
+            "release_date": "2023-06-23",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                "name": "IBRA"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d89d84d8e1adc38986516bf5",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/4Ow6iLOZMu3DvsOQyQroqc",
+            "tracks": [
+              {
+                "id": "7Egfv4LF323Kwe7KgRbIdy",
+                "name": "Maria",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Egfv4LF323Kwe7KgRbIdy"
+              },
+              {
+                "id": "2FwwCow1OmvBzhrEthSSAn",
+                "name": "Sanka",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2FwwCow1OmvBzhrEthSSAn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148631508
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3oulbVSzx4o3OsYSTHuq9r",
+          "name": "Sanka",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7cuo0m2sTg2Pc65nc6vZTb",
+              "name": "IBRA"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737f39dd4e96a27f5d04f6c231",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3oulbVSzx4o3OsYSTHuq9r",
+          "tracklist": {
+            "id": "3oulbVSzx4o3OsYSTHuq9r",
+            "name": "Sanka",
+            "release_date": "2023-03-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                "name": "IBRA"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737f39dd4e96a27f5d04f6c231",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3oulbVSzx4o3OsYSTHuq9r",
+            "tracks": [
+              {
+                "id": "3geFxUaLcKo3DOrm1FZtmC",
+                "name": "Sanka",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3geFxUaLcKo3DOrm1FZtmC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148631598
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1RJIMW6dbRNDyHqwtxEVx4",
+          "name": "Risiko",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-01-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733112e454447cc8b8afbbd3a4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1RJIMW6dbRNDyHqwtxEVx4",
+          "tracklist": {
+            "id": "1RJIMW6dbRNDyHqwtxEVx4",
+            "name": "Risiko",
+            "release_date": "2023-01-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733112e454447cc8b8afbbd3a4",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/1RJIMW6dbRNDyHqwtxEVx4",
+            "tracks": [
+              {
+                "id": "2yhLCh7CMoRPhY9XpiX2wJ",
+                "name": "Risiko",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2yhLCh7CMoRPhY9XpiX2wJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148631516
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5V0v4uVJPAylny4c2ZkaOV",
+          "name": "Es tut weh",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7cuo0m2sTg2Pc65nc6vZTb",
+              "name": "IBRA"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f0c613b4354bb3083a07f977",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5V0v4uVJPAylny4c2ZkaOV",
+          "tracklist": {
+            "id": "5V0v4uVJPAylny4c2ZkaOV",
+            "name": "Es tut weh",
+            "release_date": "2022-12-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                "name": "IBRA"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f0c613b4354bb3083a07f977",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/5V0v4uVJPAylny4c2ZkaOV",
+            "tracks": [
+              {
+                "id": "7aFxIl1wa7fTTgbDbjKyvZ",
+                "name": "Es tut weh",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7aFxIl1wa7fTTgbDbjKyvZ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148632154
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0cq9ukbfT5stxIbE3d10BY",
+          "name": "Aus Versehen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-11-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2hH16roqnQFy0PdSmgZRSJ",
+              "name": "Ali471"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d29b702a74988a81badbffbf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0cq9ukbfT5stxIbE3d10BY",
+          "tracklist": {
+            "id": "0cq9ukbfT5stxIbE3d10BY",
+            "name": "Aus Versehen",
+            "release_date": "2022-11-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2hH16roqnQFy0PdSmgZRSJ",
+                "name": "Ali471"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d29b702a74988a81badbffbf",
+            "label": "Epic/Ali471",
+            "spotify_url": "https://open.spotify.com/album/0cq9ukbfT5stxIbE3d10BY",
+            "tracks": [
+              {
+                "id": "5f4rtTtFiHXvTl8z2TmCmp",
+                "name": "Aus Versehen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2hH16roqnQFy0PdSmgZRSJ",
+                    "name": "Ali471"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5f4rtTtFiHXvTl8z2TmCmp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148632191
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "232yH7AJET01p686ArJaZL",
+          "name": "Moulaga",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "054k3bx4tpjx1tfypvq3eq",
+              "name": "Bobby Vandamme"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739081c3fc56faec18c76ea8c7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/232yH7AJET01p686ArJaZL",
+          "tracklist": {
+            "id": "232yH7AJET01p686ArJaZL",
+            "name": "Moulaga",
+            "release_date": "2022-10-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "054k3bx4tpjx1tfypvq3eq",
+                "name": "Bobby Vandamme"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739081c3fc56faec18c76ea8c7",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/232yH7AJET01p686ArJaZL",
+            "tracks": [
+              {
+                "id": "4pnk9Mhzcv3oHxFyARlNNP",
+                "name": "Moulaga",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "054k3bx4tpjx1tfypvq3eq",
+                    "name": "Bobby Vandamme"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pnk9Mhzcv3oHxFyARlNNP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148632122
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4nAvtQKG0uoSdUObj406GS",
+          "name": "Wenn wir dich holen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            },
+            {
+              "id": "4Ohu365W2ijKC5UkaVDhJP",
+              "name": "Henok96z"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a1fed6a5c73202b62bac82ee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4nAvtQKG0uoSdUObj406GS",
+          "tracklist": {
+            "id": "4nAvtQKG0uoSdUObj406GS",
+            "name": "Wenn wir dich holen",
+            "release_date": "2022-10-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              },
+              {
+                "id": "4Ohu365W2ijKC5UkaVDhJP",
+                "name": "Henok96z"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a1fed6a5c73202b62bac82ee",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/4nAvtQKG0uoSdUObj406GS",
+            "tracks": [
+              {
+                "id": "6EC1jg0EIYZX3NpywCMLqY",
+                "name": "Wenn wir dich holen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "4Ohu365W2ijKC5UkaVDhJP",
+                    "name": "Henok96z"
+                  },
+                  {
+                    "id": "4jQd4K8fy9EuJJZErkbHts",
+                    "name": "Coco061"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6EC1jg0EIYZX3NpywCMLqY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148632726
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6KOvdB1RpDc3wqdEr1pXmE",
+          "name": "Spannung",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9531b2640026da60d7180ab",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6KOvdB1RpDc3wqdEr1pXmE",
+          "tracklist": {
+            "id": "6KOvdB1RpDc3wqdEr1pXmE",
+            "name": "Spannung",
+            "release_date": "2022-10-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a9531b2640026da60d7180ab",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/6KOvdB1RpDc3wqdEr1pXmE",
+            "tracks": [
+              {
+                "id": "7G4wi7IAadEj3pzQeR923K",
+                "name": "Spannung",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7G4wi7IAadEj3pzQeR923K"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148632731
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5tG74GQaMa2PrhILhAUX6q",
+          "name": "Krankenwagen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-09-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2EahEAOUPPXAcncTr8laCj",
+              "name": "MADE"
+            },
+            {
+              "id": "5nCgKGRzy6OvXqeegLar6y",
+              "name": "San Andreas"
+            },
+            {
+              "id": "3Wxidvy1joh0HaRNyvpIdb",
+              "name": "Dorian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273268cb092ccc9318ff072249b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5tG74GQaMa2PrhILhAUX6q",
+          "tracklist": {
+            "id": "5tG74GQaMa2PrhILhAUX6q",
+            "name": "Krankenwagen",
+            "release_date": "2022-09-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2EahEAOUPPXAcncTr8laCj",
+                "name": "MADE"
+              },
+              {
+                "id": "5nCgKGRzy6OvXqeegLar6y",
+                "name": "San Andreas"
+              },
+              {
+                "id": "3Wxidvy1joh0HaRNyvpIdb",
+                "name": "Dorian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273268cb092ccc9318ff072249b",
+            "label": "MADE Entertainment",
+            "spotify_url": "https://open.spotify.com/album/5tG74GQaMa2PrhILhAUX6q",
+            "tracks": [
+              {
+                "id": "6evJ8sysntgtBBBs6WSxqQ",
+                "name": "Krankenwagen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "5nCgKGRzy6OvXqeegLar6y",
+                    "name": "San Andreas"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6evJ8sysntgtBBBs6WSxqQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148632670
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "complete",
+      "status": "complete",
+      "artist": {
+        "id": "3Wxidvy1joh0HaRNyvpIdb",
+        "name": "Dorian",
+        "spotify_url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb1c32f9e1d126b04303c40000",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 4,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T14:52:27.050Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:52:18.031Z"
+  "updatedAt": "2026-12-25T14:52:27.050Z"
 }
