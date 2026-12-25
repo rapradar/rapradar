@@ -39080,7 +39080,7 @@
           "spotify_url": "https://open.spotify.com/album/363EXqb8TO4SsY1XqR8Kfn",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Pole Position: HTTP 429"
+          "tracklistError": "Luciano / Pole Position: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1MRdWNh2d1HGfayGvHdaip",
@@ -42289,10 +42289,11 @@
         "Tracklist Flex: Luciano / Flex: HTTP 429",
         "Tracklist Hawaii: Luciano / Hawaii: HTTP 429",
         "Tracklist Banditorinho: Luciano / Banditorinho: HTTP 429",
-        "Tracklist Locosquad präsentiert 12812: Luciano / Locosquad präsentiert 12812: HTTP 429"
+        "Tracklist Locosquad präsentiert 12812: Luciano / Locosquad präsentiert 12812: HTTP 429",
+        "Tracklist Pole Position: Luciano / Pole Position: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "partial",
-      "status": "partial",
+      "primaryStatus": "started",
+      "status": "started",
       "artist": {
         "id": "3CJKkU0XuElRT1z8rEtIYg",
         "name": "Luciano",
@@ -42307,5 +42308,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:49.379Z"
+  "updatedAt": "2026-12-25T16:03:51.336Z"
 }
