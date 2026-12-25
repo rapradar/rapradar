@@ -36372,7 +36372,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Noe Jr",
+      "spotifyArtistId": "0hCPrQ4xXYlfnTMfOkzgXk",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Noe Jr releases: HTTP 429"
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T15:23:40.463Z"
+  "updatedAt": "2026-12-25T15:23:57.616Z"
 }
