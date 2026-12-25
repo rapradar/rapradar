@@ -47142,7 +47142,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6XFMMPrgVmoVzd24C791on",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / osaft (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6hwEvfo7RBlFvzzFLTvyVw",
@@ -47162,7 +47163,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6hwEvfo7RBlFvzzFLTvyVw",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / déjà vu 1997: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7mpFdFfWUVm5ym5Gj3rbil",
@@ -47182,7 +47184,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7mpFdFfWUVm5ym5Gj3rbil",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / 4 Herzen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "698OzJDjDUkVG2ywlGYFGV",
@@ -47202,7 +47205,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/698OzJDjDUkVG2ywlGYFGV",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Satellit: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1Gd13GsUUmFjo7Ri9Ev0zC",
@@ -47222,7 +47226,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1Gd13GsUUmFjo7Ri9Ev0zC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Call It a Day: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1CINMV1M8UDSKrRgraj108",
@@ -47353,7 +47358,12 @@
         "Tracklist Chilln: Reezy / Chilln: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist vibe: Reezy / vibe: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist poptarts 1982: Reezy / poptarts 1982: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist testament 1995: Reezy / testament 1995: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist testament 1995: Reezy / testament 1995: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist osaft (feat. Bausa): Reezy / osaft (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist déjà vu 1997: Reezy / déjà vu 1997: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 4 Herzen: Reezy / 4 Herzen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Satellit: Reezy / Satellit: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Call It a Day: Reezy / Call It a Day: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -47369,5 +47379,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:09:15.160Z"
+  "updatedAt": "2026-12-25T16:09:23.593Z"
 }
