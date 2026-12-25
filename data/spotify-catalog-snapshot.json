@@ -47449,7 +47449,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Pajel",
+      "spotifyArtistId": "1bpI6QDUqmfKmV0Tlhj0Jm",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Pajel releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:39.818Z"
+  "updatedAt": "2026-12-25T16:09:41.441Z"
 }
