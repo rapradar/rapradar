@@ -19486,13 +19486,89 @@
           "notes": "Eigenständige Remix-Single, offiziell über Chris Brown Entertainment/RCA veröffentlicht. Apple Music, Beatport und Audiomack bestätigen Titel, Credits und Datum; nicht auf den regulären Albumtrackpool doppeln."
         }
       ],
-      "features": [],
+      "features": [
+        {
+          "title": "wgft (Remix) [feat. Chris Brown]",
+          "releaseDate": "2026-01-15",
+          "primaryArtist": "Gunna",
+          "creditedAs": "Gunna & Chris Brown",
+          "sourceUrls": [
+            "https://open.spotify.com/album/4MojKL9NswA6l5Jjgl2zTz",
+            "https://music.apple.com/us/album/wgft-remix-single/1869466327",
+            "https://www.youtube.com/watch?v=PWIt8CnTJeE"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Offizieller Remix als Single; Spotify und Apple Music bestätigen Release-Datum und Künstler-Credits, offizielles Gunna-Video bestätigt den Remix. Als externe Kollaboration erfasst."
+        },
+        {
+          "title": "Face Card",
+          "releaseDate": "2026-07-22",
+          "primaryArtist": "Skilla Baby",
+          "creditedAs": "Skilla Baby & Chris Brown",
+          "sourceUrls": [
+            "https://music.apple.com/us/song/6777280609",
+            "https://music.apple.com/us/song/6792062092"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Originalversion, nicht der spätere Remix. Apple Music listet Chris Brown als Performer und bestätigt den 22.07.2026."
+        },
+        {
+          "title": "Face Card (Remix) [feat. Chris Brown & Bryson Tiller]",
+          "releaseDate": "2026-11-11",
+          "primaryArtist": "Skilla Baby & Summer Walker",
+          "creditedAs": "Skilla Baby & Summer Walker feat. Chris Brown & Bryson Tiller",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/face-card-remix-feat-chris-brown-bryson-tiller-single/6833314034",
+            "https://aswehiphop.com/chris-brown-songs-features-2026/"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Offizieller Remix mit zusätzlichem Summer-Walker-Part; getrennte Aufnahme von der Originalversion, Apple Music bestätigt 11.11.2026."
+        },
+        {
+          "title": "From The Back (Remix)",
+          "releaseDate": "2026-11-09",
+          "primaryArtist": "Lil Baby",
+          "creditedAs": "Lil Baby & Chris Brown",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/from-the-back-remix-single/6832733552",
+            "https://thatgrapejuice.net/2026/11/lil-baby-surprises-fans-with-from-the-back-remix-featuring-chris-brown-listen/"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Offiziell veröffentlichter Remix als Single und Bonus-Track der erweiterten FRESH-Ausgabe. Als eine externe Aufnahme erfasst, nicht doppelt gezählt."
+        },
+        {
+          "title": "Supermans Weakness",
+          "releaseDate": "2026-03-27",
+          "primaryArtist": "Jozzy",
+          "creditedAs": "Jozzy feat. Chris Brown",
+          "sourceUrls": [
+            "https://music.apple.com/us/song/1886020725",
+            "https://musicbrainz.org/release/c442e26d-e0c2-45bd-ab85-a970661cf130",
+            "https://tidal.com/track/523976330"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Chris Brown ist offizieller Gast auf Track 9 von Jozzys Album Soundtrack 2 Get Her Back; Apple Music, MusicBrainz und Tidal stimmen bei Datum und Credit überein."
+        },
+        {
+          "title": "Momma",
+          "releaseDate": "2025-07-17",
+          "primaryArtist": "Joyner Lucas",
+          "creditedAs": "Joyner Lucas & Chris Brown (co-lead)",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/momma-single/1827087952",
+            "https://music.apple.com/us/song/1815329091",
+            "https://www.youtube.com/watch?v=Q_fcgR6IBw0"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Gemeinsame Single von Joyner Lucas und Chris Brown, keine reine Feature-Rolle. Apple Music führt beide als Lead-Artists; auch auf ADHD 2 enthalten. Als externe Kollaboration erfasst."
+        }
+      ],
       "metrics": {
         "albumCount": 24,
         "epCount": 7,
         "albumTrackCount": 557,
         "standaloneSingleCount": 1,
-        "featureCount": 0,
+        "featureCount": 6,
         "tracksWithoutKworb": 557
       },
       "unresolved": [
