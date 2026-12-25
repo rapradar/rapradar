@@ -31389,10 +31389,77 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "5j21TGkrNEAJe3gG9VlS34",
+          "name": "Shindy",
+          "spotify_url": "https://open.spotify.com/artist/5j21TGkrNEAJe3gG9VlS34"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 1,
+        "albums": [
+          {
+            "id": "6K8nnPXddVSTdHMsktYopP",
+            "name": "FRIEDEN",
+            "release_date": "2026-11-26",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e964b4a0485a5b131c2074d3",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/6K8nnPXddVSTdHMsktYopP",
+            "tracks": [
+              {
+                "id": "1TMMOR6zWVWkj0cuzC4ymW",
+                "name": "RESPEKT",
+                "artists": [
+                  {
+                    "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                    "name": "Sido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-11-26",
+                "spotify_url": "https://open.spotify.com/track/1TMMOR6zWVWkj0cuzC4ymW"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [
+          {
+            "id": "7JXqtxSJvV1QsBkdFtgmsL",
+            "name": "CLA$$IC",
+            "album_type": "album",
+            "rr_type": "Kollabo-Album",
+            "release_date": "2015-11-06",
+            "release_date_precision": "day",
+            "total_tracks": 14,
+            "artists": [
+              {
+                "id": "3c96G4d2lUOxhomM2mby5S",
+                "name": "Bushido"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e35a8cb0f25186e675052e76",
+            "spotify_url": "https://open.spotify.com/album/7JXqtxSJvV1QsBkdFtgmsL"
+          }
+        ],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148655928,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "5j21TGkrNEAJe3gG9VlS34",
         "name": "Shindy",
@@ -31404,8 +31471,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 6,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:53:46.031Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:53:46.031Z",
+      "retrievedAt": "2026-12-25T16:10:14.808Z"
     },
     {
       "name": "Kalim",
@@ -48003,5 +48071,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:13.042Z"
+  "updatedAt": "2026-12-25T16:10:14.808Z"
 }
