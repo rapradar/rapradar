@@ -34023,7 +34023,7 @@
           "spotify_url": "https://open.spotify.com/album/573bPDtEECmgpsgMRHj3nQ",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / NULL AUF HUNDERT: HTTP 429"
+          "tracklistError": "Kalim / NULL AUF HUNDERT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3QNV3qNmeL5GFFTgnJnRYK",
@@ -34044,7 +34044,7 @@
           "spotify_url": "https://open.spotify.com/album/3QNV3qNmeL5GFFTgnJnRYK",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / offenes verdeck: HTTP 429"
+          "tracklistError": "Kalim / offenes verdeck: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "63YOZxSwpkwflYMaEgaFu4",
@@ -34065,7 +34065,7 @@
           "spotify_url": "https://open.spotify.com/album/63YOZxSwpkwflYMaEgaFu4",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Thronfolger: HTTP 429"
+          "tracklistError": "Kalim / Thronfolger: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7uM9ju2tSlwe4ZxQhDMLSY",
@@ -34086,7 +34086,7 @@
           "spotify_url": "https://open.spotify.com/album/7uM9ju2tSlwe4ZxQhDMLSY",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Odyssee 579: HTTP 429"
+          "tracklistError": "Kalim / Odyssee 579: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "49b00HJ8HKRZKdY1mYdLHx",
@@ -34107,7 +34107,7 @@
           "spotify_url": "https://open.spotify.com/album/49b00HJ8HKRZKdY1mYdLHx",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Sechs Kronen: HTTP 429"
+          "tracklistError": "Kalim / Sechs Kronen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         }
       ],
       "features": null,
@@ -34240,7 +34240,12 @@
         "Tracklist sig sauer: Kalim / sig sauer: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist bis um 3: Kalim / bis um 3: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist mbappé: Kalim / mbappé: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist kilo: Kalim / kilo: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist kilo: Kalim / kilo: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist NULL AUF HUNDERT: Kalim / NULL AUF HUNDERT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist offenes verdeck: Kalim / offenes verdeck: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Thronfolger: Kalim / Thronfolger: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Odyssee 579: Kalim / Odyssee 579: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42251,5 +42256,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:02:08.875Z"
+  "updatedAt": "2026-12-25T16:02:17.204Z"
 }
