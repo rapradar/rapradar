@@ -2499,17 +2499,126 @@
     {
       "name": "Kalim",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "FREE GAME",
+          "releaseDate": "2026-02-06",
+          "type": "album",
+          "spotifyAlbumId": "4MQpafNCyTvueXARtmL08F",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/4MQpafNCyTvueXARtmL08F",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 13,
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/4MQpafNCyTvueXARtmL08F",
+            "https://www.hitparade.ch/album/Kalim/Free-Game-563308",
+            "https://www.music-tracker.com/release/free-game"
+          ],
+          "notes": "Spotify, Hitparade and Music-Tracker agree on the 13-track sequence and 6 Feb 2026 release date. Exact Spotify track IDs and Kworb matches remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "FREE SPEECH 2",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "FENTA FREESTYLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "ADDICT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "SHOW OFF",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "PRESTOS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "DND",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "PARTY & BULLSHIT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "RAUCH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "TOUCH YOUR TOES",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "WOODS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "8. STOCK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "TURBO S",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "ALTE GEISTER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 13,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 13
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -3619,17 +3728,83 @@
     {
       "name": "PaulK",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "BONN CHANCE",
+          "releaseDate": "2026-04-24",
+          "type": "album",
+          "spotifyAlbumId": "2rf1k2ALx7gq7OpTpy5xd0",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2rf1k2ALx7gq7OpTpy5xd0",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 7,
+          "sourceUrls": [
+            "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b",
+            "https://music.amazon.de/albums/B0GNJK48B6"
+          ],
+          "notes": "MusicBrainz confirms official release, 7-track order, Spotify album URL and release date; Amazon Music independently confirms titles. Exact Spotify track IDs and Kworb matches remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "GETAUFT VOM REGEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "ONLY CASH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "WO FANG ICH AN?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "DAY-TO-DAY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "GUCK IN DEN HIMMEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "HANS RIEGEL BONN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "MÜDE VON GESTERN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 7,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 7
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -5516,17 +5691,117 @@
     {
       "name": "Idolinjo",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "DUNAMIS",
+          "releaseDate": "2025-12-12",
+          "type": "album",
+          "spotifyAlbumId": "2AAIg7NPhLFtbYbZLTkcOP",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2AAIg7NPhLFtbYbZLTkcOP",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 12,
+          "sourceUrls": [
+            "https://open.spotify.com/album/2AAIg7NPhLFtbYbZLTkcOP"
+          ],
+          "notes": "Spotify lists 12 tracks and 12 Dec 2025 release. Exact track IDs and Kworb matches remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "2006 (INTRO)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "UNDANKBARE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "DUNAMIS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "SKENGE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "QUELLE/VERSTÄNDNIS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "VERSTÄNDNIS SKIT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "NACHVOLLZIEHEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "TIMMY TURNERE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "OVERTHINKER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "BIGGER PICTURE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "PEACE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "OUTRO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 12,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 12
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -5727,17 +6002,139 @@
     {
       "name": "Faroon",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "Real is Rare",
+          "releaseDate": "2026-12-11",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "source_listed",
+          "trackCount": 15,
+          "sourceUrls": [
+            "https://deutscherapper.net/release/real-is-rare",
+            "https://music.apple.com/us/artist/faroon/1476542876"
+          ],
+          "notes": "Deutscherapper lists all 15 tracks and 11 Dec 2026 release; Apple Music confirms album listing. Exact Spotify album/track IDs and independent tracklist cross-check remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Peak!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "One",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Busy!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Shot!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Slim Fit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Chasen!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Six In The Morning",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Don't Lie",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Solo",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Magic!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Blocklist",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Fine As Shit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Tuesday",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Wings",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Recycle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 15,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 15
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -5892,17 +6289,160 @@
     {
       "name": "Dardan",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "Dilemma",
+          "releaseDate": "2026-11-06",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 18,
+          "sourceUrls": [
+            "https://deutscherapper.net/release/dardan-dilemma",
+            "https://ampgroove.com/album/dilemma-dardan"
+          ],
+          "notes": "Two independent discography sources agree on the 18-track sequence and 6 Nov 2026 release date. Exact Spotify album/track IDs and Kworb matches remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "DRS 1",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Proud",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Vielleicht",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Feeling",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Erinnerung",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Taub & Blind",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Dilemma",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Sehnsucht",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Gift",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "DRS 2",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Adrenalin",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Nemesis",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Sünden",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "DRS 3",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Niemals",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Connection",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "Regentropfen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "Obsession",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 18,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 18
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
