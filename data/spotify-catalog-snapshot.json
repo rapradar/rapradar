@@ -44151,7 +44151,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3BELR2rzU6HU14t2cShe3Z",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / TRAPPER'S LULLABY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "35sfwMX2EbFVceHagujitI",
@@ -44175,7 +44176,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/35sfwMX2EbFVceHagujitI",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / LNL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2g4OdxufIvT7n1QyJhosWC",
@@ -44199,7 +44201,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2g4OdxufIvT7n1QyJhosWC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / CONNECTED: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3LEXlCtTNzNkfJINtmHRez",
@@ -44219,7 +44222,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3LEXlCtTNzNkfJINtmHRez",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / DALÉ / FUNKEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0oZq7hPUvt8RU882s0Vvzt",
@@ -44243,7 +44247,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0oZq7hPUvt8RU882s0Vvzt",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / FULL IN LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0E1phazz9cE7HgD4UlduN7",
@@ -45967,7 +45972,12 @@
         "Tracklist 888: Reezy / 888: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist REWIND: Reezy / REWIND: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist TWINS: Reezy / TWINS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist GANGSTAAA (GLS CLASS): Reezy / GANGSTAAA (GLS CLASS): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist GANGSTAAA (GLS CLASS): Reezy / GANGSTAAA (GLS CLASS): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TRAPPER'S LULLABY: Reezy / TRAPPER'S LULLABY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist LNL: Reezy / LNL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist CONNECTED: Reezy / CONNECTED: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DALÉ / FUNKEL: Reezy / DALÉ / FUNKEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist FULL IN LOVE: Reezy / FULL IN LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -45983,5 +45993,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:07:10.129Z"
+  "updatedAt": "2026-12-25T16:07:18.493Z"
 }
