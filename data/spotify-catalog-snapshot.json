@@ -3,7 +3,7 @@
   "source": "RAP RADAR Cloudflare Worker / Spotify Web API",
   "scope": "Eigene Alben, EP-/Single-Veröffentlichungen, vollständige Tracklisten und Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",
   "retrievedAt": "2026-12-25T14:51:56.386Z",
-  "phase": "primary_catalogues",
+  "phase": "features",
   "artists": [
     {
       "name": "CAVE",
@@ -4154,10 +4154,55 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "2LAMcjEMXfL8mWohcAkCF9",
+          "name": "Cave",
+          "spotify_url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 1,
+        "albums": [
+          {
+            "id": "0E4jmtLtCImlBdY0pyCGzs",
+            "name": "capeesh?",
+            "release_date": "2026-11-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b27394d644e407d1058d988e459f",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/0E4jmtLtCImlBdY0pyCGzs",
+            "tracks": [
+              {
+                "id": "5JNwBXjBc7bKi9ibPql2GG",
+                "name": "slide",
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2026-11-20",
+                "spotify_url": "https://open.spotify.com/track/5JNwBXjBc7bKi9ibPql2GG"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148628178,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "2LAMcjEMXfL8mWohcAkCF9",
         "name": "Cave",
@@ -4169,8 +4214,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 6,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:52:09.111Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:52:09.111Z",
+      "retrievedAt": "2026-12-25T16:10:02.966Z"
     },
     {
       "name": "Ché Salah",
@@ -47605,5 +47651,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:01.269Z"
+  "updatedAt": "2026-12-25T16:10:02.966Z"
 }
