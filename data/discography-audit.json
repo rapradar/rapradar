@@ -350,13 +350,14 @@
         },
         {
           "title": "DEMO state of mind",
-          "releaseDate": "2024",
+          "releaseDate": "2024-09-03",
           "sourceUrls": [
             "https://music.amazon.de/artists/B0CKYYK4NY/cave-110",
-            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
+            "https://www.albumoftheyear.org/artist/614568-cave/?type=all",
+            "https://austriancharts.at/showitem.asp?cat=s&interpret=Cave+110&titel=Demo+State+Of+Mind"
           ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
+          "verificationStatus": "date_cross_checked",
+          "notes": "Veröffentlichungsdatum anhand einer datierten Diskografie-/Trackquelle präzisiert. Spotify-Track-ID und Kworb-Zuordnung bleiben offen."
         },
         {
           "title": "Bullensohn",
@@ -431,14 +432,15 @@
         },
         {
           "title": "Wasabi",
-          "releaseDate": "2025",
+          "releaseDate": "2025-05-29",
           "sourceUrls": [
             "https://de.wikipedia.org/wiki/Cave_110",
             "https://www.mystreamcount.com/artist/2LAMcjEMXfL8mWohcAkCF9",
-            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
+            "https://www.albumoftheyear.org/artist/614568-cave/?type=all",
+            "https://www.mystreamcount.com/track/1VFQwGlehEiGzyGTgbmY7Y"
           ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
+          "verificationStatus": "date_cross_checked",
+          "notes": "Veröffentlichungsdatum anhand einer datierten Diskografie-/Trackquelle präzisiert. Spotify-Track-ID und Kworb-Zuordnung bleiben offen."
         },
         {
           "title": "Jawline",
@@ -497,25 +499,29 @@
         },
         {
           "title": "Licht aus",
-          "releaseDate": "2025",
+          "releaseDate": "2025-06-26",
           "sourceUrls": [
             "https://de.wikipedia.org/wiki/Cave_110",
             "https://www.mystreamcount.com/artist/2LAMcjEMXfL8mWohcAkCF9",
-            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
+            "https://www.albumoftheyear.org/artist/614568-cave/?type=all",
+            "https://hitparade.ch/showinterpret.asp?interpret=Cave+110",
+            "https://www.beatport.com/artist/cave/9752/tracks?page=1&per_page=50&preorders=false"
           ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
+          "verificationStatus": "date_cross_checked",
+          "notes": "Veröffentlichungsdatum anhand einer datierten Diskografie-/Trackquelle präzisiert. Spotify-Track-ID und Kworb-Zuordnung bleiben offen."
         },
         {
           "title": "Rammbock",
-          "releaseDate": "2025",
+          "releaseDate": "2025-06-19",
           "sourceUrls": [
             "https://de.wikipedia.org/wiki/Cave_110",
             "https://www.mystreamcount.com/artist/2LAMcjEMXfL8mWohcAkCF9",
-            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
+            "https://www.albumoftheyear.org/artist/614568-cave/?type=all",
+            "https://hitparade.ch/showinterpret.asp?interpret=Cave+110",
+            "https://www.beatport.com/artist/cave/9752/tracks?page=1&per_page=50&preorders=false"
           ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
+          "verificationStatus": "date_cross_checked",
+          "notes": "Veröffentlichungsdatum anhand einer datierten Diskografie-/Trackquelle präzisiert. Spotify-Track-ID und Kworb-Zuordnung bleiben offen."
         },
         {
           "title": "Leben lang",
@@ -747,11 +753,11 @@
         "Full album/EP catalogue not yet audited",
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited",
-        "Exact single dates and Spotify track IDs for the 36 newly listed singles remain to be verified",
         "Full feature and guest-appearance audit remains open",
         "DEMO (unzensiert) tracklist has only one source for full sequence; confirm each track against a second primary DSP source",
         "CAVE singles and Rap La Rue guest credits need complete primary-artist vs feature separation",
-        "Spotify track IDs and Kworb streams remain unmapped"
+        "Spotify track IDs and Kworb streams remain unmapped",
+        "Spotify-Track-IDs and Kworb stream mappings for CAVE releases remain open; guest-credit separation for Rap-La-Rue and co-artist singles also needs a full track-by-track audit."
       ],
       "lastResearchedAt": "2026-12-25"
     },
