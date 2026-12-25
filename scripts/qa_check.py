@@ -47,7 +47,7 @@ require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrang
         "expected scheduled trigger set missing")
 
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v34"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v35"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -96,6 +96,15 @@ require('id="tracklistArtistPicker"' in html, "Missing Track artist chips missin
 require('#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip *{color:#20231f!important' in html, "Missing Track score strip needs dark text")
 require('url.searchParams.get("force") !== "1"' in worker, "Kworb endpoint must support forced refresh for undersized game pools")
 require('Number(KWORB_STREAMS[artist]?.songs?.length||0)<20?"&force=1":""' in html, "small Higher or Lower pools must trigger Kworb refresh")
+
+# Higher or Lower data integrity: album-level totals bypass track-coverage gating,
+# popular songs are weighted rather than sampled uniformly, and artwork has a quota-safe fallback.
+require("if(!direct&&coverage<MIN_COVERAGE)" in html,
+        "verified album totals must remain playable even with incomplete track coverage")
+require("Favor well-known songs while retaining a meaningful chance for mid-tier tracks." in html,
+        "Higher or Lower song selection must favor popular songs")
+require("Spotify oEmbed artwork fallback" in worker,
+        "track artwork needs a quota-safe Spotify oEmbed fallback")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
 require("function hlChooseUnplayedPair(reservedPairs=new Set(),recentOverride=null)" in html and "for(let cooldown=3;cooldown>=0;cooldown--)" in html and "recentBase.slice(-cooldown*2)" in html, "Rotation must prefer three-round freshness and relax safely for small catalogs")
