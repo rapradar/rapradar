@@ -944,7 +944,7 @@ async function scheduledKworbRefresh(env, controller) {
     if (!/^[A-Za-z0-9]{22}$/.test(artistId)) { failed++; continue; }
     const checkedKey = "kworb:checked:" + artistId;
     const lastChecked = Number(await env.KWORB_KV.get(checkedKey) || 0);
-    if (lastChecked && Date.now()-lastChecked < 24*60*60*1000) continue;
+    if (lastChecked && Date.now()-lastChecked < 48*60*60*1000) continue;
     checked++;
     try {
       const previous = await env.KWORB_KV.get("artist:" + artistId, "json");
