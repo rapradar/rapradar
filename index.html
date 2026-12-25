@@ -358,7 +358,7 @@ header .right{flex-wrap:nowrap;gap:8px}
 #tracklistSetup .tracklist-artist-chip{height:100%!important;min-height:48px!important;max-height:58px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;line-height:1.2!important;overflow-wrap:anywhere!important}
 #startTracklist.game-primary{background:#a9d68e!important;color:#17351b!important;border:1px solid #8fc978!important;box-shadow:0 4px 12px rgba(104,164,76,.18)!important}
 #startTracklist.game-primary:disabled{background:#a9d68e!important;color:#476044!important;opacity:.7!important}
-#tracklistPlay{position:relative}
+#tracklistPlay{position:relative}\n#tracklistPlay .tracklist-fail-overlay{position:absolute;inset:0;z-index:20;display:grid;place-items:center;padding:18px;border-radius:inherit;background:rgba(185,42,48,.22);backdrop-filter:blur(1.5px);-webkit-backdrop-filter:blur(1.5px)}#tracklistPlay .tracklist-fail-overlay[hidden]{display:none}#tracklistPlay .tracklist-fail-card{width:min(100%,320px);padding:20px;border:1px solid rgba(255,255,255,.5);border-radius:16px;background:rgba(30,34,32,.96);box-shadow:0 12px 35px rgba(0,0,0,.24);text-align:center}#tracklistPlay .tracklist-fail-card strong{display:block;margin-bottom:12px;color:#ff8b8b;font-size:17px;font-weight:950;letter-spacing:.1em}#tracklistPlay .tracklist-fail-card .game-primary{width:100%;margin:0}\n
 #tracklistPlay .tracklist-row.correct{background:#e5f5e7!important;border:1px solid #63b978!important;color:#173d22!important}
 #tracklistPlay .tracklist-row.incorrect{background:#fbe7e6!important;border:1px solid #df7772!important;color:#842d2a!important}
 #tracklistPlay .tracklist-row-song{flex:1;min-width:0;font-weight:800}
@@ -655,6 +655,7 @@ header .right{flex-wrap:nowrap;gap:8px}
  <button class="game-primary" id="submitTracklist" disabled>Antwort prüfen</button>
  <div class="game-result" id="tracklistResult" hidden></div>
  <button class="game-text-btn" id="nextTracklist" hidden>Nächste Aufgabe</button>
+ <div class="tracklist-fail-overlay" id="tracklistFailOverlay" hidden><div class="tracklist-fail-card"><strong>FALSCH</strong><button type="button" id="restartTracklist" class="game-primary">NEUSTART</button></div></div>
 
 </section>
 <section class="game-panel" id="songTournamentSetup" hidden>
@@ -2195,6 +2196,7 @@ function rrNextTrackTask(albums,mode,seen){
 }
 function rrRenderTrackTask(){
  const task=rrTrackTask;if(!task)return;
+ $("tracklistFailOverlay").hidden=true;
  $("tracklistPlay").classList.remove("tracklist-feedback-correct","tracklist-feedback-wrong");
  $("tracklistSearch").classList.remove("tracklist-input-correct","tracklist-input-wrong");
  $("tracklistAlbumTitle").textContent=task.album.name;$("tracklistArtistName").textContent=task.album.artist+" · "+task.album.release_date;
@@ -2261,8 +2263,9 @@ function rrSubmitTracklist(){
  hlScreenFeedback(isCorrect);
  const playedKey=RR_GAME_PLAYED_KEY+":"+task.album.artist.toLowerCase()+":"+rrTrackMode;let seen=[];try{seen=JSON.parse(localStorage.getItem(playedKey)||"[]");}catch(_){}
  seen.push(rrTrackChallengeKey(task));localStorage.setItem(playedKey,JSON.stringify(seen));
- // Show the visual result briefly, then move straight to the next album challenge.
- rrTrackFeedbackTimer=setTimeout(()=>{rrTrackFeedbackTimer=null;rrNextTracklist();},isCorrect?850:1700);
+ // Correct answers advance automatically; a wrong answer ends the round and waits for an explicit restart.
+ if(isCorrect){rrTrackFeedbackTimer=setTimeout(()=>{rrTrackFeedbackTimer=null;rrNextTracklist();},850);}
+ else{$("tracklistFailOverlay").hidden=false;$("tracklistFailOverlay").setAttribute("aria-live","assertive");}
 }
 async function rrNextTracklist(){
  if(rrTrackNextInProgress)return;rrTrackNextInProgress=true;$("nextTracklist").disabled=true;
@@ -2273,7 +2276,7 @@ async function rrNextTracklist(){
  }finally{rrTrackNextInProgress=false;$("nextTracklist").disabled=false;}
 }
 $("openTracklistDetective").onclick=()=>{rrShowNewGame("tracklistSetup",true);};
-$("startTracklist").onclick=rrStartTracklist;$("submitTracklist").onclick=rrSubmitTracklist;$("nextTracklist").onclick=rrNextTracklist;
+$("startTracklist").onclick=rrStartTracklist;$("submitTracklist").onclick=rrSubmitTracklist;$("nextTracklist").onclick=rrNextTracklist;$("restartTracklist").onclick=()=>{if(rrTrackFeedbackTimer){clearTimeout(rrTrackFeedbackTimer);rrTrackFeedbackTimer=null;}rrStartTracklist();};
 $("tracklistSearch").addEventListener("input",()=>{rrTrackSelectedAnswer=null;$("submitTracklist").disabled=true;rrRenderTrackSuggestions();});
 
 document.querySelectorAll("[data-newgame-back]").forEach(btn=>btn.onclick=()=>rrBackToGames());
