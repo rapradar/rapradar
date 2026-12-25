@@ -45361,7 +45361,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4zFoohHusRIEUKY6f3OimL",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / SHOOT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3Jo397Nn0C3e4jtDDyFire",
@@ -45381,7 +45382,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3Jo397Nn0C3e4jtDDyFire",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / DOCTOR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0rE1mS53R8ACLjHbeQKCNl",
@@ -45401,7 +45403,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0rE1mS53R8ACLjHbeQKCNl",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / PLAYA'S CIRCLE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1JmOPy1AJAXUngbYeScjBS",
@@ -45421,7 +45424,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1JmOPy1AJAXUngbYeScjBS",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / MOODSWINGS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6rE5errMqargWX71B3yYwU",
@@ -45445,7 +45449,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6rE5errMqargWX71B3yYwU",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7xeb7QPpnCoNiJd6wW4K6m",
@@ -46409,7 +46414,12 @@
         "Tracklist Right now: Reezy / Right now: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist BABY DU WEISST: Reezy / BABY DU WEISST: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist EXPENSIVE SHIT: Reezy / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist BETTER DAYZ (feat. reezy): Reezy / BETTER DAYZ (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist BETTER DAYZ (feat. reezy): Reezy / BETTER DAYZ (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SHOOT: Reezy / SHOOT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DOCTOR: Reezy / DOCTOR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist PLAYA'S CIRCLE: Reezy / PLAYA'S CIRCLE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MOODSWINGS: Reezy / MOODSWINGS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist UBER (feat. reezy): Reezy / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46425,5 +46435,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:08.569Z"
+  "updatedAt": "2026-12-25T16:08:16.983Z"
 }
