@@ -219,11 +219,13 @@ for marker in (
     'gruppiertes Balkendiagramm',
     '```chart',
     'echte zeitliche Messpunkte',
+    'featureTotal: data.featureTotal',
+    'solo: data.solo',
     'className="rr-ai-chart"',
     'if(/^\\x60\\x60\\x60chart\\s*$/i.test(line))',
     'nur|ausschließlich|allein|einzig|balkendiagramm|liniendiagramm|kreisdiagramm|diagramm'
 ):
-    require(marker in worker if marker in ('zwei bis vier RAP-RADAR-Künstler','gruppiertes Balkendiagramm','```chart','echte zeitliche Messpunkte') else marker in html,
+    require(marker in worker if marker in ('zwei bis vier RAP-RADAR-Künstler','gruppiertes Balkendiagramm','```chart','echte zeitliche Messpunkte','featureTotal: data.featureTotal','solo: data.solo') else marker in html,
             "missing AI comparison/chart invariant: " + marker)
 
 print("RAP RADAR QA invariants: PASS")
