@@ -44385,7 +44385,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3DXbRemwBJTQ8cPybFBLXp",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / money: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2S3htTzucS6DSv2nVgFxSw",
@@ -44409,7 +44410,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2S3htTzucS6DSv2nVgFxSw",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / aufwachen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "28nqaMECN0LOViFTAub8jz",
@@ -44429,7 +44431,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/28nqaMECN0LOViFTAub8jz",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / NO ALBUM: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1tjUSYlDhuYFV4EUWhQWMb",
@@ -44453,7 +44456,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1tjUSYlDhuYFV4EUWhQWMb",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / MYLOOOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1HSwhh2OtINcZNFU6OG2FL",
@@ -44480,8 +44484,62 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a49d9caa19e5693402fb3cc8",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1HSwhh2OtINcZNFU6OG2FL",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "1HSwhh2OtINcZNFU6OG2FL",
+            "name": "ALTE BILDER",
+            "release_date": "2024-09-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                "name": "6PM RECORDS"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a49d9caa19e5693402fb3cc8",
+            "label": "Four Music/6PM RECORDS",
+            "spotify_url": "https://open.spotify.com/album/1HSwhh2OtINcZNFU6OG2FL",
+            "tracks": [
+              {
+                "id": "40p8UwWvpJ8Iiqg4ioy5zX",
+                "name": "ALTE BILDER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                    "name": "6PM RECORDS"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "4Xz5sxFWivrXWQlDlO25is",
+                    "name": "Jumpa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/40p8UwWvpJ8Iiqg4ioy5zX"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637806
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "7tUvIAn3qRXfmAF4zTZL9C",
@@ -45987,7 +46045,11 @@
         "Tracklist THOUGHTS: Reezy / THOUGHTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist SKELLY: Reezy / SKELLY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist SABÍA QUE NO - Acoustic: Reezy / SABÍA QUE NO - Acoustic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist SABÍA QUE NO: Reezy / SABÍA QUE NO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist SABÍA QUE NO: Reezy / SABÍA QUE NO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist money: Reezy / money: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist aufwachen: Reezy / aufwachen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist NO ALBUM: Reezy / NO ALBUM: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MYLOOOVE: Reezy / MYLOOOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46003,5 +46065,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:07:26.853Z"
+  "updatedAt": "2026-12-25T16:07:35.085Z"
 }
