@@ -2,70 +2,149 @@ import fs from "node:fs/promises";
 const API = process.env.RAP_RADAR_API || "https://rap-radar-api.laurinbaldauf4.workers.dev";
 const OUT = "data/spotify-catalog-snapshot.json";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-async function get(url, label) {
+
+async function get(url, label, timeoutMs = 90000, attempts = 3) {
   let last;
-  for (let n=0;n<6;n++) {
+  for (let n = 0; n < attempts; n++) {
     try {
-      const res=await fetch(url,{signal:AbortSignal.timeout(600000)});
-      const raw=await res.text();
-      let data; try { data=JSON.parse(raw); } catch { throw new Error(label+": ungültige JSON-Antwort HTTP "+res.status+" "+raw.slice(0,200)); }
-      if(res.ok) return data;
-      if(res.status!==429 && res.status<500) throw new Error(label+": HTTP "+res.status+" "+(data.error||raw.slice(0,200)));
-      const wait=Math.max(Number(res.headers.get("Retry-After")||0)*1000,15000*(n+1));
-      console.log("Retry",label,"in",wait,"ms"); await sleep(wait); last=new Error(label+": HTTP "+res.status);
-    } catch(e) { last=e; if(n<5) await sleep(5000*(n+1)); }
+      const res = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
+      const raw = await res.text();
+      let data;
+      try { data = JSON.parse(raw); }
+      catch { throw new Error(label + ": ungültige JSON-Antwort HTTP " + res.status + " " + raw.slice(0, 200)); }
+      if (res.ok) return data;
+      if (res.status !== 429 && res.status < 500) throw new Error(label + ": HTTP " + res.status + " " + (data.error || raw.slice(0, 200)));
+      const retry = Math.min(60000, Math.max(Number(res.headers.get("Retry-After") || 0) * 1000, 5000 * (n + 1)));
+      console.log("Retry", label, "in", retry, "ms");
+      last = new Error(label + ": HTTP " + res.status);
+      if (n + 1 < attempts) await sleep(retry);
+    } catch (e) {
+      last = e;
+      console.log("Request-Fehler", label, "Versuch", n + 1, ":", e.message);
+      if (n + 1 < attempts) await sleep(3000 * (n + 1));
+    }
   }
-  throw last||new Error(label+": Abruf fehlgeschlagen");
+  throw last || new Error(label + ": Abruf fehlgeschlagen");
 }
-const audit=JSON.parse(await fs.readFile("data/discography-audit.json","utf8"));
-const artists=audit.artists.map(a=>({name:a.name,id:a.spotifyArtistId})).filter(a=>a.id);
-if(artists.length!==39) throw new Error("Erwartet 39 Profile, erhalten: "+artists.length);
-const snap={schemaVersion:1,source:"RAP RADAR Cloudflare Worker / Spotify Web API",scope:"Eigene Alben, EP-/Single-Veröffentlichungen und verifizierte Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",retrievedAt:new Date().toISOString(),artists:[]};
-await fs.writeFile(OUT,JSON.stringify(snap,null,2)+"\n");
-const health=await get(API+"/api/health","Worker health");
-console.log("Spotify configured:",health.spotifyConfigured);
-if(!health.spotifyConfigured) throw new Error("Spotify-Zugangsdaten fehlen im Cloudflare-Worker.");
-for(let i=0;i<artists.length;i++){
-  const a=artists[i], row={name:a.name,spotifyArtistId:a.id,status:"started",releases:[],features:null,errors:[]};
-  console.log("\n["+(i+1)+"/39] "+a.name);
-  try{
-    const q=new URLSearchParams({artist:a.name,artistId:a.id});
-    const disc=await get(API+"/api/artist-releases?"+q,a.name+" releases");
-    if(disc.artist?.id!==a.id) throw new Error("Profil-ID stimmt nicht mit der gespeicherten ID überein.");
-    row.artist=disc.artist; row.catalogComplete=disc.catalog_complete; row.catalogPages=disc.catalog_pages;
-    row.supplementaryTracksChecked=disc.supplementary_tracks_checked; row.supplementaryReleasesAdded=disc.supplementary_releases_added;
-    const items=(disc.items||[]).filter(x=>!String(x.rr_type||"").startsWith("Feature")&&x.album_type!=="compilation"&&x.rr_type!=="Compilation");
-    for(let j=0;j<items.length;j++){
-      const rel={...items[j],tracklist:null,tracklistStatus:"pending"};
-      try{
-        const details=await get(API+"/api/album?id="+encodeURIComponent(rel.id),a.name+" / "+rel.name);
-        rel.tracklist=details;
-        rel.tracklistStatus=details.tracks&&details.tracks.length>=Number(details.total_tracks||0)?"complete":"incomplete";
-      }catch(e){rel.tracklistStatus="error";rel.tracklistError=e.message;row.errors.push("Tracklist "+rel.name+": "+e.message);}
+
+const audit = JSON.parse(await fs.readFile("data/discography-audit.json", "utf8"));
+const artists = audit.artists.map(a => ({ name: a.name, id: a.spotifyArtistId })).filter(a => a.id);
+if (artists.length !== 39) throw new Error("Erwartet 39 Profile, erhalten: " + artists.length);
+
+const snap = {
+  schemaVersion: 2,
+  source: "RAP RADAR Cloudflare Worker / Spotify Web API",
+  scope: "Eigene Alben, EP-/Single-Veröffentlichungen, vollständige Tracklisten und Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",
+  retrievedAt: new Date().toISOString(),
+  phase: "primary_catalogues",
+  artists: []
+};
+const save = async () => {
+  snap.updatedAt = new Date().toISOString();
+  await fs.writeFile(OUT, JSON.stringify(snap, null, 2) + "\n");
+};
+await save();
+
+const health = await get(API + "/api/health", "Worker health", 30000, 2);
+console.log("Spotify configured:", health.spotifyConfigured);
+if (!health.spotifyConfigured) throw new Error("Spotify-Zugangsdaten fehlen im Cloudflare-Worker.");
+
+// Phase 1: retrieve all primary release catalogues and tracklists.
+// Checkpoint every artist BEFORE feature scans, so long feature catalogues cannot hide completed work.
+for (let i = 0; i < artists.length; i++) {
+  const a = artists[i];
+  let row = snap.artists.find(x => x.spotifyArtistId === a.id);
+  if (row?.primaryStatus === "complete") {
+    console.log("[" + (i + 1) + "/39] " + a.name + " bereits gespeichert – übersprungen");
+    continue;
+  }
+  row = row || { name: a.name, spotifyArtistId: a.id, releases: [], features: null, errors: [] };
+  row.primaryStatus = "started";
+  row.status = "started";
+  console.log("\n[" + (i + 1) + "/39] " + a.name);
+  try {
+    const q = new URLSearchParams({ artist: a.name, artistId: a.id });
+    const disc = await get(API + "/api/artist-releases?" + q, a.name + " releases");
+    if (disc.artist?.id !== a.id) throw new Error("Profil-ID stimmt nicht mit der gespeicherten ID überein.");
+    row.artist = disc.artist;
+    row.catalogComplete = disc.catalog_complete === true;
+    row.catalogPages = disc.catalog_pages;
+    row.supplementaryTracksChecked = disc.supplementary_tracks_checked;
+    row.supplementaryReleasesAdded = disc.supplementary_releases_added;
+    const items = (disc.items || []).filter(x =>
+      !String(x.rr_type || "").startsWith("Feature") &&
+      x.album_type !== "compilation" && x.rr_type !== "Compilation"
+    );
+    row.releases = [];
+    for (let j = 0; j < items.length; j++) {
+      const rel = { ...items[j], tracklist: null, tracklistStatus: "pending" };
+      try {
+        const details = await get(API + "/api/album?id=" + encodeURIComponent(rel.id), a.name + " / " + rel.name, 90000, 3);
+        rel.tracklist = details;
+        rel.tracklistStatus = details.tracks && details.tracks.length >= Number(details.total_tracks || 0) ? "complete" : "incomplete";
+      } catch (e) {
+        rel.tracklistStatus = "error";
+        rel.tracklistError = e.message;
+        row.errors.push("Tracklist " + rel.name + ": " + e.message);
+      }
       row.releases.push(rel);
-      if((j+1)%10===0||j===items.length-1) console.log("  Tracklists",j+1,"/",items.length);
+      if ((j + 1) % 10 === 0 || j === items.length - 1) console.log("  Tracklists", j + 1, "/", items.length);
       await sleep(120);
     }
-    try{
-      row.features=await get(API+"/api/artist-features?"+q,a.name+" features");
-      row.featuresComplete=row.features.appears_on_complete===true&&Number(row.features.tracklists_incomplete||0)===0;
-    }catch(e){row.errors.push("Features: "+e.message);}
-    row.status=row.errors.length?"partial":"retrieved";
-    console.log("  Ergebnis:",items.length,"Releases;",row.features?.found_tracks??"Features nicht abrufbar","Feature-Tracks;",row.status);
-  }catch(e){row.status="error";row.errors.push(e.message);console.log("  FEHLER:",e.message);}
-  row.retrievedAt=new Date().toISOString();snap.artists.push(row);snap.updatedAt=new Date().toISOString();
-  await fs.writeFile(OUT,JSON.stringify(snap,null,2)+"\n");
+    const allTracksComplete = row.releases.every(r => r.tracklistStatus === "complete");
+    row.primaryStatus = row.catalogComplete && allTracksComplete ? "complete" : "partial";
+    row.status = row.primaryStatus;
+    row.featuresStatus = "pending";
+    row.primaryRetrievedAt = new Date().toISOString();
+  } catch (e) {
+    row.primaryStatus = "error";
+    row.status = "error";
+    row.errors.push("Katalog: " + e.message);
+  }
+  const index = snap.artists.findIndex(x => x.spotifyArtistId === a.id);
+  if (index >= 0) snap.artists[index] = row; else snap.artists.push(row);
+  await save();
+  console.log("  Gespeichert:", row.primaryStatus, row.releases.length, "Releases");
 }
-snap.summary={
-  artistsTotal:snap.artists.length,
-  artistsRetrieved:snap.artists.filter(x=>x.status==="retrieved").length,
-  artistsPartial:snap.artists.filter(x=>x.status==="partial").length,
-  artistsFailed:snap.artists.filter(x=>x.status==="error").length,
-  ownReleases:snap.artists.reduce((n,x)=>n+x.releases.length,0),
-  completeTracklists:snap.artists.reduce((n,x)=>n+x.releases.filter(r=>r.tracklistStatus==="complete").length,0),
-  incompleteTracklists:snap.artists.reduce((n,x)=>n+x.releases.filter(r=>r.tracklistStatus!=="complete").length,0),
-  verifiedFeatureTracks:snap.artists.reduce((n,x)=>n+Number(x.features?.found_tracks||0),0)
+
+// Phase 2: scan features only after all primary catalogues have been checkpointed.
+snap.phase = "features";
+await save();
+for (let i = 0; i < artists.length; i++) {
+  const a = artists[i];
+  const row = snap.artists.find(x => x.spotifyArtistId === a.id);
+  if (!row || row.primaryStatus !== "complete") continue;
+  if (row.featuresStatus === "complete") continue;
+  console.log("\n[Features " + (i + 1) + "/39] " + a.name);
+  try {
+    const q = new URLSearchParams({ artist: a.name, artistId: a.id });
+    row.features = await get(API + "/api/artist-features?" + q, a.name + " features", 180000, 2);
+    row.featuresStatus = row.features.appears_on_complete === true &&
+      Number(row.features.tracklists_incomplete || 0) === 0 ? "complete" : "partial";
+  } catch (e) {
+    row.featuresStatus = "error";
+    row.errors.push("Features: " + e.message);
+  }
+  row.status = row.primaryStatus === "complete" && row.featuresStatus === "complete" ? "retrieved" : "partial";
+  row.retrievedAt = new Date().toISOString();
+  await save();
+  console.log("  Features:", row.featuresStatus, row.features?.found_tracks ?? "nicht verfügbar");
+}
+
+snap.summary = {
+  artistsTotal: artists.length,
+  primaryComplete: snap.artists.filter(x => x.primaryStatus === "complete").length,
+  primaryPartial: snap.artists.filter(x => x.primaryStatus === "partial").length,
+  primaryFailed: snap.artists.filter(x => x.primaryStatus === "error").length,
+  featuresComplete: snap.artists.filter(x => x.featuresStatus === "complete").length,
+  featuresPartial: snap.artists.filter(x => x.featuresStatus === "partial").length,
+  featuresFailed: snap.artists.filter(x => x.featuresStatus === "error").length,
+  ownReleases: snap.artists.reduce((n, x) => n + x.releases.length, 0),
+  completeTracklists: snap.artists.reduce((n, x) => n + x.releases.filter(r => r.tracklistStatus === "complete").length, 0),
+  incompleteTracklists: snap.artists.reduce((n, x) => n + x.releases.filter(r => r.tracklistStatus !== "complete").length, 0),
+  verifiedFeatureTracks: snap.artists.reduce((n, x) => n + Number(x.features?.found_tracks || 0), 0)
 };
-await fs.writeFile(OUT,JSON.stringify(snap,null,2)+"\n");
-console.log("SUMMARY",JSON.stringify(snap.summary));
-if(snap.summary.artistsFailed) process.exitCode=1;
+snap.phase = "finished";
+await save();
+console.log("SUMMARY", JSON.stringify(snap.summary));
+if (snap.summary.primaryComplete !== 39 || snap.summary.featuresComplete !== 39) process.exitCode = 1;
