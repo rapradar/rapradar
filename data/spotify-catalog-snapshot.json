@@ -34176,10 +34176,12 @@
         "Tracklist offenes verdeck: Kalim / offenes verdeck: HTTP 429",
         "Tracklist Thronfolger: Kalim / Thronfolger: HTTP 429",
         "Tracklist Odyssee 579: Kalim / Odyssee 579: HTTP 429",
-        "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429"
+        "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429",
+        "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429",
+        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429"
       ],
-      "primaryStatus": "partial",
-      "status": "partial",
+      "primaryStatus": "started",
+      "status": "started",
       "artist": {
         "id": "2NJWI8byqTSqDaJRnqJY2z",
         "name": "KALIM",
@@ -42187,5 +42189,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:54:19.433Z"
+  "updatedAt": "2026-12-25T15:56:24.236Z"
 }
