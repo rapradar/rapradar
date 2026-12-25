@@ -5137,58 +5137,452 @@
           "tracklistStatus": "cross_checked",
           "sourceUrls": [
             "https://www.qobuz.com/nz-en/album/see-why-yc/fimpuc569uyla",
-            "https://music.apple.com/us/album/see-why-ep/1845701669"
+            "https://music.apple.com/us/album/see-why-ep/1845701669",
+            "https://arktide.com/artist/yc",
+            "https://www.albumoftheyear.org/album/1513190-yc-see-why.php",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
-          "notes": "Qobuz and Apple Music agree on release date, 4 tracks and sequence.",
+          "notes": "Release date 24.10.2025 and 4-track order independently confirmed by Apple Music, Qobuz and AOTY. All 4 Spotify track IDs were obtained from direct Spotify track links on Kworb; Kworb stream snapshot 29.11.2026. Cover is displayed on Arktide and Qobuz; direct image file URL and Spotify album ID still not resolved.",
           "tracks": [
             {
               "position": 1,
               "title": "Bruce Willis",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "6s0OMY745J8ZJZOnybTUBI",
+              "kworbStreams": 1559562,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/6s0OMY745J8ZJZOnybTUBI",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-11-29",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
             },
             {
               "position": 2,
               "title": "Ich will",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "4r7rMCe4aySCMRkULTyD7G",
+              "kworbStreams": 864499,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/4r7rMCe4aySCMRkULTyD7G",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-11-29",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
             },
             {
               "position": 3,
               "title": "OG",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "2euCqOQkiphI6Z8eKxUsDs",
+              "kworbStreams": 1501468,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/2euCqOQkiphI6Z8eKxUsDs",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-11-29",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
             },
             {
               "position": 4,
               "title": "Promises",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "6pUYs7rhIUfZBnO9113kV3",
+              "kworbStreams": 1695407,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/6pUYs7rhIUfZBnO9113kV3",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-11-29",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
             }
+          ],
+          "coverArtStatus": "artwork_confirmed_on_arktide_and_qobuz",
+          "coverArtSourceUrl": "https://arktide.com/artist/yc",
+          "spotifyAlbumUrl": null,
+          "spotifyAlbumId": null,
+          "tracklistVerificationSources": [
+            "https://www.qobuz.com/nz-en/album/see-why-yc/fimpuc569uyla",
+            "https://music.apple.com/us/album/see-why-ep/1845701669",
+            "https://www.albumoftheyear.org/album/1513190-yc-see-why.php"
           ]
         }
       ],
-      "standaloneSingles": [],
-      "features": [],
+      "standaloneSingles": [
+        {
+          "title": "Pro7",
+          "releaseDate": "2024-01-25",
+          "spotifyTrackId": "1JN4VC9NfcrDaQZq3EvQzY",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1JN4VC9NfcrDaQZq3EvQzY",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 8583282,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Schicki Micki",
+          "releaseDate": "2024-06-14",
+          "kworbStreams": 3191727,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Legday",
+          "releaseDate": "2024-09-20",
+          "spotifyTrackId": "4t5R2HYfG6mPMDz12Hnvvu",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4t5R2HYfG6mPMDz12Hnvvu",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 8802943,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Head n' Shoulders",
+          "releaseDate": "2024-11-15",
+          "spotifyTrackId": "4lto7vlwu0NDz1W1I6cOfU",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4lto7vlwu0NDz1W1I6cOfU",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 893005,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Swang",
+          "releaseDate": "2025-03-07",
+          "spotifyTrackId": "4mEfAkrZ3RojZLHmKEyNT0",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4mEfAkrZ3RojZLHmKEyNT0",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 7570412,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Jump!",
+          "releaseDate": "2025-04-18",
+          "spotifyTrackId": "2wv3xS1SN088VJX2xVf0Ft",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2wv3xS1SN088VJX2xVf0Ft",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 8035937,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Detroit",
+          "releaseDate": "2025-05-30",
+          "spotifyTrackId": "7spG1hR99gCB43DaEcq9VC",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7spG1hR99gCB43DaEcq9VC",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 6174048,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Hennessy",
+          "releaseDate": "2025-09-05",
+          "spotifyTrackId": "7AoFFLyeCsUJ4xsxGMUbI5",
+          "spotifyTrackUrl": "https://open.spotify.com/track/7AoFFLyeCsUJ4xsxGMUbI5",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 2997342,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Shake",
+          "releaseDate": "2025-09-26",
+          "spotifyTrackId": "6hSOdY15SDS6c3hAAnDMD4",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6hSOdY15SDS6c3hAAnDMD4",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 14401077,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Rick",
+          "releaseDate": "2026-02-06",
+          "spotifyTrackId": "2g5MPiUngxnR43MH1EVDSw",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2g5MPiUngxnR43MH1EVDSw",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 2393025,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Xalaz",
+          "releaseDate": "2026-03-13",
+          "spotifyTrackId": "0sDIf1TRUDEtrlNI2NNk7w",
+          "spotifyTrackUrl": "https://open.spotify.com/track/0sDIf1TRUDEtrlNI2NNk7w",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 14571658,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Was wäre wenn?",
+          "releaseDate": "2026-04-10",
+          "spotifyTrackId": "6QC8Y1P2UnjDJh5Z8BP5MN",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6QC8Y1P2UnjDJh5Z8BP5MN",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 4524045,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Cut it",
+          "releaseDate": "2026-05-28",
+          "spotifyTrackId": "1mjFSxGmeeVwxQuxWTUeiM",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1mjFSxGmeeVwxQuxWTUeiM",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 2947865,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "GT",
+          "releaseDate": "2026-07-09",
+          "spotifyTrackId": "2V2YMsIoxQVtjeWZAHb32K",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2V2YMsIoxQVtjeWZAHb32K",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 3101153,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Hentai",
+          "releaseDate": "2026-08-27",
+          "spotifyTrackId": "6VBbRsxcD3iDrqAOxUHe0B",
+          "spotifyTrackUrl": "https://open.spotify.com/track/6VBbRsxcD3iDrqAOxUHe0B",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 958465,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Power",
+          "releaseDate": "2026-09-17",
+          "spotifyTrackId": "4qn9LE9MiWRRVo9FgjeGeN",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4qn9LE9MiWRRVo9FgjeGeN",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 1526532,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Mason",
+          "releaseDate": "2026-10-29",
+          "spotifyTrackId": "4wbPGovnUk255mhPDMaxkc",
+          "spotifyTrackUrl": "https://open.spotify.com/track/4wbPGovnUk255mhPDMaxkc",
+          "spotifyIdStatus": "verified_kworb_spotify_link",
+          "kworbStreams": 609574,
+          "kworbStatus": "matched_exact_title",
+          "kworbSnapshotDate": "2026-11-29",
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026."
+        },
+        {
+          "title": "Ohne dich",
+          "releaseDate": "2026-12-17",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release date and single status confirmed by Arktide; Spotify track ID and Kworb total remain open."
+        }
+      ],
+      "features": [
+        {
+          "title": "Head n' Shoulders, pt.II",
+          "releaseDate": "2024-12-06",
+          "primaryArtist": "Yc & Nemzzz",
+          "creditedAs": "Yc, Nemzzz",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://open.spotify.com/album/3GDJwHLrsp3XxytW5BEWGW"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Two-track single package; Yc is a lead artist alongside Nemzzz. Not counted as solo single."
+        },
+        {
+          "title": "Fancy Shit",
+          "releaseDate": "2025-08-15",
+          "primaryArtist": "Luciano",
+          "creditedAs": "Luciano & Yc",
+          "sourceUrls": [
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+            "https://hitparade.ch/showinterpret.asp?interpret=Yc"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Official co-credit on Luciano release; Spotify track ID and exact release URL still to be resolved."
+        },
+        {
+          "title": "JUST DO IT",
+          "releaseDate": "2025-06-27",
+          "primaryArtist": "Boondawg",
+          "creditedAs": "Boondawg feat. Yc",
+          "sourceUrls": [
+            "https://arktide.com/artist/yc",
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Official guest appearance; Spotify track ID still to be resolved."
+        },
+        {
+          "title": "MAÑAN",
+          "releaseDate": "2026-10-16",
+          "primaryArtist": "Reezy",
+          "creditedAs": "Reezy & Yc",
+          "sourceUrls": [
+            "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html",
+            "https://open.spotify.com/embed/artist/2F0M1eZ2BZFNFPCq3eKCtA"
+          ],
+          "verificationStatus": "catalogue_listed",
+          "notes": "Official co-credit; Spotify track ID and exact release URL still to be resolved."
+        }
+      ],
       "metrics": {
         "albumCount": 0,
         "epCount": 1,
         "albumTrackCount": 4,
-        "standaloneSingleCount": 0,
-        "featureCount": 0,
-        "tracksWithoutKworb": 4
+        "standaloneSingleCount": 18,
+        "featureCount": 4,
+        "tracksWithoutKworb": 0,
+        "tracksWithoutSpotifyId": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Complete historical Yc catalogue audit still open: verify releases before 2024 and confirm whether any albums/mixtapes exist.",
+        "See Why¿ direct Spotify album ID and direct image file URL not yet captured.",
+        "Single IDs and Kworb totals still missing for Schicki Micki and Ohne dich.",
+        "Feature track IDs and source links still open for Fancy Shit, JUST DO IT, MAÑAN and Head n' Shoulders, pt.II.",
+        "Check if additional guest appearances exist beyond the four found."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "Thizzy52",
