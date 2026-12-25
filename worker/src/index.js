@@ -248,18 +248,104 @@ async function artistFeatures(url, env) {
     if (error.ambiguous) return json({ error: error.message, ambiguous: true, matches: error.matches }, 409, env);
     throw error;
   }
-  const tracks = await searchSpotifyTracks('artist:"' + name.replace(/["\\]/g, "") + '"', env, 5);
-  const guestTracks = tracks.filter(track =>
+
+  // Spotify's appears_on catalogue is the broad release index for guest credits.
+  // Search results are retained as a secondary source for singles and edge cases.
+  const guestAlbums = [];
+  let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=appears_on&market=DE&limit=10";
+  let catalogPages = 0;
+  while (next && catalogPages < 100) {
+    const page = await spotify(next.replace("https://api.spotify.com/v1", ""), env);
+    catalogPages++;
+    guestAlbums.push(...(page.items || []));
+    next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+  }
+  const catalogComplete = !next;
+  const uniqueAlbums = [...new Map(guestAlbums
+    .filter(item => item.id && !(item.artists || []).some(credit => credit.id === artist.id))
+    .map(item => [item.id, item])).values()];
+
+  const albums = new Map();
+  let tracklistsChecked = 0;
+  let tracklistsIncomplete = 0;
+  for (let offset = 0; offset < uniqueAlbums.length; offset += 4) {
+    const batch = uniqueAlbums.slice(offset, offset + 4);
+    await Promise.all(batch.map(async item => {
+      const tracks = [];
+      let trackNext = "/albums/" + encodeURIComponent(item.id) + "/tracks?market=DE&limit=50";
+      let pages = 0;
+      try {
+        while (trackNext && pages++ < 20) {
+          const page = await spotify(trackNext, env);
+          tracks.push(...(page.items || []));
+          trackNext = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
+        }
+        tracklistsChecked++;
+        if (trackNext || tracks.length < Number(item.total_tracks || 0)) tracklistsIncomplete++;
+      } catch (_) {
+        tracklistsIncomplete++;
+        return;
+      }
+      const credited = tracks.filter(track => (track.artists || []).some(credit => credit.id === artist.id));
+      if (!credited.length) return;
+      albums.set(item.id, {
+        id: item.id,
+        name: item.name || "Unbekannte Veröffentlichung",
+        release_date: item.release_date || null,
+        image: item.images?.[0]?.url || null,
+        album_type: item.album_type || null,
+        total_tracks: Number(item.total_tracks || 0),
+        spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id),
+        source: "Spotify appears_on + Album-Tracklist",
+        tracks: credited.map(track => ({
+          id: track.id,
+          name: track.name,
+          artists: (track.artists || []).map(x => ({ id: x.id, name: x.name })),
+          release_date: item.release_date || null,
+          spotify_url: track.external_urls?.spotify || ("https://open.spotify.com/track/" + track.id)
+        }))
+      });
+    }));
+  }
+
+  // Keep the search endpoint as a supplementary source for standalone feature singles
+  // which may not be represented in the appears_on album index.
+  let searchedTracks = [];
+  try {
+    searchedTracks = await searchSpotifyTracks('artist:"' + name.replace(/["\\]/g, "") + '"', env, 5);
+  } catch (_) {}
+  const guestTracks = searchedTracks.filter(track =>
     (track.artists || []).some(credit => credit.id === artist.id) &&
     !(track.album_artists || []).some(credit => credit.id === artist.id)
   );
+  for (const track of guestTracks) {
+    const key = track.album_id || track.id;
+    if (!albums.has(key)) albums.set(key, {
+      id: track.album_id || null,
+      name: track.album || "Unbekannte Veröffentlichung",
+      release_date: track.release_date || null,
+      image: track.album_image || null,
+      album_type: track.album_type || null,
+      total_tracks: Number(track.album_total_tracks || 0),
+      spotify_url: track.album_spotify_url || null,
+      source: "Spotify-Suchtreffer (ergänzend)",
+      tracks: []
+    });
+    const entry = albums.get(key);
+    if (!entry.tracks.some(existing => existing.id === track.id)) entry.tracks.push({
+      id: track.id,
+      name: track.name,
+      artists: track.artists,
+      release_date: track.release_date,
+      spotify_url: track.spotify_url
+    });
+  }
 
-  // Jointly credited albums belong in Features as one album entry, not as
-  // dozens of individual guest tracks. The album page supplies its tracklist.
+  // Jointly credited albums remain a separate category, not guest features.
   let albumNext = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album&market=DE&limit=10";
   const ownAlbums = [];
   let albumPages = 0;
-  while (albumNext && albumPages++ < 10) {
+  while (albumNext && albumPages++ < 100) {
     const page = await spotify(albumNext.replace("https://api.spotify.com/v1", ""), env);
     ownAlbums.push(...(page.items || []));
     albumNext = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
@@ -278,27 +364,21 @@ async function artistFeatures(url, env) {
       spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
     }])).values()]
     .sort((a, b) => String(b.release_date || "").localeCompare(String(a.release_date || "")));
-  const albums = new Map();
-  for (const track of guestTracks) {
-    const key = track.album_id || track.id;
-    if (!albums.has(key)) albums.set(key, {
-      id: track.album_id || null, name: track.album || "Unbekanntes Projekt",
-      release_date: track.release_date || null, image: track.album_image || null,
-      album_type: track.album_type || null, total_tracks: Number(track.album_total_tracks || 0),
-      spotify_url: track.album_spotify_url || null, tracks: []
-    });
-    albums.get(key).tracks.push({
-      id: track.id, name: track.name, artists: track.artists,
-      release_date: track.release_date, spotify_url: track.spotify_url
-    });
-  }
+
+  const featureAlbums = [...albums.values()].sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||"")));
+  const foundTracks = featureAlbums.reduce((count, album) => count + album.tracks.length, 0);
   return json({
     artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify },
-    checked_tracks: tracks.length,
-    found_tracks: guestTracks.length,
-    albums: [...albums.values()].sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||""))),
+    checked_tracks: searchedTracks.length,
+    found_tracks: foundTracks,
+    albums: featureAlbums,
     collaboration_albums: collaborationAlbums,
-    note: "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig."
+    appears_on_releases_checked: uniqueAlbums.length,
+    appears_on_pages: catalogPages,
+    appears_on_complete: catalogComplete,
+    tracklists_checked: tracklistsChecked,
+    tracklists_incomplete: tracklistsIncomplete,
+    note: "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
   }, 200, env);
 }
 
