@@ -1276,8 +1276,6 @@ async function loadArtistFeatures(a){
   const data=await api(path);
   const albums=data.albums||[];
   const collaborationAlbums=data.collaboration_albums||[];
-  const albums=data.albums||[];
-  const collaborationAlbums=data.collaboration_albums||[];
   let publishedArtist=null;try{const published=await getPublishedSpotifyCatalog();publishedArtist=(published.artists||[]).find(x=>norm(x.name)===norm(a))||null;}catch(_){}
   const publishedKworbRows=(publishedArtist?.kworbFeatureTracks||[]).map(row=>({...row,url:row.spotify_url,feature:true}));
   const liveKworbRows=(KWORB_STREAMS[a]?.songs||[]).filter(row=>row.feature===true&&/track\/([A-Za-z0-9]+)/.test(row.url||""));
