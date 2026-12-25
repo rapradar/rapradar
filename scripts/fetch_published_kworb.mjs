@@ -27,7 +27,9 @@ function parseKworb(html, artist, artistId) {
     const spotifyId = tr.match(/open\.spotify\.com\/track\/([A-Za-z0-9]+)/i)?.[1];
     if (!spotifyId) continue;
     const cells = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
-    const title = textOf(cells[0] || "");
+    const rawTitle = textOf(cells[0] || "");
+    const feature = /^\s*\*/.test(rawTitle);
+    const title = rawTitle.replace(/^\s*\*\s*/, "");
     const numeric = cells.slice(1).map(textOf).map(x => x.replace(/,/g, "").trim())
       .filter(x => /^\d+$/.test(x)).map(Number);
     if (!numeric.length) continue;
@@ -35,6 +37,7 @@ function parseKworb(html, artist, artistId) {
       streams: numeric[0],
       daily: numeric.length > 1 ? numeric[1] : null,
       title,
+      feature,
       updated,
       source: `https://kworb.net/spotify/artist/${artistId}_songs.html`
     });
@@ -79,17 +82,34 @@ for (const [name, id] of artists) {
     continue;
   }
   const seen = new Set();
+  const catalogTrackIds = new Set();
   let matched = 0;
   for (const release of artist.releases || []) {
     for (const track of release.tracklist?.tracks || []) {
       totalTracks++;
+      catalogTrackIds.add(String(track.id));
       const value = parsed.rows.get(track.id);
       if (!value) continue;
       track.kworb = { ...value, artist: name, status: "matched_by_spotify_track_id" };
       matched++; seen.add(track.id);
     }
   }
-  artist.kworbSource = { status: "fetched", updated: parsed.updated, url: parsed.source, rows: parsed.rows.size, matchedTrackOccurrences: matched, matchedUniqueTrackIds: seen.size };
+  const kworbCatalog = [...parsed.rows.entries()].map(([spotifyTrackId, value]) => ({
+    ...value,
+    spotifyTrackId,
+    spotify_url: `https://open.spotify.com/track/${spotifyTrackId}`,
+    artist: name,
+    status: "kworb_track_id_verified"
+  }));
+  artist.kworbCatalog = kworbCatalog;
+  artist.kworbFeatureTracks = kworbCatalog.filter(row => row.feature);
+  artist.kworbStandaloneTracks = kworbCatalog.filter(row => !row.feature && !catalogTrackIds.has(String(row.spotifyTrackId)));
+  artist.kworbSource = {
+    status: "fetched", updated: parsed.updated, url: parsed.source, rows: parsed.rows.size,
+    matchedTrackOccurrences: matched, matchedUniqueTrackIds: seen.size,
+    featureRows: artist.kworbFeatureTracks.length,
+    unmatchedLeadRows: artist.kworbStandaloneTracks.length
+  };
   matchedTracks += matched;
   uniqueMatched += seen.size;
   console.log(`${name}: ${matched} Tracklist-Einträge gemappt / ${seen.size} eindeutige IDs; Kworb-Stand ${parsed.updated || "unbekannt"}; ${parsed.rows.size} Kworb-Tracks`);
@@ -97,7 +117,16 @@ for (const [name, id] of artists) {
   await sleep(900);
 }
 catalog.kworbUpdatedAt = new Date().toISOString();
-catalog.kworbMapping = { method: "exact_spotify_track_id", artists: artists.length, trackOccurrences: totalTracks, matchedTrackOccurrences: matchedTracks, matchedUniqueTrackIdsSummed: uniqueMatched };
+catalog.kworbMapping = {
+  method: "exact_spotify_track_id",
+  artists: artists.length,
+  trackOccurrences: totalTracks,
+  matchedTrackOccurrences: matchedTracks,
+  matchedUniqueTrackIdsSummed: uniqueMatched,
+  kworbRows: catalog.artists.filter(x => artists.some(a => a[0] === x.name)).reduce((n, x) => n + (x.kworbCatalog?.length || 0), 0),
+  featureRows: catalog.artists.filter(x => artists.some(a => a[0] === x.name)).reduce((n, x) => n + (x.kworbFeatureTracks?.length || 0), 0),
+  unmatchedLeadRows: catalog.artists.filter(x => artists.some(a => a[0] === x.name)).reduce((n, x) => n + (x.kworbStandaloneTracks?.length || 0), 0)
+};
 writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\n");
 execFileSync("git", ["config", "user.name", "github-actions[bot]"]);
 execFileSync("git", ["config", "user.email", "41898282+users.noreply.github.com"]);
