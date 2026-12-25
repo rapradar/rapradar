@@ -40254,7 +40254,7 @@
           "spotify_url": "https://open.spotify.com/album/3cawKdKtM97thqBmQBuAnN",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Blue Porsche (feat. Niska): HTTP 429"
+          "tracklistError": "Luciano / Blue Porsche (feat. Niska): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3dAGTCVoLXIZrBvgY2tsEB",
@@ -40283,7 +40283,7 @@
           "spotify_url": "https://open.spotify.com/album/3dAGTCVoLXIZrBvgY2tsEB",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / WONDERFUL LIFE: HTTP 429"
+          "tracklistError": "Luciano / WONDERFUL LIFE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3Ctd2ddTiU8jNBexIFQE8d",
@@ -40312,7 +40312,7 @@
           "spotify_url": "https://open.spotify.com/album/3Ctd2ddTiU8jNBexIFQE8d",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Wiedaa: HTTP 429"
+          "tracklistError": "Luciano / Wiedaa: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6dc7nDuZ7996UGqsG4knwC",
@@ -40341,7 +40341,7 @@
           "spotify_url": "https://open.spotify.com/album/6dc7nDuZ7996UGqsG4knwC",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429"
+          "tracklistError": "Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4xOrBPnjsnhqJTFujzStu1",
@@ -42301,7 +42301,11 @@
         "Tracklist Butcher: Luciano / Butcher: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Baddies: Luciano / Baddies: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist BLAQ ON BLAQ (feat. Luciano): Luciano / BLAQ ON BLAQ (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist ETA (feat. Luciano): Luciano / ETA (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist ETA (feat. Luciano): Luciano / ETA (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Blue Porsche (feat. Niska): Luciano / Blue Porsche (feat. Niska): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist WONDERFUL LIFE: Luciano / WONDERFUL LIFE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Wiedaa: Luciano / Wiedaa: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist PAY PER VIEW (feat. Luciano, Murda & K-Trap): Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42319,5 +42323,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:04:09.898Z"
+  "updatedAt": "2026-12-25T16:04:17.176Z"
 }
