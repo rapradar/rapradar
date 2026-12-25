@@ -13393,22 +13393,93 @@
           ]
         }
       ],
-      "standaloneSingles": [],
+      "standaloneSingles": [
+        {
+          "title": "Dreamin",
+          "releaseDate": "2015-03-08",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/dreamin-single/1777722380",
+            "https://www.chartoo.com/apple-music/album/6814090536-dreamin-single"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Single release confirmed by Apple Music; two-track single edition includes Dreamin and Dreamin (Slowed). Not listed on a studio album."
+        },
+        {
+          "title": "No Fuss",
+          "releaseDate": "2022-01-28",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/no-fuss-single/1601742372",
+            "https://music.apple.com/us/song/1601742373"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "OG Parker & PARTYNEXTDOOR collaborative single; Apple Music confirms date and credits. Not part of PND's own album tracklists."
+        },
+        {
+          "title": "Her Old Friends",
+          "releaseDate": "2023-01-13",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=-9pNhcMnNec",
+            "https://www.thelineofbestfit.com/news/partynextdoor-shares-first-single-of-2023-her-old-friends"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Official artist-channel announcement and contemporary coverage confirm single release. Later included on PARTYNEXTDOOR 4 (P4); retain here as original single-release history, but do not count twice in game pools."
+        },
+        {
+          "title": "R e s e n t m e n t",
+          "releaseDate": "2023-07-07",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/r-e-s-e-n-t-m-e-n-t-single/1694540902",
+            "https://www.qobuz.com/us-en/album/r-e-s-e-n-t-m-e-n-t-partynextdoor/zua1zpx7e3dya"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Apple Music single page and Qobuz confirm release on 7 July 2023. Later included on PARTYNEXTDOOR 4 (P4); preserve original single history without duplicating game entries."
+        },
+        {
+          "title": "R e a l W o m a n",
+          "releaseDate": "2024-03-15",
+          "sourceUrls": [
+            "https://ca.billboard.com/music/rb-hip-hop/partynextdoor-real-woman-single-listen-1235633047/",
+            "https://www.youtube.com/watch?v=H9XaxKI1PPo"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Billboard Canada and official audio metadata confirm 15 March 2024 single release. Later included on PARTYNEXTDOOR 4 (P4); preserve original single history without duplicating game entries."
+        },
+        {
+          "title": "L o s e M y M i n d",
+          "releaseDate": "2024-04-11",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=7F79QvHbDg8",
+            "https://www.music-news.com/news/Underground/172643/PARTYNEXTDOOR-new-single-Lose-My-Mind-from-album-PARTYNEXTDOOR-4-P4"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Official audio metadata and contemporary release coverage confirm 11 April 2024 single release. Later included on the L o s e M y M i n d EP and PARTYNEXTDOOR 4 (P4); count only once in game pools."
+        },
+        {
+          "title": "SOMEBODY LOVES ME PT. 2",
+          "releaseDate": "2025-09-05",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/somebody-loves-me-pt-2-single/1837801119",
+            "https://music.apple.com/us/song/1837743031"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Apple Music confirms 5 September 2025 single release and artist credits PARTYNEXTDOOR, Drake and Cash Cobain. Not included on the original 2025 joint album tracklist."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 7,
         "epCount": 5,
         "albumTrackCount": 122,
-        "standaloneSingleCount": 0,
+        "standaloneSingleCount": 7,
         "featureCount": 0,
         "tracksWithoutKworb": 122
       },
       "unresolved": [
         "Check remaining releases and editions: PARTYMOBILE (Chopped Not Slopped), PARTYNEXTDOOR 3 (P3) [10-YEAR EDITION], and any alternate/reissue versions; determine canonical catalogue classification and exact tracklists.",
-        "Audit all standalone singles, original single dates and single-to-album history; MusicBrainz identifies further candidates including Dreamin, Her Old Friends, R e s e n t m e n t, R e a l W o m a n, SOMEBODY LOVES ME PT. 2 and guest singles.",
-        "Audit all official guest features and songwriter/artist-credit appearances outside own releases.",
         "Exact Spotify track IDs and Kworb mapping for all 122 currently listed album/EP track entries remain incomplete.",
-        "Deduplicate PNDCOLOURS, COLOURS, COLOURS 2, COLOURS 2021 streaming reissue, L o s e M y M i n d EP and album versions by exact Spotify track IDs before calculating game pools."
+        "Deduplicate PNDCOLOURS, COLOURS, COLOURS 2, COLOURS 2021 streaming reissue, L o s e M y M i n d EP and album versions by exact Spotify track IDs before calculating game pools.",
+        "Single audit is partial: verify remaining releases and single-to-album chronology, including 2019–2022 singles and guest-led releases; the seven entries added here are not a complete single catalogue.",
+        "Audit all official guest features and songwriter/artist-credit appearances outside own releases; examples include guest-led singles and appearances."
       ],
       "lastResearchedAt": "2026-12-25",
       "catalogueLeads": [
