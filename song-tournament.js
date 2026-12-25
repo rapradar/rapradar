@@ -198,7 +198,7 @@ function initSongTournament(core){
   await Promise.all(workers);return output;
  }
  async function stLoadArtistTournamentCatalog(artist,includeSingles){
-  const cacheKey="rr-song-tournament-catalog-v3:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
+  const cacheKey="rr-song-tournament-catalog-v4:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
   try{
    const cached=JSON.parse(localStorage.getItem(cacheKey)||"null");
    if(cached?.albums?.length&&cached.complete!==false&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:true};
@@ -238,6 +238,28 @@ function initSongTournament(core){
     });
    }catch(_){featureFailures++;}
   }
+  // Merge every exact Spotify track ID from the published Kworb snapshot.
+  // Tracks already present in an album or verified feature release stay there;
+  // only genuinely unassigned Kworb rows enter this supplementary game bucket.
+  try{
+   const response=await fetch("./data/published-spotify-catalog.json",{cache:"no-store"});
+   if(response.ok){
+    const published=await response.json();
+    const entry=(published.artists||[]).find(x=>String(x.name||"").toLowerCase()===String(artist).toLowerCase());
+    const knownIds=new Set(albums.flatMap(album=>(album.tracks||[]).map(track=>String(track.id))));
+    const extras=(entry?.kworbCatalog||[]).filter(row=>row.spotifyTrackId&&!knownIds.has(String(row.spotifyTrackId)));
+    if(extras.length)albums.push({
+     id:"kworb-extra-"+artist,
+     name:"Weitere Kworb-Songs",
+     artist,
+     release_date:"",
+     image:"",
+     album_type:"kworb",
+     rr_type:"Kworb-Trackpool",
+     tracks:extras.map(row=>({id:String(row.spotifyTrackId),name:row.title,artists:[],album:"Weitere Kworb-Songs",kworb:row,isKworb:true}))
+    });
+   }
+  }catch(_){}
   albums.sort((a,b)=>String(b.release_date).localeCompare(String(a.release_date))||a.name.localeCompare(b.name));
   const complete=data.catalog_complete!==false&&releaseFailures===0&&featureFailures===0;
   try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:complete,albums:albums}));}catch(_){}
