@@ -36509,7 +36509,8 @@
       "releases": [],
       "features": null,
       "errors": [
-        "Katalog: Sosa La M releases: HTTP 429"
+        "Katalog: Sosa La M releases: HTTP 429",
+        "Katalog: Sosa La M releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "error",
       "status": "error"
@@ -42305,5 +42306,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:44.372Z"
+  "updatedAt": "2026-12-25T16:03:46.050Z"
 }
