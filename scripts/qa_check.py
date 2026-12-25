@@ -5,6 +5,7 @@ html = Path("index.html").read_text(encoding="utf-8")
 tournament = Path("song-tournament.js").read_text(encoding="utf-8")
 worker = Path("worker/src/index.js").read_text(encoding="utf-8")
 sw = Path("sw.js").read_text(encoding="utf-8")
+kworb_script = Path("scripts/fetch_published_kworb.mjs").read_text(encoding="utf-8")
 wrangler = Path("worker/wrangler.toml").read_text(encoding="utf-8")
 
 def require(condition, message):
@@ -61,13 +62,19 @@ require("tracklists_incomplete" in worker and "Spotify appears_on + Album-Trackl
         "feature tracklist completeness must be reported")
 require("Keine Streamingdaten verfügbar" in html and "Tracks haben exakte Kworb-Streamingdaten" in html,
         "album tracklists must explicitly label tracks without stream data")
+require("Nicht enthalten (keine Kworb-Daten):" in html and "hlEnsurePublishedKworbSources" in html,
+        "missing Kworb tracks must be named and the static catalogue must feed games")
+require("artist.kworbCatalog = kworbCatalog" in kworb_script and "artist.kworbFeatureTracks" in kworb_script and "artist.kworbStandaloneTracks" in kworb_script,
+        "full Kworb rows must be saved and separated into features and unassigned lead tracks")
+require("publishedArtist?.kworbFeatureTracks" in html and "kworbExtras" in html,
+        "Kworb features and unmatched lead songs must appear in the artist catalogue")
 
 require("Tracklist nicht abrufbar" in worker and "tracklist_available: false" in worker,
         "appears_on releases must remain visible when Spotify tracklists are temporarily unavailable")
 require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v41"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v42"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -105,7 +112,7 @@ require('.game-instructions,.game-instructions *{color:#20231f!important}' in ht
         "game instructions need explicit dark-on-light contrast")
 require('@media(min-width:1100px)' in html and '.wrap{max-width:1320px' in html,
         "laptop responsive layout missing")
-require('if (Date.now()-last >= 24*60*60*1000)' in worker and 'Date.now()-lastChecked < 24*60*60*1000' in worker,
+require('if (Date.now()-last >= 48*60*60*1000)' in worker and 'Date.now()-lastChecked < 48*60*60*1000' in worker,
         "Kworb snapshot refresh is not configured for daily eligibility")
 
 # Missing Track must validate primary album ownership and avoid stale feature catalogs.
@@ -164,7 +171,7 @@ for marker in (
     'rr-song-battle-recent-v1',
     'stRememberPlayedSongs(songs)',
     'return core.shuffle(selected);',
-    'rr-song-tournament-catalog-v3:',
+    'rr-song-tournament-catalog-v4:',
     'stSizeTouched&&Number(button.dataset.stSize)===stRandomSize',
     'stRenderBracket()',
     'minimum=Math.min(count,8)',
@@ -224,7 +231,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v41' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v42' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
