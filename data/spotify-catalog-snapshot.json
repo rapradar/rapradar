@@ -46324,7 +46324,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/01AhIY68Np21fyaam9Nei5",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / MY LITTLE SUNSHINE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6bnioLwx2iB2HP2wSvg4BC",
@@ -46344,7 +46345,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6bnioLwx2iB2HP2wSvg4BC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / PHANTOM (feat. Summer Cem): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3vTWydH1xlZS2kXfPlO9JN",
@@ -46364,7 +46366,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3vTWydH1xlZS2kXfPlO9JN",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / 100k: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3hDYac5U72o7ZyFeBq490h",
@@ -46383,8 +46386,202 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a9378e583691b76eead32f45",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3hDYac5U72o7ZyFeBq490h",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "3hDYac5U72o7ZyFeBq490h",
+            "name": "TEENAGER FOREVER",
+            "release_date": "2019-03-22",
+            "total_tracks": 13,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a9378e583691b76eead32f45",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/3hDYac5U72o7ZyFeBq490h",
+            "tracks": [
+              {
+                "id": "6N0gGfYCytXLjXfAkMkFLZ",
+                "name": "TEENAGER FOREVER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6N0gGfYCytXLjXfAkMkFLZ"
+              },
+              {
+                "id": "2M9Xucga6of2t5An7bfOzR",
+                "name": "NORTHERN LIGHTS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2M9Xucga6of2t5An7bfOzR"
+              },
+              {
+                "id": "5t0974pOe0rMPHIOOgKY1I",
+                "name": "GEFÜHL FÜR DIE ZEIT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5t0974pOe0rMPHIOOgKY1I"
+              },
+              {
+                "id": "3SVCK8UtaxCAWdXxU6fJjN",
+                "name": "FLEX (feat. Eno)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3SVCK8UtaxCAWdXxU6fJjN"
+              },
+              {
+                "id": "0PaHETscncgayo7BPZ12mD",
+                "name": "PMW",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0PaHETscncgayo7BPZ12mD"
+              },
+              {
+                "id": "0kqwaecIDwuMQ41n4D3Xan",
+                "name": "SÜCHTIG",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kqwaecIDwuMQ41n4D3Xan"
+              },
+              {
+                "id": "6y9wKJ9VcySRR3LGDD5bEw",
+                "name": "RHYTHM OF THE NIGHT (feat. Nash)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3L2rbS8GoGiVOWVrHW65Ci",
+                    "name": "Nash"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6y9wKJ9VcySRR3LGDD5bEw"
+              },
+              {
+                "id": "7mL8NaPyPCsky2uybeNwqv",
+                "name": "PARANOIA2 (feat. Bausa)",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7mL8NaPyPCsky2uybeNwqv"
+              },
+              {
+                "id": "4pIz7DzS3jWifc3M0lfSZC",
+                "name": "SCHMERZ",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pIz7DzS3jWifc3M0lfSZC"
+              },
+              {
+                "id": "6t8LnB9YsIqkDZpxOCKu8m",
+                "name": "AMOR (feat. Yung Hurn)",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "4PvnP3yCzrT289cX3wCdOx",
+                    "name": "Yung Hurn"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6t8LnB9YsIqkDZpxOCKu8m"
+              },
+              {
+                "id": "4ECukBF799oJzqTR34gFl2",
+                "name": "GATE ZU GATE",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ECukBF799oJzqTR34gFl2"
+              },
+              {
+                "id": "3yYupipGIlenMGTDYDjq3I",
+                "name": "FRANKFURT CITY BLUES",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3yYupipGIlenMGTDYDjq3I"
+              },
+              {
+                "id": "7JSkhOvZTr8P4Nv8HWOuLc",
+                "name": "VIEL STRESS",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7JSkhOvZTr8P4Nv8HWOuLc"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116477334
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "7Ji0lp2xlTt7D9pVwBkaKu",
@@ -46404,7 +46601,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7Ji0lp2xlTt7D9pVwBkaKu",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / PARANOIA2 (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1qzngihMunU0NxU7Qz9UZm",
@@ -46839,7 +47037,11 @@
         "Tracklist M4A1: Reezy / M4A1: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist SANDMANN: Reezy / SANDMANN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist EXCEL: Reezy / EXCEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist QUENTIN QUARANTINO: Reezy / QUENTIN QUARANTINO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist QUENTIN QUARANTINO: Reezy / QUENTIN QUARANTINO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MY LITTLE SUNSHINE: Reezy / MY LITTLE SUNSHINE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist PHANTOM (feat. Summer Cem): Reezy / PHANTOM (feat. Summer Cem): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 100k: Reezy / 100k: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist PARANOIA2 (feat. Bausa): Reezy / PARANOIA2 (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46855,5 +47057,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:50.268Z"
+  "updatedAt": "2026-12-25T16:08:58.495Z"
 }
