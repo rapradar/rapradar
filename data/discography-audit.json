@@ -21,14 +21,16 @@
               "title": "TOTTI",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-09-19"
             },
             {
               "position": 2,
               "title": "3 ENGEL FÜR CAVE",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-11-07"
             },
             {
               "position": 3,
@@ -42,7 +44,8 @@
               "title": "MARIA",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-06-05"
             },
             {
               "position": 5,
@@ -77,7 +80,8 @@
               "title": "KODEX",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-11-28"
             },
             {
               "position": 10,
@@ -98,28 +102,32 @@
               "title": "DAMALS",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-01-16"
             },
             {
               "position": 13,
               "title": "HAUS MIT BOOT",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-02-13"
             },
             {
               "position": 14,
               "title": "ATLET/SUNSET",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-11-05"
             },
             {
               "position": 15,
               "title": "DAYE",
               "spotifyTrackId": null,
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-12-19"
             }
           ],
           "sourceUrls": [
@@ -129,6 +137,163 @@
             "https://www.rapreleased.com/album/cave-demo"
           ],
           "notes": "15-track release and order cross-checked across Spotify, Amazon Music, Apple Music and Rap Released. Spotify track IDs and Kworb matches still need exact mapping. This album alone does not complete CAVE's discography."
+        },
+        {
+          "title": "DEMO (unzensiert)",
+          "releaseDate": "2026-12-25",
+          "type": "reissue",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "single_source",
+          "sourceUrls": [
+            "https://www.albumoftheyear.org/album/2194903-cave-demo-unzensiert.php",
+            "https://music.amazon.de/artists/B0H34DNGJQ/cave",
+            "https://music.apple.com/st/curator/apple-music-deutschrap/1526867365"
+          ],
+          "notes": "19-track reissue listed on 25 Dec 2026. AOTY provides the complete 19-track sequence; Amazon Music artist catalogue and Apple Music Deutschrap independently confirm the reissue exists. Tracklist requires a second independent track-by-track source. Do not treat as 19 unique recordings in games; it reuses the 15-track DEMO album plus four additions/remixes.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "TOTTI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-09-19"
+            },
+            {
+              "position": 2,
+              "title": "3 ENGEL FÜR CAVE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-11-07"
+            },
+            {
+              "position": 3,
+              "title": "STRASSE (feat. Soufian & Amo)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "MARIA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-06-05"
+            },
+            {
+              "position": 5,
+              "title": "MIU MIU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "WÄSCHEKORB",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "CASA CUBA (feat. Amo)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "TREPPENHAUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "KODEX",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-11-28"
+            },
+            {
+              "position": 10,
+              "title": "MAHALLE (feat. Eno)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "LIDSCHATTEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "DAMALS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-01-16"
+            },
+            {
+              "position": 13,
+              "title": "HAUS MIT BOOT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-02-13"
+            },
+            {
+              "position": 14,
+              "title": "ATLET/SUNSET",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2026-11-05"
+            },
+            {
+              "position": 15,
+              "title": "DAYE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched",
+              "firstSingleReleaseDate": "2025-12-19"
+            },
+            {
+              "position": 16,
+              "title": "DON CORLEONE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "STRASSE - RMX (feat. CANEY030 & Gangsta Ralph)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "ES TUT WEH",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "HAUS MIT BOOT - RMX",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
@@ -485,28 +650,6 @@
           "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
         },
         {
-          "title": "Allô",
-          "releaseDate": "2025",
-          "sourceUrls": [
-            "https://de.wikipedia.org/wiki/Cave_110",
-            "https://www.mystreamcount.com/artist/2LAMcjEMXfL8mWohcAkCF9",
-            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
-          ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
-        },
-        {
-          "title": "DUMM",
-          "releaseDate": "2025",
-          "sourceUrls": [
-            "https://de.wikipedia.org/wiki/Cave_110",
-            "https://www.mystreamcount.com/artist/2LAMcjEMXfL8mWohcAkCF9",
-            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
-          ],
-          "verificationStatus": "catalogue_listed",
-          "notes": "Als eigenständige Single außerhalb des Albums DEMO (15-Track-Version) erfasst. Exaktes Veröffentlichungsdatum und Spotify-Track-ID noch zu verifizieren; nicht als vollständig geprüft markieren."
-        },
-        {
           "title": "Lolo ma Killy",
           "releaseDate": "2025",
           "sourceUrls": [
@@ -566,23 +709,49 @@
           ],
           "verificationStatus": "catalogue_listed",
           "notes": "Gemeinsame Single mit Billa Joe; Cave als Co-Artist."
+        },
+        {
+          "title": "Allô",
+          "releaseDate": "2024-12-19",
+          "primaryArtist": "Rap La Rue",
+          "creditedAs": "Rap La Rue feat. Ego, GORGY, CAVE 110 & Elisa Loah",
+          "sourceUrls": [
+            "https://www.qobuz.com/us-en/album/allo-rap-la-rue-feat-ego-gorgy-cave-110-elisa-loah/t4ddx41mz76aa",
+            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Externe Rap-La-Rue-Single; CAVE 110 ist Featured Artist, daher aus den eigenen Standalone-Singles in den Feature-Katalog verschoben. Qobuz bestätigt 19.12.2024."
+        },
+        {
+          "title": "DUMM",
+          "releaseDate": "2024-11-21",
+          "primaryArtist": "Rap La Rue",
+          "creditedAs": "Rap La Rue feat. ALECO, KOZIKOZA, Josethirty5, CAVE 110 & Jadi435",
+          "sourceUrls": [
+            "https://www.mystreamcount.com/track/64JIsUMAT0tJ4iZatJ26ID",
+            "https://www.albumoftheyear.org/artist/614568-cave/?type=all"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Externe Rap-La-Rue-Single; CAVE 110 ist Featured Artist, daher aus den eigenen Standalone-Singles in den Feature-Katalog verschoben. MyStreamCount bestätigt Spotify-Track und 21.11.2024."
         }
       ],
       "metrics": {
-        "albumCount": 1,
+        "albumCount": 2,
         "epCount": 0,
-        "albumTrackCount": 15,
-        "standaloneSingleCount": 36,
-        "featureCount": 4,
-        "tracksWithoutKworb": 15
+        "albumTrackCount": 34,
+        "standaloneSingleCount": 34,
+        "featureCount": 6,
+        "tracksWithoutKworb": 34
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited",
         "Exact single dates and Spotify track IDs for the 36 newly listed singles remain to be verified",
-        "DEMO (unzensiert) 19-track reissue listing found for 25 Dec 2026; full tracklist requires a second independent source before adding as a separate version",
-        "Full feature and guest-appearance audit remains open"
+        "Full feature and guest-appearance audit remains open",
+        "DEMO (unzensiert) tracklist has only one source for full sequence; confirm each track against a second primary DSP source",
+        "CAVE singles and Rap La Rue guest credits need complete primary-artist vs feature separation",
+        "Spotify track IDs and Kworb streams remain unmapped"
       ],
       "lastResearchedAt": "2026-12-25"
     },
