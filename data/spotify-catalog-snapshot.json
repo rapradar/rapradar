@@ -36353,7 +36353,7 @@
           "spotify_url": "https://open.spotify.com/album/5MxpxJjj6U3ZRgKj9Gb1Ut",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / Gewissen: HTTP 429"
+          "tracklistError": "Lolito / Gewissen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         }
       ],
       "features": null,
@@ -36448,7 +36448,8 @@
         "Tracklist Malade: Lolito / Malade: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Ohne Respekt: Lolito / Ohne Respekt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Avance: Lolito / Avance: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Bonjour: Lolito / Bonjour: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Bonjour: Lolito / Bonjour: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Gewissen: Lolito / Gewissen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42301,5 +42302,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:33.870Z"
+  "updatedAt": "2026-12-25T16:03:36.590Z"
 }
