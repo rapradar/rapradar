@@ -47559,7 +47559,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Drake",
+      "spotifyArtistId": "3TVXtAsR1Inumwj472S9r4",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Drake releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:54.969Z"
+  "updatedAt": "2026-12-25T16:09:56.600Z"
 }
