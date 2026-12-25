@@ -405,9 +405,8 @@ async function artistReleases(url, env) {
     if (error.ambiguous) return json({ error: error.message, ambiguous: true, matches: error.matches }, 409, env);
     throw error;
   }
-  // Load only releases where Spotify credits this artist as a primary album artist.
-  // Collaborative albums remain included when the artist is one of the credited album artists;
-  // appears_on is intentionally omitted so a guest verse cannot turn another artist's album into this artist's own release.
+
+  // First source: Spotify's complete paginated primary-artist release index.
   let next = "/artists/" + encodeURIComponent(artist.id) + "/albums?include_groups=album,single,compilation&market=DE&limit=10";
   const all = [];
   let pages = 0;
@@ -418,12 +417,41 @@ async function artistReleases(url, env) {
     next = page.next ? page.next.replace("https://api.spotify.com/v1", "") : null;
   }
   const catalogComplete = !next;
-  const seen = new Set();
-  const unique = all.filter(item => {
-    if (!item.id || seen.has(item.id) || !["album", "single", "compilation"].includes(item.album_type)) return false;
-    seen.add(item.id);
-    return true;
-  });
+
+  // Second source: exact-credit track search can catch missing singles and collaborations.
+  let supplementaryTracks = [];
+  try {
+    supplementaryTracks = await searchSpotifyTracks('artist:"' + name.replace(/["\\]/g, "") + '"', env, 5);
+  } catch (_) {
+    // The primary release index remains usable when search is quota-limited.
+  }
+
+  const byId = new Map();
+  for (const item of all) {
+    if (item.id && ["album", "single", "compilation"].includes(item.album_type)) byId.set(item.id, item);
+  }
+  let supplementaryReleasesAdded = 0;
+  for (const track of supplementaryTracks) {
+    const albumId = track.album_id;
+    if (!albumId || !(track.artists || []).some(credit => credit.id === artist.id)) continue;
+    if (!(track.album_artists || []).some(credit => credit.id === artist.id)) continue;
+    if (byId.has(albumId)) continue;
+    byId.set(albumId, {
+      id: albumId,
+      name: track.album || track.name,
+      album_type: track.album_type || "single",
+      release_date: track.release_date || null,
+      release_date_precision: track.release_date_precision || "year",
+      total_tracks: Number(track.album_total_tracks || 1),
+      artists: track.album_artists,
+      images: track.album_image ? [{ url: track.album_image }] : [],
+      external_urls: { spotify: track.album_spotify_url || ("https://open.spotify.com/album/" + albumId) },
+      _rr_supplementary_source: "Spotify Track-Suche"
+    });
+    supplementaryReleasesAdded++;
+  }
+
+  const unique = [...byId.values()];
   const items = unique.map(item => {
     const count = Number(item.total_tracks || 0);
     const isFeature = !(item.artists || []).some(credit => credit.id === artist.id);
@@ -440,10 +468,21 @@ async function artistReleases(url, env) {
       artists: (item.artists || []).map(x => ({ id: x.id, name: x.name })),
       image: item.images?.[0]?.url || null,
       label: item.label || null,
-      spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id)
+      spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id),
+      source: item._rr_supplementary_source || "Spotify Artist-Release-Index"
     };
   }).sort((a, b) => String(b.release_date).localeCompare(String(a.release_date)));
-  return json({ artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify, image: artist.images?.[0]?.url || null, followers: Number(artist.followers?.total) || null, popularity: Number(artist.popularity) || 0, genres: artist.genres || [] }, items, catalog_complete: catalogComplete, catalog_pages: pages, note: "Eigene Alben, EPs und mehrspurige Singles; Gastauftritte werden nicht als eigene Releases gezählt.", source: "Spotify Web API", retrieved_at: new Date().toISOString() }, 200, env);
+  return json({
+    artist: { id: artist.id, name: artist.name, spotify_url: artist.external_urls?.spotify, image: artist.images?.[0]?.url || null, followers: Number(artist.followers?.total) || null, popularity: Number(artist.popularity) || 0, genres: artist.genres || [] },
+    items,
+    catalog_complete: catalogComplete,
+    catalog_pages: pages,
+    supplementary_tracks_checked: supplementaryTracks.length,
+    supplementary_releases_added: supplementaryReleasesAdded,
+    note: "Eigene Alben, EPs und Singles aus dem Spotify-Release-Index plus ergänzender Track-Suche; Feature-Auftritte werden separat erfasst. Eine vollständige Pagination bestätigt nur den Index, nicht die Vollständigkeit sämtlicher externer Veröffentlichungsdaten.",
+    source: "Spotify Web API · Artist-Releases + Track-Suche",
+    retrieved_at: new Date().toISOString()
+  }, 200, env);
 }
 
 async function albumDetails(url, env) {
