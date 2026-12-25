@@ -152,7 +152,7 @@
     },
     {
       "name": "Ché Salah",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [
@@ -281,6 +281,76 @@
           ],
           "verificationStatus": "cross_checked",
           "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Arabischer König",
+          "releaseDate": "2024-12-06",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/arabischer-k%C3%B6nig-single/1780577156",
+            "https://hitparade.ch/song/Che-Salah/Arabischer-Koenig-2493327"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige 1-Track-Single auf Apple Music und Hitparade mit identischem Veröffentlichungsdatum bestätigt."
+        },
+        {
+          "title": "Honda Forza",
+          "releaseDate": "2024-11-01",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/honda-forza-single/1774757539",
+            "https://hitparade.ch/song/Che-Salah/Honda-forza-2486937"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige 1-Track-Single auf Apple Music und Hitparade mit identischem Veröffentlichungsdatum bestätigt."
+        },
+        {
+          "title": "Chikita",
+          "releaseDate": "2025-01-03",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/chikita-single/1783334356",
+            "https://music.apple.com/us/song/1783334357"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung und Datum durch Apple Music bestätigt."
+        },
+        {
+          "title": "Blendaoui",
+          "releaseDate": "2025-09-19",
+          "sourceUrls": [
+            "https://www.qobuz.com/us-en/interpreter/che-salah/24111044",
+            "https://www.beatport.com/de/artist/che-salah/1333177/releases?page=1&per_page=50"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Gemeinsame Single-Veröffentlichung mit Aymen; Datum und Credit in Qobuz/Beatport-Katalog bestätigt."
+        },
+        {
+          "title": "Geblinzelt",
+          "releaseDate": "2026-09-18",
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=dA0-Q751C3c",
+            "https://www.beatport.com/de/artist/che-salah/1333177/releases?page=1&per_page=50"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Offizieller Moonboys-Upload nennt 18.09.2026; Beatport führt den Titel als Ché-Salah-Single."
+        },
+        {
+          "title": "Amy Winehouse",
+          "releaseDate": "2026-11-06",
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/4425037",
+            "https://www.beatport.com/de/artist/che-salah/1333177/releases?page=1&per_page=50"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "1-Track-Veröffentlichung mit Datum und Label auf OTOTOY; Beatport listet sie als Ché-Salah-Release."
+        },
+        {
+          "title": "Blutmond",
+          "releaseDate": "2026-11-27",
+          "sourceUrls": [
+            "https://www.qobuz.com/us-en/interpreter/che-salah/24111044",
+            "https://www.amazon.com/music/player/artists/B0DJH48XZ5/ch%C3%A9-salah"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Gemeinsame Single mit Aquila; Qobuz und Amazon Music führen Release und Datum."
         }
       ],
       "features": [],
@@ -288,17 +358,17 @@
         "albumCount": 0,
         "epCount": 0,
         "albumTrackCount": 0,
-        "standaloneSingleCount": 13,
+        "standaloneSingleCount": 20,
         "featureCount": 0,
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Kein Soloalbum oder EP im aktuellen offiziellen Moonboys-/Streamingkatalog gefunden; weitere historische Katalogprüfung offen",
+        "Singles und Kollaborations-Releases vollständig von Gastfeatures trennen",
+        "Feature-Auftritte außerhalb eigener Releases noch prüfen",
+        "Exakte Spotify-Track-IDs und Kworb-Zuordnung noch offen"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "Dorian",
@@ -3924,7 +3994,7 @@
     },
     {
       "name": "Noe Jr",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [
@@ -3932,91 +4002,104 @@
           "title": "No Mercy",
           "releaseDate": "2025-08-29",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Dom P",
           "releaseDate": "2025-11-07",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Herbst",
           "releaseDate": "2025-12-05",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Warum",
           "releaseDate": "2026-05-08",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Say My Name",
           "releaseDate": "2026-06-12",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Yeah Yeah",
           "releaseDate": "2026-07-30",
           "sourceUrls": [
-            "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH"
+            "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr",
+            "https://arktide.com/artist/noe-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "ZEHN",
           "releaseDate": "2026-08-20",
           "sourceUrls": [
-            "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH"
+            "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr",
+            "https://arktide.com/artist/noe-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Fake Love",
           "releaseDate": "2026-10-01",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Mhh Mhh",
           "releaseDate": "2026-11-05",
           "sourceUrls": [
-            "https://arktide.com/artist/noe-jr"
+            "https://arktide.com/artist/noe-jr",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         },
         {
           "title": "Familientreffen",
           "releaseDate": "2026-12-10",
           "sourceUrls": [
-            "https://music.apple.com/us/album/familientreffen-single/6843981431"
+            "https://music.apple.com/us/album/familientreffen-single/6843981431",
+            "https://music.amazon.com/artists/B0FN7MPBHL/no%C3%A9-jr",
+            "https://arktide.com/artist/noe-jr"
           ],
-          "verificationStatus": "source_listed",
-          "notes": "Release und Datum im Noé-jr-Katalog von Arktide/Amazon Music gelistet; vollständige Credits, Original-Single-Chronologie und Spotify-Track-ID noch zu prüfen."
+          "verificationStatus": "cross_checked",
+          "notes": "Release und Datum im vollständigen 10-Releases-Katalog von Arktide sowie im Amazon-Music-Künstlerkatalog bestätigt. Bei ZEHN zusätzlich Spotify-Tracklist/Release geprüft. Spotify-Track-IDs und einzelne Versions-/Trackcount-Abweichungen bleiben offen."
         }
       ],
       "features": [],
@@ -4029,12 +4112,12 @@
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Kein Album oder EP im aktuell auffindbaren 10-Releases-Katalog; fortlaufend gegen Label-/Streamingkatalog prüfen",
+        "Offizielle Single-Releases vollständig mit Tracklisten/Versionsabgleich prüfen",
+        "Feature-Auftritte außerhalb eigener Releases noch prüfen",
+        "Exakte Spotify-Track-IDs und Kworb-Zuordnung noch offen"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "Sosa La M",
