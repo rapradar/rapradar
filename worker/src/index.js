@@ -389,7 +389,28 @@ async function albumDetails(url, env) {
 async function trackDetails(url, env) {
   const id = url.searchParams.get("id");
   if (!id || !/^[A-Za-z0-9]+$/.test(id)) return json({ error: "Ungültige Spotify-Track-ID." }, 400, env);
-  const track = await spotify("/tracks/" + encodeURIComponent(id) + "?market=DE", env);
+  let track;
+  try {
+    track = await spotify("/tracks/" + encodeURIComponent(id) + "?market=DE", env);
+  } catch (error) {
+    // Public Spotify oEmbed does not consume Web API quota and can still
+    // provide official artwork while the catalog API is quota-blocked.
+    try {
+      const spotifyUrl = "https://open.spotify.com/track/" + encodeURIComponent(id);
+      const response = await fetch("https://open.spotify.com/oembed?url=" + encodeURIComponent(spotifyUrl));
+      if (!response.ok) throw error;
+      const embed = await response.json();
+      return json({
+        id, name: embed.title || "Spotify Track",
+        artists: embed.author_name ? [{ id: null, name: embed.author_name }] : [],
+        album: { id: null, name: null, release_date: null, release_date_precision: null, image: embed.thumbnail_url || null, spotify_url: spotifyUrl },
+        release_date: null, duration_ms: null, explicit: false,
+        spotify_url: spotifyUrl, source: "Spotify oEmbed artwork fallback"
+      }, 200, env);
+    } catch (_) {
+      throw error;
+    }
+  }
   const album = track.album || {};
   return json({
     id: track.id,
