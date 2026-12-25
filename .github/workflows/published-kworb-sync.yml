@@ -1,0 +1,24 @@
+name: Add Kworb streams to published artists
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch_published_kworb.mjs"
+      - ".github/workflows/published-kworb-sync.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: published-kworb-sync
+  cancel-in-progress: true
+jobs:
+  map-kworb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch Kworb pages and map by exact Spotify track ID
+        run: node scripts/fetch_published_kworb.mjs
