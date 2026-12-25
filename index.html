@@ -2471,9 +2471,21 @@ function addBubble(role,text){
    }
    parent.appendChild(document.createTextNode(value.slice(last)));
   }
-  for(const raw of lines){
-   const line=raw.trim();
+  for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
+   const line=lines[lineIndex].trim();
    if(!line){list=null;listType="";continue;}
+   const separator=lines[lineIndex+1]||"";
+   if(line.includes("|")&&/^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(separator)){
+    const cells=value=>value.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(cell=>cell.trim());
+    const headers=cells(line),rows=[];lineIndex+=2;
+    while(lineIndex<lines.length&&lines[lineIndex].includes("|")&&lines[lineIndex].trim()){rows.push(cells(lines[lineIndex]));lineIndex++;}
+    lineIndex--;
+    const table=document.createElement("table"),thead=document.createElement("thead"),tbody=document.createElement("tbody"),headRow=document.createElement("tr");
+    headers.forEach(value=>{const th=document.createElement("th");inline(th,value);headRow.appendChild(th);});
+    thead.appendChild(headRow);
+    rows.forEach(values=>{const tr=document.createElement("tr");headers.forEach((_,index)=>{const td=document.createElement("td");inline(td,values[index]||"–");tr.appendChild(td);});tbody.appendChild(tr);});
+    table.append(thead,tbody);el.appendChild(table);list=null;listType="";continue;
+   }
    const bullet=/^[-•]\s+/.test(line),ordered=/^\d+[.)]\s+/.test(line);
    if(bullet||ordered){
     const type=ordered?"ol":"ul";
