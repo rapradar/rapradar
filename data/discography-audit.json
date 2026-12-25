@@ -295,17 +295,333 @@
     {
       "name": "Jazeek",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "4LAP",
+          "releaseDate": "2026-04-09",
+          "type": "album",
+          "spotifyAlbumId": "70wVZEB9vmrSVAQg450J5V",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/70wVZEB9vmrSVAQg450J5V",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 26,
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/spotify:album:70wVZEB9vmrSVAQg450J5V",
+            "https://music.apple.com/us/album/4lap/1874352902",
+            "https://audiomack.com/jazeek/album/4lap-9723259"
+          ],
+          "notes": "Spotify and Apple Music list the same 26-track sequence; Audiomack independently confirms release date 9 Apr 2026. Exact Spotify track IDs and Kworb matches remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "4 da streets",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Gegend in der Bella",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "FALLIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Tränen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Vergiss mich",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "F MY EX!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Frei",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Verliebt in ne B",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "KLATSCH DAS!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Bend Over 2",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "BADDIE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Sexy Lady",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Señorita",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Blessed",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Unsichtbar",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Letztes Hemd",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "304",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "OYE!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "Love peace harmony",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "Miami",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "Marbella",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 22,
+              "title": "Immer",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 23,
+              "title": "Ma Shawty",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 24,
+              "title": "PARFUM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 25,
+              "title": "Good Girl",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 26,
+              "title": "Das letzte Mal",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "STARBOYZ",
+          "releaseDate": "2026-09-10",
+          "type": "collaborative_album",
+          "spotifyAlbumId": "1GRCiDDDgMNf3jWnM9efjJ",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 14,
+          "sourceUrls": [
+            "https://www.universal-music.de/luciano/news/jazeek-luciano-veroeffentlichen-gemeinsames-album-starboyz-280408",
+            "https://www.iheart.com/artist/jazeek-37283001/albums/starboyz-431699187/",
+            "https://music.apple.com/us/album/starboyz/6785983176",
+            "https://spotify.checkleaked.cc/albums/1GRCiDDDgMNf3jWnM9efjJ"
+          ],
+          "notes": "Official Universal Music confirms the Jazeek x Luciano collaborative album; Apple Music and iHeart list 14 tracks. Release date is 10 Sep on DSP pages; Universal press material states 11 Sep. Same collaborative release is intentionally indexed under both artists; game pools must deduplicate by track ID.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "THUG LIFE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "NIAKHATÉ",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "HOLD ME DOWN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "LET ME LOVE YOU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "MAKE IT BOUNCE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "GYALDEM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "MONEY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "WER BIST DU DENN?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "SO BAD",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "gimme luv <3",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "VACATION",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "WATERFALL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "STERN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "WARUM HAST DU DAS GEMACHT?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 2,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 40,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 40
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -2978,17 +3294,134 @@
     {
       "name": "Luciano",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "STARBOYZ",
+          "releaseDate": "2026-09-10",
+          "type": "collaborative_album",
+          "spotifyAlbumId": "1GRCiDDDgMNf3jWnM9efjJ",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 14,
+          "sourceUrls": [
+            "https://www.universal-music.de/luciano/news/jazeek-luciano-veroeffentlichen-gemeinsames-album-starboyz-280408",
+            "https://www.iheart.com/artist/jazeek-37283001/albums/starboyz-431699187/",
+            "https://music.apple.com/us/album/starboyz/6785983176",
+            "https://spotify.checkleaked.cc/albums/1GRCiDDDgMNf3jWnM9efjJ"
+          ],
+          "notes": "Official Universal Music confirms the Jazeek x Luciano collaborative album; Apple Music and iHeart list 14 tracks. Release date is 10 Sep on DSP pages; Universal press material states 11 Sep. Same collaborative release is intentionally indexed under both artists; game pools must deduplicate by track ID.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "THUG LIFE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "NIAKHATÉ",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "HOLD ME DOWN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "LET ME LOVE YOU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "MAKE IT BOUNCE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "GYALDEM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "MONEY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "WER BIST DU DENN?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "SO BAD",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "gimme luv <3",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "VACATION",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "WATERFALL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "STERN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "WARUM HAST DU DAS GEMACHT?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 14,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 14
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
