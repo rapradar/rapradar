@@ -1288,14 +1288,29 @@ async function loadArtistFeatures(a){
   $("artistFeatures").innerHTML='<div class="release">'+(e.data?.ambiguous?"Mehrere Spotify-Profile gefunden. Bitte zuerst „Spotify-Profil auswählen / ändern“ verwenden.":esc(e.message||"Gastauftritte konnten nicht geladen werden."))+'</div>';
  }
 }
+let RR_PUBLISHED_SPOTIFY_CATALOG=null;
+async function getPublishedSpotifyCatalog(){
+ if(RR_PUBLISHED_SPOTIFY_CATALOG)return RR_PUBLISHED_SPOTIFY_CATALOG;
+ const response=await fetch("./data/published-spotify-catalog.json",{cache:"no-store"});
+ if(!response.ok)throw new Error("Veröffentlichter Spotify-Katalog konnte nicht geladen werden.");
+ RR_PUBLISHED_SPOTIFY_CATALOG=await response.json();
+ return RR_PUBLISHED_SPOTIFY_CATALOG;
+}
 async function loadAlbums(a,chosenArtistId=null){
  $("artistUpcoming").style.display="none";$("artistAlbums").style.display="grid";
  $("artistAlbums").innerHTML='<div class="release">Prüfe Spotify-Profil und lade Releases …</div>';
  try{
   const savedId=chosenArtistId||localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());
-  let path="/api/artist-releases?artist="+encodeURIComponent(a);
-  if(savedId)path+="&artistId="+encodeURIComponent(savedId);
-  const catalog=await api(path);
+  let publishedArtist=null;
+  try{const published=await getPublishedSpotifyCatalog();publishedArtist=(published.artists||[]).find(x=>norm(x.name)===norm(a))||null;}catch(_){}
+  let catalog;
+  const publishedMode=!!publishedArtist;
+  if(publishedArtist){catalog={artist:{id:publishedArtist.spotifyArtistId,name:publishedArtist.name},items:publishedArtist.releases};}
+  else{
+   let path="/api/artist-releases?artist="+encodeURIComponent(a);
+   if(savedId)path+="&artistId="+encodeURIComponent(savedId);
+   catalog=await api(path);
+  }
   // Only primary-artist releases belong in Diskografie. Guest appearances,
   // compilations and editorial playlist-style collections are excluded for every artist.
   const primaryArtistId=catalog.artist?.id||savedId||"";
@@ -1319,7 +1334,7 @@ async function loadAlbums(a,chosenArtistId=null){
    localStorage.setItem("rr-spotify-profile-v2:"+a.toLowerCase(),JSON.stringify(catalog.artist));
   }
   unique.sort((x,y)=>new Date(y.release_date)-new Date(x.release_date));
-  $("artistAlbums").innerHTML=unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks'+(x.label?' · Label: '+esc(x.label):'')+'</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
+  $("artistAlbums").innerHTML=(publishedMode?'<div class="release"><b>Spotify-Katalog veröffentlicht · '+unique.length+' Releases</b><small>Alle Tracklisten dieses Katalogs sind erfasst. Kworb-Streams und Features werden separat ergänzt.</small></div>':"")+unique.map((x,i)=>'<button class="album" data-alb="'+i+'"><div class="cover"><img src="'+esc(x.image||"")+'" alt=""></div><b>'+esc(x.name)+'</b><small>'+esc(x.rr_type||"Release")+' · '+(x.release_date?new Date(x.release_date).toLocaleDateString("de-DE"):"Datum nicht verfügbar")+' · '+(x.total_tracks||"–")+' Tracks'+(x.label?' · Label: '+esc(x.label):'')+'</small></button>').join("")||'<div class="release">Spotify hat für dieses Profil noch keine bestätigten Releases geliefert.</div>';
   [...$("artistAlbums").querySelectorAll("[data-alb]")].forEach((btn,i)=>btn.onclick=()=>openAlbum(unique[i]));
  }catch(e){
   const matches=e.data?.matches||[];
@@ -1365,7 +1380,7 @@ async function openAlbum(a){
  $("trackRows").innerHTML='<div class="track">Tracklist wird geladen …</div>';
  $("albumTotal").textContent="Nicht verfügbar";$("streamDate").textContent="";$("streamNote").textContent="";show("album");
  try{
-  const d=await api("/api/album?id="+encodeURIComponent(a.id));
+  const d=a.tracklist?.tracks?.length? a.tracklist : await api("/api/album?id="+encodeURIComponent(a.id));
   Object.assign(a,{name:d.name||a.name,artists:d.artists||a.artists||[],release_date:d.release_date||a.release_date,total_tracks:d.total_tracks||a.total_tracks,rr_type:d.rr_type||a.rr_type,image:d.image||a.image,spotify_url:d.spotify_url||a.spotify_url,label:d.label||a.label||null});
   $("albumTitle").textContent=a.name||"Release";
   $("albumMeta").textContent=(a.artists||[]).map(x=>x.name).join(", ")+" · "+(a.release_date||"Datum nicht verfügbar");

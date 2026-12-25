@@ -1,4 +1,4 @@
-const CACHE_NAME = "rap-radar-shell-v38";
+const CACHE_NAME = "rap-radar-shell-v39";
 const BASE = self.registration.scope;
 const APP_SHELL = [
   new URL("./", BASE).href,
@@ -6,7 +6,8 @@ const APP_SHELL = [
   new URL("config.js", BASE).href,
   new URL("song-tournament.js", BASE).href,
   new URL("manifest.webmanifest", BASE).href,
-  new URL("icon.svg", BASE).href
+  new URL("icon.svg", BASE).href,
+  new URL("data/published-spotify-catalog.json", BASE).href
 ];
 
 self.addEventListener("install", event => {
