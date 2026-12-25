@@ -6814,10 +6814,98 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "6WOkXoxrbPnZXLHVcNqJCT",
+          "name": "Ché Salah",
+          "spotify_url": "https://open.spotify.com/artist/6WOkXoxrbPnZXLHVcNqJCT"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 2,
+        "albums": [
+          {
+            "id": "71cKh8V6yIIdt1LPA5uoZ7",
+            "name": "Project X",
+            "release_date": "2026-08-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b27332f23c3f05e7693f1348824e",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/71cKh8V6yIIdt1LPA5uoZ7",
+            "tracks": [
+              {
+                "id": "4d4hrC5lURaTgBiQJBQYAC",
+                "name": "Project X",
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "2gRcuby898lRpJlaFVNTos",
+                    "name": "KIARABABA"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  }
+                ],
+                "release_date": "2026-08-02",
+                "spotify_url": "https://open.spotify.com/track/4d4hrC5lURaTgBiQJBQYAC"
+              }
+            ]
+          },
+          {
+            "id": "64i90MATD7eZu6yTlkVOHS",
+            "name": "SSJ",
+            "release_date": "2025-07-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736e83807776539b4499b84a7d",
+            "album_type": "album",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/64i90MATD7eZu6yTlkVOHS",
+            "tracks": [
+              {
+                "id": "0i4eZ6GsFKQcOJLCVypgYU",
+                "name": "Antalya",
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-07-30",
+                "spotify_url": "https://open.spotify.com/track/0i4eZ6GsFKQcOJLCVypgYU"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148623909,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "6WOkXoxrbPnZXLHVcNqJCT",
         "name": "Ché Salah",
@@ -6831,8 +6919,9 @@
       "catalogPages": 4,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:52:18.031Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:52:18.031Z",
+      "retrievedAt": "2026-12-25T16:10:04.569Z"
     },
     {
       "name": "Dorian",
@@ -47651,5 +47740,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:02.966Z"
+  "updatedAt": "2026-12-25T16:10:04.569Z"
 }
