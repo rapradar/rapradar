@@ -25431,7 +25431,5582 @@
       "catalogPages": 4,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:53:33.019Z"
+    },
+    {
+      "name": "Shindy",
+      "spotifyArtistId": "5j21TGkrNEAJe3gG9VlS34",
+      "releases": [
+        {
+          "id": "4VmIq1sQ7upYCB0fQpw3oa",
+          "name": "FOREIGN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737962881cc987c43686531067",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4VmIq1sQ7upYCB0fQpw3oa",
+          "tracklist": {
+            "id": "4VmIq1sQ7upYCB0fQpw3oa",
+            "name": "FOREIGN",
+            "release_date": "2026-12-18",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737962881cc987c43686531067",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/4VmIq1sQ7upYCB0fQpw3oa",
+            "tracks": [
+              {
+                "id": "1ZNAgv77ByDbutMVn4QDvZ",
+                "name": "FOREIGN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ZNAgv77ByDbutMVn4QDvZ"
+              },
+              {
+                "id": "7vMofwzi9SQCeTWGUJdudI",
+                "name": "BIG STEPPER",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vMofwzi9SQCeTWGUJdudI"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408004
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0p8ffjfUhti3FSuXSMKmyb",
+          "name": "Blüte 2",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-12-03",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ea831b16012125fa864ee2eb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb",
+          "tracklist": {
+            "id": "0p8ffjfUhti3FSuXSMKmyb",
+            "name": "Blüte 2",
+            "release_date": "2026-12-03",
+            "total_tracks": 16,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea831b16012125fa864ee2eb",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb",
+            "tracks": [
+              {
+                "id": "1vAHOVYEPRuVXO7ij3oLOy",
+                "name": "Runter&Hoch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1vAHOVYEPRuVXO7ij3oLOy"
+              },
+              {
+                "id": "3I6rdbhrd2WHK2rA4fZRsO",
+                "name": "Was bisher geschah",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3I6rdbhrd2WHK2rA4fZRsO"
+              },
+              {
+                "id": "2kZpjhjKrgu59sYidSQPEt",
+                "name": "BlütePharma",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2kZpjhjKrgu59sYidSQPEt"
+              },
+              {
+                "id": "2H1HVZzTJCHhSf7JsgToLO",
+                "name": "1von1",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2H1HVZzTJCHhSf7JsgToLO"
+              },
+              {
+                "id": "5EOxCwPj0FOFpuDthSx0Mp",
+                "name": "F**kin' 1",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5EOxCwPj0FOFpuDthSx0Mp"
+              },
+              {
+                "id": "0LPZEGEQJvmKuUdWDyq3lE",
+                "name": "Throw That Thang",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0LPZEGEQJvmKuUdWDyq3lE"
+              },
+              {
+                "id": "4yZ3GHht8KiN6MBjJJDW3Q",
+                "name": "Don't You Know",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4yZ3GHht8KiN6MBjJJDW3Q"
+              },
+              {
+                "id": "50Wskni51qC5fZi9ZomDeS",
+                "name": "LFDY",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/50Wskni51qC5fZi9ZomDeS"
+              },
+              {
+                "id": "44crUR7wuQGY95LauL5NHY",
+                "name": "Work Für Mich",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/44crUR7wuQGY95LauL5NHY"
+              },
+              {
+                "id": "085SfctmG90dHFhC3f2XEG",
+                "name": "Pimp Sport 2",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "4gJT0OnBISFA5CPMNYBGIE",
+                    "name": "OG Keemo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/085SfctmG90dHFhC3f2XEG"
+              },
+              {
+                "id": "14MFV2VZlWeEVsxYwRrET4",
+                "name": "His & Hers",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/14MFV2VZlWeEVsxYwRrET4"
+              },
+              {
+                "id": "7n3nYxakm32m9pYPIhPTLm",
+                "name": "Good Luv",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7n3nYxakm32m9pYPIhPTLm"
+              },
+              {
+                "id": "1H8GIgcssUSchArTiOMxXI",
+                "name": "YMM",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1H8GIgcssUSchArTiOMxXI"
+              },
+              {
+                "id": "6cm9BdEu4YwQ1uYGXKZubz",
+                "name": "On&On",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "6Y93ia2bshlwx3PIpugwQU",
+                    "name": "CAZ"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6cm9BdEu4YwQ1uYGXKZubz"
+              },
+              {
+                "id": "0PKqXUR1ihXKbUpBVqANZj",
+                "name": "Hinter den Kulissen",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0PKqXUR1ihXKbUpBVqANZj"
+              },
+              {
+                "id": "3lvngH1XnogAKvXlEL78ht",
+                "name": "40 Tage",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3lvngH1XnogAKvXlEL78ht"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120407984
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4TrFNu02UOt6B9tgpxy8OQ",
+          "name": "Throw That Thang",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-19",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f3db1f577b459503113760c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4TrFNu02UOt6B9tgpxy8OQ",
+          "tracklist": {
+            "id": "4TrFNu02UOt6B9tgpxy8OQ",
+            "name": "Throw That Thang",
+            "release_date": "2026-11-19",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f3db1f577b459503113760c",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4TrFNu02UOt6B9tgpxy8OQ",
+            "tracks": [
+              {
+                "id": "2dtnHqzhrZWxpowKi0swwo",
+                "name": "Throw That Thang",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2dtnHqzhrZWxpowKi0swwo"
+              },
+              {
+                "id": "4FRDBg9oUKmxIezn4CTxjv",
+                "name": "1von1",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4FRDBg9oUKmxIezn4CTxjv"
+              },
+              {
+                "id": "4QlLVBRverNOvlxZQrndxl",
+                "name": "Hinter den Kulissen",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4QlLVBRverNOvlxZQrndxl"
+              },
+              {
+                "id": "2BplGPqIfJOhhujOrdlNcc",
+                "name": "YMM",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2BplGPqIfJOhhujOrdlNcc"
+              },
+              {
+                "id": "7rclWHX10kvmLL5dUlwIZ3",
+                "name": "His & Hers",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7rclWHX10kvmLL5dUlwIZ3"
+              },
+              {
+                "id": "4WFbUgSE2u4V21221EfNzk",
+                "name": "Was bisher geschah",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4WFbUgSE2u4V21221EfNzk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120407969
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0JMDKJEtJ1Y6Bp2zXopW6J",
+          "name": "1von1",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-10-22",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735113ca124e65840902d9eead",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0JMDKJEtJ1Y6Bp2zXopW6J",
+          "tracklist": {
+            "id": "0JMDKJEtJ1Y6Bp2zXopW6J",
+            "name": "1von1",
+            "release_date": "2026-10-22",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735113ca124e65840902d9eead",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0JMDKJEtJ1Y6Bp2zXopW6J",
+            "tracks": [
+              {
+                "id": "2fdkzZ5vnazOsBp5V9ovyB",
+                "name": "1von1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2fdkzZ5vnazOsBp5V9ovyB"
+              },
+              {
+                "id": "5YGqzNPZympV7HhdGTsXUN",
+                "name": "Hinter den Kulissen",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5YGqzNPZympV7HhdGTsXUN"
+              },
+              {
+                "id": "5ppoT5iQ4zw7bM51nq8r1R",
+                "name": "YMM",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ppoT5iQ4zw7bM51nq8r1R"
+              },
+              {
+                "id": "06N0YvDJB8s86MKbNl5LTy",
+                "name": "His & Hers",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/06N0YvDJB8s86MKbNl5LTy"
+              },
+              {
+                "id": "2vXGI3oWNhsad9mgzFJsx0",
+                "name": "Was bisher geschah",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2vXGI3oWNhsad9mgzFJsx0"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097868078
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "39jXfuo9OPScsf9E6JPgib",
+          "name": "Hinter den Kulissen",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-09-03",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273269104422a6626361152946f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/39jXfuo9OPScsf9E6JPgib",
+          "tracklist": {
+            "id": "39jXfuo9OPScsf9E6JPgib",
+            "name": "Hinter den Kulissen",
+            "release_date": "2026-09-03",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273269104422a6626361152946f",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/39jXfuo9OPScsf9E6JPgib",
+            "tracks": [
+              {
+                "id": "09O07NaOQlzdUwVGibX273",
+                "name": "Hinter den Kulissen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09O07NaOQlzdUwVGibX273"
+              },
+              {
+                "id": "2R6KO1wLLq5cMgn3UmoK4v",
+                "name": "YMM",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2R6KO1wLLq5cMgn3UmoK4v"
+              },
+              {
+                "id": "2KoNyiQxPRf9RaEv4Jbiao",
+                "name": "His & Hers",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2KoNyiQxPRf9RaEv4Jbiao"
+              },
+              {
+                "id": "2Mek6dJK4CAjXqbdcLFrug",
+                "name": "Was bisher geschah",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Mek6dJK4CAjXqbdcLFrug"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408704
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4fCN7NRYbZDp6VDUgNpYsg",
+          "name": "YMM",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-08-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "38LdoxnKXV3OQl0hgpuZVv",
+              "name": "Toujour"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735bd06b290f8c7e568230d659",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4fCN7NRYbZDp6VDUgNpYsg",
+          "tracklist": {
+            "id": "4fCN7NRYbZDp6VDUgNpYsg",
+            "name": "YMM",
+            "release_date": "2026-08-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "38LdoxnKXV3OQl0hgpuZVv",
+                "name": "Toujour"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735bd06b290f8c7e568230d659",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4fCN7NRYbZDp6VDUgNpYsg",
+            "tracks": [
+              {
+                "id": "7w4mUC2hLqH6lZ2v5jm8nD",
+                "name": "YMM",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7w4mUC2hLqH6lZ2v5jm8nD"
+              },
+              {
+                "id": "7A7064z4lXYSJhwm48xW94",
+                "name": "His & Hers",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7A7064z4lXYSJhwm48xW94"
+              },
+              {
+                "id": "0fKFBu6RK4RIcVVyTlwURM",
+                "name": "Was bisher geschah",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fKFBu6RK4RIcVVyTlwURM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408826
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3LWbU43VerDRvfofAUW0zs",
+          "name": "His & Hers",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-07-23",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27359764240a38993a697595c61",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3LWbU43VerDRvfofAUW0zs",
+          "tracklist": {
+            "id": "3LWbU43VerDRvfofAUW0zs",
+            "name": "His & Hers",
+            "release_date": "2026-07-23",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27359764240a38993a697595c61",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3LWbU43VerDRvfofAUW0zs",
+            "tracks": [
+              {
+                "id": "1f0rQWHF836MhkHD09IOXK",
+                "name": "His & Hers",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1f0rQWHF836MhkHD09IOXK"
+              },
+              {
+                "id": "1Bj4ZQMj4SRniiMCYReSAZ",
+                "name": "Was bisher geschah",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Bj4ZQMj4SRniiMCYReSAZ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409409
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2RFshREHgBjF2WWTVXIXTA",
+          "name": "Was bisher geschah",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27343b960bb5f49acbb7ca1d5bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2RFshREHgBjF2WWTVXIXTA",
+          "tracklist": {
+            "id": "2RFshREHgBjF2WWTVXIXTA",
+            "name": "Was bisher geschah",
+            "release_date": "2026-07-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27343b960bb5f49acbb7ca1d5bf",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2RFshREHgBjF2WWTVXIXTA",
+            "tracks": [
+              {
+                "id": "1knnteL28u8VGh6vkMCzEx",
+                "name": "Was bisher geschah",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1knnteL28u8VGh6vkMCzEx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409348
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3dQsTzjSvOSzx8H6eyB5KP",
+          "name": "Tommy Lee",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737dc285cc78744390f49cb0e5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3dQsTzjSvOSzx8H6eyB5KP",
+          "tracklist": {
+            "id": "3dQsTzjSvOSzx8H6eyB5KP",
+            "name": "Tommy Lee",
+            "release_date": "2025-10-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737dc285cc78744390f49cb0e5",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/3dQsTzjSvOSzx8H6eyB5KP",
+            "tracks": [
+              {
+                "id": "5oCzIfNGgmtRHwVKnjgDNO",
+                "name": "Tommy Lee",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oCzIfNGgmtRHwVKnjgDNO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409416
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1WVhNwop7LwhqtUItjV5qC",
+          "name": "Was ich mach",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "6F9QTYrJgiLY80BZGzWIHO",
+              "name": "Vega"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff18ec2e58d7315a98f38c83",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1WVhNwop7LwhqtUItjV5qC",
+          "tracklist": {
+            "id": "1WVhNwop7LwhqtUItjV5qC",
+            "name": "Was ich mach",
+            "release_date": "2025-09-11",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6F9QTYrJgiLY80BZGzWIHO",
+                "name": "Vega"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ff18ec2e58d7315a98f38c83",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1WVhNwop7LwhqtUItjV5qC",
+            "tracks": [
+              {
+                "id": "22GHZQfIxCUbwZVcmOLD9E",
+                "name": "Was ich mach",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6F9QTYrJgiLY80BZGzWIHO",
+                    "name": "Vega"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/22GHZQfIxCUbwZVcmOLD9E"
+              },
+              {
+                "id": "515w8eoDBSeu5WEuRuZDJo",
+                "name": "100Tausend Feinde",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6F9QTYrJgiLY80BZGzWIHO",
+                    "name": "Vega"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/515w8eoDBSeu5WEuRuZDJo"
+              },
+              {
+                "id": "5DKpQ5TavTlpECe6GZ1LVD",
+                "name": "Überlebt",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6F9QTYrJgiLY80BZGzWIHO",
+                    "name": "Vega"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DKpQ5TavTlpECe6GZ1LVD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409982
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Dau7WP6fYje3csFFzHs4Y",
+          "name": "Benjamins (feat. Shindy, Dimi Rompos & Sabrina Setlur)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3uNOEzgtTHz3mNOxMwZ18B",
+              "name": "Illmat!c"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "6qPNkgCHtyhe6Q2mqqH4pL",
+              "name": "Dimi Rompos"
+            },
+            {
+              "id": "7eQ5GonKX5N9qdwm1zFgVg",
+              "name": "Sabrina Setlur"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273be85c00356ea6a865e9b47dc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Dau7WP6fYje3csFFzHs4Y",
+          "tracklist": {
+            "id": "4Dau7WP6fYje3csFFzHs4Y",
+            "name": "Benjamins (feat. Shindy, Dimi Rompos & Sabrina Setlur)",
+            "release_date": "2025-08-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3uNOEzgtTHz3mNOxMwZ18B",
+                "name": "Illmat!c"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "6qPNkgCHtyhe6Q2mqqH4pL",
+                "name": "Dimi Rompos"
+              },
+              {
+                "id": "7eQ5GonKX5N9qdwm1zFgVg",
+                "name": "Sabrina Setlur"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273be85c00356ea6a865e9b47dc",
+            "label": "GOLD LEAGUE/Illmat!c",
+            "spotify_url": "https://open.spotify.com/album/4Dau7WP6fYje3csFFzHs4Y",
+            "tracks": [
+              {
+                "id": "3vMFYsHqgfWbF7deQpmyAk",
+                "name": "Benjamins (feat. Shindy, Dimi Rompos & Sabrina Setlur)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3uNOEzgtTHz3mNOxMwZ18B",
+                    "name": "Illmat!c"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6qPNkgCHtyhe6Q2mqqH4pL",
+                    "name": "Dimi Rompos"
+                  },
+                  {
+                    "id": "7eQ5GonKX5N9qdwm1zFgVg",
+                    "name": "Sabrina Setlur"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3vMFYsHqgfWbF7deQpmyAk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409907
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5PJDbdQeBpwnDo9azB3lub",
+          "name": "DON'T JUDGE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-01",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27307f87c391d8e93f4c3555cab",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5PJDbdQeBpwnDo9azB3lub",
+          "tracklist": {
+            "id": "5PJDbdQeBpwnDo9azB3lub",
+            "name": "DON'T JUDGE",
+            "release_date": "2025-08-01",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27307f87c391d8e93f4c3555cab",
+            "label": "GOLD LEAGUE/OG Scrpngang GmbH",
+            "spotify_url": "https://open.spotify.com/album/5PJDbdQeBpwnDo9azB3lub",
+            "tracks": [
+              {
+                "id": "7esMLn3RT1WawDY4Wom7QN",
+                "name": "DON'T JUDGE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7esMLn3RT1WawDY4Wom7QN"
+              },
+              {
+                "id": "32aphdVHz8dQGba0KQGX4D",
+                "name": "KHEDIRA 2014",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/32aphdVHz8dQGba0KQGX4D"
+              },
+              {
+                "id": "7mvf3jNsy0kXgbbl73rwQT",
+                "name": "B2B",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7mvf3jNsy0kXgbbl73rwQT"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409935
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4qgCdsO3IplVDjgVYjAhHx",
+          "name": "<3 MY PEOPLE",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273305146cff8e76e84d2c10700",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4qgCdsO3IplVDjgVYjAhHx",
+          "tracklist": {
+            "id": "4qgCdsO3IplVDjgVYjAhHx",
+            "name": "<3 MY PEOPLE",
+            "release_date": "2025-07-17",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273305146cff8e76e84d2c10700",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4qgCdsO3IplVDjgVYjAhHx",
+            "tracks": [
+              {
+                "id": "0Bdjz0fRDqPEU51bFbfrCq",
+                "name": "10 Sommer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Bdjz0fRDqPEU51bFbfrCq"
+              },
+              {
+                "id": "36tiIjNPwPE0WENKJmkASI",
+                "name": "Sport & Diät",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/36tiIjNPwPE0WENKJmkASI"
+              },
+              {
+                "id": "2EitRJl3qvocXP3pdb10UO",
+                "name": "Einfach nur reich",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "5mPOOZTRDsRf0iIXixzfgn",
+                    "name": "Yung Kafa & Kücük Efendi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2EitRJl3qvocXP3pdb10UO"
+              },
+              {
+                "id": "1HxeLka4HTSIhvI9nstBg3",
+                "name": "Big Bro",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1HxeLka4HTSIhvI9nstBg3"
+              },
+              {
+                "id": "6qmQ9aKCAoH8n6Y2co4mbs",
+                "name": "Stavros Skit",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3uNOEzgtTHz3mNOxMwZ18B",
+                    "name": "Illmat!c"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6qmQ9aKCAoH8n6Y2co4mbs"
+              },
+              {
+                "id": "1w7TPSVD1odo36pFo2xfvo",
+                "name": "Prototyp",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "33Dtwad3snCG92mhmi17WM",
+                    "name": "Massiv"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1w7TPSVD1odo36pFo2xfvo"
+              },
+              {
+                "id": "0TdX34sgMxbW8LVjoGGogn",
+                "name": "Oberpfaffenhofen Freestyle",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0TdX34sgMxbW8LVjoGGogn"
+              },
+              {
+                "id": "6VtD9myxoAurnHhFw3PALr",
+                "name": "Physique",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6VtD9myxoAurnHhFw3PALr"
+              },
+              {
+                "id": "1Sz5839eyaj4hrJfnQBfxf",
+                "name": "Skims Hoes",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Sz5839eyaj4hrJfnQBfxf"
+              },
+              {
+                "id": "5zhOCBCbkIFsAMGuzwsMH2",
+                "name": "Superhot",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5zhOCBCbkIFsAMGuzwsMH2"
+              },
+              {
+                "id": "2Sh80emmXK8AqJnrnpNket",
+                "name": "Get it On",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Sh80emmXK8AqJnrnpNket"
+              },
+              {
+                "id": "4ZvqT6CSrwnMHCOwzj7ws0",
+                "name": "Habemus Papam",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ZvqT6CSrwnMHCOwzj7ws0"
+              },
+              {
+                "id": "5kBE1SQReQo25i7gI0tqjw",
+                "name": "All About",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5kBE1SQReQo25i7gI0tqjw"
+              },
+              {
+                "id": "1A7ThGjfuQE6JmI5ONnL1R",
+                "name": "Kristallmatte Freestyle - Bonus Track",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1A7ThGjfuQE6JmI5ONnL1R"
+              },
+              {
+                "id": "1tw3n1XxZpNNgCrMEscAVA",
+                "name": "Eichhörnchen Freestyle - Bonus Track",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1tw3n1XxZpNNgCrMEscAVA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410511
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0TiDQWCQmsgQObYmGSVPBf",
+          "name": "Oberpfaffenhofen Freestyle",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d51b15e5a31b51b35e0f947e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0TiDQWCQmsgQObYmGSVPBf",
+          "tracklist": {
+            "id": "0TiDQWCQmsgQObYmGSVPBf",
+            "name": "Oberpfaffenhofen Freestyle",
+            "release_date": "2025-07-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d51b15e5a31b51b35e0f947e",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0TiDQWCQmsgQObYmGSVPBf",
+            "tracks": [
+              {
+                "id": "5y1vtfasm3T8rCuBrX64Km",
+                "name": "Oberpfaffenhofen Freestyle",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5y1vtfasm3T8rCuBrX64Km"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410643
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7N2rNBpd31LqHNm0tRyuSY",
+          "name": "Einfach nur reich",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "5mPOOZTRDsRf0iIXixzfgn",
+              "name": "Yung Kafa & Kücük Efendi"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f6167af87091be395e9ab9ef",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7N2rNBpd31LqHNm0tRyuSY",
+          "tracklist": {
+            "id": "7N2rNBpd31LqHNm0tRyuSY",
+            "name": "Einfach nur reich",
+            "release_date": "2025-07-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "5mPOOZTRDsRf0iIXixzfgn",
+                "name": "Yung Kafa & Kücük Efendi"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f6167af87091be395e9ab9ef",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7N2rNBpd31LqHNm0tRyuSY",
+            "tracks": [
+              {
+                "id": "7D4D3mMpgauWJJ8Thvq1uh",
+                "name": "Einfach nur reich",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "5mPOOZTRDsRf0iIXixzfgn",
+                    "name": "Yung Kafa & Kücük Efendi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7D4D3mMpgauWJJ8Thvq1uh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410534
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "69Cbb47OZnHENnY2oOdYQt",
+          "name": "Sport & Diät",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c943744f98f80e17645d1c22",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/69Cbb47OZnHENnY2oOdYQt",
+          "tracklist": {
+            "id": "69Cbb47OZnHENnY2oOdYQt",
+            "name": "Sport & Diät",
+            "release_date": "2025-07-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c943744f98f80e17645d1c22",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/69Cbb47OZnHENnY2oOdYQt",
+            "tracks": [
+              {
+                "id": "2fRGQe9e03laEhkfN9Dj2l",
+                "name": "Sport & Diät",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2fRGQe9e03laEhkfN9Dj2l"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411233
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6IJCERv7XJRidC0wCqPmBq",
+          "name": "PARFUM",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738e6e7d1373f55bc0ace773c1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6IJCERv7XJRidC0wCqPmBq",
+          "tracklist": {
+            "id": "6IJCERv7XJRidC0wCqPmBq",
+            "name": "PARFUM",
+            "release_date": "2025-06-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738e6e7d1373f55bc0ace773c1",
+            "label": "NINETYNINE MUSIC x Good Kid Records x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/6IJCERv7XJRidC0wCqPmBq",
+            "tracks": [
+              {
+                "id": "7f4L1SHhVir0UxPC2sKidp",
+                "name": "PARFUM",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7f4L1SHhVir0UxPC2sKidp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411249
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Adv11Nuo4XVK67tCeWLRa",
+          "name": "Prototyp",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "33Dtwad3snCG92mhmi17WM",
+              "name": "Massiv"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fab8759d25bea36f0624baf6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Adv11Nuo4XVK67tCeWLRa",
+          "tracklist": {
+            "id": "3Adv11Nuo4XVK67tCeWLRa",
+            "name": "Prototyp",
+            "release_date": "2025-06-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "33Dtwad3snCG92mhmi17WM",
+                "name": "Massiv"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fab8759d25bea36f0624baf6",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3Adv11Nuo4XVK67tCeWLRa",
+            "tracks": [
+              {
+                "id": "6zZJqCrjk6Cw7ZUkwEMQzo",
+                "name": "Prototyp",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "33Dtwad3snCG92mhmi17WM",
+                    "name": "Massiv"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6zZJqCrjk6Cw7ZUkwEMQzo"
+              },
+              {
+                "id": "6S0S2ffBsgJA19rLjmOruH",
+                "name": "Physique",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6S0S2ffBsgJA19rLjmOruH"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411182
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6ShOLvCMn9hbX7SPjhc232",
+          "name": "10 Sommer",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-05-22",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9a9b8a44e0f738ce98e2c2f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6ShOLvCMn9hbX7SPjhc232",
+          "tracklist": {
+            "id": "6ShOLvCMn9hbX7SPjhc232",
+            "name": "10 Sommer",
+            "release_date": "2025-05-22",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f9a9b8a44e0f738ce98e2c2f",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6ShOLvCMn9hbX7SPjhc232",
+            "tracks": [
+              {
+                "id": "2V29J7ugEE1pZtilIPdFcZ",
+                "name": "10 Sommer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2V29J7ugEE1pZtilIPdFcZ"
+              },
+              {
+                "id": "1GMM9GQV5ZNPq2iWFb8xjQ",
+                "name": "Big Bro",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1GMM9GQV5ZNPq2iWFb8xjQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411826
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0dLwprDz9n64mAF85x7snf",
+          "name": "F**kin' 1",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273de601e27fbcdfa1effa0b3ca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0dLwprDz9n64mAF85x7snf",
+          "tracklist": {
+            "id": "0dLwprDz9n64mAF85x7snf",
+            "name": "F**kin' 1",
+            "release_date": "2024-12-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273de601e27fbcdfa1effa0b3ca",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0dLwprDz9n64mAF85x7snf",
+            "tracks": [
+              {
+                "id": "26DYtMS2pjNM4knvuCYb8X",
+                "name": "F**kin' 1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/26DYtMS2pjNM4knvuCYb8X"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411859
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "50xSIqjAkOZnbBkiABvmbo",
+          "name": "BIG STEPPER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b08d5c1db65f1d0fe8dd0d98",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/50xSIqjAkOZnbBkiABvmbo",
+          "tracklist": {
+            "id": "50xSIqjAkOZnbBkiABvmbo",
+            "name": "BIG STEPPER",
+            "release_date": "2024-11-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b08d5c1db65f1d0fe8dd0d98",
+            "label": "KALIM",
+            "spotify_url": "https://open.spotify.com/album/50xSIqjAkOZnbBkiABvmbo",
+            "tracks": [
+              {
+                "id": "3DUVAw6nLbe5WYaD5CaXOf",
+                "name": "BIG STEPPER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3DUVAw6nLbe5WYaD5CaXOf"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411780
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Ql4MLA6MSB56ZwJ01lPul",
+          "name": "40 Tage",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c92dd6917561958532652d1a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Ql4MLA6MSB56ZwJ01lPul",
+          "tracklist": {
+            "id": "5Ql4MLA6MSB56ZwJ01lPul",
+            "name": "40 Tage",
+            "release_date": "2024-10-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c92dd6917561958532652d1a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5Ql4MLA6MSB56ZwJ01lPul",
+            "tracks": [
+              {
+                "id": "1Bds1PSumHSeVQFqIWc77p",
+                "name": "40 Tage",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Bds1PSumHSeVQFqIWc77p"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412408
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3SJsRSQVnC5WW9i6NTKsRL",
+          "name": "Red Dot (feat. Shindy & AJ Tracey)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "4Xi6LSfFqv26XgP9NKN26U",
+              "name": "AJ Tracey"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a2765e979f1b13e9ec325137",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3SJsRSQVnC5WW9i6NTKsRL",
+          "tracklist": {
+            "id": "3SJsRSQVnC5WW9i6NTKsRL",
+            "name": "Red Dot (feat. Shindy & AJ Tracey)",
+            "release_date": "2023-12-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                "name": "DJ JEEZY"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "4Xi6LSfFqv26XgP9NKN26U",
+                "name": "AJ Tracey"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a2765e979f1b13e9ec325137",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/3SJsRSQVnC5WW9i6NTKsRL",
+            "tracks": [
+              {
+                "id": "09i3DCifm50ivVqqi3zl9b",
+                "name": "Red Dot (feat. Shindy & AJ Tracey)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                    "name": "DJ JEEZY"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "4Xi6LSfFqv26XgP9NKN26U",
+                    "name": "AJ Tracey"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09i3DCifm50ivVqqi3zl9b"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412469
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1DyKdBkhcEZMkMny0LcTGF",
+          "name": "EY MA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-08-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8df091db78a78f1c46ff611",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1DyKdBkhcEZMkMny0LcTGF",
+          "tracklist": {
+            "id": "1DyKdBkhcEZMkMny0LcTGF",
+            "name": "EY MA",
+            "release_date": "2023-08-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b8df091db78a78f1c46ff611",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/1DyKdBkhcEZMkMny0LcTGF",
+            "tracks": [
+              {
+                "id": "3KJdlk1zYUtO5whge0dXsG",
+                "name": "EY MA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3KJdlk1zYUtO5whge0dXsG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412388
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4EquMEGEYzsKBQlZnkNoUY",
+          "name": "FREE SPIRIT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-06-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27359805ed1f8c024a41adf97f1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4EquMEGEYzsKBQlZnkNoUY",
+          "tracklist": {
+            "id": "4EquMEGEYzsKBQlZnkNoUY",
+            "name": "FREE SPIRIT",
+            "release_date": "2023-06-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27359805ed1f8c024a41adf97f1",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/4EquMEGEYzsKBQlZnkNoUY",
+            "tracks": [
+              {
+                "id": "5s92fATLNZPPJTelFcceDt",
+                "name": "FREE SPIRIT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5s92fATLNZPPJTelFcceDt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413019
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Ee6Vtv415FNXNore5cY13",
+          "name": "In meiner Blüte",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2023-06-16",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738cc0aadc330c560b00f5fe77",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Ee6Vtv415FNXNore5cY13",
+          "tracklist": {
+            "id": "3Ee6Vtv415FNXNore5cY13",
+            "name": "In meiner Blüte",
+            "release_date": "2023-06-16",
+            "total_tracks": 16,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738cc0aadc330c560b00f5fe77",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/3Ee6Vtv415FNXNore5cY13",
+            "tracks": [
+              {
+                "id": "0sWbr2SOpYiBsNFGj4J1eO",
+                "name": "IN MEINER BLÜTE (PROLOG)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0sWbr2SOpYiBsNFGj4J1eO"
+              },
+              {
+                "id": "4DLV1vRr2NBl8tCzd1KB6D",
+                "name": "BAYERN FREESTYLE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4DLV1vRr2NBl8tCzd1KB6D"
+              },
+              {
+                "id": "1NYYdIu36b6HoyMiM9BSIv",
+                "name": "GELD MACHEN JUNG",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1NYYdIu36b6HoyMiM9BSIv"
+              },
+              {
+                "id": "0NB47QjeNUbDew76DDs1ub",
+                "name": "CENT'ANNI",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NB47QjeNUbDew76DDs1ub"
+              },
+              {
+                "id": "5L8RaA9MSwhJVzbJLZM2Bk",
+                "name": "ALL EYEZ ON ME",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5L8RaA9MSwhJVzbJLZM2Bk"
+              },
+              {
+                "id": "3gklRi9iMMV9LpwgZ2vL6h",
+                "name": "CHRISTMAS AT HARRODS",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3gklRi9iMMV9LpwgZ2vL6h"
+              },
+              {
+                "id": "0vBYA7z9aDqUm8pRJmzn4F",
+                "name": "SEPTEMBER",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0vBYA7z9aDqUm8pRJmzn4F"
+              },
+              {
+                "id": "4zkvqvy9RovdvVoStDqNL9",
+                "name": "OLD MONEY",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4zkvqvy9RovdvVoStDqNL9"
+              },
+              {
+                "id": "5BMYHLuO1rtdUCMpSh2lX7",
+                "name": "STEPS",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "4hK7sEnm0se5bqoI3Yb5o1",
+                    "name": "SANTOS"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5BMYHLuO1rtdUCMpSh2lX7"
+              },
+              {
+                "id": "23CB7c9Hd9EU6Z16B27OZt",
+                "name": "KOSTA'S FREESTYLE",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/23CB7c9Hd9EU6Z16B27OZt"
+              },
+              {
+                "id": "3o92lLJ394ArTGQXWyhLJs",
+                "name": "CANDY RAIN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3o92lLJ394ArTGQXWyhLJs"
+              },
+              {
+                "id": "3ElT34QkGiCGljT0GXlBBK",
+                "name": "GO TO CHURCH",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ElT34QkGiCGljT0GXlBBK"
+              },
+              {
+                "id": "0qMztcyFNpC1lISyLODtNz",
+                "name": "OMA'S HÄNDE",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0qMztcyFNpC1lISyLODtNz"
+              },
+              {
+                "id": "7fGRG6iPNn4bpzpsr6YkM3",
+                "name": "JOHANNES DER TÄUFER FREESTYLE",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fGRG6iPNn4bpzpsr6YkM3"
+              },
+              {
+                "id": "5cVKzb7u9kLeEUt3hhL1nJ",
+                "name": "HOW COME?",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1Oa0bMld0A3u5OTYfMzp5h",
+                    "name": "Nate Dogg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5cVKzb7u9kLeEUt3hhL1nJ"
+              },
+              {
+                "id": "5oaZXykvOyDP4Uigjob9xc",
+                "name": "MÄRCHEN SCHREIBT DIE ZEIT",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oaZXykvOyDP4Uigjob9xc"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413032
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0WglnB46dk6qhwEaBGGMyY",
+          "name": "CENT'ANNI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735be9706391392e02d161a7e3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0WglnB46dk6qhwEaBGGMyY",
+          "tracklist": {
+            "id": "0WglnB46dk6qhwEaBGGMyY",
+            "name": "CENT'ANNI",
+            "release_date": "2023-05-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735be9706391392e02d161a7e3",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/0WglnB46dk6qhwEaBGGMyY",
+            "tracks": [
+              {
+                "id": "3aDcTYfL7JgH8MOXBR6aqd",
+                "name": "CENT'ANNI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3aDcTYfL7JgH8MOXBR6aqd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413032
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2St2yC1BwSMXYPTmEWk0RX",
+          "name": "BAYERN FREESTYLE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bb183f5a8e759fa51a412e13",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2St2yC1BwSMXYPTmEWk0RX",
+          "tracklist": {
+            "id": "2St2yC1BwSMXYPTmEWk0RX",
+            "name": "BAYERN FREESTYLE",
+            "release_date": "2023-05-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bb183f5a8e759fa51a412e13",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/2St2yC1BwSMXYPTmEWk0RX",
+            "tracks": [
+              {
+                "id": "3020NHOk0EWZY3fKBgZ8RN",
+                "name": "BAYERN FREESTYLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3020NHOk0EWZY3fKBgZ8RN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413631
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1WL9EWtHQfBdz1adBWmHEQ",
+          "name": "GELD MACHEN JUNG",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d0ad6aa018f287058c5186ab",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1WL9EWtHQfBdz1adBWmHEQ",
+          "tracklist": {
+            "id": "1WL9EWtHQfBdz1adBWmHEQ",
+            "name": "GELD MACHEN JUNG",
+            "release_date": "2023-03-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d0ad6aa018f287058c5186ab",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/1WL9EWtHQfBdz1adBWmHEQ",
+            "tracks": [
+              {
+                "id": "5bqbTGdYVVEbghr2tXXC2a",
+                "name": "GELD MACHEN JUNG",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5bqbTGdYVVEbghr2tXXC2a"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413708
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "07K7tXpNEIxYeKyFqxlwHI",
+          "name": "Mami Freestyle",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-08-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27322b6050c3770e1ee35f2958f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/07K7tXpNEIxYeKyFqxlwHI",
+          "tracklist": {
+            "id": "07K7tXpNEIxYeKyFqxlwHI",
+            "name": "Mami Freestyle",
+            "release_date": "2022-08-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27322b6050c3770e1ee35f2958f",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/07K7tXpNEIxYeKyFqxlwHI",
+            "tracks": [
+              {
+                "id": "7kUMPzNy9JgLbuah5gvUYQ",
+                "name": "Mami Freestyle",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kUMPzNy9JgLbuah5gvUYQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413660
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2cGOVk5Bwc0A6zxrnVWEgy",
+          "name": "HOT SUMMER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-07-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732f5798185ce7d5c62989a2d3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2cGOVk5Bwc0A6zxrnVWEgy",
+          "tracklist": {
+            "id": "2cGOVk5Bwc0A6zxrnVWEgy",
+            "name": "HOT SUMMER",
+            "release_date": "2022-07-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732f5798185ce7d5c62989a2d3",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/2cGOVk5Bwc0A6zxrnVWEgy",
+            "tracks": [
+              {
+                "id": "30IXnGZCC1sj4Ef6ptQh8r",
+                "name": "HOT SUMMER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/30IXnGZCC1sj4Ef6ptQh8r"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414301
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5AAoICDUEopsR509PPaAmb",
+          "name": "Mandarinen",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-09-03",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27389c00d4f03905050cf1081ec",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5AAoICDUEopsR509PPaAmb",
+          "tracklist": {
+            "id": "5AAoICDUEopsR509PPaAmb",
+            "name": "Mandarinen",
+            "release_date": "2021-09-03",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27389c00d4f03905050cf1081ec",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/5AAoICDUEopsR509PPaAmb",
+            "tracks": [
+              {
+                "id": "6bhmgx7Ld7GhkKEEMZa20n",
+                "name": "Mandarinen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bhmgx7Ld7GhkKEEMZa20n"
+              },
+              {
+                "id": "7q5t8W7JJEi9Y2txuVcV22",
+                "name": "Mandarinen - Remix",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7q5t8W7JJEi9Y2txuVcV22"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414279
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2JFXpUoANehIpPX0mXWdak",
+          "name": "Im Schatten der Feigenbäume",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-08-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27384f0bce116bd7dca684176d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2JFXpUoANehIpPX0mXWdak",
+          "tracklist": {
+            "id": "2JFXpUoANehIpPX0mXWdak",
+            "name": "Im Schatten der Feigenbäume",
+            "release_date": "2021-08-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27384f0bce116bd7dca684176d9",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/2JFXpUoANehIpPX0mXWdak",
+            "tracks": [
+              {
+                "id": "5W9FqxUsmRMrQ34diJgtms",
+                "name": "Im Schatten der Feigenbäume",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5W9FqxUsmRMrQ34diJgtms"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414300
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Cq6jif6xZunhhMbpj2C0q",
+          "name": "Morning Sun",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "5te2BSRfSSkPwEkkcObEhV",
+              "name": "OZ"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736634dca0e0842527b62f5d50",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Cq6jif6xZunhhMbpj2C0q",
+          "tracklist": {
+            "id": "0Cq6jif6xZunhhMbpj2C0q",
+            "name": "Morning Sun",
+            "release_date": "2020-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "5te2BSRfSSkPwEkkcObEhV",
+                "name": "OZ"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736634dca0e0842527b62f5d50",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/0Cq6jif6xZunhhMbpj2C0q",
+            "tracks": [
+              {
+                "id": "57nkPh9MBVLGjfbrBdYM5j",
+                "name": "Morning Sun",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "5te2BSRfSSkPwEkkcObEhV",
+                    "name": "OZ"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57nkPh9MBVLGjfbrBdYM5j"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414863
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2iRS48idgeknklufPkyeII",
+          "name": "Crispy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739de0408880136b7133bf20ce",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2iRS48idgeknklufPkyeII",
+          "tracklist": {
+            "id": "2iRS48idgeknklufPkyeII",
+            "name": "Crispy",
+            "release_date": "2020-08-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739de0408880136b7133bf20ce",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/2iRS48idgeknklufPkyeII",
+            "tracks": [
+              {
+                "id": "5CFgSPVSpIB75YWEGc0Nhf",
+                "name": "Crispy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5CFgSPVSpIB75YWEGc0Nhf"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414944
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0rDsvoktfY0GauGjdX59qQ",
+          "name": "AAA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5ZDBkifba6O2TRqyzxGuoq",
+              "name": "LAAS"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b4752ac433477b4c4334fd5e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0rDsvoktfY0GauGjdX59qQ",
+          "tracklist": {
+            "id": "0rDsvoktfY0GauGjdX59qQ",
+            "name": "AAA",
+            "release_date": "2020-07-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5ZDBkifba6O2TRqyzxGuoq",
+                "name": "LAAS"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b4752ac433477b4c4334fd5e",
+            "label": "Major Movez",
+            "spotify_url": "https://open.spotify.com/album/0rDsvoktfY0GauGjdX59qQ",
+            "tracks": [
+              {
+                "id": "5fw5grSgMIqtuCxVAvmQq8",
+                "name": "AAA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5ZDBkifba6O2TRqyzxGuoq",
+                    "name": "LAAS"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3wsQdjHPiS9qom68YR0o96",
+                    "name": "Richard Milli"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5fw5grSgMIqtuCxVAvmQq8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414863
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6p6RXoXEdMVO6pTNXyKTuv",
+          "name": "KMDF",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ynopZPMBXcIGBI9M02Un5",
+              "name": "Haftbefehl"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c7c215fb53a0a0250677745c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6p6RXoXEdMVO6pTNXyKTuv",
+          "tracklist": {
+            "id": "6p6RXoXEdMVO6pTNXyKTuv",
+            "name": "KMDF",
+            "release_date": "2020-06-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ynopZPMBXcIGBI9M02Un5",
+                "name": "Haftbefehl"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c7c215fb53a0a0250677745c",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6p6RXoXEdMVO6pTNXyKTuv",
+            "tracks": [
+              {
+                "id": "0B15pY84UNp3dJBb6A62c1",
+                "name": "KMDF",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0B15pY84UNp3dJBb6A62c1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120415456
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0uwjbYbnhbFyad0fmOdhti",
+          "name": "Byzantinische Rose",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2020-04-03",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739f47cdd1503b8668fe386c00",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0uwjbYbnhbFyad0fmOdhti",
+          "tracklist": {
+            "id": "0uwjbYbnhbFyad0fmOdhti",
+            "name": "Byzantinische Rose",
+            "release_date": "2020-04-03",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739f47cdd1503b8668fe386c00",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/0uwjbYbnhbFyad0fmOdhti",
+            "tracks": [
+              {
+                "id": "0ugiMU7fDFaJ57yzogPKss",
+                "name": "What's Luv",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ugiMU7fDFaJ57yzogPKss"
+              },
+              {
+                "id": "7FqWdmzXXtVG6jFQgTIYn7",
+                "name": "Sony Pictures",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7FqWdmzXXtVG6jFQgTIYn7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120415491
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1sTRHb0N5CaNnWNAQODEme",
+          "name": "Hood",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "07SFzTMeYf5P8Rd32a9Zzw",
+              "name": "AK AUSSERKONTROLLE"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a62709d830b83bf3203a8a6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1sTRHb0N5CaNnWNAQODEme",
+          "tracklist": {
+            "id": "1sTRHb0N5CaNnWNAQODEme",
+            "name": "Hood",
+            "release_date": "2020-03-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                "name": "AK AUSSERKONTROLLE"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a62709d830b83bf3203a8a6",
+            "label": "XY Records & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1sTRHb0N5CaNnWNAQODEme",
+            "tracks": [
+              {
+                "id": "6xMBPfgaEQKshwp7oYrtP4",
+                "name": "Hood",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                    "name": "AK AUSSERKONTROLLE"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6xMBPfgaEQKshwp7oYrtP4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120415523
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5yOER3sTGPmVzPPWsUKvOL",
+          "name": "554",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-01-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa3e3db8c12cd82cd5a20066",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5yOER3sTGPmVzPPWsUKvOL",
+          "tracklist": {
+            "id": "5yOER3sTGPmVzPPWsUKvOL",
+            "name": "554",
+            "release_date": "2020-01-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aa3e3db8c12cd82cd5a20066",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/5yOER3sTGPmVzPPWsUKvOL",
+            "tracks": [
+              {
+                "id": "7qbqIQQO3ZyU0gaO9wnGiJ",
+                "name": "554",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qbqIQQO3ZyU0gaO9wnGiJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416262
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Ma9EAmVrlaKvv1InjlKuF",
+          "name": "Tiffany",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27322f449a185f79f1be0854623",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Ma9EAmVrlaKvv1InjlKuF",
+          "tracklist": {
+            "id": "4Ma9EAmVrlaKvv1InjlKuF",
+            "name": "Tiffany",
+            "release_date": "2019-12-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27322f449a185f79f1be0854623",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/4Ma9EAmVrlaKvv1InjlKuF",
+            "tracks": [
+              {
+                "id": "30trnTfr8dyEMgd0X2FkQV",
+                "name": "Tiffany",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/30trnTfr8dyEMgd0X2FkQV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416075
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7ASQbpjXjIec9hW3A8rGqs",
+          "name": "Drama",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2019-07-12",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27335fd487ff7538e4bcb7ea915",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7ASQbpjXjIec9hW3A8rGqs",
+          "tracklist": {
+            "id": "7ASQbpjXjIec9hW3A8rGqs",
+            "name": "Drama",
+            "release_date": "2019-07-12",
+            "total_tracks": 16,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27335fd487ff7538e4bcb7ea915",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/7ASQbpjXjIec9hW3A8rGqs",
+            "tracks": [
+              {
+                "id": "6Ljr4Ms4H1Xe5DVzp7Ghyq",
+                "name": "Bietigheim Sunshine",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Ljr4Ms4H1Xe5DVzp7Ghyq"
+              },
+              {
+                "id": "34Y92lxbfO1RHCIK6gawKE",
+                "name": "EFH",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/34Y92lxbfO1RHCIK6gawKE"
+              },
+              {
+                "id": "70GjYFtTJcmwkkP3r6aQEB",
+                "name": "Babyblau",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/70GjYFtTJcmwkkP3r6aQEB"
+              },
+              {
+                "id": "3Dvyt7HBNmu88zq7bSRhuw",
+                "name": "DODI",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Dvyt7HBNmu88zq7bSRhuw"
+              },
+              {
+                "id": "2f9a2G1b953olDT72pWZUW",
+                "name": "Oud Interlude",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2f9a2G1b953olDT72pWZUW"
+              },
+              {
+                "id": "6G8gzFLYHqGcc8YkIXc3xP",
+                "name": "Raffaello",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6G8gzFLYHqGcc8YkIXc3xP"
+              },
+              {
+                "id": "6uPdhYYnwmSiHdfdIEZQD9",
+                "name": "Affalterbach",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0JBdTCGs111JKKYfLqOEBa",
+                    "name": "Shirin David"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6uPdhYYnwmSiHdfdIEZQD9"
+              },
+              {
+                "id": "4jDn5d3S5orD2EXXdsjFPG",
+                "name": "Honigtopf",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4jDn5d3S5orD2EXXdsjFPG"
+              },
+              {
+                "id": "6EQQRNJ1EKMDb5IcbWGAde",
+                "name": "Playerhater Interlude",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6EQQRNJ1EKMDb5IcbWGAde"
+              },
+              {
+                "id": "3YqZNyYI97FRxUxasY7RtF",
+                "name": "Nautilus",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3YqZNyYI97FRxUxasY7RtF"
+              },
+              {
+                "id": "6ZPx2qCBCGUw88LuyioTiB",
+                "name": "Babygirl",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ZPx2qCBCGUw88LuyioTiB"
+              },
+              {
+                "id": "5DIkoMstpt2kEaEYI6ndrz",
+                "name": "Drama",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DIkoMstpt2kEaEYI6ndrz"
+              },
+              {
+                "id": "3vkQe0GhMkpfykmcUIbHTg",
+                "name": "MMM",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3vkQe0GhMkpfykmcUIbHTg"
+              },
+              {
+                "id": "7k5Fip1niykevOwPyhxNcW",
+                "name": "Shoot",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7k5Fip1niykevOwPyhxNcW"
+              },
+              {
+                "id": "6vdAM9VJmnEjKwdInivm6m",
+                "name": "Rapsuperstar Interlude",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6vdAM9VJmnEjKwdInivm6m"
+              },
+              {
+                "id": "43zCnQ6fBJbezj9m3FAA5L",
+                "name": "Rapsuperstar",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/43zCnQ6fBJbezj9m3FAA5L"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416102
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2d9nRvH5ptnS6oJk7H4CzC",
+          "name": "EFH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d62af764fb353d8f9f9d44f4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2d9nRvH5ptnS6oJk7H4CzC",
+          "tracklist": {
+            "id": "2d9nRvH5ptnS6oJk7H4CzC",
+            "name": "EFH",
+            "release_date": "2019-06-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d62af764fb353d8f9f9d44f4",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/2d9nRvH5ptnS6oJk7H4CzC",
+            "tracks": [
+              {
+                "id": "3pueZQguqRVRxDzvZ6UUEh",
+                "name": "EFH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3pueZQguqRVRxDzvZ6UUEh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416889
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5JA5R3RQlFRGL08jbEqT5u",
+          "name": "Nautilus",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-05-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273adc2661036e9d98a9966c31c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5JA5R3RQlFRGL08jbEqT5u",
+          "tracklist": {
+            "id": "5JA5R3RQlFRGL08jbEqT5u",
+            "name": "Nautilus",
+            "release_date": "2019-05-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273adc2661036e9d98a9966c31c",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/5JA5R3RQlFRGL08jbEqT5u",
+            "tracks": [
+              {
+                "id": "3PFZ7dTA0INE5d2LqVp8HT",
+                "name": "Nautilus",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3PFZ7dTA0INE5d2LqVp8HT"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148653239
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2noWYs8smyNjUYAnOkK2Dj",
+          "name": "Affalterbach",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-03-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "0JBdTCGs111JKKYfLqOEBa",
+              "name": "Shirin David"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d1004bd1c8ec6e98f775cbd6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2noWYs8smyNjUYAnOkK2Dj",
+          "tracklist": {
+            "id": "2noWYs8smyNjUYAnOkK2Dj",
+            "name": "Affalterbach",
+            "release_date": "2019-03-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "0JBdTCGs111JKKYfLqOEBa",
+                "name": "Shirin David"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d1004bd1c8ec6e98f775cbd6",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/2noWYs8smyNjUYAnOkK2Dj",
+            "tracks": [
+              {
+                "id": "661D1QZGfMhnNbn888st2o",
+                "name": "Affalterbach",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0JBdTCGs111JKKYfLqOEBa",
+                    "name": "Shirin David"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/661D1QZGfMhnNbn888st2o"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148653135
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1Z3ajvUFwFHn6FhmZfBfkn",
+          "name": "Road2Goat",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-03-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273133394f1358ed544f26112ba",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Z3ajvUFwFHn6FhmZfBfkn",
+          "tracklist": {
+            "id": "1Z3ajvUFwFHn6FhmZfBfkn",
+            "name": "Road2Goat",
+            "release_date": "2019-03-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273133394f1358ed544f26112ba",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/1Z3ajvUFwFHn6FhmZfBfkn",
+            "tracks": [
+              {
+                "id": "1ldsigRVGgDgAK0uin98Wt",
+                "name": "Road2Goat",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ldsigRVGgDgAK0uin98Wt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148653764
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "04a3aKOQHtUdYyf8LpsqFD",
+          "name": "DODI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-01-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273493c24d49281c7351aaf9318",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/04a3aKOQHtUdYyf8LpsqFD",
+          "tracklist": {
+            "id": "04a3aKOQHtUdYyf8LpsqFD",
+            "name": "DODI",
+            "release_date": "2019-01-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273493c24d49281c7351aaf9318",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/04a3aKOQHtUdYyf8LpsqFD",
+            "tracks": [
+              {
+                "id": "0tXFeZC2cHecfpFUfb9YL8",
+                "name": "DODI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0tXFeZC2cHecfpFUfb9YL8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120417524
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Gz6U1Sdnlgorm3ZKnwDXv",
+          "name": "DREAMS",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2016-11-11",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735cace681d9b541dc09a11466",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Gz6U1Sdnlgorm3ZKnwDXv",
+          "tracklist": {
+            "id": "5Gz6U1Sdnlgorm3ZKnwDXv",
+            "name": "DREAMS",
+            "release_date": "2016-11-11",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735cace681d9b541dc09a11466",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/5Gz6U1Sdnlgorm3ZKnwDXv",
+            "tracks": [
+              {
+                "id": "54DOkyFJZnc7egK0MpGGWp",
+                "name": "Kudamm X Knesebeck",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/54DOkyFJZnc7egK0MpGGWp"
+              },
+              {
+                "id": "7fmAkODugMTaWZT9UbYHXO",
+                "name": "Family First",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fmAkODugMTaWZT9UbYHXO"
+              },
+              {
+                "id": "1VlZXD3QAgHtYC0jvK90ZX",
+                "name": "ROLI",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VlZXD3QAgHtYC0jvK90ZX"
+              },
+              {
+                "id": "2NfIgOlRnVIRBCBcyuhww1",
+                "name": "Hallelujah",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "18ISxWwWjV6rPLoVCXf1dz",
+                    "name": "RIN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2NfIgOlRnVIRBCBcyuhww1"
+              },
+              {
+                "id": "7C5dUuTigmvar7Hij8bWae",
+                "name": "Dreams",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7C5dUuTigmvar7Hij8bWae"
+              },
+              {
+                "id": "3kntcvMCXQ1OjxJAYiAFDH",
+                "name": "Heartbreak Hotel",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3kntcvMCXQ1OjxJAYiAFDH"
+              },
+              {
+                "id": "2fcU61qeNwd4bDKc1iVHv2",
+                "name": "Art of War",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2fcU61qeNwd4bDKc1iVHv2"
+              },
+              {
+                "id": "1PNimDetyvzlPtP29VsxpW",
+                "name": "Me, Myself & I",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1PNimDetyvzlPtP29VsxpW"
+              },
+              {
+                "id": "6nVFOijenAr1oXEkOU0yPu",
+                "name": "Playerhater",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6hMNiBKUQFKpnZ7GTvLVZf",
+                    "name": "Ali Bumaye"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6nVFOijenAr1oXEkOU0yPu"
+              },
+              {
+                "id": "4XRuJLiX9AaJ5CmsXvWAgb",
+                "name": "Statements",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4XRuJLiX9AaJ5CmsXvWAgb"
+              },
+              {
+                "id": "0Va7dWjAGG4hHHZn15efJe",
+                "name": "Monogramm",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Va7dWjAGG4hHHZn15efJe"
+              },
+              {
+                "id": "0kIxDaC5eUZDTi3vsVGOWl",
+                "name": "Zahlen",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kIxDaC5eUZDTi3vsVGOWl"
+              },
+              {
+                "id": "1EMZPaUkH7wjgenfJcfmBB",
+                "name": "Laas Abi Skit",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1EMZPaUkH7wjgenfJcfmBB"
+              },
+              {
+                "id": "5n2orliNM55yQ78YXo2Hef",
+                "name": "31. Dezember",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5n2orliNM55yQ78YXo2Hef"
+              },
+              {
+                "id": "3XJUuieI6m4hAsA8VH2mjn",
+                "name": "Eggs Benedict",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3XJUuieI6m4hAsA8VH2mjn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148653783
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3bSNayT6mGrKw8hCe3v6WZ",
+          "name": "ROLI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2016-07-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b1810970884fa16016c1911d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3bSNayT6mGrKw8hCe3v6WZ",
+          "tracklist": {
+            "id": "3bSNayT6mGrKw8hCe3v6WZ",
+            "name": "ROLI",
+            "release_date": "2016-07-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1810970884fa16016c1911d",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/3bSNayT6mGrKw8hCe3v6WZ",
+            "tracks": [
+              {
+                "id": "42pLN4vJi4e2BtrHXs7MVQ",
+                "name": "ROLI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/42pLN4vJi4e2BtrHXs7MVQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148654336
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7JXqtxSJvV1QsBkdFtgmsL",
+          "name": "CLA$$IC",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2015-11-06",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "3c96G4d2lUOxhomM2mby5S",
+              "name": "Bushido"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e35a8cb0f25186e675052e76",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7JXqtxSJvV1QsBkdFtgmsL",
+          "tracklist": {
+            "id": "7JXqtxSJvV1QsBkdFtgmsL",
+            "name": "CLA$$IC",
+            "release_date": "2015-11-06",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "3c96G4d2lUOxhomM2mby5S",
+                "name": "Bushido"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e35a8cb0f25186e675052e76",
+            "label": "ersguterjunge/iGroove",
+            "spotify_url": "https://open.spotify.com/album/7JXqtxSJvV1QsBkdFtgmsL",
+            "tracks": [
+              {
+                "id": "00gyhjNQl04BiDGxOYvFNu",
+                "name": "Brot brechen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/00gyhjNQl04BiDGxOYvFNu"
+              },
+              {
+                "id": "1NiRbfSiCys2d5JLLP4vJx",
+                "name": "CLA$$IC",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1NiRbfSiCys2d5JLLP4vJx"
+              },
+              {
+                "id": "0itKINbK5nXxuPdag36Bf9",
+                "name": "G$D",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0itKINbK5nXxuPdag36Bf9"
+              },
+              {
+                "id": "5hsxgw4W7rz1Fm11QTmMcF",
+                "name": "Megalomanie",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5hsxgw4W7rz1Fm11QTmMcF"
+              },
+              {
+                "id": "0NgfgpNvtppjSDUjCYuCxA",
+                "name": "Gravitation",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3nDNDLcZuSto4k9u4AbcLB",
+                    "name": "Marteria"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NgfgpNvtppjSDUjCYuCxA"
+              },
+              {
+                "id": "5jeFDbBje5yaIBrLjUk8N9",
+                "name": "$Onny",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5jeFDbBje5yaIBrLjUk8N9"
+              },
+              {
+                "id": "2VFh7xbzzEDcGGic5b4uXs",
+                "name": "Verlieren hassen",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VFh7xbzzEDcGGic5b4uXs"
+              },
+              {
+                "id": "6sdweeRj5K6z30Laf3KNWi",
+                "name": "FAZ",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6sdweeRj5K6z30Laf3KNWi"
+              },
+              {
+                "id": "26YyYNuEv8utL2mLWJ9SrM",
+                "name": "Adel",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/26YyYNuEv8utL2mLWJ9SrM"
+              },
+              {
+                "id": "57zcQI4k803H8xI54rx7rE",
+                "name": "$Hindy",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57zcQI4k803H8xI54rx7rE"
+              },
+              {
+                "id": "4EgBAK1utijU4v442ZFMX1",
+                "name": "Freier Fall nach oben",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3tmjMu5zfLOTVJ8YX5FDpU",
+                    "name": "Yasha"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4EgBAK1utijU4v442ZFMX1"
+              },
+              {
+                "id": "6vdvq6vWXOx7snoUN5GON6",
+                "name": "Rap Leben",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6vdvq6vWXOx7snoUN5GON6"
+              },
+              {
+                "id": "4xxFLR7TuMSEuziRWjnDdg",
+                "name": "Glänzen",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4xxFLR7TuMSEuziRWjnDdg"
+              },
+              {
+                "id": "1xcLJbkRTXhHB3hoCPH1KB",
+                "name": "Über alles",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6hMNiBKUQFKpnZ7GTvLVZf",
+                    "name": "Ali Bumaye"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xcLJbkRTXhHB3hoCPH1KB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148654301
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Gk2yo9MtD1AXdD6ON7yGo",
+          "name": "Classic - Bonus Tracks",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2015-11-06",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3c96G4d2lUOxhomM2mby5S",
+              "name": "Bushido"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e8de055367c074990cf96829",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Gk2yo9MtD1AXdD6ON7yGo",
+          "tracklist": {
+            "id": "5Gk2yo9MtD1AXdD6ON7yGo",
+            "name": "Classic - Bonus Tracks",
+            "release_date": "2015-11-06",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3c96G4d2lUOxhomM2mby5S",
+                "name": "Bushido"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e8de055367c074990cf96829",
+            "label": "ersguterjunge",
+            "spotify_url": "https://open.spotify.com/album/5Gk2yo9MtD1AXdD6ON7yGo",
+            "tracks": [
+              {
+                "id": "1yioki2hHk8SpREXjB5b43",
+                "name": "Mama weiß auch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1yioki2hHk8SpREXjB5b43"
+              },
+              {
+                "id": "3DdIhyFlzp5Ug1gn918OJQ",
+                "name": "Ist nicht alles",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3DdIhyFlzp5Ug1gn918OJQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148654546
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4vhH15wsn7i6AgeQcxTBaT",
+          "name": "FVCKB!TCHE$GETMONE¥",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2014-10-10",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273551fa3400be8760294fed431",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4vhH15wsn7i6AgeQcxTBaT",
+          "tracklist": {
+            "id": "4vhH15wsn7i6AgeQcxTBaT",
+            "name": "FVCKB!TCHE$GETMONE¥",
+            "release_date": "2014-10-10",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273551fa3400be8760294fed431",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/4vhH15wsn7i6AgeQcxTBaT",
+            "tracks": [
+              {
+                "id": "7k7gD0ZicRVheC31BuFxAz",
+                "name": "Julius Caesar",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7k7gD0ZicRVheC31BuFxAz"
+              },
+              {
+                "id": "2DGadXj2WL9vzIEI2XT9Uj",
+                "name": "Safe",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2DGadXj2WL9vzIEI2XT9Uj"
+              },
+              {
+                "id": "2JAQoFDrijiTtthcQjmimo",
+                "name": "JFK",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2JAQoFDrijiTtthcQjmimo"
+              },
+              {
+                "id": "04upqpJCUhEMMAmqNToOBj",
+                "name": "Steve Blowjobs",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/04upqpJCUhEMMAmqNToOBj"
+              },
+              {
+                "id": "5jxsUYr9xYY1q4uFr7vFil",
+                "name": "Bang Bang",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5jxsUYr9xYY1q4uFr7vFil"
+              },
+              {
+                "id": "5vyXzi4QhkTyhBpdW7l3Qs",
+                "name": "Venedig",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5vyXzi4QhkTyhBpdW7l3Qs"
+              },
+              {
+                "id": "0JncpFOcL7VkcGQZD2lsxp",
+                "name": "Pancakes",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0JncpFOcL7VkcGQZD2lsxp"
+              },
+              {
+                "id": "54gEV1MfoE7oT18syOilWP",
+                "name": "No Joke",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6hMNiBKUQFKpnZ7GTvLVZf",
+                    "name": "Ali Bumaye"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/54gEV1MfoE7oT18syOilWP"
+              },
+              {
+                "id": "4HC2HbjQY0YnYZvynWHpTQ",
+                "name": "Alle meine Fans",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6gto7HVNhu4ARE3P3g8Y5Y",
+                    "name": "Kollegah"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4HC2HbjQY0YnYZvynWHpTQ"
+              },
+              {
+                "id": "3h5HBAcRGWplKHioGMFBfu",
+                "name": "Thriller",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3h5HBAcRGWplKHioGMFBfu"
+              },
+              {
+                "id": "35WnjkI2bniZV1zszgE6ns",
+                "name": "Sterne",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/35WnjkI2bniZV1zszgE6ns"
+              },
+              {
+                "id": "3q39FIQf1IQbfeEo5kev6i",
+                "name": "#BITCHICHBINFAME",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3q39FIQf1IQbfeEo5kev6i"
+              },
+              {
+                "id": "7nxvUeibUlzjhMBHYvWBkv",
+                "name": "Standing Ovations",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7nxvUeibUlzjhMBHYvWBkv"
+              },
+              {
+                "id": "4ciH6SC7oZ63qpSMd5hB3x",
+                "name": "Steve Urkel",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ciH6SC7oZ63qpSMd5hB3x"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148655085
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0t7jffA6gNt18Ue6Q0xydN",
+          "name": "NWA 2.0",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2013-08-02",
+          "release_date_precision": "day",
+          "total_tracks": 17,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27376ed11e54a00ea8c6f21c3d6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0t7jffA6gNt18Ue6Q0xydN",
+          "tracklist": {
+            "id": "0t7jffA6gNt18Ue6Q0xydN",
+            "name": "NWA 2.0",
+            "release_date": "2013-08-02",
+            "total_tracks": 17,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27376ed11e54a00ea8c6f21c3d6",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/0t7jffA6gNt18Ue6Q0xydN",
+            "tracks": [
+              {
+                "id": "3YFfld3UftwPcj1frIDibb",
+                "name": "Arbeit ist out",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3YFfld3UftwPcj1frIDibb"
+              },
+              {
+                "id": "3nFwOdoexeUNuzElhZNfhu",
+                "name": "NWA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3nFwOdoexeUNuzElhZNfhu"
+              },
+              {
+                "id": "1BSFvSqT2IWQMz8eadmboi",
+                "name": "Warum ich das mach...",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1BSFvSqT2IWQMz8eadmboi"
+              },
+              {
+                "id": "1xFC71X4kEB5MD43qCkJp0",
+                "name": "Ice-T",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xFC71X4kEB5MD43qCkJp0"
+              },
+              {
+                "id": "5Q5Nh6LMRjewoL49yorUGr",
+                "name": "Immer immer mehr",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                    "name": "Sido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Q5Nh6LMRjewoL49yorUGr"
+              },
+              {
+                "id": "2nti1fyh9dl8WT4CD1Ugpe",
+                "name": "Rentner",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2nti1fyh9dl8WT4CD1Ugpe"
+              },
+              {
+                "id": "0Ll4CLLBgDbyWE7jMhAG7O",
+                "name": "Springfield 2",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Ll4CLLBgDbyWE7jMhAG7O"
+              },
+              {
+                "id": "3t4woWWfmi3di2aV9SnD8q",
+                "name": "Highschool Musical",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3t4woWWfmi3di2aV9SnD8q"
+              },
+              {
+                "id": "7rlqB0bfUC4IVjbLin26zs",
+                "name": "Mein Shit",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7rlqB0bfUC4IVjbLin26zs"
+              },
+              {
+                "id": "5FENjcqOKAddtWjQQoMJQU",
+                "name": "Lieblingslied",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6dZcFNvJUa9yTkEF1mG3NY",
+                    "name": "Julian Williams"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5FENjcqOKAddtWjQQoMJQU"
+              },
+              {
+                "id": "3tQRO3Y7nEMXBII6VarBi5",
+                "name": "Stress mit Grund",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3tQRO3Y7nEMXBII6VarBi5"
+              },
+              {
+                "id": "1Dr0VrkEcTPZYvfxdC3PKW",
+                "name": "Bruce Wayne",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "7GaMopkesD4KK9dNbgyO5D",
+                    "name": "Eko Fresh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Dr0VrkEcTPZYvfxdC3PKW"
+              },
+              {
+                "id": "64a5L0zar3B2ZA93cTJemk",
+                "name": "Oma",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/64a5L0zar3B2ZA93cTJemk"
+              },
+              {
+                "id": "1VPXy9Keln6i0DBdglqlhF",
+                "name": "Spiegelbild",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6dZcFNvJUa9yTkEF1mG3NY",
+                    "name": "Julian Williams"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VPXy9Keln6i0DBdglqlhF"
+              },
+              {
+                "id": "0UQJheSVXKKjwGAkAfJLlp",
+                "name": "Slow Motion",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0UQJheSVXKKjwGAkAfJLlp"
+              },
+              {
+                "id": "4VSMKsC7PCm8OGtz6LBmQn",
+                "name": "Cabriolet",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4VSMKsC7PCm8OGtz6LBmQn"
+              },
+              {
+                "id": "4fvbqwpEYYTuNeIAEeddKs",
+                "name": "Panamera Flow",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4fvbqwpEYYTuNeIAEeddKs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148655170
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7GrVbM9hl7Hncp4iR9V1uV",
+          "name": "NWA (Premium Version)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2013-07-12",
+          "release_date_precision": "day",
+          "total_tracks": 34,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c59e922913ad258c3ef8193f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7GrVbM9hl7Hncp4iR9V1uV",
+          "tracklist": {
+            "id": "7GrVbM9hl7Hncp4iR9V1uV",
+            "name": "NWA (Premium Version)",
+            "release_date": "2013-07-12",
+            "total_tracks": 34,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c59e922913ad258c3ef8193f",
+            "label": "Friends with Money",
+            "spotify_url": "https://open.spotify.com/album/7GrVbM9hl7Hncp4iR9V1uV",
+            "tracks": [
+              {
+                "id": "7oyS1AaCBZF7oiXeXM7sSa",
+                "name": "Arbeit ist out",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7oyS1AaCBZF7oiXeXM7sSa"
+              },
+              {
+                "id": "5dFz8Dw9bTSUDtu5wqEmzz",
+                "name": "NWA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dFz8Dw9bTSUDtu5wqEmzz"
+              },
+              {
+                "id": "0JXGaPdwgyEP7o19kRRUrm",
+                "name": "Warum ich das mach...",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0JXGaPdwgyEP7o19kRRUrm"
+              },
+              {
+                "id": "4azriqw8GmfsTap5AVwWFI",
+                "name": "Ice-T",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4azriqw8GmfsTap5AVwWFI"
+              },
+              {
+                "id": "1MKzfsL0QkvND4mCuXcW97",
+                "name": "Immer immer mehr",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  },
+                  {
+                    "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                    "name": "Sido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1MKzfsL0QkvND4mCuXcW97"
+              },
+              {
+                "id": "4Rqa7KkS0RwUdMHz5MYv5w",
+                "name": "Rentner",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Rqa7KkS0RwUdMHz5MYv5w"
+              },
+              {
+                "id": "3FGa80u9Zh6TA15xn0grjo",
+                "name": "Springfield",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3FGa80u9Zh6TA15xn0grjo"
+              },
+              {
+                "id": "5cmxoClXQtajgsVC6GeqlT",
+                "name": "Highschool Musical",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5cmxoClXQtajgsVC6GeqlT"
+              },
+              {
+                "id": "3XAigjBKEbDwkPaY5U6AHG",
+                "name": "Kein Fick",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3XAigjBKEbDwkPaY5U6AHG"
+              },
+              {
+                "id": "7ouyYCWwcD3vJQdtIx0dVW",
+                "name": "Lieblingslied",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6dZcFNvJUa9yTkEF1mG3NY",
+                    "name": "Julian Williams"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7ouyYCWwcD3vJQdtIx0dVW"
+              },
+              {
+                "id": "2jO1ZKrSzrr2rJtfSz8VT3",
+                "name": "Stress ohne Grund",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2jO1ZKrSzrr2rJtfSz8VT3"
+              },
+              {
+                "id": "4evJiQoZ2dEHBZQptg5JFu",
+                "name": "Martin Scorsese",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "7GaMopkesD4KK9dNbgyO5D",
+                    "name": "Eko Fresh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4evJiQoZ2dEHBZQptg5JFu"
+              },
+              {
+                "id": "4ZeUl5RRZypELeCMXlJoxV",
+                "name": "Oma",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ZeUl5RRZypELeCMXlJoxV"
+              },
+              {
+                "id": "405caDfC8YG100hLgQUovt",
+                "name": "Spiegelbild",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "6dZcFNvJUa9yTkEF1mG3NY",
+                    "name": "Julian Williams"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/405caDfC8YG100hLgQUovt"
+              },
+              {
+                "id": "4vYTkgEFrevohR3xNDwWLw",
+                "name": "Slow Motion",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4vYTkgEFrevohR3xNDwWLw"
+              },
+              {
+                "id": "0SsBLIzYF9WpAA0yksVxpw",
+                "name": "Cabriolet",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0SsBLIzYF9WpAA0yksVxpw"
+              },
+              {
+                "id": "2ZTl6KkhvtXbvthdJEJYxp",
+                "name": "Panamera Flow",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "3c96G4d2lUOxhomM2mby5S",
+                    "name": "Bushido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ZTl6KkhvtXbvthdJEJYxp"
+              },
+              {
+                "id": "4TNw51Ui2bDl7O5BGnS9IP",
+                "name": "Arbeit ist out - Instrumental",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4TNw51Ui2bDl7O5BGnS9IP"
+              },
+              {
+                "id": "3gPCbPGjrxRsNzjvT2dD7V",
+                "name": "NWA - Instrumental",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3gPCbPGjrxRsNzjvT2dD7V"
+              },
+              {
+                "id": "5k90JcZwkx2a23fsDG3Wb3",
+                "name": "Warum ich das mach... - Instrumental",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5k90JcZwkx2a23fsDG3Wb3"
+              },
+              {
+                "id": "1QmSG1kfWkLC3KDALRVw9E",
+                "name": "Ice-T - Instrumental",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1QmSG1kfWkLC3KDALRVw9E"
+              },
+              {
+                "id": "3cwFLDbkIl7P8vdsbL6G6U",
+                "name": "Immer immer mehr - Instrumental",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3cwFLDbkIl7P8vdsbL6G6U"
+              },
+              {
+                "id": "1pGoiarEPl1Plx6WbWmhut",
+                "name": "Rentner - Instrumental",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1pGoiarEPl1Plx6WbWmhut"
+              },
+              {
+                "id": "3dWXZ2CMPKpZmrKZh5Nb6V",
+                "name": "Springfield - Instrumental",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3dWXZ2CMPKpZmrKZh5Nb6V"
+              },
+              {
+                "id": "2EUOnPjilsv79Xe3LUv5lq",
+                "name": "Highschool Musical - Instrumental",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2EUOnPjilsv79Xe3LUv5lq"
+              },
+              {
+                "id": "4jLPNv0x03BhMHU4Mp9HKl",
+                "name": "Kein Fick - Instrumental",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4jLPNv0x03BhMHU4Mp9HKl"
+              },
+              {
+                "id": "6W4vvqWbhn1aJpG5rsgQrG",
+                "name": "Lieblingslied - Instrumental",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6W4vvqWbhn1aJpG5rsgQrG"
+              },
+              {
+                "id": "4F4jOet5qs6QKXQMrst3dN",
+                "name": "Stress ohne Grund - Instrumental",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4F4jOet5qs6QKXQMrst3dN"
+              },
+              {
+                "id": "76d15yJRrrlYWfBYZxWVDa",
+                "name": "Martin Scorsese - Instrumental",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/76d15yJRrrlYWfBYZxWVDa"
+              },
+              {
+                "id": "7tWrdCrA0vJXkD0PcAEINu",
+                "name": "Oma - Instrumental",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7tWrdCrA0vJXkD0PcAEINu"
+              },
+              {
+                "id": "0S6IT9wdhyBBikoCbGUMjQ",
+                "name": "Spiegelbild - Instrumental",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0S6IT9wdhyBBikoCbGUMjQ"
+              },
+              {
+                "id": "4bEhYUUI0rcYnKe9Xg1o5Q",
+                "name": "Slow Motion - Instrumental",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4bEhYUUI0rcYnKe9Xg1o5Q"
+              },
+              {
+                "id": "4EP3Ej1BQXFJrWzkCKECb7",
+                "name": "Cabriolet - Instrumental",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4EP3Ej1BQXFJrWzkCKECb7"
+              },
+              {
+                "id": "6rD1E2KW55BpdnbO1UGIK8",
+                "name": "Panamera Flow - Instrumental",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6rD1E2KW55BpdnbO1UGIK8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148655164
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "complete",
+      "status": "complete",
+      "artist": {
+        "id": "5j21TGkrNEAJe3gG9VlS34",
+        "name": "Shindy",
+        "spotify_url": "https://open.spotify.com/artist/5j21TGkrNEAJe3gG9VlS34",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb7795105f28a735a3bfb76d8d",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 6,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T14:53:46.031Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:53:33.019Z"
+  "updatedAt": "2026-12-25T14:53:46.031Z"
 }
