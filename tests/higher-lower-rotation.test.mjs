@@ -63,10 +63,12 @@ const firstPair = first.pairKey(first.left(), first.right());
 assert.ok(first.state().pairs.includes(firstPair), "opening duel must be persisted immediately");
 assert.equal(first.stats().played, 1, "opening duel should count as played");
 
+const previousRight = first.right();
 const recentBefore = first.state().recentSongs.slice();
 const next = first.next();
 if (next) {
-  assert.ok(!recentBefore.includes(String(first.left().id)) && !recentBefore.includes(String(next.id)), "both cards must avoid the previous three rounds");
+  assert.equal(first.left().id, previousRight.id, "the previous right-hand song must become the next left-hand song");
+  assert.ok(!recentBefore.filter(id => id !== String(previousRight.id)).includes(String(next.id)), "the new opponent must avoid recently shown songs");
   const nextPair = first.pairKey(first.left(), next);
   assert.ok(first.state().pairs.includes(nextPair), "the new duel must be persisted immediately");
 }
@@ -97,11 +99,13 @@ assert.equal(exhaustive.prepare(), true);
 const seen = new Set([exhaustive.pairKey(exhaustive.left(), exhaustive.right())]);
 let guard = 0;
 while (guard++ < 100) {
+  const previousRight = exhaustive.right();
   const recent = exhaustive.state().recentSongs.slice();
   const candidate = exhaustive.next();
   assert.ok(candidate, "rotation must find cooldown-safe pairs in a sufficiently large pool");
-  assert.ok(!recent.includes(String(exhaustive.left().id)) && !recent.includes(String(candidate.id)),
-    "neither card may reappear within the previous three rounds");
+  assert.equal(exhaustive.left().id, previousRight.id, "the previous right-hand song must carry into the next left slot");
+  assert.ok(!recent.filter(id => id !== String(previousRight.id)).includes(String(candidate.id)),
+    "the new opponent must respect the recent-song cooldown");
   const key = exhaustive.pairKey(exhaustive.left(), candidate);
   assert.ok(!seen.has(key), "rotation must never repeat an unordered pair");
   seen.add(key);
@@ -144,11 +148,13 @@ assert.equal(queuedGame.prepare(), true, "preloaded game should start immediatel
 const queuedSeen = new Set([queuedGame.pairKey(queuedGame.left(), queuedGame.right())]);
 for (let round = 1; round < 125; round++) {
   if (queuedGame.queue().length <= 60) await queuedGame.buildQueue(100);
+  const previousRight = queuedGame.right();
   const recent = queuedGame.state().recentSongs.slice();
   const nextSong = queuedGame.next();
   assert.ok(nextSong, "background queue/refill must support streaks beyond 100");
-  assert.ok(!recent.includes(String(queuedGame.left().id)) && !recent.includes(String(nextSong.id)),
-    "refilled queue must preserve the three-round song cooldown");
+  assert.equal(queuedGame.left().id, previousRight.id, "queued progression must carry the previous right song into the left slot");
+  assert.ok(!recent.filter(id => id !== String(previousRight.id)).includes(String(nextSong.id)),
+    "refilled queue must preserve the opponent cooldown");
   const key = queuedGame.pairKey(queuedGame.left(), nextSong);
   assert.ok(!queuedSeen.has(key), "refilled queue must never repeat an already played duel");
   queuedSeen.add(key);
