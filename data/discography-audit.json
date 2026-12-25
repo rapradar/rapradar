@@ -86,9 +86,11 @@
             {
               "position": 10,
               "title": "MAHALLE",
-              "spotifyTrackId": null,
+              "spotifyTrackId": "7oAvqaxnc5WEKtmPDEv59s",
               "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "kworbStatus": "not_matched",
+              "spotifyTrackUrl": "https://open.spotify.com/track/7oAvqaxnc5WEKtmPDEv59s",
+              "spotifyIdStatus": "verified_from_track_page"
             },
             {
               "position": 11,
@@ -100,10 +102,12 @@
             {
               "position": 12,
               "title": "DAMALS",
-              "spotifyTrackId": null,
+              "spotifyTrackId": "3ZgG3ACSbipGeToRvoSDtW",
               "kworbStreams": null,
               "kworbStatus": "not_matched",
-              "firstSingleReleaseDate": "2026-01-16"
+              "firstSingleReleaseDate": "2026-01-16",
+              "spotifyTrackUrl": "https://open.spotify.com/track/3ZgG3ACSbipGeToRvoSDtW",
+              "spotifyIdStatus": "verified_from_track_page"
             },
             {
               "position": 13,
@@ -236,10 +240,12 @@
             {
               "position": 12,
               "title": "DAMALS",
-              "spotifyTrackId": null,
+              "spotifyTrackId": "3ZgG3ACSbipGeToRvoSDtW",
               "kworbStreams": null,
               "kworbStatus": "not_matched",
-              "firstSingleReleaseDate": "2026-01-16"
+              "firstSingleReleaseDate": "2026-01-16",
+              "spotifyTrackUrl": "https://open.spotify.com/track/3ZgG3ACSbipGeToRvoSDtW",
+              "spotifyIdStatus": "verified_from_track_page"
             },
             {
               "position": 13,
@@ -440,7 +446,10 @@
             "https://www.mystreamcount.com/track/1VFQwGlehEiGzyGTgbmY7Y"
           ],
           "verificationStatus": "date_cross_checked",
-          "notes": "Veröffentlichungsdatum anhand einer datierten Diskografie-/Trackquelle präzisiert. Spotify-Track-ID und Kworb-Zuordnung bleiben offen."
+          "notes": "Veröffentlichungsdatum anhand einer datierten Diskografie-/Trackquelle präzisiert. Spotify-Track-ID und Kworb-Zuordnung bleiben offen.",
+          "spotifyTrackId": "1VFQwGlehEiGzyGTgbmY7Y",
+          "spotifyTrackUrl": "https://open.spotify.com/track/1VFQwGlehEiGzyGTgbmY7Y",
+          "spotifyIdStatus": "verified_from_track_page"
         },
         {
           "title": "Jawline",
@@ -747,7 +756,8 @@
         "albumTrackCount": 34,
         "standaloneSingleCount": 34,
         "featureCount": 6,
-        "tracksWithoutKworb": 34
+        "tracksWithoutKworb": 34,
+        "tracksWithoutSpotifyId": 31
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
