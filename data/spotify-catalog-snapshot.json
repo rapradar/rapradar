@@ -33805,7 +33805,7 @@
           "spotify_url": "https://open.spotify.com/album/5RpFXMBuxZvmMv4o2lDjdl",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / BABY: HTTP 429"
+          "tracklistError": "Kalim / BABY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6g1EWAVZr8VEXN5iVVKHUt",
@@ -33826,7 +33826,7 @@
           "spotify_url": "https://open.spotify.com/album/6g1EWAVZr8VEXN5iVVKHUt",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / DROPTOP: HTTP 429"
+          "tracklistError": "Kalim / DROPTOP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "59ffJi7b3N1hBgc9p1isVH",
@@ -33847,7 +33847,7 @@
           "spotify_url": "https://open.spotify.com/album/59ffJi7b3N1hBgc9p1isVH",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / LIT: HTTP 429"
+          "tracklistError": "Kalim / LIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1wF1W4HGhn4xhIzzeQBP3p",
@@ -33868,7 +33868,7 @@
           "spotify_url": "https://open.spotify.com/album/1wF1W4HGhn4xhIzzeQBP3p",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / DOPEBOY: HTTP 429"
+          "tracklistError": "Kalim / DOPEBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1aNjk1TiU9toTpc0UKAoI5",
@@ -33893,7 +33893,7 @@
           "spotify_url": "https://open.spotify.com/album/1aNjk1TiU9toTpc0UKAoI5",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / SKRR: HTTP 429"
+          "tracklistError": "Kalim / SKRR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3fDr2grkA4n7BaXgPbXNtK",
@@ -34230,7 +34230,12 @@
         "Tracklist BOUNCE: Kalim / BOUNCE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist PAIN: Kalim / PAIN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Kalim / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist MVP: Kalim / MVP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist MVP: Kalim / MVP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BABY: Kalim / BABY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DROPTOP: Kalim / DROPTOP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist LIT: Kalim / LIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DOPEBOY: Kalim / DOPEBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SKRR: Kalim / SKRR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42241,5 +42246,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:01:52.147Z"
+  "updatedAt": "2026-12-25T16:02:00.483Z"
 }
