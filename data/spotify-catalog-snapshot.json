@@ -42146,7 +42146,7 @@
           "spotify_url": "https://open.spotify.com/album/6z38yP0gSofmV2S77gGJ9f",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Hawaii: HTTP 429"
+          "tracklistError": "Luciano / Hawaii: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6JH4KYYdzmJyJzdgVpyWky",
@@ -42167,7 +42167,7 @@
           "spotify_url": "https://open.spotify.com/album/6JH4KYYdzmJyJzdgVpyWky",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Banditorinho: HTTP 429"
+          "tracklistError": "Luciano / Banditorinho: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5oLmbrsgB8hgoZmFCirtj2",
@@ -42192,7 +42192,7 @@
           "spotify_url": "https://open.spotify.com/album/5oLmbrsgB8hgoZmFCirtj2",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Locosquad präsentiert 12812: HTTP 429"
+          "tracklistError": "Luciano / Locosquad präsentiert 12812: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         }
       ],
       "features": null,
@@ -42379,7 +42379,10 @@
         "Tracklist Eiskalt: Luciano / Eiskalt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Die Straße ein Teil: Luciano / Die Straße ein Teil: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Vorankommen: Luciano / Vorankommen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Flex: Luciano / Flex: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Flex: Luciano / Flex: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Hawaii: Luciano / Hawaii: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Banditorinho: Luciano / Banditorinho: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Locosquad präsentiert 12812: Luciano / Locosquad präsentiert 12812: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42397,5 +42400,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:06:21.577Z"
+  "updatedAt": "2026-12-25T16:06:27.054Z"
 }
