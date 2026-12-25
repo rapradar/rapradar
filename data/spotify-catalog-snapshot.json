@@ -9402,7 +9402,18 @@
       "catalogPages": 4,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:52:27.050Z"
+    },
+    {
+      "name": "Jamin",
+      "spotifyArtistId": "742hF8NzfLAfwg7pwSh1x9",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Jamin releases: HTTP 429"
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T14:52:27.050Z"
+  "updatedAt": "2026-12-25T14:52:44.845Z"
 }
