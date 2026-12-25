@@ -284,6 +284,18 @@ async function artistFeatures(url, env) {
         if (trackNext || tracks.length < Number(item.total_tracks || 0)) tracklistsIncomplete++;
       } catch (_) {
         tracklistsIncomplete++;
+        albums.set(item.id, {
+          id: item.id,
+          name: item.name || "Unbekannte Veröffentlichung",
+          release_date: item.release_date || null,
+          image: item.images?.[0]?.url || null,
+          album_type: item.album_type || null,
+          total_tracks: Number(item.total_tracks || 0),
+          spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id),
+          source: "Spotify appears_on; Tracklist nicht abrufbar",
+          tracklist_available: false,
+          tracks: []
+        });
         return;
       }
       const credited = tracks.filter(track => (track.artists || []).some(credit => credit.id === artist.id));
@@ -297,6 +309,7 @@ async function artistFeatures(url, env) {
         total_tracks: Number(item.total_tracks || 0),
         spotify_url: item.external_urls?.spotify || ("https://open.spotify.com/album/" + item.id),
         source: "Spotify appears_on + Album-Tracklist",
+        tracklist_available: tracks.length >= Number(item.total_tracks || 0),
         tracks: credited.map(track => ({
           id: track.id,
           name: track.name,
