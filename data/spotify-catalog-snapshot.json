@@ -47471,7 +47471,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Marlo",
+      "spotifyArtistId": "6ioU7VVUMpOhlsD1b9A4xP",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Marlo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:42.978Z"
+  "updatedAt": "2026-12-25T16:09:44.478Z"
 }
