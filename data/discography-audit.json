@@ -20145,6 +20145,102 @@
           ],
           "verificationStatus": "cross_checked",
           "notes": "Gemeinsame Single von Joyner Lucas und Chris Brown, keine reine Feature-Rolle. Apple Music führt beide als Lead-Artists; auch auf ADHD 2 enthalten. Als externe Kollaboration erfasst."
+        },
+        {
+          "title": "Baby",
+          "releaseDate": "2025-11-14",
+          "primaryArtist": "Summer Walker",
+          "creditedAs": "Summer Walker & Chris Brown (co-lead)",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Baby_%28Summer_Walker_and_Chris_Brown_song%29",
+            "https://koramusic.app/artist/chris-brown/appears-on"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Joint track on Summer Walker's Finally Over It; Chris Brown is co-lead vocalist, not merely an uncredited guest. Release date 14 Nov 2025."
+        },
+        {
+          "title": "Alleluia",
+          "releaseDate": "2026-02-05",
+          "primaryArtist": "Elevation Worship",
+          "creditedAs": "Elevation Worship feat. Chandler Moore & Chris Brown",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Alleluia_%28Elevation_Worship_song%29",
+            "https://www.ultratop.be/fr/showperson.asp?name=Christopher+Maurice+Brown"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Promotional single from So Be It; official artist/credit listing includes Chris Brown with Chandler Moore. Date 5 Feb 2026."
+        },
+        {
+          "title": "Street Life",
+          "releaseDate": "2026-10-09",
+          "primaryArtist": "Alonestar",
+          "creditedAs": "Alonestar & Chris Brown",
+          "sourceUrls": [
+            "https://www.beatport.com/artist/chris-brown/17718/tracks?page=1&per_page=100",
+            "https://tidal.com/artist/chris-brown/3261"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Official single credited to Alonestar and Chris Brown; Beatport confirms 9 Oct 2026 release date."
+        },
+        {
+          "title": "The Price Of Fame",
+          "releaseDate": "2026-08-21",
+          "primaryArtist": "Skilla Baby",
+          "creditedAs": "Skilla Baby feat. Chris Brown, Bryson Tiller, Nas & Erica Campbell",
+          "sourceUrls": [
+            "https://www.beatport.com/artist/chris-brown/17718/releases?page=1&per_page=100",
+            "https://koramusic.app/artist/chris-brown/appears-on"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "External Skilla Baby project/song with Chris Brown among credited performers; Beatport and Appears On catalogue confirm the release and artist association."
+        },
+        {
+          "title": "Erased (Agent X Remix)",
+          "releaseDate": "2026-11-13",
+          "primaryArtist": "Andre Merritt",
+          "creditedAs": "Andre Merritt feat. Chris Brown",
+          "sourceUrls": [
+            "https://www.beatport.com/artist/chris-brown/17718/releases",
+            "https://music.apple.com/us/artist/chris-brown/95705522"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Agent X remix credited to Andre Merritt and Chris Brown; Beatport gives 13 Nov 2026 release date and Apple Music lists it under Chris Brown's Appears On."
+        },
+        {
+          "title": "Wake Up",
+          "releaseDate": "2024-04-26",
+          "primaryArtist": "Skylar Blatt",
+          "creditedAs": "Skylar Blatt feat. Chris Brown",
+          "sourceUrls": [
+            "https://music.apple.com/us/artist/chris-brown/95705522",
+            "https://koramusic.app/artist/chris-brown/appears-on"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "External single by Skylar Blatt with Chris Brown feature; Apple Music lists it in Chris Brown's Appears On catalogue."
+        },
+        {
+          "title": "Wait On It",
+          "releaseDate": "2024-06-28",
+          "primaryArtist": "Jeremih",
+          "creditedAs": "Jeremih feat. Bryson Tiller & Chris Brown",
+          "sourceUrls": [
+            "https://tidal.com/artist/chris-brown/3261",
+            "https://koramusic.app/artist/chris-brown/appears-on"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Official Jeremih single featuring Bryson Tiller and Chris Brown; Tidal credits and Chris Brown Appears On catalogue corroborate."
+        },
+        {
+          "title": "MUTT (CB REMIX)",
+          "releaseDate": "2025-03-21",
+          "primaryArtist": "Leon Thomas",
+          "creditedAs": "Leon Thomas feat. Chris Brown",
+          "sourceUrls": [
+            "https://koramusic.app/artist/chris-brown/appears-on",
+            "https://www.radaar.app/artists/chris-brown"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Official remix release credited to Leon Thomas with Chris Brown; listed among 2025 releases in the Appears On catalogue."
         }
       ],
       "metrics": {
@@ -20152,7 +20248,7 @@
         "epCount": 8,
         "albumTrackCount": 634,
         "standaloneSingleCount": 1,
-        "featureCount": 6,
+        "featureCount": 14,
         "tracksWithoutKworb": 634
       },
       "unresolved": [
