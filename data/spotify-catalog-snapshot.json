@@ -45776,7 +45776,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7rIaWEhgDe2UgpWb5sqir0",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / LOYALTY OVER LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4UBMo8t7J8O6W0z7OwMge3",
@@ -45804,7 +45805,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4UBMo8t7J8O6W0z7OwMge3",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / DOLLARS & ISYANS (feat. Scorpion Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1O89zYUjoMc9QkMB9zSM4F",
@@ -45828,7 +45830,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1O89zYUjoMc9QkMB9zSM4F",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / NOCH EINMAL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4knToCIyYnC7INdbKTQyXc",
@@ -45848,7 +45851,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4knToCIyYnC7INdbKTQyXc",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / MANCHESTER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2AtcHI6I8mItVHdkGxUpzC",
@@ -45872,7 +45876,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2AtcHI6I8mItVHdkGxUpzC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Trap Billie Jean: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3yVqQzmYx6QoaZac1rjJgL",
@@ -46617,7 +46622,12 @@
         "Tracklist ITACHI FLOW (DJ JEEZY REMIX): Reezy / ITACHI FLOW (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist 2step (feat. reezy): Reezy / 2step (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Paris (feat. Luciano): Reezy / Paris (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist ITACHI FLOW: Reezy / ITACHI FLOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist ITACHI FLOW: Reezy / ITACHI FLOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist LOYALTY OVER LOVE: Reezy / LOYALTY OVER LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DOLLARS & ISYANS (feat. Scorpion Gang): Reezy / DOLLARS & ISYANS (feat. Scorpion Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist NOCH EINMAL: Reezy / NOCH EINMAL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MANCHESTER: Reezy / MANCHESTER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Trap Billie Jean: Reezy / Trap Billie Jean: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46633,5 +46643,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:25.235Z"
+  "updatedAt": "2026-12-25T16:08:33.538Z"
 }
