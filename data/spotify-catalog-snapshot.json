@@ -47460,7 +47460,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Pepino",
+      "spotifyArtistId": "0lE1by0S3JE5W2BrEopkUh",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Pepino releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:41.441Z"
+  "updatedAt": "2026-12-25T16:09:42.978Z"
 }
