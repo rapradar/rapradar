@@ -15884,7 +15884,1576 @@
       "catalogPages": 8,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:53:02.300Z"
+    },
+    {
+      "name": "Kane",
+      "spotifyArtistId": "7g8mQetiw4nzFyy0i9RTvf",
+      "releases": [
+        {
+          "id": "48vgkjuSgU6UMW8ymIUty3",
+          "name": "Ohne Licht",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d4370ec3755d8eb5f08cbded",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3",
+          "tracklist": {
+            "id": "48vgkjuSgU6UMW8ymIUty3",
+            "name": "Ohne Licht",
+            "release_date": "2026-12-18",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d4370ec3755d8eb5f08cbded",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/48vgkjuSgU6UMW8ymIUty3",
+            "tracks": [
+              {
+                "id": "7FebpHlZvsdLKQDxInLvax",
+                "name": "Ohne Licht",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7FebpHlZvsdLKQDxInLvax"
+              },
+              {
+                "id": "2ahUuf3z92Q6mHBcDNUQYO",
+                "name": "Tag & Nacht",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ahUuf3z92Q6mHBcDNUQYO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148634920
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4IQ1zrnL2hEyqwQ5WFLPgf",
+          "name": "Tag & Nacht",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c7d0a3d313ff44dc14946584",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4IQ1zrnL2hEyqwQ5WFLPgf",
+          "tracklist": {
+            "id": "4IQ1zrnL2hEyqwQ5WFLPgf",
+            "name": "Tag & Nacht",
+            "release_date": "2026-11-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c7d0a3d313ff44dc14946584",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/4IQ1zrnL2hEyqwQ5WFLPgf",
+            "tracks": [
+              {
+                "id": "1LAsZImZKMKslCIneDkH74",
+                "name": "Tag & Nacht",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1LAsZImZKMKslCIneDkH74"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148634856
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5SWddhongXa7QPNmKdSPNR",
+          "name": "Farben",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-02-13",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739594796b78584f4d4d45f24d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5SWddhongXa7QPNmKdSPNR",
+          "tracklist": {
+            "id": "5SWddhongXa7QPNmKdSPNR",
+            "name": "Farben",
+            "release_date": "2026-02-13",
+            "total_tracks": 16,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739594796b78584f4d4d45f24d",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/5SWddhongXa7QPNmKdSPNR",
+            "tracks": [
+              {
+                "id": "0FAAqFBibKXQjMhCLgr3Pu",
+                "name": "Odysee",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0FAAqFBibKXQjMhCLgr3Pu"
+              },
+              {
+                "id": "5Pbun7Sdd35YKbXWVAxbsy",
+                "name": "Lifestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Pbun7Sdd35YKbXWVAxbsy"
+              },
+              {
+                "id": "79U6AN5BJoEr96WcRQUs4v",
+                "name": "Wir beide",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/79U6AN5BJoEr96WcRQUs4v"
+              },
+              {
+                "id": "6imitA2ROfvAdWUOJz14YY",
+                "name": "Eintausend Farben",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6imitA2ROfvAdWUOJz14YY"
+              },
+              {
+                "id": "1MHwhyWeHQtcD8OQHQaFMu",
+                "name": "Welt retten",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                    "name": "Sido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1MHwhyWeHQtcD8OQHQaFMu"
+              },
+              {
+                "id": "51LkOiiqY56oT7sCLqavVE",
+                "name": "Frieden",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/51LkOiiqY56oT7sCLqavVE"
+              },
+              {
+                "id": "1TNDUZamBgTGSFH9qmdohL",
+                "name": "Benzin",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1TNDUZamBgTGSFH9qmdohL"
+              },
+              {
+                "id": "0pJnqo7UplSZBfSk0kXRiK",
+                "name": "Gezeichnet von dir",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0pJnqo7UplSZBfSk0kXRiK"
+              },
+              {
+                "id": "1hiX0AiKYtwOSSHnptp4Ci",
+                "name": "2 Gesichter",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1hiX0AiKYtwOSSHnptp4Ci"
+              },
+              {
+                "id": "1fkkupd8R8MvNNRivSPdfm",
+                "name": "Harmonie",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1fkkupd8R8MvNNRivSPdfm"
+              },
+              {
+                "id": "68FAYMShC2alZORfQr5eyk",
+                "name": "22 - 03:00",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/68FAYMShC2alZORfQr5eyk"
+              },
+              {
+                "id": "6CB3lW6Wzy2lN0ZX7QzXUI",
+                "name": "Interlude",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6CB3lW6Wzy2lN0ZX7QzXUI"
+              },
+              {
+                "id": "78RRAm48TjIbUBe1ZNRylx",
+                "name": "Dienstag",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/78RRAm48TjIbUBe1ZNRylx"
+              },
+              {
+                "id": "0XGx9mHPqPU1m9oPYnPPdc",
+                "name": "Freunde > Feinde",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "3NSdRHaVCc4BOF0sbkgvZk",
+                    "name": "Zackavelli"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XGx9mHPqPU1m9oPYnPPdc"
+              },
+              {
+                "id": "57PZ5ewYp3UIVdPdgAJX8N",
+                "name": "Blind",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57PZ5ewYp3UIVdPdgAJX8N"
+              },
+              {
+                "id": "41FhtXPHjha95qcb0JcYkN",
+                "name": "Fluch",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/41FhtXPHjha95qcb0JcYkN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148634920
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "74f5BH05TncUY0a5t1jnN8",
+          "name": "Gezeichnet von dir",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-01-16",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b74a34517f69f4329ecec06d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/74f5BH05TncUY0a5t1jnN8",
+          "tracklist": {
+            "id": "74f5BH05TncUY0a5t1jnN8",
+            "name": "Gezeichnet von dir",
+            "release_date": "2026-01-16",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b74a34517f69f4329ecec06d",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/74f5BH05TncUY0a5t1jnN8",
+            "tracks": [
+              {
+                "id": "4lqnNr4rUIJeySO6G6RXlX",
+                "name": "Gezeichnet von dir",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4lqnNr4rUIJeySO6G6RXlX"
+              },
+              {
+                "id": "6o5ixUrNEzPBBBCMVu9DHq",
+                "name": "Welt retten",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                    "name": "Sido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6o5ixUrNEzPBBBCMVu9DHq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148635389
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2YQIuGnZOHBb9wGbLYtYCJ",
+          "name": "Welt retten",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            },
+            {
+              "id": "4Yttlv9ndGjCDCVLqM7ACq",
+              "name": "Sido"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27391341b4e6f41113c48853487",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2YQIuGnZOHBb9wGbLYtYCJ",
+          "tracklist": {
+            "id": "2YQIuGnZOHBb9wGbLYtYCJ",
+            "name": "Welt retten",
+            "release_date": "2025-12-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              },
+              {
+                "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                "name": "Sido"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27391341b4e6f41113c48853487",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/2YQIuGnZOHBb9wGbLYtYCJ",
+            "tracks": [
+              {
+                "id": "7ivlSMMxwPHgFg8ypAmswU",
+                "name": "Welt retten",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "4Yttlv9ndGjCDCVLqM7ACq",
+                    "name": "Sido"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7ivlSMMxwPHgFg8ypAmswU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148635518
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2g3gtj9Zs0c7NV6XQTJpnO",
+          "name": "Lifestyle",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cf3c43e07b04b48aafe7787a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2g3gtj9Zs0c7NV6XQTJpnO",
+          "tracklist": {
+            "id": "2g3gtj9Zs0c7NV6XQTJpnO",
+            "name": "Lifestyle",
+            "release_date": "2025-11-07",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cf3c43e07b04b48aafe7787a",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/2g3gtj9Zs0c7NV6XQTJpnO",
+            "tracks": [
+              {
+                "id": "7IMWZb1BzYwsekwpdWU4BC",
+                "name": "Lifestyle",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7IMWZb1BzYwsekwpdWU4BC"
+              },
+              {
+                "id": "4ud2Oas5NELw0b67CK2POC",
+                "name": "Benzin",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ud2Oas5NELw0b67CK2POC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148635515
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0dYNsffN16lSLauaeIPhy7",
+          "name": "Benzin",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-03",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e1f5911ec624248c60d912d6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0dYNsffN16lSLauaeIPhy7",
+          "tracklist": {
+            "id": "0dYNsffN16lSLauaeIPhy7",
+            "name": "Benzin",
+            "release_date": "2025-10-03",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e1f5911ec624248c60d912d6",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/0dYNsffN16lSLauaeIPhy7",
+            "tracks": [
+              {
+                "id": "13UTiKaRrV0yUvSQ284uzs",
+                "name": "Benzin",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/13UTiKaRrV0yUvSQ284uzs"
+              },
+              {
+                "id": "46nePSjjCBoRoTuwEkLlha",
+                "name": "Wir beide",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46nePSjjCBoRoTuwEkLlha"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148636075
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4qDViSet7NVOJ5qpJ5AqCC",
+          "name": "Wir beide",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273da7a1d503173d6f81d51e923",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4qDViSet7NVOJ5qpJ5AqCC",
+          "tracklist": {
+            "id": "4qDViSet7NVOJ5qpJ5AqCC",
+            "name": "Wir beide",
+            "release_date": "2025-09-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273da7a1d503173d6f81d51e923",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/4qDViSet7NVOJ5qpJ5AqCC",
+            "tracks": [
+              {
+                "id": "0wAOFB8OowTWHkjVSXL7Er",
+                "name": "Wir beide",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0wAOFB8OowTWHkjVSXL7Er"
+              },
+              {
+                "id": "78moNg2OKBidRA4IMiPvrx",
+                "name": "Eintausend Farben",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/78moNg2OKBidRA4IMiPvrx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148636047
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2wmJrZ5RWw969i9SifZNpJ",
+          "name": "Eintausend Farben",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735959d15037d06b0526f45f21",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2wmJrZ5RWw969i9SifZNpJ",
+          "tracklist": {
+            "id": "2wmJrZ5RWw969i9SifZNpJ",
+            "name": "Eintausend Farben",
+            "release_date": "2025-08-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735959d15037d06b0526f45f21",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/2wmJrZ5RWw969i9SifZNpJ",
+            "tracks": [
+              {
+                "id": "2ExSVDSeDoHUUW0iyGEEpx",
+                "name": "Eintausend Farben",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ExSVDSeDoHUUW0iyGEEpx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148635992
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Qn6VlgGmaBxErJZS2FM2X",
+          "name": "Freiheit",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-04-11",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d8e8f447134b9d59d861768c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Qn6VlgGmaBxErJZS2FM2X",
+          "tracklist": {
+            "id": "4Qn6VlgGmaBxErJZS2FM2X",
+            "name": "Freiheit",
+            "release_date": "2025-04-11",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d8e8f447134b9d59d861768c",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/4Qn6VlgGmaBxErJZS2FM2X",
+            "tracks": [
+              {
+                "id": "5xMKvpZRLDOXXDRNnZEjmc",
+                "name": "Freiheit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5xMKvpZRLDOXXDRNnZEjmc"
+              },
+              {
+                "id": "2VUStIxwXQzCYKWsF6Fzem",
+                "name": "Frieden",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VUStIxwXQzCYKWsF6Fzem"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148636602
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6KChMYkGsRpK2xmq24Eiut",
+          "name": "Frieden",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6b22e5d251941b3008ad619",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6KChMYkGsRpK2xmq24Eiut",
+          "tracklist": {
+            "id": "6KChMYkGsRpK2xmq24Eiut",
+            "name": "Frieden",
+            "release_date": "2025-02-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6b22e5d251941b3008ad619",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/6KChMYkGsRpK2xmq24Eiut",
+            "tracks": [
+              {
+                "id": "2O8k1wqMQ0HlfYUO8c4HQR",
+                "name": "Frieden",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2O8k1wqMQ0HlfYUO8c4HQR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148636615
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0rZurbCu8FvjKe1tZRMlnx",
+          "name": "Frühling im Viertel 2.0 (feat. Kane)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "13bDjug9N0pyv3ZUINjkDV",
+              "name": "Bausa"
+            },
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273796112f1bc8723726279cdeb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0rZurbCu8FvjKe1tZRMlnx",
+          "tracklist": {
+            "id": "0rZurbCu8FvjKe1tZRMlnx",
+            "name": "Frühling im Viertel 2.0 (feat. Kane)",
+            "release_date": "2025-01-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "13bDjug9N0pyv3ZUINjkDV",
+                "name": "Bausa"
+              },
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273796112f1bc8723726279cdeb",
+            "label": "BAUSA / Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0rZurbCu8FvjKe1tZRMlnx",
+            "tracks": [
+              {
+                "id": "5jtca751346RjMOjNh4M0P",
+                "name": "Frühling im Viertel 2.0 (feat. Kane)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  },
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5jtca751346RjMOjNh4M0P"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148636634
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4drWtTuA6kkd7PMUT9RsUI",
+          "name": "Waldbrand",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-11-29",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273239b26fa7821163d11e1d3b1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4drWtTuA6kkd7PMUT9RsUI",
+          "tracklist": {
+            "id": "4drWtTuA6kkd7PMUT9RsUI",
+            "name": "Waldbrand",
+            "release_date": "2024-11-29",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273239b26fa7821163d11e1d3b1",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/4drWtTuA6kkd7PMUT9RsUI",
+            "tracks": [
+              {
+                "id": "4gxCfamajmGysz9LlAJ6L7",
+                "name": "Tut so weh",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4gxCfamajmGysz9LlAJ6L7"
+              },
+              {
+                "id": "7KZYQNsr5DaflwnFNjs3cy",
+                "name": "6 Kugeln",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7KZYQNsr5DaflwnFNjs3cy"
+              },
+              {
+                "id": "5w7O5gOqkN5s6ok9QpbqUb",
+                "name": "Wegen dir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5w7O5gOqkN5s6ok9QpbqUb"
+              },
+              {
+                "id": "5Xs7PonOguzNnVbCFTj8QS",
+                "name": "Mond",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Xs7PonOguzNnVbCFTj8QS"
+              },
+              {
+                "id": "5I1vTzad3njoaFENHpcpIE",
+                "name": "Skit",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5I1vTzad3njoaFENHpcpIE"
+              },
+              {
+                "id": "6g9b0qQAaGRaxglFzpLqHJ",
+                "name": "Waldbrand",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6g9b0qQAaGRaxglFzpLqHJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637205
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3blfKL2lsNGEgrfQIWKKJ8",
+          "name": "Wegen dir",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-11-15",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730492a570b765f67f6e7d4ec8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3blfKL2lsNGEgrfQIWKKJ8",
+          "tracklist": {
+            "id": "3blfKL2lsNGEgrfQIWKKJ8",
+            "name": "Wegen dir",
+            "release_date": "2024-11-15",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730492a570b765f67f6e7d4ec8",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/3blfKL2lsNGEgrfQIWKKJ8",
+            "tracks": [
+              {
+                "id": "7K7lwROeMUBD2qqYA9bNqu",
+                "name": "Wegen dir",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7K7lwROeMUBD2qqYA9bNqu"
+              },
+              {
+                "id": "5CT007YClKuvVRSTrHAitB",
+                "name": "6 Kugeln",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5CT007YClKuvVRSTrHAitB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637216
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1oUIROs1hGFj45271O2h0T",
+          "name": "6 Kugeln",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27376f067f24074d4fcc0ff2382",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1oUIROs1hGFj45271O2h0T",
+          "tracklist": {
+            "id": "1oUIROs1hGFj45271O2h0T",
+            "name": "6 Kugeln",
+            "release_date": "2024-10-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27376f067f24074d4fcc0ff2382",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/1oUIROs1hGFj45271O2h0T",
+            "tracks": [
+              {
+                "id": "7bFQISsrghalrVI3BbPXs2",
+                "name": "6 Kugeln",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7bFQISsrghalrVI3BbPXs2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637220
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1HSwhh2OtINcZNFU6OG2FL",
+          "name": "ALTE BILDER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3PeXrPTDFpmBfdfBR8nDAj",
+              "name": "6PM RECORDS"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a49d9caa19e5693402fb3cc8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1HSwhh2OtINcZNFU6OG2FL",
+          "tracklist": {
+            "id": "1HSwhh2OtINcZNFU6OG2FL",
+            "name": "ALTE BILDER",
+            "release_date": "2024-09-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                "name": "6PM RECORDS"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a49d9caa19e5693402fb3cc8",
+            "label": "Four Music/6PM RECORDS",
+            "spotify_url": "https://open.spotify.com/album/1HSwhh2OtINcZNFU6OG2FL",
+            "tracks": [
+              {
+                "id": "40p8UwWvpJ8Iiqg4ioy5zX",
+                "name": "ALTE BILDER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                    "name": "6PM RECORDS"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "4Xz5sxFWivrXWQlDlO25is",
+                    "name": "Jumpa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/40p8UwWvpJ8Iiqg4ioy5zX"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637806
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5gf6FVQK2zNJfDKQgsxyhG",
+          "name": "Offene Rechnung",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273963b111ac5b505f6f8fb4c5d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5gf6FVQK2zNJfDKQgsxyhG",
+          "tracklist": {
+            "id": "5gf6FVQK2zNJfDKQgsxyhG",
+            "name": "Offene Rechnung",
+            "release_date": "2024-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              },
+              {
+                "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                "name": "CANEY030"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273963b111ac5b505f6f8fb4c5d",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/5gf6FVQK2zNJfDKQgsxyhG",
+            "tracks": [
+              {
+                "id": "7kITP2eUrno3hHqgCXHbTS",
+                "name": "Offene Rechnung",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kITP2eUrno3hHqgCXHbTS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637779
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "64lxTUJu5Hu5bidzKURVE1",
+          "name": "Narben",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273241db067ac0db3b5c59396b5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/64lxTUJu5Hu5bidzKURVE1",
+          "tracklist": {
+            "id": "64lxTUJu5Hu5bidzKURVE1",
+            "name": "Narben",
+            "release_date": "2024-08-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273241db067ac0db3b5c59396b5",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/64lxTUJu5Hu5bidzKURVE1",
+            "tracks": [
+              {
+                "id": "5bSKoWiJm3tfqSYXW2gpGp",
+                "name": "Narben",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5bSKoWiJm3tfqSYXW2gpGp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637814
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3dQn0Fl5okYkoG6gyZOXyj",
+          "name": "Sterne",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273055d0ff6c2490306ea625a4a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3dQn0Fl5okYkoG6gyZOXyj",
+          "tracklist": {
+            "id": "3dQn0Fl5okYkoG6gyZOXyj",
+            "name": "Sterne",
+            "release_date": "2024-05-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273055d0ff6c2490306ea625a4a",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/3dQn0Fl5okYkoG6gyZOXyj",
+            "tracks": [
+              {
+                "id": "2ubletSLz2aUr2HJT9ZCR6",
+                "name": "Sterne",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ubletSLz2aUr2HJT9ZCR6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148638344
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "04I4jarsRUw4i2yM1dFIR0",
+          "name": "Meilen",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-04-12",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a89af68de7a2668ebebe6216",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/04I4jarsRUw4i2yM1dFIR0",
+          "tracklist": {
+            "id": "04I4jarsRUw4i2yM1dFIR0",
+            "name": "Meilen",
+            "release_date": "2024-04-12",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a89af68de7a2668ebebe6216",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/04I4jarsRUw4i2yM1dFIR0",
+            "tracks": [
+              {
+                "id": "5pfCq9M2nEztdSLpEwhgwC",
+                "name": "Meilen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5pfCq9M2nEztdSLpEwhgwC"
+              },
+              {
+                "id": "30Mz0Ya3My2UlSUMGEHVXS",
+                "name": "Weiße Weste",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/30Mz0Ya3My2UlSUMGEHVXS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148638355
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1QkXhQISXGAoHlWXiKwUSt",
+          "name": "Weiße Weste",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7g8mQetiw4nzFyy0i9RTvf",
+              "name": "Kane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f055218fdbd5d8c22e4ec371",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1QkXhQISXGAoHlWXiKwUSt",
+          "tracklist": {
+            "id": "1QkXhQISXGAoHlWXiKwUSt",
+            "name": "Weiße Weste",
+            "release_date": "2024-03-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7g8mQetiw4nzFyy0i9RTvf",
+                "name": "Kane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f055218fdbd5d8c22e4ec371",
+            "label": "Four Music/Bipolar Berlin",
+            "spotify_url": "https://open.spotify.com/album/1QkXhQISXGAoHlWXiKwUSt",
+            "tracks": [
+              {
+                "id": "1Uh6PiuuL2zPO6dOXC578B",
+                "name": "Weiße Weste",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7g8mQetiw4nzFyy0i9RTvf",
+                    "name": "Kane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Uh6PiuuL2zPO6dOXC578B"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148638302
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "complete",
+      "status": "complete",
+      "artist": {
+        "id": "7g8mQetiw4nzFyy0i9RTvf",
+        "name": "Kane",
+        "spotify_url": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb21e60a1147a4159b0d468ea3",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 3,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T14:53:08.595Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:53:02.300Z"
+  "updatedAt": "2026-12-25T14:53:08.596Z"
 }
