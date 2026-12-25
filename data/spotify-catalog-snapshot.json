@@ -22292,7 +22292,3146 @@
       "catalogPages": 7,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:53:23.426Z"
+    },
+    {
+      "name": "Saliou",
+      "spotifyArtistId": "0IVTMmy722V3uUa9dqIHnY",
+      "releases": [
+        {
+          "id": "4JUujH6SHbx4r7vArwyxXT",
+          "name": "Abu Dhabi",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-10-09",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff67f91527cdddd0731a8320",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4JUujH6SHbx4r7vArwyxXT",
+          "tracklist": {
+            "id": "4JUujH6SHbx4r7vArwyxXT",
+            "name": "Abu Dhabi",
+            "release_date": "2026-10-09",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ff67f91527cdddd0731a8320",
+            "label": "Columbia/FOR THE CULTURE",
+            "spotify_url": "https://open.spotify.com/album/4JUujH6SHbx4r7vArwyxXT",
+            "tracks": [
+              {
+                "id": "4R7mQcKaiFSGpBvuCG6NPl",
+                "name": "Abu Dhabi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4R7mQcKaiFSGpBvuCG6NPl"
+              },
+              {
+                "id": "7qoO2YtDwblcXJFttXLVq8",
+                "name": "Tirana",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qoO2YtDwblcXJFttXLVq8"
+              },
+              {
+                "id": "5byV0TKGBslIVg24FhBPth",
+                "name": "Copacabana",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5byV0TKGBslIVg24FhBPth"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641429
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3I0o7TnhHNSZHWFTPb3WxA",
+          "name": "fine as shit",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "697ZbUKLJSEWWhtayAGxBY",
+              "name": "Faroon"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273da704c6185c1ad49818e3f46",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3I0o7TnhHNSZHWFTPb3WxA",
+          "tracklist": {
+            "id": "3I0o7TnhHNSZHWFTPb3WxA",
+            "name": "fine as shit",
+            "release_date": "2026-09-11",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "697ZbUKLJSEWWhtayAGxBY",
+                "name": "Faroon"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273da704c6185c1ad49818e3f46",
+            "label": "Faroon",
+            "spotify_url": "https://open.spotify.com/album/3I0o7TnhHNSZHWFTPb3WxA",
+            "tracks": [
+              {
+                "id": "1y4PXZBfRGdu4uqaP1PL80",
+                "name": "fine as shit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1y4PXZBfRGdu4uqaP1PL80"
+              },
+              {
+                "id": "15oDSkI430oRGdB0EbaeRR",
+                "name": "one",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/15oDSkI430oRGdB0EbaeRR"
+              },
+              {
+                "id": "4uQqc2l1vVgF5m1MAcVuD9",
+                "name": "tuesday",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "6QJo3m62pMHNWqSwgwt2qz",
+                    "name": "Geenaro & Ghana Beats"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4uQqc2l1vVgF5m1MAcVuD9"
+              },
+              {
+                "id": "2U91PPAQHYzUEEVnYsp5ar",
+                "name": "bare minimum",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2U91PPAQHYzUEEVnYsp5ar"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641481
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1FDhz8DmxAVDILNtsAKesf",
+          "name": "Tirana",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff23385d6c4474dc8b5524ef",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1FDhz8DmxAVDILNtsAKesf",
+          "tracklist": {
+            "id": "1FDhz8DmxAVDILNtsAKesf",
+            "name": "Tirana",
+            "release_date": "2026-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ff23385d6c4474dc8b5524ef",
+            "label": "Columbia/FOR THE CULTURE",
+            "spotify_url": "https://open.spotify.com/album/1FDhz8DmxAVDILNtsAKesf",
+            "tracks": [
+              {
+                "id": "4zMtpDBQ2L5sSjcVlC2tdR",
+                "name": "Tirana",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4zMtpDBQ2L5sSjcVlC2tdR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641501
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4fCN7NRYbZDp6VDUgNpYsg",
+          "name": "YMM",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-08-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "38LdoxnKXV3OQl0hgpuZVv",
+              "name": "Toujour"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735bd06b290f8c7e568230d659",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4fCN7NRYbZDp6VDUgNpYsg",
+          "tracklist": {
+            "id": "4fCN7NRYbZDp6VDUgNpYsg",
+            "name": "YMM",
+            "release_date": "2026-08-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "38LdoxnKXV3OQl0hgpuZVv",
+                "name": "Toujour"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735bd06b290f8c7e568230d659",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4fCN7NRYbZDp6VDUgNpYsg",
+            "tracks": [
+              {
+                "id": "7w4mUC2hLqH6lZ2v5jm8nD",
+                "name": "YMM",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7w4mUC2hLqH6lZ2v5jm8nD"
+              },
+              {
+                "id": "7A7064z4lXYSJhwm48xW94",
+                "name": "His & Hers",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7A7064z4lXYSJhwm48xW94"
+              },
+              {
+                "id": "0fKFBu6RK4RIcVVyTlwURM",
+                "name": "Was bisher geschah",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fKFBu6RK4RIcVVyTlwURM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408826
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5xNptvAcxPAuxwJcswHPsR",
+          "name": "Copacabana",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730e488796a4dfea88d9e6e029",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5xNptvAcxPAuxwJcswHPsR",
+          "tracklist": {
+            "id": "5xNptvAcxPAuxwJcswHPsR",
+            "name": "Copacabana",
+            "release_date": "2026-07-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730e488796a4dfea88d9e6e029",
+            "label": "Columbia/FOR THE CULTURE",
+            "spotify_url": "https://open.spotify.com/album/5xNptvAcxPAuxwJcswHPsR",
+            "tracks": [
+              {
+                "id": "0SEg1ixkfImTFlrgi0sADB",
+                "name": "Copacabana",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0SEg1ixkfImTFlrgi0sADB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642033
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "59JAFpK9L1bJzE1hoU6Dzq",
+          "name": "Malaga",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738ccd438ee29ff6a180025d8f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/59JAFpK9L1bJzE1hoU6Dzq",
+          "tracklist": {
+            "id": "59JAFpK9L1bJzE1hoU6Dzq",
+            "name": "Malaga",
+            "release_date": "2026-06-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738ccd438ee29ff6a180025d8f",
+            "label": "Columbia/FOR THE CULTURE",
+            "spotify_url": "https://open.spotify.com/album/59JAFpK9L1bJzE1hoU6Dzq",
+            "tracks": [
+              {
+                "id": "2pQKHuwcR24FqvwI04Z6SM",
+                "name": "Malaga",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2pQKHuwcR24FqvwI04Z6SM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642010
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "10VuLLcq5iiC7sXjwGMjBx",
+          "name": "Massari",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 8,
+          "artists": [
+            {
+              "id": "6S3UmlbpJiY5rmDKNKlFQp",
+              "name": "BANE"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a159ddfe4047828793ac6d1a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/10VuLLcq5iiC7sXjwGMjBx",
+          "tracklist": {
+            "id": "10VuLLcq5iiC7sXjwGMjBx",
+            "name": "Massari",
+            "release_date": "2026-04-02",
+            "total_tracks": 8,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                "name": "BANE"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a159ddfe4047828793ac6d1a",
+            "label": "High End Music",
+            "spotify_url": "https://open.spotify.com/album/10VuLLcq5iiC7sXjwGMjBx",
+            "tracks": [
+              {
+                "id": "0gDeF1iEj2pKZFeJI2Hlo1",
+                "name": "Massari",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0gDeF1iEj2pKZFeJI2Hlo1"
+              },
+              {
+                "id": "5JZktO6AsRyRp9pKTVwVXs",
+                "name": "Porsche Turbo",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5JZktO6AsRyRp9pKTVwVXs"
+              },
+              {
+                "id": "0hSTif92QsZsyW7AQrJmna",
+                "name": "TIME OUT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0hSTif92QsZsyW7AQrJmna"
+              },
+              {
+                "id": "3f3QI4WC7Kq4jW2K5Ogjxp",
+                "name": "Up & Down",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3f3QI4WC7Kq4jW2K5Ogjxp"
+              },
+              {
+                "id": "1ObLKBRc2usmihZZPO8CFJ",
+                "name": "OH BABE!",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ObLKBRc2usmihZZPO8CFJ"
+              },
+              {
+                "id": "2cMzvzSXVX9FBqPARUpZWm",
+                "name": "PILATES",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2cMzvzSXVX9FBqPARUpZWm"
+              },
+              {
+                "id": "3iV3rMirtEsTtsSWOvnXua",
+                "name": "GAGA",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3iV3rMirtEsTtsSWOvnXua"
+              },
+              {
+                "id": "18Npgt58OX6UjeJ9QfMYWO",
+                "name": "CRY ME A RIVER",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/18Npgt58OX6UjeJ9QfMYWO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642604
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "06eTXfddxOxGgNb9QQhcwh",
+          "name": "For The Culture II",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-02-13",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c3343f5eb4983371f1ef3e9b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/06eTXfddxOxGgNb9QQhcwh",
+          "tracklist": {
+            "id": "06eTXfddxOxGgNb9QQhcwh",
+            "name": "For The Culture II",
+            "release_date": "2026-02-13",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c3343f5eb4983371f1ef3e9b",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/06eTXfddxOxGgNb9QQhcwh",
+            "tracks": [
+              {
+                "id": "4txjQ4W8slF0C7vCIKsodF",
+                "name": "Scammers & Shooters",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4txjQ4W8slF0C7vCIKsodF"
+              },
+              {
+                "id": "2u9J5jSmhDDwkF8GE7evrk",
+                "name": "Traphouse Open",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2u9J5jSmhDDwkF8GE7evrk"
+              },
+              {
+                "id": "2O5OFsTTB6OqVDSPv3Lzhc",
+                "name": "Thierry Henry",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2O5OFsTTB6OqVDSPv3Lzhc"
+              },
+              {
+                "id": "7dqkwJC4QUlBZsGYBQJ6XP",
+                "name": "Heavyweight",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7dqkwJC4QUlBZsGYBQJ6XP"
+              },
+              {
+                "id": "5YBDjLkj53wKky061uJ9dy",
+                "name": "Wavy",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5YBDjLkj53wKky061uJ9dy"
+              },
+              {
+                "id": "6sIFJa5ijPvMOvbTOgTees",
+                "name": "Tommy Lee",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6sIFJa5ijPvMOvbTOgTees"
+              },
+              {
+                "id": "2qslC4bRz5eUgvy4rODsOs",
+                "name": "Shot",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2qslC4bRz5eUgvy4rODsOs"
+              },
+              {
+                "id": "4pm6sH5TAbi7vRsZ2jJgL8",
+                "name": "Bayern",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pm6sH5TAbi7vRsZ2jJgL8"
+              },
+              {
+                "id": "2BuNNJwdbSBhqBmkgJ2FTX",
+                "name": "Shy",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7vohy1W7YNLxHynG44UFjS",
+                    "name": "Sampagne"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2BuNNJwdbSBhqBmkgJ2FTX"
+              },
+              {
+                "id": "2W7MgwVTRQ2VgtPMX8nvpE",
+                "name": "WTF",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2W7MgwVTRQ2VgtPMX8nvpE"
+              },
+              {
+                "id": "2bYjURxf16yA43T15ni7is",
+                "name": "Mission",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bYjURxf16yA43T15ni7is"
+              },
+              {
+                "id": "0sKD9DzLJMbXqc9Xf3hK75",
+                "name": "Was ein Life",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0sKD9DzLJMbXqc9Xf3hK75"
+              },
+              {
+                "id": "3jRpdyp4ooRVK2TDQQhl9n",
+                "name": "Blockboy",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3jRpdyp4ooRVK2TDQQhl9n"
+              },
+              {
+                "id": "2i1eBzV9h1IZgQ6tZhkTsz",
+                "name": "Spielzeit",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2i1eBzV9h1IZgQ6tZhkTsz"
+              },
+              {
+                "id": "0oqHS8JImO1F8T8D2btDx1",
+                "name": "Marseille",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "3bP6x2ndfUmXxuC2wyKh6D",
+                    "name": "Malik Cruz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0oqHS8JImO1F8T8D2btDx1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642659
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5xfdgimecjb93hv3PrWXSB",
+          "name": "Traphouse Open",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273810345839854e3f4e174b0e9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5xfdgimecjb93hv3PrWXSB",
+          "tracklist": {
+            "id": "5xfdgimecjb93hv3PrWXSB",
+            "name": "Traphouse Open",
+            "release_date": "2026-02-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                "name": "Pajel"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273810345839854e3f4e174b0e9",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/5xfdgimecjb93hv3PrWXSB",
+            "tracks": [
+              {
+                "id": "6Wr9QNhR32vKEdtvz6VACw",
+                "name": "Traphouse Open",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Wr9QNhR32vKEdtvz6VACw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642566
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1Et9AgcPenV4GO3KcNelnp",
+          "name": "Heavyweight",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-28",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730d521cc4b89bc3b66923f928",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Et9AgcPenV4GO3KcNelnp",
+          "tracklist": {
+            "id": "1Et9AgcPenV4GO3KcNelnp",
+            "name": "Heavyweight",
+            "release_date": "2025-11-28",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730d521cc4b89bc3b66923f928",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/1Et9AgcPenV4GO3KcNelnp",
+            "tracks": [
+              {
+                "id": "1JdbhJKdck0iCAsrOrXiFM",
+                "name": "Heavyweight",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1JdbhJKdck0iCAsrOrXiFM"
+              },
+              {
+                "id": "3pe9UlgjWz2u82isFxqUcP",
+                "name": "WTF",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3pe9UlgjWz2u82isFxqUcP"
+              },
+              {
+                "id": "4yAwJTyoGDTiTdWPh2kk3P",
+                "name": "Tommy Lee",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4yAwJTyoGDTiTdWPh2kk3P"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643261
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "522ZskDFt4YmrQ8ZkqD3ZN",
+          "name": "Gucci Airbags",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7oIvDwKGV2SuH4HJl0CKPp",
+              "name": "Dante YN"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273101af9dbfa2a9a3dd5caf68e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/522ZskDFt4YmrQ8ZkqD3ZN",
+          "tracklist": {
+            "id": "522ZskDFt4YmrQ8ZkqD3ZN",
+            "name": "Gucci Airbags",
+            "release_date": "2025-11-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                "name": "Dante YN"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273101af9dbfa2a9a3dd5caf68e",
+            "label": "Epic/Kleinstadt Uniques",
+            "spotify_url": "https://open.spotify.com/album/522ZskDFt4YmrQ8ZkqD3ZN",
+            "tracks": [
+              {
+                "id": "1SzppPirlSJ2PpNaprvki1",
+                "name": "Gucci Airbags",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1SzppPirlSJ2PpNaprvki1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643212
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "269MpULqUMxv22c9Ec86cu",
+          "name": "WTF",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734fd906e00ca3c848eb0263fc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/269MpULqUMxv22c9Ec86cu",
+          "tracklist": {
+            "id": "269MpULqUMxv22c9Ec86cu",
+            "name": "WTF",
+            "release_date": "2025-10-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734fd906e00ca3c848eb0263fc",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/269MpULqUMxv22c9Ec86cu",
+            "tracks": [
+              {
+                "id": "0flBt6Ats6rtLaL1UMQMMx",
+                "name": "WTF",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0flBt6Ats6rtLaL1UMQMMx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643218
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3dQsTzjSvOSzx8H6eyB5KP",
+          "name": "Tommy Lee",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737dc285cc78744390f49cb0e5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3dQsTzjSvOSzx8H6eyB5KP",
+          "tracklist": {
+            "id": "3dQsTzjSvOSzx8H6eyB5KP",
+            "name": "Tommy Lee",
+            "release_date": "2025-10-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737dc285cc78744390f49cb0e5",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/3dQsTzjSvOSzx8H6eyB5KP",
+            "tracks": [
+              {
+                "id": "5oCzIfNGgmtRHwVKnjgDNO",
+                "name": "Tommy Lee",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oCzIfNGgmtRHwVKnjgDNO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120409416
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6mpaPQOUNlqy8215z5f4KZ",
+          "name": "Marseille",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "3bP6x2ndfUmXxuC2wyKh6D",
+              "name": "Malik Cruz"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d70474a6259062d8d0246f8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6mpaPQOUNlqy8215z5f4KZ",
+          "tracklist": {
+            "id": "6mpaPQOUNlqy8215z5f4KZ",
+            "name": "Marseille",
+            "release_date": "2025-09-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "3bP6x2ndfUmXxuC2wyKh6D",
+                "name": "Malik Cruz"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736d70474a6259062d8d0246f8",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/6mpaPQOUNlqy8215z5f4KZ",
+            "tracks": [
+              {
+                "id": "2upNfxydunSlzRhmEKIskY",
+                "name": "Marseille",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "3bP6x2ndfUmXxuC2wyKh6D",
+                    "name": "Malik Cruz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2upNfxydunSlzRhmEKIskY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643810
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5RLuAUxzvFX8BN4Q1aMaop",
+          "name": "Blockboy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b030841dee42669952ffaf17",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5RLuAUxzvFX8BN4Q1aMaop",
+          "tracklist": {
+            "id": "5RLuAUxzvFX8BN4Q1aMaop",
+            "name": "Blockboy",
+            "release_date": "2025-08-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b030841dee42669952ffaf17",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/5RLuAUxzvFX8BN4Q1aMaop",
+            "tracks": [
+              {
+                "id": "7hdJadJTE6vyya29q9FZMO",
+                "name": "Blockboy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7hdJadJTE6vyya29q9FZMO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643766
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5DRcpRJjgwOjx94huTm2gR",
+          "name": "Shy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "7vohy1W7YNLxHynG44UFjS",
+              "name": "Sampagne"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27393a1719728cffda9bc7abb5a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5DRcpRJjgwOjx94huTm2gR",
+          "tracklist": {
+            "id": "5DRcpRJjgwOjx94huTm2gR",
+            "name": "Shy",
+            "release_date": "2025-06-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "7vohy1W7YNLxHynG44UFjS",
+                "name": "Sampagne"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27393a1719728cffda9bc7abb5a",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/5DRcpRJjgwOjx94huTm2gR",
+            "tracks": [
+              {
+                "id": "2H7lkInTNzdGJY3IEGGZ8Z",
+                "name": "Shy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7vohy1W7YNLxHynG44UFjS",
+                    "name": "Sampagne"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2H7lkInTNzdGJY3IEGGZ8Z"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644288
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3cntp7zfKJNKWDhdi7e9xF",
+          "name": "For the Culture",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-05-02",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273840762ce1cdb5114c31ed4f7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3cntp7zfKJNKWDhdi7e9xF",
+          "tracklist": {
+            "id": "3cntp7zfKJNKWDhdi7e9xF",
+            "name": "For the Culture",
+            "release_date": "2025-05-02",
+            "total_tracks": 12,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273840762ce1cdb5114c31ed4f7",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/3cntp7zfKJNKWDhdi7e9xF",
+            "tracks": [
+              {
+                "id": "66nlmW6yWly9Oka3W4TtsW",
+                "name": "Or nah",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/66nlmW6yWly9Oka3W4TtsW"
+              },
+              {
+                "id": "59Nnd4i7vFb0NZSpM8jNJE",
+                "name": "Papillon Freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/59Nnd4i7vFb0NZSpM8jNJE"
+              },
+              {
+                "id": "5Mam9dIqlGh77Uyx5fqMeV",
+                "name": "Lost",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Mam9dIqlGh77Uyx5fqMeV"
+              },
+              {
+                "id": "12bJcuMzXNN5IcGyZXmrT0",
+                "name": "Batmobil",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/12bJcuMzXNN5IcGyZXmrT0"
+              },
+              {
+                "id": "5bF9M7kBAUEeKjS5RL9Y3P",
+                "name": "Baby Mama",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                    "name": "Jamule"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5bF9M7kBAUEeKjS5RL9Y3P"
+              },
+              {
+                "id": "4pVypxstFcL8KcGW90YeFO",
+                "name": "G wagon",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pVypxstFcL8KcGW90YeFO"
+              },
+              {
+                "id": "5vAxkZCTQoKl54YgMdXaQ6",
+                "name": "So in love (feat. Dante YN)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5vAxkZCTQoKl54YgMdXaQ6"
+              },
+              {
+                "id": "1BFcSSLeLSUOrPNfFSy3nI",
+                "name": "Gangstas",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1BFcSSLeLSUOrPNfFSy3nI"
+              },
+              {
+                "id": "6g2cnN4oP3J6ZS3xO7FJMx",
+                "name": "Ziggy",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6g2cnN4oP3J6ZS3xO7FJMx"
+              },
+              {
+                "id": "0ZXQSZCJVF0AE6uf91MJyr",
+                "name": "Did You See (feat. Jazeek)",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ZXQSZCJVF0AE6uf91MJyr"
+              },
+              {
+                "id": "4XmkdzyjYgk8tqfwFavaWj",
+                "name": "Pimp",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4XmkdzyjYgk8tqfwFavaWj"
+              },
+              {
+                "id": "04EK2yNV35TSqPg0CARBso",
+                "name": "Ting",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/04EK2yNV35TSqPg0CARBso"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097869587
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0PXNiOjmJqVzVdOQ0MZNvu",
+          "name": "Or nah",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e0652e1922d98efd55dfab05",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0PXNiOjmJqVzVdOQ0MZNvu",
+          "tracklist": {
+            "id": "0PXNiOjmJqVzVdOQ0MZNvu",
+            "name": "Or nah",
+            "release_date": "2025-05-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0652e1922d98efd55dfab05",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0PXNiOjmJqVzVdOQ0MZNvu",
+            "tracks": [
+              {
+                "id": "5ctaRm4jfIQbttzvZ5pQXO",
+                "name": "Or nah",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ctaRm4jfIQbttzvZ5pQXO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644327
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4t4XggRT3qwGyDFB9klfhG",
+          "name": "Ninja",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-03-21",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7oIvDwKGV2SuH4HJl0CKPp",
+              "name": "Dante YN"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b5e27a1e2699140f677b69d3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4t4XggRT3qwGyDFB9klfhG",
+          "tracklist": {
+            "id": "4t4XggRT3qwGyDFB9klfhG",
+            "name": "Ninja",
+            "release_date": "2025-03-21",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                "name": "Dante YN"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b5e27a1e2699140f677b69d3",
+            "label": "Epic/Kleinstadt Uniques",
+            "spotify_url": "https://open.spotify.com/album/4t4XggRT3qwGyDFB9klfhG",
+            "tracks": [
+              {
+                "id": "0rECuzrNYLbS800rAPIXYc",
+                "name": "Ninja",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0rECuzrNYLbS800rAPIXYc"
+              },
+              {
+                "id": "137Coz5VkggCYSz1Gq5OMO",
+                "name": "Ich hab dich",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/137Coz5VkggCYSz1Gq5OMO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644801
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1LygmdY9uRc930qjoLvPvy",
+          "name": "Ziggy",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-14",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732ec00597495974736c3e321c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1LygmdY9uRc930qjoLvPvy",
+          "tracklist": {
+            "id": "1LygmdY9uRc930qjoLvPvy",
+            "name": "Ziggy",
+            "release_date": "2025-02-14",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732ec00597495974736c3e321c",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/1LygmdY9uRc930qjoLvPvy",
+            "tracks": [
+              {
+                "id": "3tvzvK2yBdUYlBAMr8JFdS",
+                "name": "Ziggy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3tvzvK2yBdUYlBAMr8JFdS"
+              },
+              {
+                "id": "4TfUKf8a2MMCHxyo0hXbtk",
+                "name": "Batmobil",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4TfUKf8a2MMCHxyo0hXbtk"
+              },
+              {
+                "id": "56UYK1LO9bANmHI2Rwv7DZ",
+                "name": "Did You See (feat. Jazeek)",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56UYK1LO9bANmHI2Rwv7DZ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644865
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0oorCUwfdSlNWuyLmhbswg",
+          "name": "Batmobil",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-01-10",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27373aea401bc1962ddf57bc648",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0oorCUwfdSlNWuyLmhbswg",
+          "tracklist": {
+            "id": "0oorCUwfdSlNWuyLmhbswg",
+            "name": "Batmobil",
+            "release_date": "2025-01-10",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27373aea401bc1962ddf57bc648",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0oorCUwfdSlNWuyLmhbswg",
+            "tracks": [
+              {
+                "id": "2qheJ6CrYiUJi28ZgjWb5U",
+                "name": "Batmobil",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2qheJ6CrYiUJi28ZgjWb5U"
+              },
+              {
+                "id": "7Lua2DWLOrHpEDI37pAwCW",
+                "name": "Did You See (feat. Jazeek)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Lua2DWLOrHpEDI37pAwCW"
+              },
+              {
+                "id": "1MwydaXdwKgLMSavoJ2lcx",
+                "name": "Ting",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1MwydaXdwKgLMSavoJ2lcx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644929
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0R3TxAtqNe52zRMgvXBskY",
+          "name": "Did You See (feat. Jazeek)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734ac020f8dbef458eaca3e09a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0R3TxAtqNe52zRMgvXBskY",
+          "tracklist": {
+            "id": "0R3TxAtqNe52zRMgvXBskY",
+            "name": "Did You See (feat. Jazeek)",
+            "release_date": "2024-12-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734ac020f8dbef458eaca3e09a",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0R3TxAtqNe52zRMgvXBskY",
+            "tracks": [
+              {
+                "id": "5z1ohvvWduu1jRfiz9IPzU",
+                "name": "Did You See (feat. Jazeek)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5z1ohvvWduu1jRfiz9IPzU"
+              },
+              {
+                "id": "2jNhyfFy6x8ENfbk5NnckD",
+                "name": "Ting",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2jNhyfFy6x8ENfbk5NnckD"
+              },
+              {
+                "id": "5NWKLgjfcnEDardOolMhEE",
+                "name": "Baby Mama",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                    "name": "Jamule"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5NWKLgjfcnEDardOolMhEE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120413780
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "36FUiT9wG49Ago4pl8ihBP",
+          "name": "NOT THE SAME",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b0abd4293a0889637b2ef159",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/36FUiT9wG49Ago4pl8ihBP",
+          "tracklist": {
+            "id": "36FUiT9wG49Ago4pl8ihBP",
+            "name": "NOT THE SAME",
+            "release_date": "2024-11-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b0abd4293a0889637b2ef159",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/36FUiT9wG49Ago4pl8ihBP",
+            "tracks": [
+              {
+                "id": "2voFpQMO3hYfQQQZ8yr3eA",
+                "name": "NOT THE SAME",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2voFpQMO3hYfQQQZ8yr3eA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645504
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Yrc1Dm1iei0CKzBTlIRuj",
+          "name": "Ting",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-09-13",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b7074aef7b5a23cd5cbe7879",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Yrc1Dm1iei0CKzBTlIRuj",
+          "tracklist": {
+            "id": "3Yrc1Dm1iei0CKzBTlIRuj",
+            "name": "Ting",
+            "release_date": "2024-09-13",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b7074aef7b5a23cd5cbe7879",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/3Yrc1Dm1iei0CKzBTlIRuj",
+            "tracks": [
+              {
+                "id": "0I2dcUAnvY3nBCDBUhHW3s",
+                "name": "Ting",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0I2dcUAnvY3nBCDBUhHW3s"
+              },
+              {
+                "id": "2yBsWWgrX7VQ8OBpIHZPsU",
+                "name": "Baby Mama",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                    "name": "Jamule"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2yBsWWgrX7VQ8OBpIHZPsU"
+              },
+              {
+                "id": "4sujIy8NaCXg85TrrPlpIj",
+                "name": "Wie ich fühl",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4sujIy8NaCXg85TrrPlpIj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645450
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6MQBdJSdg9GHqgcDWo1bPe",
+          "name": "Wie ich fühl - Level Space Edition",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27370a07463d1e15540f31a3d26",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6MQBdJSdg9GHqgcDWo1bPe",
+          "tracklist": {
+            "id": "6MQBdJSdg9GHqgcDWo1bPe",
+            "name": "Wie ich fühl - Level Space Edition",
+            "release_date": "2024-09-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27370a07463d1e15540f31a3d26",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/6MQBdJSdg9GHqgcDWo1bPe",
+            "tracks": [
+              {
+                "id": "20KUNTYHlDNdEPIpAqRSHV",
+                "name": "Wie ich fühl - Level Space Edition",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/20KUNTYHlDNdEPIpAqRSHV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646122
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "24yjpRypgyF47muHxqTfmE",
+          "name": "Baby Mama",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "4sVieJlKgpZ2k9ESNS5IdN",
+              "name": "Jamule"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27312de9bc29267014b2fefb4d5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/24yjpRypgyF47muHxqTfmE",
+          "tracklist": {
+            "id": "24yjpRypgyF47muHxqTfmE",
+            "name": "Baby Mama",
+            "release_date": "2024-08-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                "name": "Jamule"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27312de9bc29267014b2fefb4d5",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/24yjpRypgyF47muHxqTfmE",
+            "tracks": [
+              {
+                "id": "3KmkjKeoevlOH9zyuhyER5",
+                "name": "Baby Mama",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                    "name": "Jamule"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3KmkjKeoevlOH9zyuhyER5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646052
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2LAGucPpOwkupW68XOUluz",
+          "name": "Wie ich fühl",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "6S3UmlbpJiY5rmDKNKlFQp",
+              "name": "BANE"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27373d50df44db8c008d44846d0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2LAGucPpOwkupW68XOUluz",
+          "tracklist": {
+            "id": "2LAGucPpOwkupW68XOUluz",
+            "name": "Wie ich fühl",
+            "release_date": "2024-07-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                "name": "BANE"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27373d50df44db8c008d44846d0",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/2LAGucPpOwkupW68XOUluz",
+            "tracks": [
+              {
+                "id": "5shH9bsnBwb1XaM6oVvzgK",
+                "name": "Wie ich fühl",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5shH9bsnBwb1XaM6oVvzgK"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646089
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "13SQ1O2jSh9ckNPU9vNix4",
+          "name": "Jiggy in Berlin",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b88e479a0c4a16f4a65a309c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/13SQ1O2jSh9ckNPU9vNix4",
+          "tracklist": {
+            "id": "13SQ1O2jSh9ckNPU9vNix4",
+            "name": "Jiggy in Berlin",
+            "release_date": "2024-05-31",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b88e479a0c4a16f4a65a309c",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/13SQ1O2jSh9ckNPU9vNix4",
+            "tracks": [
+              {
+                "id": "5yXLTvDw8hw5ZTCFVOaLMF",
+                "name": "OMG!",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5yXLTvDw8hw5ZTCFVOaLMF"
+              },
+              {
+                "id": "3CuMCoNFILCJjfPaRTP77W",
+                "name": "Tiana",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3CuMCoNFILCJjfPaRTP77W"
+              },
+              {
+                "id": "4Q4HeLtr6ROq9K3TWnXzqH",
+                "name": "Frozen",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Q4HeLtr6ROq9K3TWnXzqH"
+              },
+              {
+                "id": "6G301k6bKJSwAlqNFfjvuU",
+                "name": "I Get Money",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6G301k6bKJSwAlqNFfjvuU"
+              },
+              {
+                "id": "0Qvvb2art4dhDkYpPiVcg0",
+                "name": "808",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Qvvb2art4dhDkYpPiVcg0"
+              },
+              {
+                "id": "2gEgczCtFJzDTX4j67EbRy",
+                "name": "Angelina Jolie",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "4H9W4cb3X0qRpv87yKV7fV",
+                    "name": "Kwam.E"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gEgczCtFJzDTX4j67EbRy"
+              },
+              {
+                "id": "2BxvhC8w1mnQZ1xu5qe1Ma",
+                "name": "Que lo que Mami",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2BxvhC8w1mnQZ1xu5qe1Ma"
+              },
+              {
+                "id": "34mp1D16Fepx3FyFUQgfLZ",
+                "name": "Black Justin Bieber",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/34mp1D16Fepx3FyFUQgfLZ"
+              },
+              {
+                "id": "442imx0e86K1ic21V9419e",
+                "name": "Hotel Room",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/442imx0e86K1ic21V9419e"
+              },
+              {
+                "id": "2OBwJUS1y1BW93ntuvnbj6",
+                "name": "Glock 9 Milli",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2OBwJUS1y1BW93ntuvnbj6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646731
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0SHLjmhAF0UzyCjTIKFSUF",
+          "name": "I Get Money",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-02-16",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732c38b9476166ad654bcd1428",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0SHLjmhAF0UzyCjTIKFSUF",
+          "tracklist": {
+            "id": "0SHLjmhAF0UzyCjTIKFSUF",
+            "name": "I Get Money",
+            "release_date": "2024-02-16",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732c38b9476166ad654bcd1428",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0SHLjmhAF0UzyCjTIKFSUF",
+            "tracks": [
+              {
+                "id": "7p6ZUNIwjPPwn4OS0yoZUW",
+                "name": "I Get Money",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7p6ZUNIwjPPwn4OS0yoZUW"
+              },
+              {
+                "id": "0aEa7sqYh5KkXZFYttKgqN",
+                "name": "Frozen",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0aEa7sqYh5KkXZFYttKgqN"
+              },
+              {
+                "id": "5vFfiH9rPF9pHcnKcv9HLD",
+                "name": "Tiana",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5vFfiH9rPF9pHcnKcv9HLD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646764
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "10xlX60dhPgxBjbDm3DdUr",
+          "name": "Frozen",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-01-19",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "3KvvRsq9eRQi88iYOY4zAt",
+              "name": "Dante YN"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ef498f0b9b9d962321d3f5d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/10xlX60dhPgxBjbDm3DdUr",
+          "tracklist": {
+            "id": "10xlX60dhPgxBjbDm3DdUr",
+            "name": "Frozen",
+            "release_date": "2024-01-19",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "3KvvRsq9eRQi88iYOY4zAt",
+                "name": "Dante YN"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739ef498f0b9b9d962321d3f5d",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/10xlX60dhPgxBjbDm3DdUr",
+            "tracks": [
+              {
+                "id": "3BKXHOIy5uAKfJ0wswFdrA",
+                "name": "Frozen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "3KvvRsq9eRQi88iYOY4zAt",
+                    "name": "Dante YN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3BKXHOIy5uAKfJ0wswFdrA"
+              },
+              {
+                "id": "6yu2Bk2SHoa1wTNGZzsXYB",
+                "name": "Tiana",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6yu2Bk2SHoa1wTNGZzsXYB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646740
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3ASwDWg6w7OOrV0aQ7LS5y",
+          "name": "Tiana",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-11-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a47dbd6ba90379d837526bd9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3ASwDWg6w7OOrV0aQ7LS5y",
+          "tracklist": {
+            "id": "3ASwDWg6w7OOrV0aQ7LS5y",
+            "name": "Tiana",
+            "release_date": "2023-11-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a47dbd6ba90379d837526bd9",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/3ASwDWg6w7OOrV0aQ7LS5y",
+            "tracks": [
+              {
+                "id": "7gfg2KzAAMXDIFkBKfqRvd",
+                "name": "Tiana",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7gfg2KzAAMXDIFkBKfqRvd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647389
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Due8cUMpDnIzvwM4PZhb8",
+          "name": "Shawty Dance 4 Me",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-08-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6S3UmlbpJiY5rmDKNKlFQp",
+              "name": "BANE"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d745eb0b0eb25b20600c2dbc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Due8cUMpDnIzvwM4PZhb8",
+          "tracklist": {
+            "id": "6Due8cUMpDnIzvwM4PZhb8",
+            "name": "Shawty Dance 4 Me",
+            "release_date": "2022-08-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                "name": "BANE"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d745eb0b0eb25b20600c2dbc",
+            "label": "High End Music",
+            "spotify_url": "https://open.spotify.com/album/6Due8cUMpDnIzvwM4PZhb8",
+            "tracks": [
+              {
+                "id": "7tweRj3qdctEuaJs9naoZ0",
+                "name": "Shawty Dance 4 Me",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7tweRj3qdctEuaJs9naoZ0"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647299
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "544IaXTV9Bpjli1Ab74CUF",
+          "name": "Dresscode Berlin",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2022-07-22",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ef4d3c15072ae8e5a3f780fa",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/544IaXTV9Bpjli1Ab74CUF",
+          "tracklist": {
+            "id": "544IaXTV9Bpjli1Ab74CUF",
+            "name": "Dresscode Berlin",
+            "release_date": "2022-07-22",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ef4d3c15072ae8e5a3f780fa",
+            "label": "2022 Saliou",
+            "spotify_url": "https://open.spotify.com/album/544IaXTV9Bpjli1Ab74CUF",
+            "tracks": [
+              {
+                "id": "5SWnitaHMs8xbZFrEBtGAi",
+                "name": "Windowshopper",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5SWnitaHMs8xbZFrEBtGAi"
+              },
+              {
+                "id": "0RlsKjBPqPfz71rAsGM3j5",
+                "name": "Jiggy Flow",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0RlsKjBPqPfz71rAsGM3j5"
+              },
+              {
+                "id": "5dECR10JK6tb0e1bfEhKzQ",
+                "name": "Havana",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  },
+                  {
+                    "id": "63ZAR3lxkMqJf5MF69jpFX",
+                    "name": "nodashi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dECR10JK6tb0e1bfEhKzQ"
+              },
+              {
+                "id": "7ybq8RjJLXy7AoSZMpHix5",
+                "name": "Seh mein Weg",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7ybq8RjJLXy7AoSZMpHix5"
+              },
+              {
+                "id": "0HNxzI93iXREoPGBuAuydd",
+                "name": "Dufflebag",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "0smeFHtnkLC1HiBjqsuL6a",
+                    "name": "Malik Cruz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0HNxzI93iXREoPGBuAuydd"
+              },
+              {
+                "id": "6XL6J9TkcB67i7wr4ZlXkM",
+                "name": "Dresscode Berlin",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6XL6J9TkcB67i7wr4ZlXkM"
+              },
+              {
+                "id": "47ZcDmwkjliUUwC0IzMGSV",
+                "name": "Toxisch",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/47ZcDmwkjliUUwC0IzMGSV"
+              },
+              {
+                "id": "1q99DD6GeXiwbzmCbsDaU0",
+                "name": "Knock Knock",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1q99DD6GeXiwbzmCbsDaU0"
+              },
+              {
+                "id": "2cIPMH8QOY58Q2ORWdGGd1",
+                "name": "Gotti",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2cIPMH8QOY58Q2ORWdGGd1"
+              },
+              {
+                "id": "0TzuVPqGnsNQwOo5d7J6Cq",
+                "name": "Pussy Island",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0TzuVPqGnsNQwOo5d7J6Cq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647350
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1k6WsTZsecRO2alBwDGiuB",
+          "name": "Toxisch",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-06-24",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fce0f939b1815ad83265ea6d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1k6WsTZsecRO2alBwDGiuB",
+          "tracklist": {
+            "id": "1k6WsTZsecRO2alBwDGiuB",
+            "name": "Toxisch",
+            "release_date": "2022-06-24",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fce0f939b1815ad83265ea6d",
+            "label": "2022 Saliou",
+            "spotify_url": "https://open.spotify.com/album/1k6WsTZsecRO2alBwDGiuB",
+            "tracks": [
+              {
+                "id": "45AZCMrMtGQ98OlgpbNngV",
+                "name": "Toxisch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/45AZCMrMtGQ98OlgpbNngV"
+              },
+              {
+                "id": "6rkU2PwznQHh9Eq3uJEjn7",
+                "name": "Jiggy Flow",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6rkU2PwznQHh9Eq3uJEjn7"
+              },
+              {
+                "id": "0MZveeZbZVrmdUDbiBi1K3",
+                "name": "Knock Knock",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0MZveeZbZVrmdUDbiBi1K3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647937
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "44Gau5oRrdufgsD2TyyIIM",
+          "name": "Jiggy Flow",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-05-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aca66810c3fe5f0ccd414ce9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/44Gau5oRrdufgsD2TyyIIM",
+          "tracklist": {
+            "id": "44Gau5oRrdufgsD2TyyIIM",
+            "name": "Jiggy Flow",
+            "release_date": "2022-05-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aca66810c3fe5f0ccd414ce9",
+            "label": "2022 Saliou",
+            "spotify_url": "https://open.spotify.com/album/44Gau5oRrdufgsD2TyyIIM",
+            "tracks": [
+              {
+                "id": "4j1KwHi6iYE2r7NVKtkgei",
+                "name": "Jiggy Flow",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4j1KwHi6iYE2r7NVKtkgei"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647988
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4QQzKW1wklpPaXQlJhnoOP",
+          "name": "Knock Knock",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-04-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ce36e925002681952a3cd1b3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4QQzKW1wklpPaXQlJhnoOP",
+          "tracklist": {
+            "id": "4QQzKW1wklpPaXQlJhnoOP",
+            "name": "Knock Knock",
+            "release_date": "2022-04-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ce36e925002681952a3cd1b3",
+            "label": "2022 Saliou",
+            "spotify_url": "https://open.spotify.com/album/4QQzKW1wklpPaXQlJhnoOP",
+            "tracks": [
+              {
+                "id": "6rg0Wr6PKsp1oAH5aaebHd",
+                "name": "Knock Knock",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6rg0Wr6PKsp1oAH5aaebHd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647941
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "complete",
+      "status": "complete",
+      "artist": {
+        "id": "0IVTMmy722V3uUa9dqIHnY",
+        "name": "Saliou",
+        "spotify_url": "https://open.spotify.com/artist/0IVTMmy722V3uUa9dqIHnY",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb28633ec1100537e62da1100e",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 4,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T14:53:33.019Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:53:23.426Z"
+  "updatedAt": "2026-12-25T14:53:33.019Z"
 }
