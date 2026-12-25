@@ -45901,7 +45901,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3yVqQzmYx6QoaZac1rjJgL",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / TRANCE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "25Jy349Z28BwGSpASY0rwC",
@@ -45925,7 +45926,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/25Jy349Z28BwGSpASY0rwC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Overnight: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3uxhPQw6gcLX2HnvvKnEDv",
@@ -45944,8 +45946,202 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27334791bcbfa364011c91c1e06",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3uxhPQw6gcLX2HnvvKnEDv",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "3uxhPQw6gcLX2HnvvKnEDv",
+            "name": "WEISSWEIN & HEARTBREAKS",
+            "release_date": "2020-09-18",
+            "total_tracks": 13,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27334791bcbfa364011c91c1e06",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/3uxhPQw6gcLX2HnvvKnEDv",
+            "tracks": [
+              {
+                "id": "75GC36acD4L0gtJGlZ95xh",
+                "name": "1+1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/75GC36acD4L0gtJGlZ95xh"
+              },
+              {
+                "id": "27rZiyGXoqfeEB4tycQTf4",
+                "name": "WEISSWEIN INTERLUDE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/27rZiyGXoqfeEB4tycQTf4"
+              },
+              {
+                "id": "7LWPWMgF1JVySPVNZPVwFY",
+                "name": "CHROME HEARTS",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7LWPWMgF1JVySPVNZPVwFY"
+              },
+              {
+                "id": "4Bl0Cz2WDVUey38VxFXa48",
+                "name": "PHANTOM (feat. Summer Cem)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Bl0Cz2WDVUey38VxFXa48"
+              },
+              {
+                "id": "7LguWclBCZrpeiViOBZ0hW",
+                "name": "WO DU?",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7LguWclBCZrpeiViOBZ0hW"
+              },
+              {
+                "id": "1z9hQ3NSozD7je6xyoruub",
+                "name": "BAD",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1z9hQ3NSozD7je6xyoruub"
+              },
+              {
+                "id": "4rN5fs60mui4nKGkTUV5tK",
+                "name": "EXCEL",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4rN5fs60mui4nKGkTUV5tK"
+              },
+              {
+                "id": "3rmNhCQ3XE5Jbq7F89EwY7",
+                "name": "AFTERSHOW",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3rmNhCQ3XE5Jbq7F89EwY7"
+              },
+              {
+                "id": "0YcjmtwJkE06Mo4lgvDYcm",
+                "name": "SANDMANN",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0YcjmtwJkE06Mo4lgvDYcm"
+              },
+              {
+                "id": "7msMivvRgAnbTqZanIujkt",
+                "name": "HEARTBREAK INTERLUDE",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7msMivvRgAnbTqZanIujkt"
+              },
+              {
+                "id": "5WFsl2cJ1g7EDvsCisnAl0",
+                "name": "MY LITTLE SUNSHINE",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5WFsl2cJ1g7EDvsCisnAl0"
+              },
+              {
+                "id": "2gyyx1wfcMO8TdZZxinstu",
+                "name": "FRAU VON WELT / NO CAP",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gyyx1wfcMO8TdZZxinstu"
+              },
+              {
+                "id": "7erVxseF7CL36jg1Fr2a0k",
+                "name": "WEISSWEIN & HEARTBREAKS",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7erVxseF7CL36jg1Fr2a0k"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116477347
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5lFYrEJiNHgmkIXnkb9R5q",
@@ -45969,7 +46165,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5lFYrEJiNHgmkIXnkb9R5q",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6ZsKgtfnTjMANi6fB0ceIq",
@@ -45989,7 +46186,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6ZsKgtfnTjMANi6fB0ceIq",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / CHROME HEARTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2kEsvad9dq9ACRlv41LhOG",
@@ -46627,7 +46825,11 @@
         "Tracklist DOLLARS & ISYANS (feat. Scorpion Gang): Reezy / DOLLARS & ISYANS (feat. Scorpion Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist NOCH EINMAL: Reezy / NOCH EINMAL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist MANCHESTER: Reezy / MANCHESTER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Trap Billie Jean: Reezy / Trap Billie Jean: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Trap Billie Jean: Reezy / Trap Billie Jean: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TRANCE: Reezy / TRANCE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Overnight: Reezy / Overnight: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BAD: Reezy / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist CHROME HEARTS: Reezy / CHROME HEARTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46643,5 +46845,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:33.538Z"
+  "updatedAt": "2026-12-25T16:08:41.826Z"
 }
