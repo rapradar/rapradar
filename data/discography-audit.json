@@ -15441,18 +15441,145 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "Chris Brown",
+          "releaseDate": "2005-11-29",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "source_cross_checked",
+          "sourceUrls": [
+            "https://www.allmusic.com/album/r801585",
+            "https://musicbrainz.org/artist/c234fa42-e6a6-443e-937e-2f4b073538a3"
+          ],
+          "notes": "US-Erstveröffentlichung 29.11.2005; 16-Track-Ausgabe anhand AllMusic Tracklist geprüft. Spotify-Edition/Album-ID und Varianten der Tracknamen noch offen; nicht als final verifiziert markieren.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Intro",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Run It!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Yo (Excuse Me Miss)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Young Love",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Gimme That",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Ya Man Ain't Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Winner",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Ain't No Way (You Won't Love Me)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "What's My Name",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Is This Love?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Poppin'",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Just Fine",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Say Goodbye",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Run It! (Remix)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Thank You",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Untitled Track",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 8,
+        "albumCount": 9,
         "epCount": 0,
-        "albumTrackCount": 203,
+        "albumTrackCount": 219,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 203
+        "tracksWithoutKworb": 219
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
