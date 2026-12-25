@@ -197,6 +197,15 @@ function initSongTournament(core){
   });
   await Promise.all(workers);return output;
  }
+ async function stGetPublishedKworbRows(artist){
+  try{
+   const response=await fetch("./data/published-spotify-catalog.json",{cache:"no-store"});
+   if(!response.ok)return [];
+   const published=await response.json();
+   const entry=(published.artists||[]).find(x=>String(x.name||"").toLowerCase()===String(artist).toLowerCase());
+   return Array.isArray(entry?.kworbCatalog)?entry.kworbCatalog:[];
+  }catch(_){return [];}
+ }
  async function stLoadArtistTournamentCatalog(artist,includeSingles){
   const cacheKey="rr-song-tournament-catalog-v4:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
   try{
@@ -204,7 +213,15 @@ function initSongTournament(core){
    if(cached?.albums?.length&&cached.complete!==false&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:true};
   }catch(_){}
   const artistIdStored=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
-  const data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(artistIdStored?"&artistId="+encodeURIComponent(artistIdStored):""));
+  let data;
+  try{data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(artistIdStored?"&artistId="+encodeURIComponent(artistIdStored):""));}
+  catch(error){
+   const rows=await stGetPublishedKworbRows(artist);
+   if(!rows.length)throw error;
+   const fallback=[{id:"kworb-extra-"+artist,name:"Weitere Kworb-Songs",artist,release_date:"",image:"",album_type:"kworb",rr_type:"Kworb-Trackpool",tracks:rows.map(row=>({id:String(row.spotifyTrackId),name:row.title,artists:[],album:"Weitere Kworb-Songs",kworb:row,isKworb:true}))}];
+   try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:false,albums:fallback}));}catch(_){}
+   return {albums:fallback,complete:false};
+  }
   const artistId=String(data.artist?.id||artistIdStored||"");
   const eligible=(data.items||[]).filter(item=>{
    const type=String(item.album_type||"").toLowerCase(),credit=String(item.rr_type||"").toLowerCase();
@@ -241,25 +258,19 @@ function initSongTournament(core){
   // Merge every exact Spotify track ID from the published Kworb snapshot.
   // Tracks already present in an album or verified feature release stay there;
   // only genuinely unassigned Kworb rows enter this supplementary game bucket.
-  try{
-   const response=await fetch("./data/published-spotify-catalog.json",{cache:"no-store"});
-   if(response.ok){
-    const published=await response.json();
-    const entry=(published.artists||[]).find(x=>String(x.name||"").toLowerCase()===String(artist).toLowerCase());
-    const knownIds=new Set(albums.flatMap(album=>(album.tracks||[]).map(track=>String(track.id))));
-    const extras=(entry?.kworbCatalog||[]).filter(row=>row.spotifyTrackId&&!knownIds.has(String(row.spotifyTrackId)));
-    if(extras.length)albums.push({
-     id:"kworb-extra-"+artist,
-     name:"Weitere Kworb-Songs",
-     artist,
-     release_date:"",
-     image:"",
-     album_type:"kworb",
-     rr_type:"Kworb-Trackpool",
-     tracks:extras.map(row=>({id:String(row.spotifyTrackId),name:row.title,artists:[],album:"Weitere Kworb-Songs",kworb:row,isKworb:true}))
-    });
-   }
-  }catch(_){}
+  const staticKworbRows=await stGetPublishedKworbRows(artist);
+  const knownIds=new Set(albums.flatMap(album=>(album.tracks||[]).map(track=>String(track.id))));
+  const extras=staticKworbRows.filter(row=>row.spotifyTrackId&&!knownIds.has(String(row.spotifyTrackId)));
+  if(extras.length)albums.push({
+   id:"kworb-extra-"+artist,
+   name:"Weitere Kworb-Songs",
+   artist,
+   release_date:"",
+   image:"",
+   album_type:"kworb",
+   rr_type:"Kworb-Trackpool",
+   tracks:extras.map(row=>({id:String(row.spotifyTrackId),name:row.title,artists:[],album:"Weitere Kworb-Songs",kworb:row,isKworb:true}))
+  });
   albums.sort((a,b)=>String(b.release_date).localeCompare(String(a.release_date))||a.name.localeCompare(b.name));
   const complete=data.catalog_complete!==false&&releaseFailures===0&&featureFailures===0;
   try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:complete,albums:albums}));}catch(_){}
