@@ -15,7 +15,16 @@ for (const artist of ledger.artists) {
     assert.deepEqual(positions, positions.map((_, i) => i + 1), artist.name + " / " + release.title + ": track order");
     for (const track of release.tracks) {
       assert.ok(track.title, artist.name + ": blank track title");
-      assert.equal(track.kworbStreams, null, "Unverified streams must remain null, never estimated.");
+      if (track.kworbStreams !== null) {
+        assert.ok(Number.isInteger(track.kworbStreams) && track.kworbStreams >= 0, artist.name + " / " + release.title + ": Kworb streams must be a non-negative integer");
+        assert.equal(track.kworbStatus, "matched_exact_title", artist.name + " / " + release.title + ": streamed tracks need an exact-title match");
+        assert.ok(track.kworbSourceUrl && track.kworbSnapshotDate, artist.name + " / " + release.title + ": streamed tracks need a source and snapshot date");
+      }
+      if (track.spotifyTrackId) {
+        assert.match(track.spotifyTrackId, /^[A-Za-z0-9]{22}$/, artist.name + " / " + release.title + ": invalid Spotify track ID");
+        assert.equal(track.spotifyTrackUrl, "https://open.spotify.com/track/" + track.spotifyTrackId);
+        assert.ok(track.spotifyIdStatus, artist.name + " / " + release.title + ": Spotify ID needs verification status");
+      }
     }
   }
 }
