@@ -9520,10 +9520,59 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "3Wxidvy1joh0HaRNyvpIdb",
+          "name": "Dorian",
+          "spotify_url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 1,
+        "albums": [
+          {
+            "id": "22slJwWE4RkTmJXz8LIJNA",
+            "name": "ICON 6 - EP 21 - Duetti",
+            "release_date": "2025-04-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b27345d06aa0df551c3b11004ab2",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/22slJwWE4RkTmJXz8LIJNA",
+            "tracks": [
+              {
+                "id": "1fcHxYGjq7l6C8ugKHgJa8",
+                "name": "Scusa",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-04-25",
+                "spotify_url": "https://open.spotify.com/track/1fcHxYGjq7l6C8ugKHgJa8"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148633505,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "3Wxidvy1joh0HaRNyvpIdb",
         "name": "Dorian",
@@ -9535,8 +9584,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 4,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:52:27.050Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:52:27.050Z",
+      "retrievedAt": "2026-12-25T16:10:06.241Z"
     },
     {
       "name": "Jamin",
@@ -47740,5 +47790,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:04.569Z"
+  "updatedAt": "2026-12-25T16:10:06.241Z"
 }
