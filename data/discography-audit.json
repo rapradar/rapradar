@@ -4721,8 +4721,8 @@
         {
           "title": "Tage vor 2000",
           "releaseDate": "2023-12-21",
-          "spotifyAlbumId": null,
-          "spotifyAlbumUrl": null,
+          "spotifyAlbumId": "2sc27jZbMMb8XdwKiZj9Jk",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2sc27jZbMMb8XdwKiZj9Jk",
           "type": "ep",
           "tracklistStatus": "cross_checked",
           "trackCount": 5,
@@ -4730,43 +4730,74 @@
             {
               "position": 1,
               "title": "Erster Song",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "02VNbURaEjAUZ8L5BlfiXl",
+              "kworbStreams": 22841447,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/02VNbURaEjAUZ8L5BlfiXl",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-12-22",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
             },
             {
               "position": 2,
               "title": "Airberlin",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "5422qkk67RSNZizub4XkDX",
+              "kworbStreams": 35003737,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/5422qkk67RSNZizub4XkDX",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-12-22",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
             },
             {
               "position": 3,
               "title": "Japan Trikot",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "5mWE8pOupdE0ihG3UZt440",
+              "kworbStreams": 23155062,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/5mWE8pOupdE0ihG3UZt440",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-12-22",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
             },
             {
               "position": 4,
               "title": "draußen essen spät schlafen 💤",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "5I9vAmNTBXXWBtKmjnBSGS",
+              "kworbStreams": 58760936,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/5I9vAmNTBXXWBtKmjnBSGS",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-12-22",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
             },
             {
               "position": 5,
               "title": "Superjung",
-              "spotifyTrackId": null,
-              "kworbStreams": null,
-              "kworbStatus": "not_matched"
+              "spotifyTrackId": "0oiMjyVhxLyfh4IfaC8pOq",
+              "kworbStreams": 15237821,
+              "kworbStatus": "matched_exact_title",
+              "spotifyTrackUrl": "https://open.spotify.com/track/0oiMjyVhxLyfh4IfaC8pOq",
+              "spotifyIdStatus": "verified_kworb_spotify_link",
+              "kworbSnapshotDate": "2026-12-22",
+              "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
             }
           ],
           "sourceUrls": [
-            "https://www.chartoo.de/apple-music/album/1721869304-tage-vor-2000-ep"
+            "https://www.chartoo.de/apple-music/album/1721869304-tage-vor-2000-ep",
+            "https://music.amazon.de/albums/B0CQK6SVTJ",
+            "https://umg.lnk.to/TAGEVOR2000",
+            "https://open.spotify.com/album/2sc27jZbMMb8XdwKiZj9Jk",
+            "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
           ],
-          "notes": "5-track order and release date from Apple Music listing."
+          "notes": "5-track order and release date from Apple Music listing. 5-Track-Reihenfolge mit Apple Music, Amazon Music und Universal-Link gegengeprüft; Spotify-Album-ID ergänzt. Alle 5 Spotify-Track-IDs und Kworb-Snapshotwerte (22.12.2026) zugeordnet.",
+          "coverArtStatus": "spotify_album_artwork_available",
+          "coverArtSourceUrl": "https://open.spotify.com/album/2sc27jZbMMb8XdwKiZj9Jk",
+          "tracklistVerificationSources": [
+            "https://www.chartoo.de/apple-music/album/1721869304-tage-vor-2000-ep",
+            "https://music.amazon.de/albums/B0CQK6SVTJ",
+            "https://umg.lnk.to/TAGEVOR2000"
+          ]
         }
       ],
       "standaloneSingles": [],
