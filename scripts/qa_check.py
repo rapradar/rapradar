@@ -55,6 +55,10 @@ require("tracklists_incomplete" in worker and "Spotify appears_on + Album-Trackl
 require("Keine Streamingdaten verfügbar" in html and "Tracks haben exakte Kworb-Streamingdaten" in html,
         "album tracklists must explicitly label tracks without stream data")
 
+require("Tracklist nicht abrufbar" in worker and "tracklist_available: false" in worker,
+        "appears_on releases must remain visible when Spotify tracklists are temporarily unavailable")
+require("Feature-Tracks" in html,
+        "feature release cards must show verified feature track counts or an unavailable status")
 # Cache invalidation and static markup sanity.
 require('CACHE_NAME = "rap-radar-shell-v36"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
