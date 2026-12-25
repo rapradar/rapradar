@@ -2475,8 +2475,7 @@ function addBubble(role,text){
    const line=lines[lineIndex].trim();
    if(/^\x60\x60\x60chart\s*$/i.test(line)){
     let raw="";lineIndex++;
-    while(lineIndex<lines.length&&!/^\x60\x60\x60\s*$/.test(lines[lineIndex])){raw+=lines[lineIndex]+"
-";lineIndex++;}
+    while(lineIndex<lines.length&&!/^\x60\x60\x60\s*$/.test(lines[lineIndex])){raw+=lines[lineIndex]+"\\n";lineIndex++;}
     try{
      const spec=JSON.parse(raw),type=String(spec.type||"bar").toLowerCase(),labels=Array.isArray(spec.labels)?spec.labels:[],series=Array.isArray(spec.series)?spec.series:[];
      const wrap=document.createElement("section");wrap.className="rr-ai-chart";
