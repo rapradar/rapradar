@@ -46622,7 +46622,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1qzngihMunU0NxU7Qz9UZm",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / GEFÜHL FÜR DIE ZEIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "03jdlJNqAqrwf8UWz4lmu7",
@@ -46642,7 +46643,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/03jdlJNqAqrwf8UWz4lmu7",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / PMW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6ApnTGvX6HrkszeyX6X7Da",
@@ -46662,7 +46664,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6ApnTGvX6HrkszeyX6X7Da",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / FRANKFURT CITY BLUES: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "37yQGZtPyAzPrPKQx2W2u9",
@@ -46686,7 +46689,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/37yQGZtPyAzPrPKQx2W2u9",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Chilln (Alles Gold Session): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0A5yIPRbIVICdo1YfZ5V00",
@@ -46714,7 +46718,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0A5yIPRbIVICdo1YfZ5V00",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Chilln: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7F9YMd2T005VpmhOTvrQx8",
@@ -47041,7 +47046,12 @@
         "Tracklist MY LITTLE SUNSHINE: Reezy / MY LITTLE SUNSHINE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist PHANTOM (feat. Summer Cem): Reezy / PHANTOM (feat. Summer Cem): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist 100k: Reezy / 100k: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist PARANOIA2 (feat. Bausa): Reezy / PARANOIA2 (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist PARANOIA2 (feat. Bausa): Reezy / PARANOIA2 (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist GEFÜHL FÜR DIE ZEIT: Reezy / GEFÜHL FÜR DIE ZEIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist PMW: Reezy / PMW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist FRANKFURT CITY BLUES: Reezy / FRANKFURT CITY BLUES: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Chilln (Alles Gold Session): Reezy / Chilln (Alles Gold Session): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Chilln: Reezy / Chilln: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -47057,5 +47067,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:58.495Z"
+  "updatedAt": "2026-12-25T16:09:06.994Z"
 }
