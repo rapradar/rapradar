@@ -31006,7 +31006,3193 @@
       "catalogPages": 6,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:53:46.031Z"
+    },
+    {
+      "name": "Kalim",
+      "spotifyArtistId": "2NJWI8byqTSqDaJRnqJY2z",
+      "releases": [
+        {
+          "id": "71NGJ7RGJIPERoTHhjsKqk",
+          "name": "SIDE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e78cb4732f98f6373771d987",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/71NGJ7RGJIPERoTHhjsKqk",
+          "tracklist": {
+            "id": "71NGJ7RGJIPERoTHhjsKqk",
+            "name": "SIDE",
+            "release_date": "2026-06-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e78cb4732f98f6373771d987",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/71NGJ7RGJIPERoTHhjsKqk",
+            "tracks": [
+              {
+                "id": "7JI7il1hNmYjrgB0VkNTrm",
+                "name": "SIDE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7JI7il1hNmYjrgB0VkNTrm"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148657591
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Pq01qFHX4P3jxzgoPhKsB",
+          "name": "on me 2",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3iFa38c2Ig6kXLVx5Yl1YD",
+              "name": "zara"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731095e9ed797ac86dc4b3ce1f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Pq01qFHX4P3jxzgoPhKsB",
+          "tracklist": {
+            "id": "4Pq01qFHX4P3jxzgoPhKsB",
+            "name": "on me 2",
+            "release_date": "2026-05-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3iFa38c2Ig6kXLVx5Yl1YD",
+                "name": "zara"
+              },
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731095e9ed797ac86dc4b3ce1f",
+            "label": "zara",
+            "spotify_url": "https://open.spotify.com/album/4Pq01qFHX4P3jxzgoPhKsB",
+            "tracks": [
+              {
+                "id": "1YElVJdLkGdfGXkCy6hEmJ",
+                "name": "on me 2",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3iFa38c2Ig6kXLVx5Yl1YD",
+                    "name": "zara"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1YElVJdLkGdfGXkCy6hEmJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148657621
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "79TurwocW6el6KpUjPWXP4",
+          "name": "Vollmond",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NKelK5LrcVeYoDdEBVhmm",
+              "name": "Karamel19"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d65d26f446cca388ae03787",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/79TurwocW6el6KpUjPWXP4",
+          "tracklist": {
+            "id": "79TurwocW6el6KpUjPWXP4",
+            "name": "Vollmond",
+            "release_date": "2026-04-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NKelK5LrcVeYoDdEBVhmm",
+                "name": "Karamel19"
+              },
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733d65d26f446cca388ae03787",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/79TurwocW6el6KpUjPWXP4",
+            "tracks": [
+              {
+                "id": "4fhdDvhQf6q7G5cCgT3amE",
+                "name": "Vollmond",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NKelK5LrcVeYoDdEBVhmm",
+                    "name": "Karamel19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4fhdDvhQf6q7G5cCgT3amE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148657607
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4MQpafNCyTvueXARtmL08F",
+          "name": "FREE GAME",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273366a1ab5d8a4600965ccc426",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4MQpafNCyTvueXARtmL08F",
+          "tracklist": {
+            "id": "4MQpafNCyTvueXARtmL08F",
+            "name": "FREE GAME",
+            "release_date": "2026-02-06",
+            "total_tracks": 13,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273366a1ab5d8a4600965ccc426",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/4MQpafNCyTvueXARtmL08F",
+            "tracks": [
+              {
+                "id": "3hkmn032ZiBNIysQ4JEBZS",
+                "name": "FREE SPEECH 2",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3hkmn032ZiBNIysQ4JEBZS"
+              },
+              {
+                "id": "2m7RKq3SDetGgMSQ60ok83",
+                "name": "FENTA FREESTYLE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2m7RKq3SDetGgMSQ60ok83"
+              },
+              {
+                "id": "5oJuFfskVaZ9JAV69qkgM0",
+                "name": "ADDICT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oJuFfskVaZ9JAV69qkgM0"
+              },
+              {
+                "id": "1FF9y3rbbgjzTiueSBgwYQ",
+                "name": "SHOW OFF",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4LwRgSkj7AJJTKLnEaHjMv",
+                    "name": "Lucio101"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1FF9y3rbbgjzTiueSBgwYQ"
+              },
+              {
+                "id": "15GNn1rR8yjQhnBU8cKE5C",
+                "name": "PRESTOS",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/15GNn1rR8yjQhnBU8cKE5C"
+              },
+              {
+                "id": "1sdai7B2sCZZo9CcBRZRHf",
+                "name": "DND",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4Gbk6ozXSv4YT3PqQyY7EZ",
+                    "name": "nocashfromparents"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1sdai7B2sCZZo9CcBRZRHf"
+              },
+              {
+                "id": "6vfx03C5p9WTRjfGspqa4P",
+                "name": "PARTY & BULLSHIT",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6vfx03C5p9WTRjfGspqa4P"
+              },
+              {
+                "id": "293hPN4M75xYn2hBVrteYJ",
+                "name": "RAUCH",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/293hPN4M75xYn2hBVrteYJ"
+              },
+              {
+                "id": "4it3CuXWjvLyqF0cTBPA9F",
+                "name": "TOUCH YOUR TOES",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4it3CuXWjvLyqF0cTBPA9F"
+              },
+              {
+                "id": "6grHWeIJLodUlkeuQUYNXA",
+                "name": "WOODS",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6grHWeIJLodUlkeuQUYNXA"
+              },
+              {
+                "id": "09pszmh1wWjMADVYzIWW3D",
+                "name": "8. STOCK",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5PIdjtNMwJgYituTP77U3X",
+                    "name": "Nate57"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09pszmh1wWjMADVYzIWW3D"
+              },
+              {
+                "id": "6U2GWz0ZenwOdaUDr2e6dO",
+                "name": "TURBO S",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6U2GWz0ZenwOdaUDr2e6dO"
+              },
+              {
+                "id": "0880otyUw6dnyCASm3Z4Gu",
+                "name": "ALTE GEISTER",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0880otyUw6dnyCASm3Z4Gu"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658237
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3tVv5NP7SfJ3H1npsimASW",
+          "name": "PARTY & BULLSHIT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737561334789ff84a24f90b0e0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3tVv5NP7SfJ3H1npsimASW",
+          "tracklist": {
+            "id": "3tVv5NP7SfJ3H1npsimASW",
+            "name": "PARTY & BULLSHIT",
+            "release_date": "2026-02-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                "name": "Nizi19"
+              },
+              {
+                "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                "name": "CANEY030"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737561334789ff84a24f90b0e0",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/3tVv5NP7SfJ3H1npsimASW",
+            "tracks": [
+              {
+                "id": "59LSMLIOjtzyxs1tehiJT8",
+                "name": "PARTY & BULLSHIT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/59LSMLIOjtzyxs1tehiJT8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658118
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5VG4LjCJCXQORZKYEywWHl",
+          "name": "TOUCH YOUR TOES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c3aa1cfb18ee127fec99e6c9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5VG4LjCJCXQORZKYEywWHl",
+          "tracklist": {
+            "id": "5VG4LjCJCXQORZKYEywWHl",
+            "name": "TOUCH YOUR TOES",
+            "release_date": "2026-02-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c3aa1cfb18ee127fec99e6c9",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/5VG4LjCJCXQORZKYEywWHl",
+            "tracks": [
+              {
+                "id": "2Px4PJW8yDiGwy0Fly567u",
+                "name": "TOUCH YOUR TOES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Px4PJW8yDiGwy0Fly567u"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658155
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2DHoeDgdGM2Q9uC4uO8Gp5",
+          "name": "8. STOCK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "5PIdjtNMwJgYituTP77U3X",
+              "name": "Nate57"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f6fb9e5bbca310d189388f36",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2DHoeDgdGM2Q9uC4uO8Gp5",
+          "tracklist": {
+            "id": "2DHoeDgdGM2Q9uC4uO8Gp5",
+            "name": "8. STOCK",
+            "release_date": "2026-01-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "5PIdjtNMwJgYituTP77U3X",
+                "name": "Nate57"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f6fb9e5bbca310d189388f36",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/2DHoeDgdGM2Q9uC4uO8Gp5",
+            "tracks": [
+              {
+                "id": "5qFGKlwadQhEFNoicdQ5rP",
+                "name": "8. STOCK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5PIdjtNMwJgYituTP77U3X",
+                    "name": "Nate57"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5qFGKlwadQhEFNoicdQ5rP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658762
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "67ibF7qX35qmIHFORKjYPC",
+          "name": "ADDICT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d7946cd78bbde70abe1b80a4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/67ibF7qX35qmIHFORKjYPC",
+          "tracklist": {
+            "id": "67ibF7qX35qmIHFORKjYPC",
+            "name": "ADDICT",
+            "release_date": "2026-01-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d7946cd78bbde70abe1b80a4",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/67ibF7qX35qmIHFORKjYPC",
+            "tracks": [
+              {
+                "id": "7cywSwN3mwEYT7VdazsI97",
+                "name": "ADDICT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7cywSwN3mwEYT7VdazsI97"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658740
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0var5gmbv4MkETEZqDDzzt",
+          "name": "WOODS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27321f3ac28cb49de89cccbd1a9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0var5gmbv4MkETEZqDDzzt",
+          "tracklist": {
+            "id": "0var5gmbv4MkETEZqDDzzt",
+            "name": "WOODS",
+            "release_date": "2026-01-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27321f3ac28cb49de89cccbd1a9",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/0var5gmbv4MkETEZqDDzzt",
+            "tracks": [
+              {
+                "id": "1BxxNWBw4Sf53DJB6uTkSF",
+                "name": "WOODS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1BxxNWBw4Sf53DJB6uTkSF"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658930
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2K58HeHNwX6wsHrbgumlWv",
+          "name": "RAUCH",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733fe83e29ce944a4f3b25c2ee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2K58HeHNwX6wsHrbgumlWv",
+          "tracklist": {
+            "id": "2K58HeHNwX6wsHrbgumlWv",
+            "name": "RAUCH",
+            "release_date": "2025-12-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733fe83e29ce944a4f3b25c2ee",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/2K58HeHNwX6wsHrbgumlWv",
+            "tracks": [
+              {
+                "id": "54hLXHFtrWb9ModG5BrS4V",
+                "name": "RAUCH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/54hLXHFtrWb9ModG5BrS4V"
+              },
+              {
+                "id": "0OqoeY7sJCQ49w8cdpcNOE",
+                "name": "PRESTOS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0OqoeY7sJCQ49w8cdpcNOE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659528
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7geCAR9bdLVguSb6j2E3VG",
+          "name": "Endboss",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2rvWk3JxE7hO34AvHdz4BE",
+              "name": "THREESHOTS"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+              "name": "Soufian"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ed241ac7e0a3872b149edd3b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7geCAR9bdLVguSb6j2E3VG",
+          "tracklist": {
+            "id": "7geCAR9bdLVguSb6j2E3VG",
+            "name": "Endboss",
+            "release_date": "2025-12-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2rvWk3JxE7hO34AvHdz4BE",
+                "name": "THREESHOTS"
+              },
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                "name": "Soufian"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ed241ac7e0a3872b149edd3b",
+            "label": "Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/7geCAR9bdLVguSb6j2E3VG",
+            "tracks": [
+              {
+                "id": "4MZnpKTIgjXB8kADlaeML9",
+                "name": "Endboss",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2rvWk3JxE7hO34AvHdz4BE",
+                    "name": "THREESHOTS"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4MZnpKTIgjXB8kADlaeML9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659514
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0jfgO2NNDklWzY8duY2eS6",
+          "name": "Suicide",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2rvWk3JxE7hO34AvHdz4BE",
+              "name": "THREESHOTS"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "3wuA3QZh6k6Vz9XQmVes4B",
+              "name": "Yuyu19"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a51be4c33ab3155f1ec2dbfb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0jfgO2NNDklWzY8duY2eS6",
+          "tracklist": {
+            "id": "0jfgO2NNDklWzY8duY2eS6",
+            "name": "Suicide",
+            "release_date": "2025-12-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2rvWk3JxE7hO34AvHdz4BE",
+                "name": "THREESHOTS"
+              },
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                "name": "Nizi19"
+              },
+              {
+                "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                "name": "Yuyu19"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a51be4c33ab3155f1ec2dbfb",
+            "label": "Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0jfgO2NNDklWzY8duY2eS6",
+            "tracks": [
+              {
+                "id": "7FWz0lQEakitkgyxS6L9SR",
+                "name": "Suicide",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2rvWk3JxE7hO34AvHdz4BE",
+                    "name": "THREESHOTS"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7FWz0lQEakitkgyxS6L9SR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659520
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1JdiGXUh7IHYotJmddwT2q",
+          "name": "PRESTOS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-21",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734266e3d204445cb6f453d7ec",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1JdiGXUh7IHYotJmddwT2q",
+          "tracklist": {
+            "id": "1JdiGXUh7IHYotJmddwT2q",
+            "name": "PRESTOS",
+            "release_date": "2025-11-21",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734266e3d204445cb6f453d7ec",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/1JdiGXUh7IHYotJmddwT2q",
+            "tracks": [
+              {
+                "id": "7clOJqbTAsoz5pRzv1uXjk",
+                "name": "PRESTOS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7clOJqbTAsoz5pRzv1uXjk"
+              },
+              {
+                "id": "1azDG0qxYbE5pdrSCwI8HL",
+                "name": "SHOW OFF",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4LwRgSkj7AJJTKLnEaHjMv",
+                    "name": "Lucio101"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1azDG0qxYbE5pdrSCwI8HL"
+              },
+              {
+                "id": "7lR93SJa656kJzg7uAvxRq",
+                "name": "DND",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4Gbk6ozXSv4YT3PqQyY7EZ",
+                    "name": "nocashfromparents"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7lR93SJa656kJzg7uAvxRq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660107
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5zn914k4HY8h1nnfe9DWKm",
+          "name": "Dumm",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2rvWk3JxE7hO34AvHdz4BE",
+              "name": "THREESHOTS"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c5f2ea5ce972709d5f6dd6ba",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5zn914k4HY8h1nnfe9DWKm",
+          "tracklist": {
+            "id": "5zn914k4HY8h1nnfe9DWKm",
+            "name": "Dumm",
+            "release_date": "2025-11-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2rvWk3JxE7hO34AvHdz4BE",
+                "name": "THREESHOTS"
+              },
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c5f2ea5ce972709d5f6dd6ba",
+            "label": "Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/5zn914k4HY8h1nnfe9DWKm",
+            "tracks": [
+              {
+                "id": "0odu4Cg4P1xoD8brLF7CyN",
+                "name": "Dumm",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2rvWk3JxE7hO34AvHdz4BE",
+                    "name": "THREESHOTS"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0odu4Cg4P1xoD8brLF7CyN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660056
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7sP9hIkyCfuA963DXiqLZS",
+          "name": "SHOW OFF",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-24",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "4LwRgSkj7AJJTKLnEaHjMv",
+              "name": "Lucio101"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273af8b8ed06f63fe32b7b54063",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7sP9hIkyCfuA963DXiqLZS",
+          "tracklist": {
+            "id": "7sP9hIkyCfuA963DXiqLZS",
+            "name": "SHOW OFF",
+            "release_date": "2025-10-24",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "4LwRgSkj7AJJTKLnEaHjMv",
+                "name": "Lucio101"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273af8b8ed06f63fe32b7b54063",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/7sP9hIkyCfuA963DXiqLZS",
+            "tracks": [
+              {
+                "id": "3RgZjvjmdlSQHFH3SEZ0Cs",
+                "name": "SHOW OFF",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4LwRgSkj7AJJTKLnEaHjMv",
+                    "name": "Lucio101"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3RgZjvjmdlSQHFH3SEZ0Cs"
+              },
+              {
+                "id": "7KUFcJ4y1ZpIb6FeLtORND",
+                "name": "DND",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4Gbk6ozXSv4YT3PqQyY7EZ",
+                    "name": "nocashfromparents"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7KUFcJ4y1ZpIb6FeLtORND"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660044
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "13ihDL0H3chwZOx2ErQ5tb",
+          "name": "WAS KANN ICH DAFÜR?",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-19",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e43ddadb4360e5542d79a995",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/13ihDL0H3chwZOx2ErQ5tb",
+          "tracklist": {
+            "id": "13ihDL0H3chwZOx2ErQ5tb",
+            "name": "WAS KANN ICH DAFÜR?",
+            "release_date": "2025-09-19",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e43ddadb4360e5542d79a995",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/13ihDL0H3chwZOx2ErQ5tb",
+            "tracks": [
+              {
+                "id": "5dPu64hekqaBseORma2jxk",
+                "name": "WAS KANN ICH DAFÜR?",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dPu64hekqaBseORma2jxk"
+              },
+              {
+                "id": "69QkCcdx79aiZezJaJ1Ntw",
+                "name": "DND",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4Gbk6ozXSv4YT3PqQyY7EZ",
+                    "name": "nocashfromparents"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/69QkCcdx79aiZezJaJ1Ntw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660623
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7rkOYL5h8F7YwUxK3UR3Zk",
+          "name": "DANGEROUS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-05",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737e3fe960add58d96373cea68",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7rkOYL5h8F7YwUxK3UR3Zk",
+          "tracklist": {
+            "id": "7rkOYL5h8F7YwUxK3UR3Zk",
+            "name": "DANGEROUS",
+            "release_date": "2025-09-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              },
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737e3fe960add58d96373cea68",
+            "label": "GOLD LEAGUE/OG Scrpngang GmbH",
+            "spotify_url": "https://open.spotify.com/album/7rkOYL5h8F7YwUxK3UR3Zk",
+            "tracks": [
+              {
+                "id": "4HW6FIovTu45BgiV4Ex9tG",
+                "name": "DANGEROUS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4HW6FIovTu45BgiV4Ex9tG"
+              },
+              {
+                "id": "6IziIXlTyuziHlg4p5QGMB",
+                "name": "DON'T JUDGE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IziIXlTyuziHlg4p5QGMB"
+              },
+              {
+                "id": "4z3ZTCbVT1ZGCtwkTWeYaq",
+                "name": "KHEDIRA 2014",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4z3ZTCbVT1ZGCtwkTWeYaq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660686
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2oCNlevhggqSezUWPe3lI1",
+          "name": "DND",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-22",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bd9fb445f9c423519220c075",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2oCNlevhggqSezUWPe3lI1",
+          "tracklist": {
+            "id": "2oCNlevhggqSezUWPe3lI1",
+            "name": "DND",
+            "release_date": "2025-08-22",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bd9fb445f9c423519220c075",
+            "label": "KALIM / GROOVE ATTACK / BELIEVE ARTIST SERVICES",
+            "spotify_url": "https://open.spotify.com/album/2oCNlevhggqSezUWPe3lI1",
+            "tracks": [
+              {
+                "id": "1gaYoY58vho96I7PKkoPhF",
+                "name": "DND",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4Gbk6ozXSv4YT3PqQyY7EZ",
+                    "name": "nocashfromparents"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1gaYoY58vho96I7PKkoPhF"
+              },
+              {
+                "id": "6XYnsvDePH1ipdfgKOZ4Zg",
+                "name": "THREESIXTY",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6XYnsvDePH1ipdfgKOZ4Zg"
+              },
+              {
+                "id": "0E2qiHOrGsJG8N80d56mNd",
+                "name": "LINEA ROSSA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0E2qiHOrGsJG8N80d56mNd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660630
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "08UxOamLMZMoSF0qpGu7Te",
+          "name": "100 Schuss",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-15",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "3wuA3QZh6k6Vz9XQmVes4B",
+              "name": "Yuyu19"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732643c7a75eb5beb633bf6e65",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/08UxOamLMZMoSF0qpGu7Te",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / 100 Schuss: HTTP 429"
+        },
+        {
+          "id": "3gaUmAg4wUA7znwsVLyWEl",
+          "name": "Von vorn",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27362a99090c2aa2007322fd38f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3gaUmAg4wUA7znwsVLyWEl",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Von vorn: HTTP 429"
+        },
+        {
+          "id": "3k1ssfVYXHeNwKGpkd4OVU",
+          "name": "THREESIXTY",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-06-27",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27369e5d685e0ceebb491d70546",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3k1ssfVYXHeNwKGpkd4OVU",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / THREESIXTY: HTTP 429"
+        },
+        {
+          "id": "5IVNiLWEhGGJCmXjAWm3f1",
+          "name": "LINEA ROSSA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27322e1e12d44a10a4ac0f27c1e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5IVNiLWEhGGJCmXjAWm3f1",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / LINEA ROSSA: HTTP 429"
+        },
+        {
+          "id": "32BZEkw7xTwB8zLnsm78ph",
+          "name": "TP",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-01-24",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27363f055231f5211b8afee6813",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/32BZEkw7xTwB8zLnsm78ph",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / TP: HTTP 429"
+        },
+        {
+          "id": "1fq0hKJaz7bic6ekEg0M4N",
+          "name": "RIP HELLMUTH GLOCK",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-12-20",
+          "release_date_precision": "day",
+          "total_tracks": 8,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273144f16e9511799a1f9014979",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1fq0hKJaz7bic6ekEg0M4N",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / RIP HELLMUTH GLOCK: HTTP 429"
+        },
+        {
+          "id": "2sJQuK8BWIRRGYdP81zlGr",
+          "name": "CODEIN COWBOY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "3wuA3QZh6k6Vz9XQmVes4B",
+              "name": "Yuyu19"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736e1999ed9b7b164cef189c98",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2sJQuK8BWIRRGYdP81zlGr",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / CODEIN COWBOY: HTTP 429"
+        },
+        {
+          "id": "5EWzATdhmwTcBLui7YAdhs",
+          "name": "ZORAKI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0RHTQm9f0cO7uay999YTiW",
+              "name": "Lelosa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739d76e1f0c01d64e40fda24d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5EWzATdhmwTcBLui7YAdhs",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / ZORAKI: HTTP 429"
+        },
+        {
+          "id": "6gQYaMCEMIYdjQQsodDr15",
+          "name": "TRAPPERS & DRILLERS PT3",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "3wuA3QZh6k6Vz9XQmVes4B",
+              "name": "Yuyu19"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732d9756a3bc51ff862e4d0084",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6gQYaMCEMIYdjQQsodDr15",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / TRAPPERS & DRILLERS PT3: HTTP 429"
+        },
+        {
+          "id": "6hhNoWPWlSSAx9qKvvYmaw",
+          "name": "TOPG",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-12",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "6vRKWcwC6OphUNy3Ds5O0U",
+              "name": "Atay"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732af27627b2e01f3473e1077d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6hhNoWPWlSSAx9qKvvYmaw",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / TOPG: HTTP 429"
+        },
+        {
+          "id": "4Mx61AlX9bQJsTiZro2IhO",
+          "name": "NUR FÜR MEINE AUGEN",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-11-29",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e86db279eefccfce96b35947",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Mx61AlX9bQJsTiZro2IhO",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / NUR FÜR MEINE AUGEN: HTTP 429"
+        },
+        {
+          "id": "50xSIqjAkOZnbBkiABvmbo",
+          "name": "BIG STEPPER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "5j21TGkrNEAJe3gG9VlS34",
+              "name": "Shindy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b08d5c1db65f1d0fe8dd0d98",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/50xSIqjAkOZnbBkiABvmbo",
+          "tracklist": {
+            "id": "50xSIqjAkOZnbBkiABvmbo",
+            "name": "BIG STEPPER",
+            "release_date": "2024-11-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "5j21TGkrNEAJe3gG9VlS34",
+                "name": "Shindy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b08d5c1db65f1d0fe8dd0d98",
+            "label": "KALIM",
+            "spotify_url": "https://open.spotify.com/album/50xSIqjAkOZnbBkiABvmbo",
+            "tracks": [
+              {
+                "id": "3DUVAw6nLbe5WYaD5CaXOf",
+                "name": "BIG STEPPER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3DUVAw6nLbe5WYaD5CaXOf"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120411780
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1FDczscZAeflukKwXUPmj5",
+          "name": "MILLIONÄR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27345b92c97568540b3314d0889",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1FDczscZAeflukKwXUPmj5",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / MILLIONÄR: HTTP 429"
+        },
+        {
+          "id": "4tQMTcWWLTGfN449sM5jrO",
+          "name": "WATCH THE BODY DROP",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-10-18",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "4gJT0OnBISFA5CPMNYBGIE",
+              "name": "OG Keemo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e4436e0e578c4ced82744b98",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4tQMTcWWLTGfN449sM5jrO",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / WATCH THE BODY DROP: HTTP 429"
+        },
+        {
+          "id": "7GzmbuPhjdydDUGANq7SS2",
+          "name": "FR",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-09-20",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738ff82e99eceb1146a933fdf8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7GzmbuPhjdydDUGANq7SS2",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / FR: HTTP 429"
+        },
+        {
+          "id": "1mgEVAdxo49gjIJmiaLeRb",
+          "name": "A-Team",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733ef7584b5e4917f32d5d316e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1mgEVAdxo49gjIJmiaLeRb",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / A-Team: HTTP 429"
+        },
+        {
+          "id": "7JRtqDrJtMCBWSAwRZfb0e",
+          "name": "BLACK BUFFS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-06-28",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "4LwRgSkj7AJJTKLnEaHjMv",
+              "name": "Lucio101"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27350c64ceedb7f5068e0285607",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7JRtqDrJtMCBWSAwRZfb0e",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / BLACK BUFFS: HTTP 429"
+        },
+        {
+          "id": "2p5PUavsWJn7LKMJWrVWbc",
+          "name": "dass du weißt",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            },
+            {
+              "id": "2IVvZIe3P9BMuCI6h48Bjg",
+              "name": "Nizi19"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d6a81d4c0f6ab5dad459af7d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2p5PUavsWJn7LKMJWrVWbc",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / dass du weißt: HTTP 429"
+        },
+        {
+          "id": "2X3Nd1NMl7745QyP5DRKwx",
+          "name": "BLICKYS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c09694594a08a69f52567113",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2X3Nd1NMl7745QyP5DRKwx",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / BLICKYS: HTTP 429"
+        },
+        {
+          "id": "1n6UJ0NwjDhiMBuvwZDvDy",
+          "name": "Seit Wann",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4jttO6E7njGWy1AbSm714O",
+              "name": "Amo49"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27344995f7ed0b2024ad2619c6b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1n6UJ0NwjDhiMBuvwZDvDy",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Seit Wann: HTTP 429"
+        },
+        {
+          "id": "2d4SGxPRbBxHp3qhWgbtlg",
+          "name": "partys, pain & pistolen",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2023-12-07",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ec6c999b180958075e254c1c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2d4SGxPRbBxHp3qhWgbtlg",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / partys, pain & pistolen: HTTP 429"
+        },
+        {
+          "id": "7wXq7t0R8qYIzB2W01iEA0",
+          "name": "outside",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b320651131691d386548dee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7wXq7t0R8qYIzB2W01iEA0",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / outside: HTTP 429"
+        },
+        {
+          "id": "2iHBhYtnofBIwFz7e1guYf",
+          "name": "GEISTER IN MEIN TRAPHOUSE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-06-15",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "01oS5Y7hWFLIZMk1pmugdT",
+              "name": "YY"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "70K2T1XaPolANoZ2YjcoVW",
+              "name": "UNTER OBSI"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731a851f2467da74aaed24f84c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2iHBhYtnofBIwFz7e1guYf",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / GEISTER IN MEIN TRAPHOUSE: HTTP 429"
+        },
+        {
+          "id": "3xsPQLTi1UWkSSr3d69GjS",
+          "name": "Mentalité RMX (feat. KALIM)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-04-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3LvwPiJQJ0da0GurKMToV0",
+              "name": "Baby Gang"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fd66d98d737269f55a63c091",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3xsPQLTi1UWkSSr3d69GjS",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Mentalité RMX (feat. KALIM): HTTP 429"
+        },
+        {
+          "id": "0izTm4bKOwFZNYUN1XGFCi",
+          "name": "16",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-01-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e7a3397f699a24a09b888a0c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0izTm4bKOwFZNYUN1XGFCi",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / 16: HTTP 429"
+        },
+        {
+          "id": "6bp3WvyOFynXop1YtZX9IL",
+          "name": "B2B",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2022-12-08",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738f2736bb15dac5d045467a79",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6bp3WvyOFynXop1YtZX9IL",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / B2B: HTTP 429"
+        },
+        {
+          "id": "6fJNfOKkhkRoCsnyT5anHF",
+          "name": "TOM BRADY",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-12-07",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "7HOA5ZSnWgm6AmVrSpu2al",
+              "name": "DIZZY"
+            },
+            {
+              "id": "70K2T1XaPolANoZ2YjcoVW",
+              "name": "UNTER OBSI"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27364cfde806bd00fa45199ec37",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6fJNfOKkhkRoCsnyT5anHF",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / TOM BRADY: HTTP 429"
+        },
+        {
+          "id": "7JdL0hc6u3xNElqdbECpdQ",
+          "name": "Wartest auf mich",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273867e8b22e97c146ac1e9203a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7JdL0hc6u3xNElqdbECpdQ",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Wartest auf mich: HTTP 429"
+        },
+        {
+          "id": "2LBzdqDsf6TfbLwIiy21hG",
+          "name": "Licht brennt",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-11-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c97e73ec5a97458ec20fc4a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2LBzdqDsf6TfbLwIiy21hG",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Licht brennt: HTTP 429"
+        },
+        {
+          "id": "5fXkNE85RPtJTmkYOXuY7S",
+          "name": "Tracksuit (feat. Bonez MC)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-11-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "1aS5tqEs9ci5P9KD9tZWa6",
+              "name": "Bonez MC"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d764397aec67537503e4d018",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5fXkNE85RPtJTmkYOXuY7S",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Tracksuit (feat. Bonez MC): HTTP 429"
+        },
+        {
+          "id": "2twmqSNoAgRIGO09pOnU5X",
+          "name": "Shxtgun",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-11-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6UCQYrcJ6wab6gnQ89OJFh",
+              "name": "Headie One"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273684070f2effef9fadbd88512",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2twmqSNoAgRIGO09pOnU5X",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Shxtgun: HTTP 429"
+        },
+        {
+          "id": "6rE5errMqargWX71B3yYwU",
+          "name": "UBER (feat. reezy)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27364e4382c223c1e88a81e2857",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6rE5errMqargWX71B3yYwU",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / UBER (feat. reezy): HTTP 429"
+        },
+        {
+          "id": "2pQfHafKL72QJJnzrj94Pu",
+          "name": "T.O.T.Y. (CHOPPED&SCREWED)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-10-19",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0hL2YMWhS1RHJxrPDyilMg",
+              "name": "Bawer"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27302968acb644071052b5becb8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2pQfHafKL72QJJnzrj94Pu",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / T.O.T.Y. (CHOPPED&SCREWED): HTTP 429"
+        },
+        {
+          "id": "0HRZb5ST7aRHQl8HIk3uN0",
+          "name": "AirDrop",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cab3085dfb3c24e5c36e5867",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0HRZb5ST7aRHQl8HIk3uN0",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / AirDrop: HTTP 429"
+        },
+        {
+          "id": "5GqJmBYXAqIg0ze3087K0n",
+          "name": "UFF",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-09-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734c5989ee9a46473cd06fb209",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5GqJmBYXAqIg0ze3087K0n",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / UFF: HTTP 429"
+        },
+        {
+          "id": "0PAmXJfpxOTJHFqGI21Bxa",
+          "name": "D.O.T.Y.",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2022-06-09",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273271ed13d4643f90670198a06",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0PAmXJfpxOTJHFqGI21Bxa",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / D.O.T.Y.: HTTP 429"
+        },
+        {
+          "id": "1WBtYGr8hIF0nCsIvgt1lH",
+          "name": "Freunde von Niemand",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f7ee99b1b6ac8c030bce8b7f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1WBtYGr8hIF0nCsIvgt1lH",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Freunde von Niemand: HTTP 429"
+        },
+        {
+          "id": "2wnlZ7uF3XfUmRHhR704gD",
+          "name": "2 Glocks (feat. SHAFO)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "44tYqbOyiegxUdhkEXOxpV",
+              "name": "SHAFO"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9d92bcc301f30fd3b739e78",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2wnlZ7uF3XfUmRHhR704gD",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / 2 Glocks (feat. SHAFO): HTTP 429"
+        },
+        {
+          "id": "73p1u1NqBIZRHGlOlcM6bt",
+          "name": "Spaghetti (feat. XATAR)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-05-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "6XFQvBHGEr3mRfOHcqPXv8",
+              "name": "XATAR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9d7232f993103787b0d5714",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/73p1u1NqBIZRHGlOlcM6bt",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Spaghetti (feat. XATAR): HTTP 429"
+        },
+        {
+          "id": "434ID1i06csub38icDWwrt",
+          "name": "DOTY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-05-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff2fac277925915cec398de2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/434ID1i06csub38icDWwrt",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / DOTY: HTTP 429"
+        },
+        {
+          "id": "6nmWNCjP3sQphreMHAv0JB",
+          "name": "Baby (OG)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-02-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "0hL2YMWhS1RHJxrPDyilMg",
+              "name": "Bawer"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735bf99e12274045d31b7870c9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6nmWNCjP3sQphreMHAv0JB",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Baby (OG): HTTP 429"
+        },
+        {
+          "id": "27K2Wz7APmcj7mxDITeXga",
+          "name": "T.O.T.Y.",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2021-10-28",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b8edc8e6156e995e379e6f00",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/27K2Wz7APmcj7mxDITeXga",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / T.O.T.Y.: HTTP 429"
+        },
+        {
+          "id": "3X6Hrw0Nl1JtqUCX06xwaF",
+          "name": "IN DER HOOD (feat. KALIM)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "70K2T1XaPolANoZ2YjcoVW",
+              "name": "UNTER OBSI"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27341ceb3167af54a11b9928b59",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3X6Hrw0Nl1JtqUCX06xwaF",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / IN DER HOOD (feat. KALIM): HTTP 429"
+        },
+        {
+          "id": "1NBubuyGtIfNP3REv2hUq3",
+          "name": "BLEIB' ÜBER NACHT (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ac3f9b231578daa00c7d0928",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1NBubuyGtIfNP3REv2hUq3",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "13DVLKwcom75AYvP98WvXs",
+          "name": "BLUEPRINT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27339ebbadfd87655972981ee3b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/13DVLKwcom75AYvP98WvXs",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / BLUEPRINT: HTTP 429"
+        },
+        {
+          "id": "5DThPIrsPXEZuPSDztXTF3",
+          "name": "OZEAN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-09-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "6ynopZPMBXcIGBI9M02Un5",
+              "name": "Haftbefehl"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273abee977e193f28838bb15d4b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5DThPIrsPXEZuPSDztXTF3",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / OZEAN: HTTP 429"
+        },
+        {
+          "id": "2RTFI4qSONK5XOwV7JTMWi",
+          "name": "SAVAGE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-08-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "4GJrFqexwHiTMZWjaPEkTy",
+              "name": "LAYLA"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273475583052fcc76298891175f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2RTFI4qSONK5XOwV7JTMWi",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / SAVAGE: HTTP 429"
+        },
+        {
+          "id": "66hYvqzvKX7fVNr3CqfxZD",
+          "name": "FLYY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-07-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "4LwRgSkj7AJJTKLnEaHjMv",
+              "name": "Lucio101"
+            },
+            {
+              "id": "01oS5Y7hWFLIZMk1pmugdT",
+              "name": "YY"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737a3ec20557d5a2b668e10507",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/66hYvqzvKX7fVNr3CqfxZD",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / FLYY: HTTP 429"
+        },
+        {
+          "id": "7Gc06iucbv9AVHVLTLQL0d",
+          "name": "BOUNCE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-05-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27314b1bc8cdb0104d85365ec3a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7Gc06iucbv9AVHVLTLQL0d",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / BOUNCE: HTTP 429"
+        },
+        {
+          "id": "5PM1vWSeLzP22UvaZ7cvXI",
+          "name": "PAIN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-03-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734b657e8b35c66b3958d3a311",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5PM1vWSeLzP22UvaZ7cvXI",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / PAIN: HTTP 429"
+        },
+        {
+          "id": "4jnyzm6bGOLXlBzsOA0wrh",
+          "name": "Birkin Bag (feat. Luciano, reezy & KALIM)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-01-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736923c9bd47d186dc74b7e979",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4jnyzm6bGOLXlBzsOA0wrh",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429"
+        },
+        {
+          "id": "14AjrggwQc9jLR9KOy4a20",
+          "name": "MVP",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-09-24",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ed5404ca17989f0994d76e42",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/14AjrggwQc9jLR9KOy4a20",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / MVP: HTTP 429"
+        },
+        {
+          "id": "5RpFXMBuxZvmMv4o2lDjdl",
+          "name": "BABY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a340b70e4e298330477622d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5RpFXMBuxZvmMv4o2lDjdl",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / BABY: HTTP 429"
+        },
+        {
+          "id": "6g1EWAVZr8VEXN5iVVKHUt",
+          "name": "DROPTOP",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735cf89c7af155c6c597eecd54",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6g1EWAVZr8VEXN5iVVKHUt",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / DROPTOP: HTTP 429"
+        },
+        {
+          "id": "59ffJi7b3N1hBgc9p1isVH",
+          "name": "LIT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-07-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735597d44278506ec15f38a639",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/59ffJi7b3N1hBgc9p1isVH",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / LIT: HTTP 429"
+        },
+        {
+          "id": "1wF1W4HGhn4xhIzzeQBP3p",
+          "name": "DOPEBOY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273979302fe6bce9b070f8d7efe",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1wF1W4HGhn4xhIzzeQBP3p",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / DOPEBOY: HTTP 429"
+        },
+        {
+          "id": "1aNjk1TiU9toTpc0UKAoI5",
+          "name": "SKRR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+              "name": "Ufo361"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27347dc936c457cd14c997c8e24",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1aNjk1TiU9toTpc0UKAoI5",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / SKRR: HTTP 429"
+        },
+        {
+          "id": "3fDr2grkA4n7BaXgPbXNtK",
+          "name": "Lowrider",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-10-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a32cbeb3fb584fb61f0bd034",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3fDr2grkA4n7BaXgPbXNtK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Lowrider: HTTP 429"
+        },
+        {
+          "id": "4HqGJSH5WQoSwMPkKqptHj",
+          "name": "sig sauer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fd0e8a2fd3f3354cd55c324b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4HqGJSH5WQoSwMPkKqptHj",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / sig sauer: HTTP 429"
+        },
+        {
+          "id": "0G8Zuo5DOfBnAaGolV9HhA",
+          "name": "bis um 3",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-03-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273faab8d8d9ea021a45c4f2bff",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0G8Zuo5DOfBnAaGolV9HhA",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / bis um 3: HTTP 429"
+        },
+        {
+          "id": "1x3V4Iy3HBh4CVMrtBtYKT",
+          "name": "mbappé",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-03-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737de1261b37cb8c32595c37cd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1x3V4Iy3HBh4CVMrtBtYKT",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / mbappé: HTTP 429"
+        },
+        {
+          "id": "1KkXtKWF1IzJ0nUpgFypk7",
+          "name": "kilo",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-02-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731587ae21262933e825de0b45",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1KkXtKWF1IzJ0nUpgFypk7",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / kilo: HTTP 429"
+        },
+        {
+          "id": "573bPDtEECmgpsgMRHj3nQ",
+          "name": "NULL AUF HUNDERT",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2018-11-16",
+          "release_date_precision": "day",
+          "total_tracks": 13,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fc30dd987b724f3159c72609",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/573bPDtEECmgpsgMRHj3nQ",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / NULL AUF HUNDERT: HTTP 429"
+        },
+        {
+          "id": "3QNV3qNmeL5GFFTgnJnRYK",
+          "name": "offenes verdeck",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-08-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bfc006a017afa1a56cbb6669",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3QNV3qNmeL5GFFTgnJnRYK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / offenes verdeck: HTTP 429"
+        },
+        {
+          "id": "63YOZxSwpkwflYMaEgaFu4",
+          "name": "Thronfolger",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2017-09-22",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a25bee40e10e59a19d18f2bc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/63YOZxSwpkwflYMaEgaFu4",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Thronfolger: HTTP 429"
+        },
+        {
+          "id": "7uM9ju2tSlwe4ZxQhDMLSY",
+          "name": "Odyssee 579",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2016-10-28",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d56bb698a3b388113ee5b0ce",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7uM9ju2tSlwe4ZxQhDMLSY",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Odyssee 579: HTTP 429"
+        },
+        {
+          "id": "49b00HJ8HKRZKdY1mYdLHx",
+          "name": "Sechs Kronen",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2014-08-29",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739cfb6960adde35b5f06889ee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/49b00HJ8HKRZKdY1mYdLHx",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Kalim / Sechs Kronen: HTTP 429"
+        }
+      ],
+      "features": null,
+      "errors": [
+        "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429",
+        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429",
+        "Tracklist THREESIXTY: Kalim / THREESIXTY: HTTP 429",
+        "Tracklist LINEA ROSSA: Kalim / LINEA ROSSA: HTTP 429",
+        "Tracklist TP: Kalim / TP: HTTP 429",
+        "Tracklist RIP HELLMUTH GLOCK: Kalim / RIP HELLMUTH GLOCK: HTTP 429",
+        "Tracklist CODEIN COWBOY: Kalim / CODEIN COWBOY: HTTP 429",
+        "Tracklist ZORAKI: Kalim / ZORAKI: HTTP 429",
+        "Tracklist TRAPPERS & DRILLERS PT3: Kalim / TRAPPERS & DRILLERS PT3: HTTP 429",
+        "Tracklist TOPG: Kalim / TOPG: HTTP 429",
+        "Tracklist NUR FÜR MEINE AUGEN: Kalim / NUR FÜR MEINE AUGEN: HTTP 429",
+        "Tracklist MILLIONÄR: Kalim / MILLIONÄR: HTTP 429",
+        "Tracklist WATCH THE BODY DROP: Kalim / WATCH THE BODY DROP: HTTP 429",
+        "Tracklist FR: Kalim / FR: HTTP 429",
+        "Tracklist A-Team: Kalim / A-Team: HTTP 429",
+        "Tracklist BLACK BUFFS: Kalim / BLACK BUFFS: HTTP 429",
+        "Tracklist dass du weißt: Kalim / dass du weißt: HTTP 429",
+        "Tracklist BLICKYS: Kalim / BLICKYS: HTTP 429",
+        "Tracklist Seit Wann: Kalim / Seit Wann: HTTP 429",
+        "Tracklist partys, pain & pistolen: Kalim / partys, pain & pistolen: HTTP 429",
+        "Tracklist outside: Kalim / outside: HTTP 429",
+        "Tracklist GEISTER IN MEIN TRAPHOUSE: Kalim / GEISTER IN MEIN TRAPHOUSE: HTTP 429",
+        "Tracklist Mentalité RMX (feat. KALIM): Kalim / Mentalité RMX (feat. KALIM): HTTP 429",
+        "Tracklist 16: Kalim / 16: HTTP 429",
+        "Tracklist B2B: Kalim / B2B: HTTP 429",
+        "Tracklist TOM BRADY: Kalim / TOM BRADY: HTTP 429",
+        "Tracklist Wartest auf mich: Kalim / Wartest auf mich: HTTP 429",
+        "Tracklist Licht brennt: Kalim / Licht brennt: HTTP 429",
+        "Tracklist Tracksuit (feat. Bonez MC): Kalim / Tracksuit (feat. Bonez MC): HTTP 429",
+        "Tracklist Shxtgun: Kalim / Shxtgun: HTTP 429",
+        "Tracklist UBER (feat. reezy): Kalim / UBER (feat. reezy): HTTP 429",
+        "Tracklist T.O.T.Y. (CHOPPED&SCREWED): Kalim / T.O.T.Y. (CHOPPED&SCREWED): HTTP 429",
+        "Tracklist AirDrop: Kalim / AirDrop: HTTP 429",
+        "Tracklist UFF: Kalim / UFF: HTTP 429",
+        "Tracklist D.O.T.Y.: Kalim / D.O.T.Y.: HTTP 429",
+        "Tracklist Freunde von Niemand: Kalim / Freunde von Niemand: HTTP 429",
+        "Tracklist 2 Glocks (feat. SHAFO): Kalim / 2 Glocks (feat. SHAFO): HTTP 429",
+        "Tracklist Spaghetti (feat. XATAR): Kalim / Spaghetti (feat. XATAR): HTTP 429",
+        "Tracklist DOTY: Kalim / DOTY: HTTP 429",
+        "Tracklist Baby (OG): Kalim / Baby (OG): HTTP 429",
+        "Tracklist T.O.T.Y.: Kalim / T.O.T.Y.: HTTP 429",
+        "Tracklist IN DER HOOD (feat. KALIM): Kalim / IN DER HOOD (feat. KALIM): HTTP 429",
+        "Tracklist BLEIB' ÜBER NACHT (feat. Luciano): Kalim / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429",
+        "Tracklist BLUEPRINT: Kalim / BLUEPRINT: HTTP 429",
+        "Tracklist OZEAN: Kalim / OZEAN: HTTP 429",
+        "Tracklist SAVAGE: Kalim / SAVAGE: HTTP 429",
+        "Tracklist FLYY: Kalim / FLYY: HTTP 429",
+        "Tracklist BOUNCE: Kalim / BOUNCE: HTTP 429",
+        "Tracklist PAIN: Kalim / PAIN: HTTP 429",
+        "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Kalim / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429",
+        "Tracklist MVP: Kalim / MVP: HTTP 429",
+        "Tracklist BABY: Kalim / BABY: HTTP 429",
+        "Tracklist DROPTOP: Kalim / DROPTOP: HTTP 429",
+        "Tracklist LIT: Kalim / LIT: HTTP 429",
+        "Tracklist DOPEBOY: Kalim / DOPEBOY: HTTP 429",
+        "Tracklist SKRR: Kalim / SKRR: HTTP 429",
+        "Tracklist Lowrider: Kalim / Lowrider: HTTP 429",
+        "Tracklist sig sauer: Kalim / sig sauer: HTTP 429",
+        "Tracklist bis um 3: Kalim / bis um 3: HTTP 429",
+        "Tracklist mbappé: Kalim / mbappé: HTTP 429",
+        "Tracklist kilo: Kalim / kilo: HTTP 429",
+        "Tracklist NULL AUF HUNDERT: Kalim / NULL AUF HUNDERT: HTTP 429",
+        "Tracklist offenes verdeck: Kalim / offenes verdeck: HTTP 429",
+        "Tracklist Thronfolger: Kalim / Thronfolger: HTTP 429",
+        "Tracklist Odyssee 579: Kalim / Odyssee 579: HTTP 429",
+        "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429"
+      ],
+      "primaryStatus": "partial",
+      "status": "partial",
+      "artist": {
+        "id": "2NJWI8byqTSqDaJRnqJY2z",
+        "name": "KALIM",
+        "spotify_url": "https://open.spotify.com/artist/2NJWI8byqTSqDaJRnqJY2z",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebecefd9457178becac56ac812",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 10,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T15:11:03.307Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:53:46.031Z"
+  "updatedAt": "2026-12-25T15:11:03.307Z"
 }
