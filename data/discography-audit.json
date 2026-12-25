@@ -8149,15 +8149,18 @@
       "albums": [
         {
           "title": "KULT",
-          "releaseDate": "2024",
+          "releaseDate": "2024-10-18",
           "type": "album",
           "spotifyAlbumUrl": "https://open.spotify.com/album/1?",
           "tracklistStatus": "cross_checked",
           "sourceUrls": [
             "https://www.qobuz.com/de-de/album/kult-boondawg/jyf56u20sjkta",
-            "https://shop.ivy-ivy.de/products/boondawg-kult-lp-colored"
+            "https://shop.ivy-ivy.de/products/boondawg-kult-lp-colored",
+            "https://music.amazon.de/albums/B0DJM5Y1ZV",
+            "https://www.qobuz.com/au-en/album/kult-boondawg/jyf56u20sjkta",
+            "https://www.albumoftheyear.org/album/1100160-boondawg-kult.php"
           ],
-          "notes": "Qobuz and official vinyl retailer agree on 12-track order; year confirmed as 2024.",
+          "notes": "12 Titel und Reihenfolge sowie Datum 18.10.2024 durch Amazon Music, Qobuz und Album of the Year bestätigt. GHETTO GOSPEL enthält THIZZY52 als Feature. Spotify-Track-IDs und Kworb-Matches bleiben offen.",
           "tracks": [
             {
               "position": 1,
@@ -8243,7 +8246,8 @@
               "kworbStreams": null,
               "kworbStatus": "not_matched"
             }
-          ]
+          ],
+          "trackCount": 12
         },
         {
           "title": "SAY LESS",
