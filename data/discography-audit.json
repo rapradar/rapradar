@@ -221,7 +221,7 @@
     },
     {
       "name": "Jazeek",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -238,9 +238,51 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "1709",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "One Hit Wonder",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Ninetynine",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "MOST VALUABLE PLAYA",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "4LAP",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "STARBOYZ",
+          "year": "2026",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/be94f27e-bd46-4f6c-9a51-83097d910b13"
+      ]
     },
     {
       "name": "Kane",
@@ -1198,9 +1240,27 @@
         "Single release chronology and standalone singles not audited",
         "Features outside own releases not audited",
         "Exact Spotify track IDs and Kworb mappings not audited",
-        "Check whether 2000 has multiple editions and additional releases"
+        "Check whether 2000 has multiple editions and additional releases",
+        "Additional EP candidates junge ceos 1 and grünewürfelflow identified; full tracklists and dates not yet verified."
       ],
-      "lastResearchedAt": "2026-12-25"
+      "lastResearchedAt": "2026-12-25",
+      "catalogueLeads": [
+        {
+          "title": "junge ceos 1",
+          "year": "2025",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "grünewürfelflow",
+          "year": "2025",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://explore.band/en/artist/pashanim"
+      ]
     },
     {
       "name": "Noe Jr",
@@ -1422,7 +1482,7 @@
     },
     {
       "name": "Luciano",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1439,9 +1499,87 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Locosquad präsentiert 12812",
+          "year": "2016",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Banditorinho",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Eiskalt",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "L.O.C.O.",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "MILLIES",
+          "year": "2019",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "EXOT",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Aqua",
+          "year": "2021",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Majestic",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Seductive",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Banditorinho 2",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Unlock",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "STARBOYZ",
+          "year": "2026",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/4600b3b7-57ad-410d-b65d-ca0df36822dd"
+      ]
     },
     {
       "name": "Reezy",
@@ -1537,7 +1675,7 @@
     },
     {
       "name": "Nimo",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1554,9 +1692,63 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Habeebeee",
+          "year": "2016",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "K¡K¡",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Capimo",
+          "year": "2019",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NIMORIGINAL",
+          "year": "2019",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Steinbock",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Emerald",
+          "year": "2021",
+          "type": "collaborative_ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Moonboy",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "30unter30",
+          "year": "2025",
+          "type": "album_or_compilation",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/08053aff-d56f-4753-bcfa-38b7ce9ffd1c"
+      ]
     },
     {
       "name": "Boondawg",
@@ -1606,7 +1798,7 @@
     },
     {
       "name": "Pajel",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1623,9 +1815,39 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Seelenfrieden",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Purple Past",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "GLOCKS & ROSES",
+          "year": "2025",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "BRUCE PAIN",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/3d842933-52db-43d1-b80f-5bd277edeb58"
+      ]
     },
     {
       "name": "Pepino",
@@ -1698,7 +1920,7 @@
     },
     {
       "name": "Billa Joe",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1715,9 +1937,51 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Traplife Balance",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "provocateur",
+          "year": "2023",
+          "type": "mixtape",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "LONGSTORYSHORT",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Strictly Business",
+          "year": "2024",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "KILL BILLS",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "capeesh?",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/61fde50a-5da2-47c4-884a-1d50c87cd8ed"
+      ]
     },
     {
       "name": "Faroon",
@@ -1744,7 +2008,7 @@
     },
     {
       "name": "Summer Cem",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1761,9 +2025,105 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Feierabend",
+          "year": "2010",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Sucuk & Champagner",
+          "year": "2012",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Babas, Barbies & Bargeld",
+          "year": "2013",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "HAK",
+          "year": "2014",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Cemesis",
+          "year": "2016",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Maximum",
+          "year": "2017",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Endstufe",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Nur Noch Nice",
+          "year": "2019",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Maximum III",
+          "year": "2020",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "FNFZHN",
+          "year": "2021",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "SCORPION TO SOCIETY",
+          "year": "2021",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "SIKI JACKSON",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "DUMAN",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "MAXIMUM III SPECIAL DELUXE PREMIUM EP",
+          "year": "2020",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "MIND ON MY $$$",
+          "year": "2024",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/11f4adc5-afc5-4b6b-b6dd-f2c0aeb578f4"
+      ]
     },
     {
       "name": "Sampagne",
@@ -1790,7 +2150,7 @@
     },
     {
       "name": "Dardan",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1807,9 +2167,105 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Hallo Deutschrap",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Dardy Luther King (Pt. I)",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Dardy Luther King (Pt. II)",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "SORRY…",
+          "year": "2019",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "SOKO DISKO",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Mister Dardy",
+          "year": "2021",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "DARDYNEXTDOOR",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Dardania",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Eurosport",
+          "year": "2024",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Mr. Untouchable",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "CATCH ME IF YOU CAN",
+          "year": "2025",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "EUROSPORT 2",
+          "year": "2026",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Dilemma",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Hypnotize",
+          "year": "2018",
+          "type": "ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Emerald",
+          "year": "2021",
+          "type": "collaborative_ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/a6a38c17-ba87-428d-9a87-6ca95e87b89f"
+      ]
     },
     {
       "name": "Azet",
@@ -1836,7 +2292,7 @@
     },
     {
       "name": "Drake",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1853,13 +2309,122 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "So Far Gone",
+          "year": "2009",
+          "type": "mixtape_ep",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Thank Me Later",
+          "year": "2010",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Take Care",
+          "year": "2011",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Nothing Was the Same",
+          "year": "2013",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "If You're Reading This It's Too Late",
+          "year": "2015",
+          "type": "mixtape",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "What a Time to Be Alive",
+          "year": "2015",
+          "type": "collaborative_mixtape",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Views",
+          "year": "2016",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "More Life",
+          "year": "2017",
+          "type": "playlist",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Scorpion",
+          "year": "2018",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Certified Lover Boy",
+          "year": "2021",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Honestly, Nevermind",
+          "year": "2022",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Her Loss",
+          "year": "2022",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "For All the Dogs",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "$ome $exy $ongs 4 U",
+          "year": "2025",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "HABIBTI",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "ICEMAN",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "MAID OF HONOUR",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://www.allmusic.com/artist/drake-mn0001035294/discography",
+        "https://www.drizzypedia.com/releases/"
+      ]
     },
     {
       "name": "Don Toliver",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1876,9 +2441,63 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Donny Womack",
+          "year": "2018",
+          "type": "mixtape",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Heaven or Hell",
+          "year": "2020",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Life of a DON",
+          "year": "2021",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Love Sick",
+          "year": "2023",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "HARDSTONE PSYCHO",
+          "year": "2024",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "OCTANE",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "NITROUS",
+          "year": "2026",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Playa Familia",
+          "year": "2017",
+          "type": "collaborative_ep",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/a0723a3c-4135-438e-85c5-012712144ede"
+      ]
     },
     {
       "name": "PARTYNEXTDOOR",
@@ -1905,7 +2524,7 @@
     },
     {
       "name": "Chris Brown",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [],
       "standaloneSingles": [],
@@ -1922,9 +2541,75 @@
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Candidate release groups indexed from MusicBrainz/AllMusic; exact editions, full tracklists, Spotify IDs, singles chronology and Kworb matches still require verification."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": [
+        {
+          "title": "Chris Brown",
+          "year": "2005",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Exclusive",
+          "year": "2007",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Graffiti",
+          "year": "2009",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "F.A.M.E.",
+          "year": "2011",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Fortune",
+          "year": "2012",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "X",
+          "year": "2014",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Fan of a Fan: The Album",
+          "year": "2015",
+          "type": "collaborative_album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Royalty",
+          "year": "2015",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Heartbreak on a Full Moon",
+          "year": "2017",
+          "type": "album",
+          "tracklistStatus": "not_retrieved"
+        },
+        {
+          "title": "Slime & B",
+          "year": "2020",
+          "type": "collaborative_mixtape",
+          "tracklistStatus": "not_retrieved"
+        }
+      ],
+      "catalogueLeadSources": [
+        "https://musicbrainz.org/artist/c234fa42-e6a6-443e-937e-2f4b073538a3"
+      ]
     }
   ]
 }
