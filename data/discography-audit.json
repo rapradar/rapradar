@@ -4519,9 +4519,17 @@
           ],
           "sourceUrls": [
             "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8",
-            "https://musicbrainz.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7"
+            "https://musicbrainz.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7",
+            "https://musicbrainz.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7/cover-art"
           ],
-          "notes": "Spotify and MusicBrainz confirm 17-track order and release date."
+          "notes": "Spotify and MusicBrainz confirm 17-track order and release date. Trackanzahl und Reihenfolge mit MusicBrainz-Release abgeglichen; Cover-Front im Cover Art Archive nachgewiesen. Spotify-Track-IDs und einzelne Kworb-Trackstreams sind noch nicht zugeordnet.",
+          "coverArtUrl": "https://coverartarchive.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7/45731574159-500.jpg",
+          "coverArtSource": "Cover Art Archive via MusicBrainz",
+          "coverArtSourceUrl": "https://musicbrainz.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7/cover-art",
+          "tracklistVerificationSources": [
+            "https://musicbrainz.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7",
+            "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8"
+          ]
         }
       ],
       "eps": [
@@ -6872,9 +6880,10 @@
           "trackCount": 7,
           "sourceUrls": [
             "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b",
-            "https://music.amazon.de/albums/B0GNJK48B6"
+            "https://music.amazon.de/albums/B0GNJK48B6",
+            "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b/cover-art"
           ],
-          "notes": "MusicBrainz confirms official release, 7-track order, Spotify album URL and release date; Amazon Music independently confirms titles. Exact Spotify track IDs and Kworb matches remain open.",
+          "notes": "MusicBrainz confirms official release, 7-track order, Spotify album URL and release date; Amazon Music independently confirms titles. Exact Spotify track IDs and Kworb matches remain open. Trackanzahl und Reihenfolge mit MusicBrainz-Release abgeglichen; Cover-Front im Cover Art Archive nachgewiesen. Spotify-Track-IDs und einzelne Kworb-Trackstreams sind noch nicht zugeordnet.",
           "tracks": [
             {
               "position": 1,
@@ -6925,6 +6934,13 @@
               "kworbStreams": null,
               "kworbStatus": "not_matched"
             }
+          ],
+          "coverArtUrl": "https://coverartarchive.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b/44948179007-500.jpg",
+          "coverArtSource": "Cover Art Archive via MusicBrainz",
+          "coverArtSourceUrl": "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b/cover-art",
+          "tracklistVerificationSources": [
+            "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b",
+            "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b"
           ]
         }
       ],
