@@ -41363,7 +41363,7 @@
           "spotify_url": "https://open.spotify.com/album/4DVaUBuNRMoiMdJeBn4Wwq",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): HTTP 429"
+          "tracklistError": "Luciano / Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7C1YIhs1E4nYbaLxIbGK9l",
@@ -41384,7 +41384,7 @@
           "spotify_url": "https://open.spotify.com/album/7C1YIhs1E4nYbaLxIbGK9l",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / EXOT: HTTP 429"
+          "tracklistError": "Luciano / EXOT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0FWWR2pJqB6ViHco9BerSo",
@@ -41409,7 +41409,7 @@
           "spotify_url": "https://open.spotify.com/album/0FWWR2pJqB6ViHco9BerSo",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Never Know (feat. SHIRIN DAVID): HTTP 429"
+          "tracklistError": "Luciano / Never Know (feat. SHIRIN DAVID): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6aXFOwewufB0nGve3wlPNl",
@@ -41430,7 +41430,7 @@
           "spotify_url": "https://open.spotify.com/album/6aXFOwewufB0nGve3wlPNl",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Nacht zu kurz: HTTP 429"
+          "tracklistError": "Luciano / Nacht zu kurz: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2Qhq1PHID06iBhMUzryH8Z",
@@ -41459,7 +41459,7 @@
           "spotify_url": "https://open.spotify.com/album/2Qhq1PHID06iBhMUzryH8Z",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / VALLA NEIN (feat. Luciano): HTTP 429"
+          "tracklistError": "Luciano / VALLA NEIN (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3NHTNHvv08p1bicDj4NpDF",
@@ -42344,7 +42344,12 @@
         "Tracklist SHAWTY: Luciano / SHAWTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist AQUA: Luciano / AQUA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Devam (feat. Luciano & Ezhel): Luciano / Devam (feat. Luciano & Ezhel): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist BAD: Luciano / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist BAD: Luciano / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): Luciano / Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist EXOT: Luciano / EXOT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Never Know (feat. SHIRIN DAVID): Luciano / Never Know (feat. SHIRIN DAVID): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Nacht zu kurz: Luciano / Nacht zu kurz: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist VALLA NEIN (feat. Luciano): Luciano / VALLA NEIN (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42362,5 +42367,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:05:22.880Z"
+  "updatedAt": "2026-12-25T16:05:31.328Z"
 }
