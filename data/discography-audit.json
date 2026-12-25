@@ -14116,18 +14116,202 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "Breezy",
+          "releaseDate": "2022-06-24",
+          "type": "album",
+          "spotifyAlbumId": "31U6s6obQrBLTqyvqfqzlM",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/31U6s6obQrBLTqyvqfqzlM",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/intl-es/album/31U6s6obQrBLTqyvqfqzlM",
+            "https://music.apple.com/us/album/breezy/1631172418",
+            "https://www.sonymusic.ca/press_release/chris-brown-releases-breezy"
+          ],
+          "notes": "Spotify und Apple Music bestätigen 24 Tracks und den 24.06.2022; Tracklist vollständig gegen beide Streamingseiten abgeglichen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Till The Wheels Fall Off",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "C.A.B. (Catch A Body)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Pitch Black",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Possessive",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Addicted",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Call Me Every Day",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Closure",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Need You Right Here",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Sex Memories",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Hmhmm",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Psychic",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Show It",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Sleep At Night",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Passing Time",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "WE (Warm Embrace)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Forbidden",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "Bad Then A Beach",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "Survive The Night",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "Dream",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "Slide",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "Harder",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 22,
+              "title": "On Some New Shit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 23,
+              "title": "Luckiest Man",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 24,
+              "title": "Iffy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 3,
+        "albumCount": 4,
         "epCount": 0,
-        "albumTrackCount": 81,
+        "albumTrackCount": 105,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 81
+        "tracksWithoutKworb": 105
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
