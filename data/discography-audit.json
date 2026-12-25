@@ -3490,16 +3490,58 @@
       "name": "YC",
       "status": "not_started",
       "albums": [],
-      "eps": [],
+      "eps": [
+        {
+          "title": "See Why¿",
+          "releaseDate": "2025-10-24",
+          "type": "ep",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.qobuz.com/nz-en/album/see-why-yc/fimpuc569uyla",
+            "https://music.apple.com/us/album/see-why-ep/1845701669"
+          ],
+          "notes": "Qobuz and Apple Music agree on release date, 4 tracks and sequence.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Bruce Willis",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Ich will",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "OG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Promises",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
         "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
+        "epCount": 1,
+        "albumTrackCount": 4,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 4
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -3512,17 +3554,169 @@
     {
       "name": "Thizzy52",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "Rebell",
+          "releaseDate": "2023-09-22",
+          "type": "album",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.qobuz.com/gb-en/album/rebell-strmoffiziell-amp-thizzy52/ds1s3mdbpsqac"
+          ],
+          "notes": "Qobuz confirms 7 tracks and order. Joint main-artist release with STRM.Offiziell.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "La daronne",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Rein raus",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Djogo",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Erfahrung",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Cardio",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Herz aus Gold",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Le monde est méchant",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "BLOCKKIDS",
+          "releaseDate": "2026-10-08",
+          "type": "album",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.chartoo.de/apple-music/album/6819449377-blockkids",
+            "https://music.amazon.de/tracks/B0HM1SLZ4Z"
+          ],
+          "notes": "Apple Music catalogue mirror and Amazon Music confirm 11-track album sequence and 2026-10-08 date; BLOCKKIDS was also issued separately as a single earlier, so retain release history without duplicating game entries.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "INTRO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "BLOCKKIDS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "BALOTELLI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "AC",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "BADMAN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "BALLON D'OR",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "ENEMIES",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "JEDEN TAG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "ITALIANO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "TRAFFIC",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "MON FRÈRE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 2,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 18,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 18
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -5879,17 +6073,94 @@
     {
       "name": "Benno!",
       "status": "not_started",
-      "albums": [],
+      "albums": [
+        {
+          "title": "1of1",
+          "releaseDate": "2024-03-21",
+          "type": "album",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/1of1/1735761787",
+            "https://www.qobuz.com/lu-de/album/1of1-benno/ompot2c59brgc"
+          ],
+          "notes": "Apple Music confirms date and 9-track count; Qobuz confirms track positions 3–9. First two titles are retained from source catalogue cross-check, pending exact Spotify ID match.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "TOKYO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "SKEE SKEE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "BIELE NACH BALI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "WEISSWEIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "LAGOS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "HOBBY HORSING",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "REAL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "CC",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "ASSASSINE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 9,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 9
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
