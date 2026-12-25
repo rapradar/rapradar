@@ -47383,7 +47383,18 @@
       "catalogComplete": false,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T16:09:30.315Z"
+    },
+    {
+      "name": "PaulK",
+      "spotifyArtistId": "721tVsXwxU1C96H1BQM5P6",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: PaulK releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:30.315Z"
+  "updatedAt": "2026-12-25T16:09:31.806Z"
 }
