@@ -5142,7 +5142,7 @@
             "https://www.albumoftheyear.org/album/1513190-yc-see-why.php",
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
-          "notes": "Release date 24.10.2025 and 4-track order independently confirmed by Apple Music, Qobuz and AOTY. All 4 Spotify track IDs were obtained from direct Spotify track links on Kworb; Kworb stream snapshot 29.11.2026. Cover is displayed on Arktide and Qobuz; direct image file URL and Spotify album ID still not resolved.",
+          "notes": "Release date 24.10.2025 and 4-track order independently confirmed by Apple Music, Qobuz and AOTY. All 4 Spotify track IDs were obtained from direct Spotify track links on Kworb; Kworb stream snapshot 29.11.2026. Cover is displayed on Arktide and Qobuz; direct artwork image URL captured from Arktide; Spotify album ID still not resolved.",
           "tracks": [
             {
               "position": 1,
@@ -5240,7 +5240,10 @@
           "notes": "Release date from Arktide artist catalogue; Spotify ID and Kworb total matched by exact song link. Kworb snapshot 29.11.2026.",
           "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AXWtm3SKXcicuvmcgN2C4QQg5XrsfOtbUdjrY6fOgA35cI0jAU2j2-YkrZgyrQfG0fbUIfJFgGkth5w7mXbjggnX_XlgsGj3SOUTLi9vw-RS",
           "coverArtSource": "Arktide public artwork image",
-          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AXWtm3SKXcicuvmcgN2C4QQg5XrsfOtbUdjrY6fOgA35cI0jAU2j2-YkrZgyrQfG0fbUIfJFgGkth5w7mXbjggnX_XlgsGj3SOUTLi9vw-RS"
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AXWtm3SKXcicuvmcgN2C4QQg5XrsfOtbUdjrY6fOgA35cI0jAU2j2-YkrZgyrQfG0fbUIfJFgGkth5w7mXbjggnX_XlgsGj3SOUTLi9vw-RS",
+          "spotifyTrackId": "2VEUusdv94Qw7PIxIw17jl",
+          "spotifyTrackUrl": "https://open.spotify.com/track/2VEUusdv94Qw7PIxIw17jl",
+          "spotifyIdStatus": "verified_kworb_spotify_link"
         },
         {
           "title": "Legday",
@@ -5566,7 +5569,10 @@
             "https://kworb.net/spotify/artist/2F0M1eZ2BZFNFPCq3eKCtA_songs.html"
           ],
           "verificationStatus": "cross_checked",
-          "notes": "Release date and single status confirmed by Arktide; Spotify track ID and Kworb total remain open."
+          "notes": "Release date and single status confirmed by Arktide; Spotify track ID and Kworb total remain open.",
+          "coverArtUrl": "https://api.arktide.com/api/v1/public/credits/art/AfyDw_LpMIRr5MDQJf0kUV-iO_VQNEeoPHHchKsMtprewJcsCU92aiafsnel9guk67QO6sgFhrp5Yhr5dWlbUb5Mlw8aCSTXaQT4ulpwZpuT",
+          "coverArtSource": "Arktide public artwork image",
+          "coverArtSourceUrl": "https://api.arktide.com/api/v1/public/credits/art/AfyDw_LpMIRr5MDQJf0kUV-iO_VQNEeoPHHchKsMtprewJcsCU92aiafsnel9guk67QO6sgFhrp5Yhr5dWlbUb5Mlw8aCSTXaQT4ulpwZpuT"
         }
       ],
       "features": [
@@ -5655,9 +5661,9 @@
       "unresolved": [
         "Complete historical Yc catalogue audit still open: verify releases before 2024 and confirm whether any albums/mixtapes exist.",
         "See Why¿ direct Spotify album ID and direct image file URL not yet captured.",
-        "Single IDs and Kworb totals still missing for Schicki Micki and Ohne dich.",
         "Feature track IDs and source links still open for Fancy Shit, JUST DO IT, MAÑAN and Head n' Shoulders, pt.II.",
-        "Check if additional guest appearances exist beyond the four found."
+        "Check if additional guest appearances exist beyond the four found.",
+        "Ohne dich: Spotify track ID and Kworb total still not resolved; release is dated 17.12.2026."
       ],
       "lastResearchedAt": "2026-12-25"
     },
