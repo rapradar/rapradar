@@ -47548,7 +47548,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Azet",
+      "spotifyArtistId": "7vohy1W7YNLxHynG44UFjS",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Azet releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:53.500Z"
+  "updatedAt": "2026-12-25T16:09:54.969Z"
 }
