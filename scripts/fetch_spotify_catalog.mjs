@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { execFileSync } from "node:child_process";
 const API = process.env.RAP_RADAR_API || "https://rap-radar-api.laurinbaldauf4.workers.dev";
 const OUT = "data/spotify-catalog-snapshot.json";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -42,6 +43,23 @@ const snap = {
 const save = async () => {
   snap.updatedAt = new Date().toISOString();
   await fs.writeFile(OUT, JSON.stringify(snap, null, 2) + "\n");
+};
+const checkpoint = async (label) => {
+  await save();
+  execFileSync("git", ["config", "user.name", "github-actions[bot]"]);
+  execFileSync("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
+  execFileSync("git", ["add", OUT]);
+  try {
+    execFileSync("git", ["commit", "-m", "Checkpoint Spotify catalogue: " + label + " [skip ci]"], { stdio: "inherit" });
+    execFileSync("git", ["push", "origin", "HEAD:main"], { stdio: "inherit" });
+    console.log("REMOTE CHECKPOINT SAVED:", label);
+  } catch (e) {
+    // An unchanged snapshot needs no commit; other git errors must fail loudly.
+    if (!String(e?.message || "").includes("Command failed")) throw e;
+    const status = execFileSync("git", ["status", "--porcelain"], { encoding: "utf8" });
+    if (status.trim()) throw e;
+    console.log("No snapshot changes to commit:", label);
+  }
 };
 await save();
 
@@ -103,7 +121,7 @@ for (let i = 0; i < artists.length; i++) {
   }
   const index = snap.artists.findIndex(x => x.spotifyArtistId === a.id);
   if (index >= 0) snap.artists[index] = row; else snap.artists.push(row);
-  await save();
+  await checkpoint(a.name + " primary");
   console.log("  Gespeichert:", row.primaryStatus, row.releases.length, "Releases");
 }
 
@@ -127,7 +145,7 @@ for (let i = 0; i < artists.length; i++) {
   }
   row.status = row.primaryStatus === "complete" && row.featuresStatus === "complete" ? "retrieved" : "partial";
   row.retrievedAt = new Date().toISOString();
-  await save();
+  await checkpoint(a.name + " features");
   console.log("  Features:", row.featuresStatus, row.features?.found_tracks ?? "nicht verfügbar");
 }
 
