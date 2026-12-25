@@ -39443,7 +39443,7 @@
           "spotify_url": "https://open.spotify.com/album/6L5BcJg08kcM8klBT8Z2k4",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Energy: HTTP 429"
+          "tracklistError": "Luciano / Energy: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3VhpdyplaWKQDIe9dpJJrA",
@@ -39464,7 +39464,7 @@
           "spotify_url": "https://open.spotify.com/album/3VhpdyplaWKQDIe9dpJJrA",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Unlock: HTTP 429"
+          "tracklistError": "Luciano / Unlock: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "28znTBZh9uV0BCoJ0w6xuk",
@@ -39489,7 +39489,7 @@
           "spotify_url": "https://open.spotify.com/album/28znTBZh9uV0BCoJ0w6xuk",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Gesegnet: HTTP 429"
+          "tracklistError": "Luciano / Gesegnet: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "71Xdk4hTiAbzeCMfm4oo6X",
@@ -39514,7 +39514,7 @@
           "spotify_url": "https://open.spotify.com/album/71Xdk4hTiAbzeCMfm4oo6X",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Butcher: HTTP 429"
+          "tracklistError": "Luciano / Butcher: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5gNgu3Ox6iTaOx20mTozph",
@@ -39737,7 +39737,7 @@
           "spotify_url": "https://open.spotify.com/album/5d9hiyIU2IDdzuAL24hjUn",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Baddies: HTTP 429"
+          "tracklistError": "Luciano / Baddies: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0JWlJth4NYgiuyfTz0jjya",
@@ -39762,7 +39762,7 @@
           "spotify_url": "https://open.spotify.com/album/0JWlJth4NYgiuyfTz0jjya",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / BLAQ ON BLAQ (feat. Luciano): HTTP 429"
+          "tracklistError": "Luciano / BLAQ ON BLAQ (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "61yaAal97fPX0VPTIUhTYE",
@@ -39787,7 +39787,7 @@
           "spotify_url": "https://open.spotify.com/album/61yaAal97fPX0VPTIUhTYE",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / ETA (feat. Luciano): HTTP 429"
+          "tracklistError": "Luciano / ETA (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "75bi4SlFkQJ2zogYEjlHK5",
@@ -42294,7 +42294,14 @@
         "Tracklist Sauvage: Luciano / Sauvage: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Sure Shots: Luciano / Sure Shots: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Big Boy: Luciano / Big Boy: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Hit One: Luciano / Hit One: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Hit One: Luciano / Hit One: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Energy: Luciano / Energy: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Unlock: Luciano / Unlock: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Gesegnet: Luciano / Gesegnet: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Butcher: Luciano / Butcher: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Baddies: Luciano / Baddies: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BLAQ ON BLAQ (feat. Luciano): Luciano / BLAQ ON BLAQ (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist ETA (feat. Luciano): Luciano / ETA (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42312,5 +42319,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:58.392Z"
+  "updatedAt": "2026-12-25T16:04:09.898Z"
 }
