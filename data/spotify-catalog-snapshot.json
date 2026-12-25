@@ -40532,7 +40532,7 @@
           "spotify_url": "https://open.spotify.com/album/7qNuJ1DoCy9au1vdip0f7o",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Majestic: HTTP 429"
+          "tracklistError": "Luciano / Majestic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6IPGU91CypmQcli3TALmpL",
@@ -40557,7 +40557,7 @@
           "spotify_url": "https://open.spotify.com/album/6IPGU91CypmQcli3TALmpL",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / West Connect (feat. Central Cee): HTTP 429"
+          "tracklistError": "Luciano / West Connect (feat. Central Cee): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1JDv8KLnWuBtwmrT3zY3Nl",
@@ -40582,7 +40582,7 @@
           "spotify_url": "https://open.spotify.com/album/1JDv8KLnWuBtwmrT3zY3Nl",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / SUVs (DJ JEEZY REMIX): HTTP 429"
+          "tracklistError": "Luciano / SUVs (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3cOBmVLauHdg4S3F7sJHyF",
@@ -40607,7 +40607,7 @@
           "spotify_url": "https://open.spotify.com/album/3cOBmVLauHdg4S3F7sJHyF",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Bamba (feat. Aitch & BIA): HTTP 429"
+          "tracklistError": "Luciano / Bamba (feat. Aitch & BIA): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7A4isE4XqwVLsCUC7SSkyN",
@@ -40628,7 +40628,7 @@
           "spotify_url": "https://open.spotify.com/album/7A4isE4XqwVLsCUC7SSkyN",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Präsi Suite - A COLORS SHOW: HTTP 429"
+          "tracklistError": "Luciano / Präsi Suite - A COLORS SHOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5pJiXMEhtyXo3v9wfJcDAA",
@@ -42309,7 +42309,12 @@
         "Tracklist Sadio (feat. Offset) [Remix]: Luciano / Sadio (feat. Offset) [Remix]: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist EXPENSIVE SHIT: Luciano / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Orange: Luciano / Orange: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Ay Lala (feat. Baby Gang): Luciano / Ay Lala (feat. Baby Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Ay Lala (feat. Baby Gang): Luciano / Ay Lala (feat. Baby Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Majestic: Luciano / Majestic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist West Connect (feat. Central Cee): Luciano / West Connect (feat. Central Cee): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SUVs (DJ JEEZY REMIX): Luciano / SUVs (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Bamba (feat. Aitch & BIA): Luciano / Bamba (feat. Aitch & BIA): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Präsi Suite - A COLORS SHOW: Luciano / Präsi Suite - A COLORS SHOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42327,5 +42332,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:04:24.314Z"
+  "updatedAt": "2026-12-25T16:04:32.625Z"
 }
