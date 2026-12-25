@@ -32554,7 +32554,7 @@
           "spotify_url": "https://open.spotify.com/album/3k1ssfVYXHeNwKGpkd4OVU",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / THREESIXTY: HTTP 429"
+          "tracklistError": "Kalim / THREESIXTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5IVNiLWEhGGJCmXjAWm3f1",
@@ -32583,7 +32583,7 @@
           "spotify_url": "https://open.spotify.com/album/5IVNiLWEhGGJCmXjAWm3f1",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / LINEA ROSSA: HTTP 429"
+          "tracklistError": "Kalim / LINEA ROSSA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "32BZEkw7xTwB8zLnsm78ph",
@@ -32612,7 +32612,7 @@
           "spotify_url": "https://open.spotify.com/album/32BZEkw7xTwB8zLnsm78ph",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / TP: HTTP 429"
+          "tracklistError": "Kalim / TP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1fq0hKJaz7bic6ekEg0M4N",
@@ -32633,7 +32633,7 @@
           "spotify_url": "https://open.spotify.com/album/1fq0hKJaz7bic6ekEg0M4N",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / RIP HELLMUTH GLOCK: HTTP 429"
+          "tracklistError": "Kalim / RIP HELLMUTH GLOCK: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2sJQuK8BWIRRGYdP81zlGr",
@@ -32666,7 +32666,7 @@
           "spotify_url": "https://open.spotify.com/album/2sJQuK8BWIRRGYdP81zlGr",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / CODEIN COWBOY: HTTP 429"
+          "tracklistError": "Kalim / CODEIN COWBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5EWzATdhmwTcBLui7YAdhs",
@@ -34181,7 +34181,12 @@
         "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429",
         "Tracklist Von vorn: Kalim / Von vorn: HTTP 429",
         "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Von vorn: Kalim / Von vorn: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist THREESIXTY: Kalim / THREESIXTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist LINEA ROSSA: Kalim / LINEA ROSSA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TP: Kalim / TP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist RIP HELLMUTH GLOCK: Kalim / RIP HELLMUTH GLOCK: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist CODEIN COWBOY: Kalim / CODEIN COWBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42192,5 +42197,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:00:30.499Z"
+  "updatedAt": "2026-12-25T16:00:39.093Z"
 }
