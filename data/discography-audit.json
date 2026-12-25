@@ -7159,26 +7159,135 @@
             "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b",
             "https://musicbrainz.org/release/1e02434a-e41a-48a9-b636-48a01ec14a3b"
           ]
+        },
+        {
+          "title": "BONN NUIT",
+          "releaseDate": "2026-11-27",
+          "type": "album",
+          "spotifyAlbumId": "01XhLe4adlbjOEwPWYuxDJ",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/01XhLe4adlbjOEwPWYuxDJ",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 9,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/bonn-nuit/6810427954",
+            "https://www.qobuz.com/at-de/album/bonn-nuit-paulk/kxc1n7p6b7muc",
+            "https://trackify.am/album/01XhLe4adlbjOEwPWYuxDJ",
+            "https://www.rapreleased.com/album/paulk-bonn-nuit"
+          ],
+          "tracks": [
+            {
+              "position": 1,
+              "title": "ON SOME BOSS SHIT",
+              "spotifyTrackId": "3Stltx9JgiXRw47AZ8xu4U",
+              "spotifyTrackUrl": "https://open.spotify.com/track/3Stltx9JgiXRw47AZ8xu4U",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "BLUNTS IM REGEN",
+              "spotifyTrackId": "6HAEx1a5G8OCNDxQrOnDzV",
+              "spotifyTrackUrl": "https://open.spotify.com/track/6HAEx1a5G8OCNDxQrOnDzV",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "MONTAÑA ROJA",
+              "spotifyTrackId": "7vfIEpyPXvbffjhjuLIfUH",
+              "spotifyTrackUrl": "https://open.spotify.com/track/7vfIEpyPXvbffjhjuLIfUH",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "NIMM EIN HIT",
+              "spotifyTrackId": null,
+              "spotifyTrackUrl": null,
+              "spotifyIdStatus": "not_yet_verified",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "LIEBEN OHNE LEIDEN",
+              "spotifyTrackId": "4oww42TmzXKBhICWC0yNRV",
+              "spotifyTrackUrl": "https://open.spotify.com/track/4oww42TmzXKBhICWC0yNRV",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "OKTOBER",
+              "spotifyTrackId": "5R2evfAiOrPxRBefMu17Hr",
+              "spotifyTrackUrl": "https://open.spotify.com/track/5R2evfAiOrPxRBefMu17Hr",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "LET THAT SINK IN",
+              "spotifyTrackId": "4EspcAB96LoM88z4AuVeuf",
+              "spotifyTrackUrl": "https://open.spotify.com/track/4EspcAB96LoM88z4AuVeuf",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "YUKON",
+              "spotifyTrackId": "5oHAZXSM2zcrI2UkyqOE9D",
+              "spotifyTrackUrl": "https://open.spotify.com/track/5oHAZXSM2zcrI2UkyqOE9D",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "SCHWERES HERZ",
+              "spotifyTrackId": "2AaR1hVW7VsEBC9wl7Qg0X",
+              "spotifyTrackUrl": "https://open.spotify.com/track/2AaR1hVW7VsEBC9wl7Qg0X",
+              "spotifyIdStatus": "verified_trackify_spotify_link",
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "coverArtUrl": "https://i.scdn.co/image/ab67616d00004851a35b00bff6cb3ace741d8997",
+          "coverArtSource": "Spotify artwork via Trackify",
+          "coverArtSourceUrl": "https://open.spotify.com/album/01XhLe4adlbjOEwPWYuxDJ",
+          "tracklistVerificationSources": [
+            "https://www.qobuz.com/at-de/album/bonn-nuit-paulk/kxc1n7p6b7muc",
+            "https://www.rapreleased.com/album/paulk-bonn-nuit",
+            "https://trackify.am/album/01XhLe4adlbjOEwPWYuxDJ"
+          ],
+          "notes": "9-track order and date cross-checked against Qobuz, Rap Released and Trackify; Spotify album ID and artwork verified from Trackify's Spotify album link/artwork. Eight Spotify track IDs are individually linked from Trackify track pages; NIMM EIN HIT still lacks an individually verified track URL. Kworb page available for PaulK does not currently list BONN NUIT tracks, so all Kworb values remain null rather than guessed."
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 1,
+        "albumCount": 2,
         "epCount": 0,
-        "albumTrackCount": 7,
+        "albumTrackCount": 16,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 7
+        "tracksWithoutKworb": 16,
+        "tracksWithoutSpotifyId": 8
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Vollständige PaulK-Diskografieprüfung offen: DROWN IM TRAUM, DIAMANT IM DRECK, KALTER WESTEN EP, Singles und Features verifizieren; BONN NUIT Track 4 Spotify-ID und alle 9 Kworb-Werte offen."
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "Amo",
