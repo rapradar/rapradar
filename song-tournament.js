@@ -148,10 +148,10 @@ function initSongTournament(core){
    if(stScope==="artistAlbums"){
     stRandomEntries=Array.from(new Map(result.albums.filter(a=>a.album_type==="album"&&(a.tracks||[]).length>1).map(a=>[String(a.id),{id:String(a.id),name:a.name,artist:a.artist,artists:[a.artist],album:a.name,image:a.image||"",kind:"album"}])).values());
    }else{
-    const singles=result.albums.filter(a=>a.album_type==="single"&&(a.tracks||[]).length===1);
+    const singles=result.albums.filter(a=>(a.album_type==="single"&&(a.tracks||[]).length===1)||a.album_type==="kworb");
     stRandomEntries=core.uniqueSongs(singles.flatMap(a=>(a.tracks||[]).map(t=>stTrackFromAlbum(t,a)))).map(x=>({...x,kind:"single"}));
    }
-   stRandomAvailable=stRandomEntries.length;stRandomFailed=result.failed>0||result.incomplete>0;
+   stRandomAvailable=stRandomEntries.length;stRandomFailed=result.failed>0&&stRandomAvailable<stRandomSize;
   }catch(_){if(token===stRandomPoolToken)stRandomFailed=true;}
   if(token!==stRandomPoolToken)return;
   stRandomPending=false;stRenderSizeAvailability();stUpdateRandomButton();
