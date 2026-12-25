@@ -41928,7 +41928,7 @@
           "spotify_url": "https://open.spotify.com/album/2MZbXobOfLHVNTNOiKgYcf",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Meer: HTTP 429"
+          "tracklistError": "Luciano / Meer: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7xWz8fgYxdNP4PlqJrdCWV",
@@ -41949,7 +41949,7 @@
           "spotify_url": "https://open.spotify.com/album/7xWz8fgYxdNP4PlqJrdCWV",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / MoneyGram: HTTP 429"
+          "tracklistError": "Luciano / MoneyGram: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4alfUflz7RQWjPz9gqcreM",
@@ -41970,7 +41970,7 @@
           "spotify_url": "https://open.spotify.com/album/4alfUflz7RQWjPz9gqcreM",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Ballin: HTTP 429"
+          "tracklistError": "Luciano / Ballin: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4Fo13E7d13h6fW1QZDD2FI",
@@ -41995,7 +41995,7 @@
           "spotify_url": "https://open.spotify.com/album/4Fo13E7d13h6fW1QZDD2FI",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Klick: HTTP 429"
+          "tracklistError": "Luciano / Klick: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3k1wdE2S8vXqpdYMGTyEe6",
@@ -42020,7 +42020,7 @@
           "spotify_url": "https://open.spotify.com/album/3k1wdE2S8vXqpdYMGTyEe6",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Mwaka Moon (Remix): HTTP 429"
+          "tracklistError": "Luciano / Mwaka Moon (Remix): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2db1L1pJ1ba7ldZUQG2GQ3",
@@ -42369,7 +42369,12 @@
         "Tracklist Diablo: Luciano / Diablo: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist L.O.C.O.: Luciano / L.O.C.O.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist L.O.C.O. (Instrumental): Luciano / L.O.C.O. (Instrumental): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Valentino Camouflage: Luciano / Valentino Camouflage: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Valentino Camouflage: Luciano / Valentino Camouflage: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Meer: Luciano / Meer: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MoneyGram: Luciano / MoneyGram: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Ballin: Luciano / Ballin: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Klick: Luciano / Klick: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Mwaka Moon (Remix): Luciano / Mwaka Moon (Remix): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42387,5 +42392,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:06:04.783Z"
+  "updatedAt": "2026-12-25T16:06:13.159Z"
 }
