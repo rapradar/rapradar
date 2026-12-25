@@ -198,9 +198,82 @@
     },
     {
       "name": "Jamin",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
-      "eps": [],
+      "eps": [
+        {
+          "title": "Drama In My Shadow",
+          "releaseDate": "2022-03-04",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 8,
+          "sourceUrls": [
+            "https://www.universal-music.de/jamin/musik/drama-in-my-shadow-706811",
+            "https://music.amazon.com/albums/B09MZM7P2L"
+          ],
+          "notes": "Official Universal Music release page confirms EP and date; Amazon Music confirms all 8 tracks and order. Spotify EP ID still unresolved.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Intro",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Backup",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Hometown Hero",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Drama In My Shadow",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Oyster",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Forbidden Fruit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Triple Threat",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Porch Blues",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
@@ -212,10 +285,10 @@
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
+        "Other Jamin EPs/albums require complete catalogue search",
         "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Feature appearances outside own releases not yet audited",
+        "Exact Spotify track IDs and Kworb mapping for all 8 EP tracks not yet audited"
       ],
       "lastResearchedAt": null
     },
@@ -286,8 +359,138 @@
     },
     {
       "name": "Kane",
-      "status": "not_started",
-      "albums": [],
+      "status": "partial",
+      "albums": [
+        {
+          "title": "Farben",
+          "releaseDate": "2026-02-13",
+          "type": "album",
+          "spotifyAlbumId": "5SWddhongXa7QPNmKdSPNR",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/5SWddhongXa7QPNmKdSPNR",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 16,
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/spotify:album:5SWddhongXa7QPNmKdSPNR",
+            "https://music.apple.com/us/album/farben/1868703360",
+            "https://www.qobuz.com/de-de/album/farben-kane/sqgehoxgyf5h8"
+          ],
+          "notes": "Spotify tracklist and Apple Music/Qobuz release date cross-checked.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Odysee",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Lifestyle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Wir beide",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Eintausend Farben",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Welt retten",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Frieden",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Benzin",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Gezeichnet von dir",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "2 Gesichter",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Harmonie",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "22 - 03:00",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Interlude",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Dienstag",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Freunde > Feinde",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Blind",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Fluch",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
@@ -300,12 +503,13 @@
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
+        "Other releases and EPs (including Waldbrand) require full tracklist and release-type verification",
         "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Feature appearances outside own releases not yet audited",
+        "Exact Spotify track IDs and Kworb mapping for all 16 album tracks not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "catalogueLeads": []
     },
     {
       "name": "Milano",
