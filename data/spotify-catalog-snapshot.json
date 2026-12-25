@@ -25705,10 +25705,118 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "0IVTMmy722V3uUa9dqIHnY",
+          "name": "Saliou",
+          "spotify_url": "https://open.spotify.com/artist/0IVTMmy722V3uUa9dqIHnY"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 2,
+        "albums": [
+          {
+            "id": "2B2YVw06ugz7f2xhvkLtm1",
+            "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+            "release_date": "2026-12-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d67a227d5e08bb4deb708590",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+            "tracks": [
+              {
+                "id": "1xXpeVwibBSTzs8RpVdPEH",
+                "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "5j3YjOV8eusoDutC6yPjhS",
+                    "name": "Blumengarten"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "4Gu3HeiC8HudZsnYp52Wg0",
+                    "name": "Teven"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "release_date": "2026-12-10",
+                "spotify_url": "https://open.spotify.com/track/1xXpeVwibBSTzs8RpVdPEH"
+              }
+            ]
+          },
+          {
+            "id": "0p8ffjfUhti3FSuXSMKmyb",
+            "name": "Blüte 2",
+            "release_date": "2026-12-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea831b16012125fa864ee2eb",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb",
+            "tracks": [
+              {
+                "id": "1H8GIgcssUSchArTiOMxXI",
+                "name": "YMM",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "release_date": "2026-12-03",
+                "spotify_url": "https://open.spotify.com/track/1H8GIgcssUSchArTiOMxXI"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148648821,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "0IVTMmy722V3uUa9dqIHnY",
         "name": "Saliou",
@@ -25720,8 +25828,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 4,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:53:33.019Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:53:33.019Z",
+      "retrievedAt": "2026-12-25T16:10:13.042Z"
     },
     {
       "name": "Shindy",
@@ -47894,5 +48003,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:11.383Z"
+  "updatedAt": "2026-12-25T16:10:13.042Z"
 }
