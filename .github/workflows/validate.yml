@@ -32,6 +32,8 @@ jobs:
           node --check /tmp/rap-radar-inline.js
       - name: Check RAP RADAR regression invariants
         run: python scripts/qa_check.py
+      - name: Check discography audit ledger
+        run: node tests/discography-audit.test.mjs
       - name: Exercise persisted song-pair rotation
         run: node tests/higher-lower-rotation.test.mjs
       - name: Test Song Tournament brackets and validation
