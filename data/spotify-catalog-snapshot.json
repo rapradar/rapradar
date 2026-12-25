@@ -33220,7 +33220,7 @@
           "spotify_url": "https://open.spotify.com/album/7JdL0hc6u3xNElqdbECpdQ",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Wartest auf mich: HTTP 429"
+          "tracklistError": "Kalim / Wartest auf mich: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2LBzdqDsf6TfbLwIiy21hG",
@@ -33241,7 +33241,7 @@
           "spotify_url": "https://open.spotify.com/album/2LBzdqDsf6TfbLwIiy21hG",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Licht brennt: HTTP 429"
+          "tracklistError": "Kalim / Licht brennt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5fXkNE85RPtJTmkYOXuY7S",
@@ -33266,7 +33266,7 @@
           "spotify_url": "https://open.spotify.com/album/5fXkNE85RPtJTmkYOXuY7S",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Tracksuit (feat. Bonez MC): HTTP 429"
+          "tracklistError": "Kalim / Tracksuit (feat. Bonez MC): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2twmqSNoAgRIGO09pOnU5X",
@@ -33291,7 +33291,7 @@
           "spotify_url": "https://open.spotify.com/album/2twmqSNoAgRIGO09pOnU5X",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Shxtgun: HTTP 429"
+          "tracklistError": "Kalim / Shxtgun: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6rE5errMqargWX71B3yYwU",
@@ -33316,7 +33316,7 @@
           "spotify_url": "https://open.spotify.com/album/6rE5errMqargWX71B3yYwU",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / UBER (feat. reezy): HTTP 429"
+          "tracklistError": "Kalim / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2pQfHafKL72QJJnzrj94Pu",
@@ -34205,7 +34205,12 @@
         "Tracklist Mentalité RMX (feat. KALIM): Kalim / Mentalité RMX (feat. KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist 16: Kalim / 16: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist B2B: Kalim / B2B: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist TOM BRADY: Kalim / TOM BRADY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist TOM BRADY: Kalim / TOM BRADY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Wartest auf mich: Kalim / Wartest auf mich: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Licht brennt: Kalim / Licht brennt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Tracksuit (feat. Bonez MC): Kalim / Tracksuit (feat. Bonez MC): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Shxtgun: Kalim / Shxtgun: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist UBER (feat. reezy): Kalim / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42216,5 +42221,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:01:10.257Z"
+  "updatedAt": "2026-12-25T16:01:18.629Z"
 }
