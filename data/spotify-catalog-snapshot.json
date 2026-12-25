@@ -40883,7 +40883,7 @@
           "spotify_url": "https://open.spotify.com/album/1NBubuyGtIfNP3REv2hUq3",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429"
+          "tracklistError": "Luciano / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2XvCd8HkN01dUvCAqSVoNr",
@@ -40908,7 +40908,7 @@
           "spotify_url": "https://open.spotify.com/album/2XvCd8HkN01dUvCAqSVoNr",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / 2CB: HTTP 429"
+          "tracklistError": "Luciano / 2CB: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4Bf4YbkcmXRxMlELeoJVzz",
@@ -40937,7 +40937,7 @@
           "spotify_url": "https://open.spotify.com/album/4Bf4YbkcmXRxMlELeoJVzz",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / OHA Remix (feat. Luciano): HTTP 429"
+          "tracklistError": "Luciano / OHA Remix (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5F98AKKJf6xc9cpVQhyU8G",
@@ -40958,7 +40958,7 @@
           "spotify_url": "https://open.spotify.com/album/5F98AKKJf6xc9cpVQhyU8G",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / AQUA: HTTP 429"
+          "tracklistError": "Luciano / AQUA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5g5MrW0VTQxK0wa7Tnn1al",
@@ -40979,7 +40979,7 @@
           "spotify_url": "https://open.spotify.com/album/5g5MrW0VTQxK0wa7Tnn1al",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / SCHMETTERLING: HTTP 429"
+          "tracklistError": "Luciano / SCHMETTERLING: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2919KjlfEClwiI2aPZryV8",
@@ -42324,7 +42324,12 @@
         "Tracklist Majestic: Luciano / Majestic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Sweet Dreams: Luciano / Sweet Dreams: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist 10von10 (Remix): Luciano / 10von10 (Remix): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist SUVs: Luciano / SUVs: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist SUVs: Luciano / SUVs: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BLEIB' ÜBER NACHT (feat. Luciano): Luciano / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 2CB: Luciano / 2CB: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist OHA Remix (feat. Luciano): Luciano / OHA Remix (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist AQUA: Luciano / AQUA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SCHMETTERLING: Luciano / SCHMETTERLING: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42342,5 +42347,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:04:49.293Z"
+  "updatedAt": "2026-12-25T16:04:57.698Z"
 }
