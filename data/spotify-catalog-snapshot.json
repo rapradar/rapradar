@@ -34247,8 +34247,8 @@
         "Tracklist Odyssee 579: Kalim / Odyssee 579: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "started",
-      "status": "started",
+      "primaryStatus": "partial",
+      "status": "partial",
       "artist": {
         "id": "2NJWI8byqTSqDaJRnqJY2z",
         "name": "KALIM",
@@ -34261,7 +34261,7 @@
       "catalogComplete": true,
       "catalogPages": 10,
       "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T15:11:03.307Z"
+      "primaryRetrievedAt": "2026-12-25T16:02:19.724Z"
     },
     {
       "name": "Lolito",
@@ -42256,5 +42256,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:02:17.204Z"
+  "updatedAt": "2026-12-25T16:02:19.724Z"
 }
