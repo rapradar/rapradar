@@ -2563,7 +2563,7 @@ function rrHandleLocalAssistantCommand(question){
  if(/highscore|rekord/.test(q)&&/spiel|game|higher|tracklist|release/.test(q)){
   return {answer:"Deine Rekorde: Higher or Lower Songs "+(localStorage.getItem("rr-higher-lower-best-v2:single")||"0")+", Higher or Lower Alben "+(localStorage.getItem("rr-higher-lower-best-v2:album")||"0")+", Release-Reihenfolge "+(localStorage.getItem("rr-release-order-best")||"0")+", Missing Track "+(localStorage.getItem("rr-tracklist-best")||"0")+". Die Werte stammen aus diesem Gerät."};
  }
- const names=ARTISTS.filter(name=>normalizeArtistForSearch(question).includes(normalizeArtistForSearch(name))).sort((a,b)=>normalizeArtistForSearch(b).length-normalizeArtistForSearch(a).length).slice(0,2);
+ const matchedNames=ARTISTS.filter(name=>normalizeArtistForSearch(question).includes(normalizeArtistForSearch(name))).sort((a,b)=>normalizeArtistForSearch(b).length-normalizeArtistForSearch(a).length);const names=matchedNames.slice(0,2);
  if((q.includes("öffne")||q.includes("oeffne")||q.includes("starte")||q.includes("zeige"))&&q.includes("higher")&&q.includes("lower")){
   show("games");rrShowNewGame("higherLowerSetup",false);hlRenderArtistPicker();return {answer:"Higher or Lower ist geöffnet. Wähle Songs oder Alben, markiere bis zu fünf Artists und tippe auf Spiel starten."};
  }
@@ -2573,7 +2573,7 @@ function rrHandleLocalAssistantCommand(question){
  if((q.includes("öffne")||q.includes("oeffne")||q.includes("zeige"))&&(q.includes("spiele")||q.includes("games"))){
   show("games");rrShowNewGame("gameHome",false);return {answer:"Der Spielebereich ist geöffnet. Wähle Higher or Lower oder Missing Track."};
  }
- if((q.includes("mach den rap radar vergleich")||q.includes("rap radar vergleich")||q.includes("öffne den vergleich")||(/vergleich|vergleiche|vergleich mir/.test(q)&&/(streams|streamzahlen|künstler|artists|artist)/.test(q)&&!/(nur|ausschließlich|allein|einzig|balkendiagramm|liniendiagramm|kreisdiagramm|diagramm)/.test(q)))&&names.length===2){
+ if((q.includes("mach den rap radar vergleich")||q.includes("rap radar vergleich")||q.includes("öffne den vergleich")||(/vergleich|vergleiche|vergleich mir/.test(q)&&/(streams|streamzahlen|künstler|artists|artist)/.test(q)&&!/(nur|ausschließlich|allein|einzig|balkendiagramm|liniendiagramm|kreisdiagramm|diagramm)/.test(q)))&&matchedNames.length===2){
   show("compare");$("compareArtist1").value=names[0];$("compareArtist2").value=names[1];$("compareSlotName1").textContent=names[0];$("compareSlotName2").textContent=names[1];runArtistCompare();
   return {answer:"Ich habe den RAP-RADAR-Vergleich mit "+names[0]+" und "+names[1]+" gestartet."};
  }
