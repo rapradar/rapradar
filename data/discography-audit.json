@@ -10627,7 +10627,7 @@
       "albums": [
         {
           "title": "ICEMAN",
-          "releaseDate": "2026",
+          "releaseDate": "2026-05-15",
           "type": "album",
           "spotifyAlbumId": null,
           "spotifyAlbumUrl": null,
@@ -10637,7 +10637,7 @@
             "https://pitchfork.com/news/drake-drops-three-albums-at-once/",
             "https://consequence.net/articles/drake-three-new-albums-iceman-habibti-maid-of-honour"
           ],
-          "notes": "MusicBrainz lists the 2026 album; tracklist cross-checked against multiple contemporary music publications. Release date stored at year precision only.",
+          "notes": "Release am 15.05.2026 laut Qobuz und mehreren Musikpublikationen. Vollständige Trackliste und Reihenfolge gegengeprüft. Spotify-Album-ID, Cover-URL und exakte Feature-Credits noch offen.",
           "tracks": [
             {
               "position": 1,
@@ -10769,7 +10769,7 @@
         },
         {
           "title": "MAID OF HONOUR",
-          "releaseDate": "2026",
+          "releaseDate": "2026-05-15",
           "type": "album",
           "spotifyAlbumId": null,
           "spotifyAlbumUrl": null,
@@ -10779,7 +10779,7 @@
             "https://pitchfork.com/news/drake-drops-three-albums-at-once/",
             "https://consequence.net/articles/drake-three-new-albums-iceman-habibti-maid-of-honour"
           ],
-          "notes": "MusicBrainz lists the 2026 album; tracklist cross-checked against multiple contemporary music publications. Release date stored at year precision only.",
+          "notes": "Release am 15.05.2026 laut Qobuz und mehreren Musikpublikationen. Vollständige Trackliste und Reihenfolge gegengeprüft. Spotify-Album-ID, Cover-URL und exakte Feature-Credits noch offen.",
           "tracks": [
             {
               "position": 1,
@@ -10883,7 +10883,7 @@
         },
         {
           "title": "HABIBTI",
-          "releaseDate": "2026",
+          "releaseDate": "2026-05-15",
           "type": "album",
           "spotifyAlbumId": null,
           "spotifyAlbumUrl": null,
@@ -10893,7 +10893,7 @@
             "https://pitchfork.com/news/drake-drops-three-albums-at-once/",
             "https://consequence.net/articles/drake-three-new-albums-iceman-habibti-maid-of-honour"
           ],
-          "notes": "MusicBrainz lists the 2026 album; tracklist cross-checked against multiple contemporary music publications. Release date stored at year precision only.",
+          "notes": "Release am 15.05.2026 laut Qobuz und mehreren Musikpublikationen. Vollständige Trackliste und Reihenfolge gegengeprüft. Spotify-Album-ID, Cover-URL und exakte Feature-Credits noch offen.",
           "tracks": [
             {
               "position": 1,
@@ -13067,16 +13067,118 @@
           ]
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "title": "Scary Hours",
+          "releaseDate": "2018-01-19",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.classicrockhistory.com/complete-list-of-drake-albums-and-songs/",
+            "https://musicbrainz.org/artist/9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+          ],
+          "notes": "Zwei Tracks: God's Plan und Diplomatic Immunity. Exakte Streaming-Edition und Spotify-ID noch zu prüfen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "God's Plan",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Diplomatic Immunity",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "Scary Hours 2",
+          "releaseDate": "2021-03-05",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.piedmontforum.com/wp-content/uploads/2021/05/Summer-2021-Issue-Final.pdf#page=27",
+            "https://www.youtube.com/watch?v=7EUVJaKJtBY"
+          ],
+          "notes": "Drei Tracks: What's Next, Wants and Needs, Lemon Pepper Freestyle. Spotify-ID und Cover-URL noch offen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "What's Next",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Wants and Needs",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Lemon Pepper Freestyle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "100 GIGS",
+          "releaseDate": "2024-08-30",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.classicrockhistory.com/complete-list-of-drake-albums-and-songs/",
+            "https://music.apple.com/us/artist/drake/271256"
+          ],
+          "notes": "Streaming-Neufassung vom 30.08.2024 mit Circadian Rhythm anstelle von Blue Green Red; drei Tracks. Spotify-ID/Artwork der konkreten Edition noch offen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Circadian Rhythm",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "It's Up",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Housekeeping Knows",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
         "albumCount": 18,
-        "epCount": 0,
-        "albumTrackCount": 307,
+        "epCount": 3,
+        "albumTrackCount": 315,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 307
+        "tracksWithoutKworb": 315
       },
       "unresolved": [
         "Singles and original single release dates not yet audited",
