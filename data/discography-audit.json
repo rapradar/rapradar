@@ -4306,11 +4306,20 @@
           "sourceUrls": [
             "https://open.spotify.com/album/68uZ1QirB4TtAyHzcoLGWK",
             "https://musicbrainz.org/release/7a4beabb-1e39-47b9-849b-052ace3f1ee9",
-            "https://music.amazon.de/albums/B0BGLXWY5B"
+            "https://music.amazon.de/albums/B0BGLXWY5B",
+            "https://musicbrainz.org/release/7a4beabb-1e39-47b9-849b-052ace3f1ee9/cover-art"
           ],
-          "notes": "Spotify, MusicBrainz and Amazon Music agree on 9-track order. Spotify-Track-IDs wurden über die verlinkten Spotify-Tracks im Kworb-Künstlerkatalog zugeordnet; Streamstände sind der Kworb-Snapshot vom 22.12.2026.",
+          "notes": "Spotify, MusicBrainz and Amazon Music agree on 9-track order. Spotify-Track-IDs wurden über die verlinkten Spotify-Tracks im Kworb-Künstlerkatalog zugeordnet; Streamstände sind der Kworb-Snapshot vom 22.12.2026. Tracklist und Reihenfolge mit MusicBrainz sowie DSP-Katalog gegengeprüft; Front-Cover im Cover Art Archive nachgewiesen.",
           "kworbSnapshotDate": "2026-12-22",
-          "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html",
+          "coverArtUrl": "https://coverartarchive.org/release/7a4beabb-1e39-47b9-849b-052ace3f1ee9/33699028455-500.jpg",
+          "coverArtSource": "Cover Art Archive via MusicBrainz",
+          "coverArtSourceUrl": "https://musicbrainz.org/release/7a4beabb-1e39-47b9-849b-052ace3f1ee9/cover-art",
+          "tracklistVerificationSources": [
+            "https://musicbrainz.org/release/7a4beabb-1e39-47b9-849b-052ace3f1ee9",
+            "https://open.spotify.com/album/68uZ1QirB4TtAyHzcoLGWK",
+            "https://music.amazon.de/albums/B0BGLXWY5B"
+          ]
         },
         {
           "title": "2000",
@@ -4478,11 +4487,21 @@
           ],
           "sourceUrls": [
             "https://pashanim.lnk.to/2000",
-            "https://music.amazon.de/albums/B0D6D4CTMX"
+            "https://music.amazon.de/albums/B0D6D4CTMX",
+            "https://musicbrainz.org/release/a5acd958-9d32-4a06-af56-8edd0ff91063",
+            "https://musicbrainz.org/release/a5acd958-9d32-4a06-af56-8edd0ff91063/cover-art"
           ],
-          "notes": "14-track order and release date cross-checked on official release landing page and Amazon Music; Spotify album ID still to resolve. Spotify-Track-IDs wurden über die verlinkten Spotify-Tracks im Kworb-Künstlerkatalog zugeordnet; Streamstände sind der Kworb-Snapshot vom 22.12.2026.",
+          "notes": "14-track order and release date cross-checked on official release landing page and Amazon Music; Spotify album ID still to resolve. Spotify-Track-IDs wurden über die verlinkten Spotify-Tracks im Kworb-Künstlerkatalog zugeordnet; Streamstände sind der Kworb-Snapshot vom 22.12.2026. Tracklist und Reihenfolge mit MusicBrainz sowie DSP-Katalog gegengeprüft; Front-Cover im Cover Art Archive nachgewiesen.",
           "kworbSnapshotDate": "2026-12-22",
-          "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html"
+          "kworbSourceUrl": "https://kworb.net/spotify/artist/34LetYSjEuG2fBb4Z8PwPg_songs.html",
+          "coverArtUrl": "https://coverartarchive.org/release/a5acd958-9d32-4a06-af56-8edd0ff91063/39168263193-500.jpg",
+          "coverArtSource": "Cover Art Archive via MusicBrainz",
+          "coverArtSourceUrl": "https://musicbrainz.org/release/a5acd958-9d32-4a06-af56-8edd0ff91063/cover-art",
+          "tracklistVerificationSources": [
+            "https://musicbrainz.org/release/a5acd958-9d32-4a06-af56-8edd0ff91063",
+            "https://pashanim.lnk.to/2000",
+            "https://music.amazon.de/albums/B0D6D4CTMX"
+          ]
         },
         {
           "title": "Lounge Musik",
