@@ -8602,6 +8602,93 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "Riot",
+          "releaseDate": "2021-01-15",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 10,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/riot/1547663585",
+            "https://music.amazon.co.jp/albums/B08S9PS9WL",
+            "https://musicbrainz.org/release/5a89eb31-e8d5-47c9-8d54-665e20167759"
+          ],
+          "notes": "Original 10-track version added separately from Riot (Deluxe). Release date and full sequence cross-checked against Apple Music and Amazon Music. The 3 bonus tracks on the later deluxe edition are not part of this original release. Check canonical track deduplication between the original and deluxe versions in game pools; Spotify album/track IDs and Kworb matches remain open.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Intro (Riot)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Calm Before The Storm",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Doomsday",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Lost Soul",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Enemies",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Scars",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Nobody Pray For Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Run Away",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Finishline",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Better Days",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
@@ -8681,20 +8768,22 @@
       ],
       "features": [],
       "metrics": {
-        "albumCount": 5,
+        "albumCount": 6,
         "epCount": 0,
-        "albumTrackCount": 54,
+        "albumTrackCount": 64,
         "standaloneSingleCount": 8,
         "featureCount": 0,
-        "tracksWithoutKworb": 54
+        "tracksWithoutKworb": 64
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
         "Singles and original single release dates not yet audited",
         "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Exact Spotify track IDs and Kworb mapping not yet audited",
+        "Spotify track IDs and exact Kworb stream matching remain incomplete",
+        "Riot original and deluxe versions need canonical track deduplication in game pools"
       ],
-      "lastResearchedAt": null,
+      "lastResearchedAt": "2026-12-25",
       "catalogueLeads": [
         {
           "title": "DONT TRY THIS AT HOME",
