@@ -40649,7 +40649,7 @@
           "spotify_url": "https://open.spotify.com/album/5pJiXMEhtyXo3v9wfJcDAA",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Frozen Tears: HTTP 429"
+          "tracklistError": "Luciano / Frozen Tears: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "67bLwGrXGnZrC1YUdsLzle",
@@ -40674,7 +40674,7 @@
           "spotify_url": "https://open.spotify.com/album/67bLwGrXGnZrC1YUdsLzle",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Adrenalina: HTTP 429"
+          "tracklistError": "Luciano / Adrenalina: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5jsEezy9hIeLncVxwDl1ZJ",
@@ -40695,7 +40695,7 @@
           "spotify_url": "https://open.spotify.com/album/5jsEezy9hIeLncVxwDl1ZJ",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Push It: HTTP 429"
+          "tracklistError": "Luciano / Push It: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2pckppGAwqQM0KtrnS5Itc",
@@ -40720,7 +40720,7 @@
           "spotify_url": "https://open.spotify.com/album/2pckppGAwqQM0KtrnS5Itc",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Cloud: HTTP 429"
+          "tracklistError": "Luciano / Cloud: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2dG0GF5ikINJmc7nTRKSBk",
@@ -40741,7 +40741,7 @@
           "spotify_url": "https://open.spotify.com/album/2dG0GF5ikINJmc7nTRKSBk",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Beautiful Girl: HTTP 429"
+          "tracklistError": "Luciano / Beautiful Girl: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0N2ofctiZSUaGYfETW5nMz",
@@ -42314,7 +42314,12 @@
         "Tracklist West Connect (feat. Central Cee): Luciano / West Connect (feat. Central Cee): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist SUVs (DJ JEEZY REMIX): Luciano / SUVs (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Bamba (feat. Aitch & BIA): Luciano / Bamba (feat. Aitch & BIA): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Präsi Suite - A COLORS SHOW: Luciano / Präsi Suite - A COLORS SHOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Präsi Suite - A COLORS SHOW: Luciano / Präsi Suite - A COLORS SHOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Frozen Tears: Luciano / Frozen Tears: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Adrenalina: Luciano / Adrenalina: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Push It: Luciano / Push It: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Cloud: Luciano / Cloud: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Beautiful Girl: Luciano / Beautiful Girl: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42332,5 +42337,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:04:32.625Z"
+  "updatedAt": "2026-12-25T16:04:40.958Z"
 }
