@@ -76,7 +76,7 @@ require("Tracklist nicht abrufbar" in worker and "tracklist_available: false" in
 require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v46"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v47"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -166,8 +166,8 @@ for marker in (
     'stLoadArtistTournamentCatalog(artist,includeSingles)',
     'api("/api/artist-features?artist="+encodeURIComponent(artist)',
     'api("/api/search?q="+encodeURIComponent(query))',
-    'core.shuffle(result.pool).slice(0,targetSize)',
-    'artistMap.forEach((buckets,artist)=>artistMap.set(artist,core.shuffle(buckets)))',
+    'stPickVariedSongs(singles,targetSize,stScope==="allSingles")',
+    'const sorted=core.shuffle(buckets).sort((a,b)=>String(a.album.release_date||"").localeCompare(String(b.album.release_date||"")))',
     'type==="compilation"',
     'core.rotateSongs',
     'rr-song-battle-recent-v1',
@@ -210,6 +210,20 @@ for marker in (
 require('songTournamentSetup","songTournamentPlay' in html, "Song Tournament screens must be registered with game navigation")
 require('if(target!=="games"&&window.RRSongTournamentCancel)window.RRSongTournamentCancel();' in html, "pending tournament picks must be cancelled on app navigation")
 require('song-tournament.js' in sw, "Song Tournament script must be included in the offline app shell")
+
+
+# AI chat: concise multi-artist comparisons and structured chart rendering.
+for marker in (
+    'two bis vier RAP-RADAR-Künstler',
+    'gruppiertes Balkendiagramm',
+    '```chart',
+    'echte zeitliche Messpunkte',
+    'className="rr-ai-chart"',
+    'if(/^\\x60\\x60\\x60chart\\s*$/i.test(line))',
+    'nur|ausschließlich|allein|einzig|balkendiagramm|liniendiagramm|kreisdiagramm|diagramm'
+):
+    require(marker in worker if marker in ('two bis vier RAP-RADAR-Künstler','gruppiertes Balkendiagramm','```chart','echte zeitliche Messpunkte') else marker in html,
+            "missing AI comparison/chart invariant: " + marker)
 
 print("RAP RADAR QA invariants: PASS")
 print("Game selection: Higher or Lower + Missing Track + Song Tournament")
