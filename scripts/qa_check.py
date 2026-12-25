@@ -67,7 +67,7 @@ require("Tracklist nicht abrufbar" in worker and "tracklist_available: false" in
 require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v38"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v39"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
