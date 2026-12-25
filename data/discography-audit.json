@@ -13380,6 +13380,70 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "So Far Gone (EP)",
+          "releaseDate": "2009-09-15",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "source_cross_checked",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Drake_albums_discography",
+            "https://musicbrainz.org/artist/9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+          ],
+          "notes": "Offizielle 7-Track-EP-Neuveröffentlichung vom 15.09.2009; nicht mit dem ursprünglichen 18-Track-Mixtape vom 13.02.2009 verwechseln. Konkrete Spotify-Edition, Reihenfolge und Cover noch gegen Streaming-Metadaten zu bestätigen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Lust For Life",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Best I Ever Had",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "The Best I Ever Had (Remix)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Uptown",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Successful",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "I'm Goin' In",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Fear",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "standaloneSingles": [
@@ -13459,11 +13523,11 @@
       "features": [],
       "metrics": {
         "albumCount": 19,
-        "epCount": 5,
-        "albumTrackCount": 339,
+        "epCount": 6,
+        "albumTrackCount": 346,
         "standaloneSingleCount": 8,
         "featureCount": 0,
-        "tracksWithoutKworb": 339
+        "tracksWithoutKworb": 346
       },
       "unresolved": [
         "Singles and original single release dates not yet audited",
