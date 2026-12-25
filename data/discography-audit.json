@@ -491,7 +491,67 @@
           ]
         }
       ],
-      "eps": [],
+      "eps": [
+        {
+          "title": "Waldbrand",
+          "releaseDate": "2024-11-29",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 6,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/waldbrand-ep/1780567558",
+            "https://www.qobuz.com/de-de/album/waldbrand-kane/gticmh9ktlbib",
+            "https://music.amazon.com/albums/B0DNKHF8SD"
+          ],
+          "notes": "Apple Music, Qobuz and Amazon Music confirm six tracks and release date. Spotify EP ID still unresolved.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Tut so weh",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "6 Kugeln",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Wegen dir",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Mond",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Skit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Waldbrand",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
@@ -503,19 +563,63 @@
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Other releases and EPs (including Waldbrand) require full tracklist and release-type verification",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances outside own releases not yet audited",
-        "Exact Spotify track IDs and Kworb mapping for all 16 album tracks not yet audited"
+        "Other releases and singles/feature appearances still need auditing",
+        "Exact Spotify track IDs and Kworb mapping for all 22 album/EP tracks not yet audited"
       ],
       "lastResearchedAt": null,
       "catalogueLeads": []
     },
     {
       "name": "Milano",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
-      "eps": [],
+      "eps": [
+        {
+          "title": "Für Dich EP",
+          "releaseDate": "2022-06-24",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 4,
+          "sourceUrls": [
+            "https://www.universal-music.de/milano/musik/fuer-dich-ep-756267",
+            "https://www.universalmusic.it/popular-music/album/fur-dich-ep_35663209328/",
+            "https://music.amazon.de/albums/B0B4F4M8HW"
+          ],
+          "notes": "Universal Music confirms EP and date; official tracklist cross-checked with Amazon Music.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Es tut mir leid",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Down",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Fick dich",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Je vois",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
@@ -527,10 +631,10 @@
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
+        "Full album catalogue and any further EPs still need verification",
         "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Feature appearances outside own releases not yet audited",
+        "Exact Spotify track IDs and Kworb mapping for all 4 EP tracks not yet audited"
       ],
       "lastResearchedAt": null
     },
