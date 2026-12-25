@@ -225,18 +225,72 @@
     },
     {
       "name": "Dorian",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
-      "eps": [],
+      "eps": [
+        {
+          "title": "Gold & Eis",
+          "releaseDate": "2025-11-14",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 5,
+          "sourceUrls": [
+            "https://open.spotify.com/album/2YkTzSnKZ7Ri6OqUopVUxa",
+            "https://music.apple.com/us/album/gold-eis-ep/1848975654",
+            "https://music.amazon.de/albums/B0FXY6V593",
+            "https://www.qobuz.com/us-en/album/gold-eis-dorian/spilofoc9kx0b"
+          ],
+          "notes": "Fünf Titel und Reihenfolge stimmen bei Spotify, Apple Music, Amazon Music und Qobuz überein. Künstlerzuordnung anhand der deutschen Dorian-Seite mit Made/Bobby Vandamme-Kollaborationen verifiziert.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Gold & Eis",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Griechenland",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Ohren zu",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "ULALA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Lass es sein",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
         "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
+        "epCount": 1,
+        "albumTrackCount": 5,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 5
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -2765,18 +2819,179 @@
     },
     {
       "name": "Lolito",
-      "status": "not_started",
-      "albums": [],
-      "eps": [],
+      "status": "partial",
+      "albums": [
+        {
+          "title": "OR'",
+          "releaseDate": "2023-03-17",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 9,
+          "sourceUrls": [
+            "https://www.qobuz.com/us-en/album/or-lolito/e9rzsujps4cmb",
+            "https://albumoftheyear.org/artist/494872-lolito/"
+          ],
+          "notes": "Neun Titel und Reihenfolge laut Qobuz; Albumveröffentlichung 17.03.2023.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Bon Voyage",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Passenger",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Traum",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Hennessy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Don't Trust Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Steig ein",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Geh deinen Weg",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Red Cups",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Lauf davon",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
+      "eps": [
+        {
+          "title": "Blockparadies",
+          "releaseDate": "2021-04-02",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 9,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/blockparadies/1670903927",
+            "https://volt.fm/album/3456477/blockparadies-by-lolito",
+            "https://rap.de/soundandvideo/188182-lolito-imbecile-prod-swerve/"
+          ],
+          "notes": "Neun Tracks und Reihenfolge via Apple Music, Volt.fm und rap.de abgeglichen. rap.de bestätigt Debüt-EP; Spotify-IDs/Streams noch offen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Imbécile",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Cash Out",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Blockparadies",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Dresscode Black",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Alles Normal",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Hood",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "A Nach B",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "OK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Mr. Ohne Respekt",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
+        "albumCount": 1,
+        "epCount": 1,
+        "albumTrackCount": 18,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 18
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -2788,7 +3003,7 @@
     },
     {
       "name": "Sean OK",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "NUMMER 1",
@@ -3369,13 +3584,104 @@
       "status": "not_started",
       "albums": [],
       "eps": [],
-      "standaloneSingles": [],
+      "standaloneSingles": [
+        {
+          "title": "No Mercy",
+          "releaseDate": "2025-08-29",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Dom P",
+          "releaseDate": "2025-11-07",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Herbst",
+          "releaseDate": "2025-12-05",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Warum",
+          "releaseDate": "2026-05-08",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Say My Name",
+          "releaseDate": "2026-06-12",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Yeah Yeah",
+          "releaseDate": "2026-07-30",
+          "sourceUrls": [
+            "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "ZEHN",
+          "releaseDate": "2026-08-20",
+          "sourceUrls": [
+            "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Fake Love",
+          "releaseDate": "2026-10-01",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Mhh Mhh",
+          "releaseDate": "2026-11-05",
+          "sourceUrls": [
+            "https://arktide.com/artist/noe-jr"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        },
+        {
+          "title": "Familientreffen",
+          "releaseDate": "2026-12-10",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/familientreffen-single/6843981431"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Release im Noé-jr-Katalog mit Datum nachgewiesen; vollständige Credits/Spotify-Track-ID noch zu prüfen."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 0,
         "epCount": 0,
         "albumTrackCount": 0,
-        "standaloneSingleCount": 0,
+        "standaloneSingleCount": 10,
         "featureCount": 0,
         "tracksWithoutKworb": 0
       },
@@ -3538,7 +3844,7 @@
     },
     {
       "name": "YC",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [
         {
@@ -3603,7 +3909,7 @@
     },
     {
       "name": "Thizzy52",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "Rebell",
@@ -4281,7 +4587,7 @@
     },
     {
       "name": "PaulK",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "BONN CHANCE",
@@ -6099,7 +6405,7 @@
     },
     {
       "name": "Boondawg",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "KULT",
@@ -6376,18 +6682,198 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "Signs",
+          "releaseDate": "2019-05-24",
+          "type": "mixtape",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 8,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/signs/1662480122",
+            "https://www.albumoftheyear.org/album/1367497-boondawg-signs.php",
+            "https://www.theaudiodb.com/album/2461538-Boondawg-Signs"
+          ],
+          "notes": "Acht Titel und Reihenfolge anhand Apple Music, Album of the Year und TheAudioDB abgeglichen. Release wird als Mixtape geführt; Spotify-IDs/Streams noch offen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Don't Stop",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Love Myself",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Signs",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Blow Up",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Fear Of Heights (Interlude)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "All For U",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Everything",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "It's Alright",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "Riot (Deluxe)",
+          "releaseDate": "2021-07-02",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 13,
+          "sourceUrls": [
+            "https://musicbrainz.org/release/5a89eb31-e8d5-47c9-8d54-665e20167759",
+            "https://music.apple.com/us/album/riot/1547663585"
+          ],
+          "notes": "13-Track-Deluxe-Fassung und Reihenfolge über MusicBrainz/Spotify-Verknüpfung und Apple Music gegengeprüft. Die ursprüngliche 10-Track-Fassung ist als eigene Edition noch separat zu prüfen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Forever Young",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "1984",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Hell's the New Paradise",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Intro (Riot)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Calm Before the Storm",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Doomsday",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Lost Soul",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Enemies",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Scars",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Nobody Pray for Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Run Away",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Finishline",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Better Days",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 3,
+        "albumCount": 5,
         "epCount": 0,
-        "albumTrackCount": 33,
+        "albumTrackCount": 54,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 33
+        "tracksWithoutKworb": 54
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -6428,7 +6914,7 @@
     },
     {
       "name": "Benno!",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "1of1",
@@ -6709,7 +7195,7 @@
     },
     {
       "name": "Pepino",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [
         {
@@ -6874,18 +7360,92 @@
     },
     {
       "name": "Marlo",
-      "status": "not_started",
-      "albums": [],
+      "status": "partial",
+      "albums": [
+        {
+          "title": "ADIOS",
+          "releaseDate": "2020-12-18",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 8,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/adi%C3%B3s/1543509606",
+            "https://music.amazon.de/albums/B08PQ7T442",
+            "https://www.youtube.com/watch?v=gUPG5lWFicA"
+          ],
+          "notes": "Acht Tracks und Reihenfolge über Apple Music, Amazon Music und offiziellen Label-Videoeintrag gegengeprüft. Veröffentlichungsdatum 18.12.2020.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "ADIOS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "SAG MIR WER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "CUANDO Y DONDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "QUE QUE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "COHIBA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "BANDOLERO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "NONO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "GRACIAS POR TODO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 1,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 8,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 8
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
@@ -6897,7 +7457,7 @@
     },
     {
       "name": "Idolinjo",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "DUNAMIS",
@@ -7208,7 +7768,7 @@
     },
     {
       "name": "Faroon",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "Real is Rare",
@@ -7586,7 +8146,7 @@
     },
     {
       "name": "Sampagne",
-      "status": "not_started",
+      "status": "partial",
       "albums": [],
       "eps": [
         {
@@ -8006,7 +8566,7 @@
     },
     {
       "name": "Azet",
-      "status": "not_started",
+      "status": "partial",
       "albums": [
         {
           "title": "Playboys im AMG",
