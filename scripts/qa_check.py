@@ -46,6 +46,13 @@ require("if (berlinHour === 3)" in worker,
 require('crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]' in wrangler,
         "expected scheduled trigger set missing")
 
+# Discography completeness: own releases use the full paginated artist index plus a
+# supplementary exact-artist-credit track search for missed singles/collaborative releases.
+require("supplementaryTracks = await searchSpotifyTracks(" in worker,
+        "artist releases must supplement the release index with exact-credit track search")
+require("supplementary_releases_added" in worker and "Spotify Track-Suche" in worker,
+        "supplementary artist releases must be source-labelled and counted")
+
 # Discography completeness: feature releases are sourced from Spotify's appears_on index,
 # their album tracklists are checked, and tracks without Kworb values stay visible.
 require("include_groups=appears_on" in worker,
