@@ -44559,7 +44559,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7tUvIAn3qRXfmAF4zTZL9C",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / DSCHUNGEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1MyWtUtvRizbV1EuodzkDV",
@@ -44583,7 +44584,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1MyWtUtvRizbV1EuodzkDV",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / WOLLTEN FREI SEIN (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6pYc76nLsHN88GAqb8dHf4",
@@ -44603,7 +44605,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6pYc76nLsHN88GAqb8dHf4",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / OPUS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6nGT1IJDT0I5t0OpX2Z1Pd",
@@ -44627,7 +44630,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6nGT1IJDT0I5t0OpX2Z1Pd",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / FEUER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5qgarwVspF0Zd43gg1BO2l",
@@ -44647,7 +44651,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5qgarwVspF0Zd43gg1BO2l",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / BIG BOY MAYBACH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "54alTuwBmFcETv9XTvlPka",
@@ -46049,7 +46054,12 @@
         "Tracklist money: Reezy / money: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist aufwachen: Reezy / aufwachen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist NO ALBUM: Reezy / NO ALBUM: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist MYLOOOVE: Reezy / MYLOOOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist MYLOOOVE: Reezy / MYLOOOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DSCHUNGEL: Reezy / DSCHUNGEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist WOLLTEN FREI SEIN (feat. reezy): Reezy / WOLLTEN FREI SEIN (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist OPUS: Reezy / OPUS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist FEUER: Reezy / FEUER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BIG BOY MAYBACH: Reezy / BIG BOY MAYBACH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46065,5 +46075,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:07:35.085Z"
+  "updatedAt": "2026-12-25T16:07:43.426Z"
 }
