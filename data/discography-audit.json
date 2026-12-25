@@ -204,6 +204,83 @@
           ],
           "verificationStatus": "cross_checked",
           "notes": "Standalone single release confirmed by Apple Music / Qobuz / official artist listing."
+        },
+        {
+          "title": "Tony",
+          "releaseDate": "2025-01-24",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/tony-single/1790410041",
+            "https://www.qobuz.com/us-en/album/tony-che-salah/cgk2e00hm64ca"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Heavy",
+          "releaseDate": "2025-05-23",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/heavy-single/1814075120",
+            "https://www.qobuz.com/us-en/album/heavy-che-salah/mo2cz0nn0nqpb"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Medusa",
+          "releaseDate": "2025-10-17",
+          "sourceUrls": [
+            "https://www.qobuz.com/ie-en/interpreter/che-salah/24111044"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Wie das Leben einmal war",
+          "releaseDate": "2025-11-21",
+          "sourceUrls": [
+            "https://www.qobuz.com/ie-en/interpreter/che-salah/24111044"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Farbenblind",
+          "releaseDate": "2026-01-22",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/farbenblind-single/1869006656",
+            "https://www.qobuz.com/lu-de/album/farbenblind-vokuz-che-salah-ataypapi/s7qy2s8g8rixv"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Steigenberger Suite",
+          "releaseDate": "2026-02-13",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/steigenberger-suite-single/1875919595",
+            "https://www.qobuz.com/gb-en/album/steigenberger-suite-che-salah-amo-avie/ju42d3wvzopt2"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "911 Spyder",
+          "releaseDate": "2026-04-24",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/911-spyder-single/1893352799"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
+        },
+        {
+          "title": "Nofretete",
+          "releaseDate": "2026-05-08",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/nofretete-single/1895637502",
+            "https://www.qobuz.com/us-en/interpreter/che-salah/24111044"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Als eigenständige Single-Veröffentlichung im offiziellen Künstler-/Labelkatalog und mindestens einem Musikdienst nachgewiesen; Spotify-Track-ID/Kworb-Zuordnung noch offen."
         }
       ],
       "features": [],
@@ -211,7 +288,7 @@
         "albumCount": 0,
         "epCount": 0,
         "albumTrackCount": 0,
-        "standaloneSingleCount": 5,
+        "standaloneSingleCount": 13,
         "featureCount": 0,
         "tracksWithoutKworb": 0
       },
