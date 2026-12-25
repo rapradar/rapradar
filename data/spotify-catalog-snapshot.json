@@ -37810,7 +37810,18 @@
       "catalogComplete": false,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T15:24:21.522Z"
+    },
+    {
+      "name": "Thizzy52",
+      "spotifyArtistId": "1dVKBw8iMPpS1almxwIVI3",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Thizzy52 releases: HTTP 429"
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T15:24:21.522Z"
+  "updatedAt": "2026-12-25T15:24:38.669Z"
 }
