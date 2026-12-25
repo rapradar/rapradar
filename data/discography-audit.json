@@ -7361,11 +7361,12 @@
     {
       "name": "Marlo",
       "status": "partial",
-      "albums": [
+      "albums": [],
+      "eps": [
         {
           "title": "ADIOS",
           "releaseDate": "2020-12-18",
-          "type": "album",
+          "type": "ep",
           "spotifyAlbumId": null,
           "spotifyAlbumUrl": null,
           "tracklistStatus": "cross_checked",
@@ -7436,12 +7437,11 @@
           ]
         }
       ],
-      "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 1,
-        "epCount": 0,
+        "albumCount": 0,
+        "epCount": 1,
         "albumTrackCount": 8,
         "standaloneSingleCount": 0,
         "featureCount": 0,
