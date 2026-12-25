@@ -47251,7 +47251,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1CINMV1M8UDSKrRgraj108",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / Hustlin Flow: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4JCbzJRO6s5G7u4eT1hIBC",
@@ -47271,7 +47272,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4JCbzJRO6s5G7u4eT1hIBC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / maison martin margiela's: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         }
       ],
       "features": null,
@@ -47363,7 +47365,9 @@
         "Tracklist déjà vu 1997: Reezy / déjà vu 1997: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist 4 Herzen: Reezy / 4 Herzen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Satellit: Reezy / Satellit: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Call It a Day: Reezy / Call It a Day: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Call It a Day: Reezy / Call It a Day: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Hustlin Flow: Reezy / Hustlin Flow: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist maison martin margiela's: Reezy / maison martin margiela's: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -47379,5 +47383,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:09:23.593Z"
+  "updatedAt": "2026-12-25T16:09:27.656Z"
 }
