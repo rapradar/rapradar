@@ -1404,8 +1404,8 @@ async function openAlbum(a){
   let matched=0,total=0;const hitRows=[];
   $("albumStats").innerHTML='<span>'+a.total_tracks+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+esc(a.release_date||"—")+'</span>'+(a.label?'<span>Label: '+esc(a.label)+'</span>':'')+'<span><a href="'+esc(a.spotify_url||"#")+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
   $("trackRows").innerHTML=tracks.map((t,i)=>{
-   const found=findKworbTrack(t.id),hit=found?.match;
-   if(hit){matched++;total+=Number(hit.streams)||0;hitRows.push(found);}
+   const found=findKworbTrack(t.id),hit=t.kworb||found?.match;
+   if(hit){matched++;total+=Number(hit.streams)||0;hitRows.push(found||{source:{updated:hit.updated},match:hit});}
    const guests=(t.artists||[]).map(x=>x.name).filter(n=>!(a.artists||[]).some(z=>z.name===n));
    const link=t.spotify_url||("https://open.spotify.com/track/"+encodeURIComponent(t.id));
    const isShared=Array.isArray(a.sharedTrackIds)&&a.sharedTrackIds.includes(t.id);
