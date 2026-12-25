@@ -36451,8 +36451,8 @@
         "Tracklist Bonjour: Lolito / Bonjour: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Gewissen: Lolito / Gewissen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "started",
-      "status": "started",
+      "primaryStatus": "partial",
+      "status": "partial",
       "artist": {
         "id": "76LT1zhDz5oUDEwc8RQmBm",
         "name": "Lolito",
@@ -36465,7 +36465,7 @@
       "catalogComplete": true,
       "catalogPages": 7,
       "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T15:23:06.033Z"
+      "primaryRetrievedAt": "2026-12-25T16:03:39.133Z"
     },
     {
       "name": "Sean OK",
@@ -42302,5 +42302,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:03:36.590Z"
+  "updatedAt": "2026-12-25T16:03:39.133Z"
 }
