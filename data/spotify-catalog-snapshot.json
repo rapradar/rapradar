@@ -32691,7 +32691,7 @@
           "spotify_url": "https://open.spotify.com/album/5EWzATdhmwTcBLui7YAdhs",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / ZORAKI: HTTP 429"
+          "tracklistError": "Kalim / ZORAKI: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6gQYaMCEMIYdjQQsodDr15",
@@ -32720,7 +32720,7 @@
           "spotify_url": "https://open.spotify.com/album/6gQYaMCEMIYdjQQsodDr15",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / TRAPPERS & DRILLERS PT3: HTTP 429"
+          "tracklistError": "Kalim / TRAPPERS & DRILLERS PT3: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6hhNoWPWlSSAx9qKvvYmaw",
@@ -32745,7 +32745,7 @@
           "spotify_url": "https://open.spotify.com/album/6hhNoWPWlSSAx9qKvvYmaw",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / TOPG: HTTP 429"
+          "tracklistError": "Kalim / TOPG: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4Mx61AlX9bQJsTiZro2IhO",
@@ -32766,7 +32766,7 @@
           "spotify_url": "https://open.spotify.com/album/4Mx61AlX9bQJsTiZro2IhO",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / NUR FÜR MEINE AUGEN: HTTP 429"
+          "tracklistError": "Kalim / NUR FÜR MEINE AUGEN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "50xSIqjAkOZnbBkiABvmbo",
@@ -32853,7 +32853,7 @@
           "spotify_url": "https://open.spotify.com/album/1FDczscZAeflukKwXUPmj5",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / MILLIONÄR: HTTP 429"
+          "tracklistError": "Kalim / MILLIONÄR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4tQMTcWWLTGfN449sM5jrO",
@@ -32878,7 +32878,7 @@
           "spotify_url": "https://open.spotify.com/album/4tQMTcWWLTGfN449sM5jrO",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / WATCH THE BODY DROP: HTTP 429"
+          "tracklistError": "Kalim / WATCH THE BODY DROP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7GzmbuPhjdydDUGANq7SS2",
@@ -32899,7 +32899,7 @@
           "spotify_url": "https://open.spotify.com/album/7GzmbuPhjdydDUGANq7SS2",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / FR: HTTP 429"
+          "tracklistError": "Kalim / FR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1mgEVAdxo49gjIJmiaLeRb",
@@ -32924,7 +32924,7 @@
           "spotify_url": "https://open.spotify.com/album/1mgEVAdxo49gjIJmiaLeRb",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / A-Team: HTTP 429"
+          "tracklistError": "Kalim / A-Team: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7JRtqDrJtMCBWSAwRZfb0e",
@@ -32949,7 +32949,7 @@
           "spotify_url": "https://open.spotify.com/album/7JRtqDrJtMCBWSAwRZfb0e",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / BLACK BUFFS: HTTP 429"
+          "tracklistError": "Kalim / BLACK BUFFS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2p5PUavsWJn7LKMJWrVWbc",
@@ -34186,7 +34186,16 @@
         "Tracklist LINEA ROSSA: Kalim / LINEA ROSSA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist TP: Kalim / TP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist RIP HELLMUTH GLOCK: Kalim / RIP HELLMUTH GLOCK: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist CODEIN COWBOY: Kalim / CODEIN COWBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist CODEIN COWBOY: Kalim / CODEIN COWBOY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist ZORAKI: Kalim / ZORAKI: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TRAPPERS & DRILLERS PT3: Kalim / TRAPPERS & DRILLERS PT3: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist TOPG: Kalim / TOPG: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist NUR FÜR MEINE AUGEN: Kalim / NUR FÜR MEINE AUGEN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist MILLIONÄR: Kalim / MILLIONÄR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist WATCH THE BODY DROP: Kalim / WATCH THE BODY DROP: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist FR: Kalim / FR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist A-Team: Kalim / A-Team: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BLACK BUFFS: Kalim / BLACK BUFFS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42197,5 +42206,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:00:39.093Z"
+  "updatedAt": "2026-12-25T16:00:53.270Z"
 }
