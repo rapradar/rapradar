@@ -47427,7 +47427,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Boondawg",
+      "spotifyArtistId": "46RrxZVxLkgEbraenPAmbz",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Boondawg releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:36.756Z"
+  "updatedAt": "2026-12-25T16:09:38.351Z"
 }
