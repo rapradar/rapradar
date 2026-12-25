@@ -1019,8 +1019,17 @@ async function aiChat(request, env) {
     kworb[artist] = {
       updated: data.updated,
       total: data.total,
+      lead: data.lead,
+      solo: data.solo,
+      featureTotal: data.featureTotal,
       daily: data.daily,
+      leadDaily: data.leadDaily,
+      soloDaily: data.soloDaily,
+      featureDaily: data.featureDaily,
       tracks: data.tracks,
+      leadTracks: data.leadTracks,
+      soloTracks: data.soloTracks,
+      featureTracks: data.featureTracks,
       topSongs: (data.songs || []).slice(0, 25).map(x => ({ title: x.title, streams: x.streams, daily: x.daily, spotifyTrackUrl: x.url, feature: x.feature }))
     };
   }
