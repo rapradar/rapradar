@@ -1335,7 +1335,11 @@
         "Feature appearances outside own releases not yet audited",
         "Exact Spotify track IDs and Kworb mapping for all 8 EP tracks not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "742hF8NzfLAfwg7pwSh1x9",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/742hF8NzfLAfwg7pwSh1x9",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Jazeek",
@@ -1753,7 +1757,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/be94f27e-bd46-4f6c-9a51-83097d910b13"
-      ]
+      ],
+      "spotifyArtistId": "1E8mXBWN7AXZCOPYbOky4J",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Kane",
@@ -1965,7 +1973,11 @@
         "Exact Spotify track IDs and Kworb mapping for all 22 album/EP tracks not yet audited"
       ],
       "lastResearchedAt": null,
-      "catalogueLeads": []
+      "catalogueLeads": [],
+      "spotifyArtistId": "7g8mQetiw4nzFyy0i9RTvf",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/7g8mQetiw4nzFyy0i9RTvf",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Milano",
@@ -2034,7 +2046,11 @@
         "Feature appearances outside own releases not yet audited",
         "Exact Spotify track IDs and Kworb mapping for all 4 EP tracks not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "4Jd9XCHzRXTB7ZPPVzJoUm",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Saliou",
@@ -2451,7 +2467,11 @@
         "Kworb mapping for all 47 album tracks not yet audited",
         "Search for additional EPs/mixtapes and deluxe/reissue versions still required"
       ],
-      "lastResearchedAt": "2026-12-25"
+      "lastResearchedAt": "2026-12-25",
+      "spotifyArtistId": "0IVTMmy722V3uUa9dqIHnY",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/0IVTMmy722V3uUa9dqIHnY",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Shindy",
@@ -4036,8 +4056,9 @@
       "lastResearchedAt": null,
       "spotifyArtistId": "76LT1zhDz5oUDEwc8RQmBm",
       "spotifyArtistUrl": "https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm",
-      "spotifyArtistIdentityStatus": "user_confirmed",
-      "spotifyArtistIdentityConfirmedAt": "2026-12-25"
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityConfirmedAt": "2026-12-25",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Sean OK",
@@ -5127,7 +5148,11 @@
         "Feature appearances not audited",
         "Exact Kworb mapping not audited"
       ],
-      "lastResearchedAt": "2026-12-25"
+      "lastResearchedAt": "2026-12-25",
+      "spotifyArtistId": "6bM6rpwjhvxuKSQ2OJ2eQC",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/6bM6rpwjhvxuKSQ2OJ2eQC",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "YC",
@@ -5745,8 +5770,9 @@
       "lastResearchedAt": "2026-12-25",
       "spotifyArtistId": "2F0M1eZ2BZFNFPCq3eKCtA",
       "spotifyArtistUrl": "https://open.spotify.com/artist/2F0M1eZ2BZFNFPCq3eKCtA",
-      "spotifyArtistIdentityStatus": "user_confirmed",
-      "spotifyArtistIdentityConfirmedAt": "2026-12-25"
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityConfirmedAt": "2026-12-25",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Thizzy52",
@@ -5921,7 +5947,11 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "1dVKBw8iMPpS1almxwIVI3",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Luciano",
@@ -6139,7 +6169,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/4600b3b7-57ad-410d-b65d-ca0df36822dd"
-      ]
+      ],
+      "spotifyArtistId": "3CJKkU0XuElRT1z8rEtIYg",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Reezy",
@@ -7639,7 +7673,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/6973e38e-f956-460d-83f6-da6894f2deb0"
-      ]
+      ],
+      "spotifyArtistId": "1ul8iLt2WnFe2UIyovjg7q",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/1ul8iLt2WnFe2UIyovjg7q",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "PaulK",
@@ -8134,7 +8172,11 @@
         "Vollständige PaulK-Diskografieprüfung offen: DROWN IM TRAUM, DIAMANT IM DRECK, KALTER WESTEN EP, Singles und Features verifizieren; BONN NUIT Track 4 Spotify-ID und alle 9 Kworb-Werte offen.",
         "PaulK: Spotify-IDs und Kworb-Streams für BONN CHANCE, DIAMANT IM DRECK, DROWN IM TRAUM und KALTER WESTEN offen; Cover-Direktlinks für DROWN IM TRAUM und KALTER WESTEN offen; Singles/Features noch nicht vollständig abgeglichen."
       ],
-      "lastResearchedAt": "2026-12-25"
+      "lastResearchedAt": "2026-12-25",
+      "spotifyArtistId": "721tVsXwxU1C96H1BQM5P6",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/721tVsXwxU1C96H1BQM5P6",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Amo",
@@ -10720,7 +10762,11 @@
           ],
           "note": "Official culture and promoter bios identify debut mixtape; determine classification and complete tracklist."
         }
-      ]
+      ],
+      "spotifyArtistId": "46RrxZVxLkgEbraenPAmbz",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Benno!",
@@ -10820,7 +10866,11 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "1EZIni3W4CmC2bTy75Q053",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/1EZIni3W4CmC2bTy75Q053",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Pajel",
@@ -11001,7 +11051,11 @@
       ],
       "catalogueLeadSources": [
         "https://musicbrainz.org/artist/3d842933-52db-43d1-b80f-5bd277edeb58"
-      ]
+      ],
+      "spotifyArtistId": "1bpI6QDUqmfKmV0Tlhj0Jm",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/1bpI6QDUqmfKmV0Tlhj0Jm",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Pepino",
@@ -11166,7 +11220,11 @@
         "Feature appearances not yet audited",
         "Exact Spotify track IDs and Kworb mapping not yet audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": null,
+      "spotifyArtistId": "0lE1by0S3JE5W2BrEopkUh",
+      "spotifyArtistUrl": "https://open.spotify.com/artist/0lE1by0S3JE5W2BrEopkUh",
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Marlo",
@@ -11266,8 +11324,9 @@
       "lastResearchedAt": null,
       "spotifyArtistId": "6ioU7VVUMpOhlsD1b9A4xP",
       "spotifyArtistUrl": "https://open.spotify.com/artist/6ioU7VVUMpOhlsD1b9A4xP",
-      "spotifyArtistIdentityStatus": "user_confirmed",
-      "spotifyArtistIdentityConfirmedAt": "2026-12-25"
+      "spotifyArtistIdentityStatus": "user_link_confirmed",
+      "spotifyArtistIdentityConfirmedAt": "2026-12-25",
+      "spotifyArtistIdentityCheckedAt": "2026-12-25"
     },
     {
       "name": "Idolinjo",
