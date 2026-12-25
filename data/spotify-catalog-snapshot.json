@@ -44913,8 +44913,278 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2739e9910bc181b9eb486c7aed3",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5toHkr2eL5jOjJ6GuOQTET",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5toHkr2eL5jOjJ6GuOQTET",
+            "name": "MR. MISUNDERSTOOD",
+            "release_date": "2023-05-12",
+            "total_tracks": 20,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739e9910bc181b9eb486c7aed3",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/5toHkr2eL5jOjJ6GuOQTET",
+            "tracks": [
+              {
+                "id": "4Zds6jBRZFNIYJMCu2WmNO",
+                "name": "MISUNDERSTOOD SKIT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Zds6jBRZFNIYJMCu2WmNO"
+              },
+              {
+                "id": "53j7ib0zHlrVtKOwHiSv99",
+                "name": "DRIPPED OUT IN DESIGNER",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/53j7ib0zHlrVtKOwHiSv99"
+              },
+              {
+                "id": "6OYhpa6iynK4mPgjWIpCX7",
+                "name": "STEADY",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6OYhpa6iynK4mPgjWIpCX7"
+              },
+              {
+                "id": "3plgMV8SGOfWFOALXY09vF",
+                "name": "SHOOT",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3plgMV8SGOfWFOALXY09vF"
+              },
+              {
+                "id": "3O83rdhAFH1dY7AsjzFagK",
+                "name": "HEARTLESS SKIT",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3O83rdhAFH1dY7AsjzFagK"
+              },
+              {
+                "id": "6bkO3SUwk4n5dRYFTc7Vzk",
+                "name": "VALENTINE",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bkO3SUwk4n5dRYFTc7Vzk"
+              },
+              {
+                "id": "6rcz59uAJ37rbEGJza8Is8",
+                "name": "ONE NIGHT IN PARIS/DEEP DOWN",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6rcz59uAJ37rbEGJza8Is8"
+              },
+              {
+                "id": "1n43TSvTDuRovPfL5Ds0ov",
+                "name": "TRUSSS MEE/LACHS",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1n43TSvTDuRovPfL5Ds0ov"
+              },
+              {
+                "id": "1viB3z1um2lDHxy4J07WVB",
+                "name": "HOW LONG SKIT",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1viB3z1um2lDHxy4J07WVB"
+              },
+              {
+                "id": "60xgE7neqQEfWVAlnSWLXd",
+                "name": "CRIB ALLEIN INTERLUDE",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/60xgE7neqQEfWVAlnSWLXd"
+              },
+              {
+                "id": "3CR96KQw1yL6hqEOa39kMo",
+                "name": "TIGER",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3CR96KQw1yL6hqEOa39kMo"
+              },
+              {
+                "id": "6omXsv2aRnIrvMn38urBla",
+                "name": "PLAYA'S CIRCLE",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6omXsv2aRnIrvMn38urBla"
+              },
+              {
+                "id": "3z5eXc4EAzvVl75yc3PSAE",
+                "name": "HEALING SCARS SKIT",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3z5eXc4EAzvVl75yc3PSAE"
+              },
+              {
+                "id": "1y6vu0TVB0wpmQr0Y8hP34",
+                "name": "RUDE BABY",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1y6vu0TVB0wpmQr0Y8hP34"
+              },
+              {
+                "id": "21ssNYnV4ew9oblqoLtBm2",
+                "name": "RED FLAGS",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21ssNYnV4ew9oblqoLtBm2"
+              },
+              {
+                "id": "0kQkXgcAutpYt6OifSJFWK",
+                "name": "DOCTOR",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kQkXgcAutpYt6OifSJFWK"
+              },
+              {
+                "id": "1t3DUBo9FDyH8vROTU4fAi",
+                "name": "EXPENSIVE SHIT",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1t3DUBo9FDyH8vROTU4fAi"
+              },
+              {
+                "id": "6zCnEL3445vsnlDde0QfjD",
+                "name": "BABY DU WEISST",
+                "track_number": 18,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6zCnEL3445vsnlDde0QfjD"
+              },
+              {
+                "id": "6CSIUP3Uuvx2ncw97iguIA",
+                "name": "MOODSWINGS",
+                "track_number": 19,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6CSIUP3Uuvx2ncw97iguIA"
+              },
+              {
+                "id": "7J1oyCYAdYqvET7VaRBojs",
+                "name": "CIRCLE OF LIFE SKIT",
+                "track_number": 20,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7J1oyCYAdYqvET7VaRBojs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798116476713
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5RHvUR02b3rJ6ooIrxApLv",
@@ -44938,7 +45208,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5RHvUR02b3rJ6ooIrxApLv",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / BABY DU WEISST: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4vyLq81eCLym8QJtOrtTVP",
@@ -44962,7 +45233,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4vyLq81eCLym8QJtOrtTVP",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5a7ajqlss9mu0BMrkWOBRC",
@@ -44990,7 +45262,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5a7ajqlss9mu0BMrkWOBRC",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / BETTER DAYZ (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "41yj6vtmDMGb3MBan4Kdjm",
@@ -45013,8 +45286,62 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273898faa206bb983d9fad37390",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/41yj6vtmDMGb3MBan4Kdjm",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "41yj6vtmDMGb3MBan4Kdjm",
+            "name": "Bend Over Remix (feat. reezy)",
+            "release_date": "2023-04-07",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273898faa206bb983d9fad37390",
+            "label": "NINETYNINE MUSIC x Good Kid Records x VENTURA Records",
+            "spotify_url": "https://open.spotify.com/album/41yj6vtmDMGb3MBan4Kdjm",
+            "tracks": [
+              {
+                "id": "3V9WfZd3cdUuTZgSkWPZDm",
+                "name": "Bend Over Remix (feat. reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3V9WfZd3cdUuTZgSkWPZDm"
+              },
+              {
+                "id": "3d4jaeVGDHjYuRNtUFNKNp",
+                "name": "Bend Over",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3d4jaeVGDHjYuRNtUFNKNp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148635276
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "4zFoohHusRIEUKY6f3OimL",
@@ -46079,7 +46406,10 @@
         "Tracklist WE THE HOTTEST IN HERE: Reezy / WE THE HOTTEST IN HERE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist NUR DAMIT DU WEISST: Reezy / NUR DAMIT DU WEISST: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist TRACKIES: Reezy / TRACKIES: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Right now: Reezy / Right now: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Right now: Reezy / Right now: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BABY DU WEISST: Reezy / BABY DU WEISST: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist EXPENSIVE SHIT: Reezy / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BETTER DAYZ (feat. reezy): Reezy / BETTER DAYZ (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -46095,5 +46425,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:08:00.136Z"
+  "updatedAt": "2026-12-25T16:08:08.569Z"
 }
