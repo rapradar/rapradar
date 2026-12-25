@@ -2573,7 +2573,7 @@ function rrHandleLocalAssistantCommand(question){
  if((q.includes("öffne")||q.includes("oeffne")||q.includes("zeige"))&&(q.includes("spiele")||q.includes("games"))){
   show("games");rrShowNewGame("gameHome",false);return {answer:"Der Spielebereich ist geöffnet. Wähle Higher or Lower oder Missing Track."};
  }
- if((q.includes("mach den rap radar vergleich")||q.includes("rap radar vergleich")||q.includes("öffne den vergleich")||(/vergleich|vergleiche|vergleich mir/.test(q)&&/(streams|streamzahlen|künstler|artists|artist)/.test(q)&&!/(nur|ausschließlich|allein|einzig|balkendiagramm|liniendiagramm|kreisdiagramm|diagramm)/.test(q)))&&matchedNames.length===2){
+ if(!/(nur|ausschließlich|allein|einzig|balkendiagramm|liniendiagramm|kreisdiagramm|diagramm)/.test(q)&&(q.includes("mach den rap radar vergleich")||q.includes("rap radar vergleich")||q.includes("öffne den vergleich")||(/vergleich|vergleiche|vergleich mir/.test(q)&&/(streams|streamzahlen|künstler|artists|artist)/.test(q)))&&matchedNames.length===2){
   show("compare");$("compareArtist1").value=names[0];$("compareArtist2").value=names[1];$("compareSlotName1").textContent=names[0];$("compareSlotName2").textContent=names[1];runArtistCompare();
   return {answer:"Ich habe den RAP-RADAR-Vergleich mit "+names[0]+" und "+names[1]+" gestartet."};
  }
