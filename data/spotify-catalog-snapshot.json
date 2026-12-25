@@ -36383,7 +36383,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Sosa La M",
+      "spotifyArtistId": "6bM6rpwjhvxuKSQ2OJ2eQC",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Sosa La M releases: HTTP 429"
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T15:23:57.616Z"
+  "updatedAt": "2026-12-25T15:24:14.663Z"
 }
