@@ -9598,8 +9598,9 @@
         "Katalog: Jamin releases: HTTP 429",
         "Katalog: Jamin releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "paused",
+      "pauseReason": "QUOTA_EXCEEDED"
     },
     {
       "name": "Jazeek",
@@ -36942,8 +36943,9 @@
         "Katalog: Sean OK releases: HTTP 429",
         "Katalog: Sean OK releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Pashanim",
@@ -36954,8 +36956,9 @@
         "Katalog: Pashanim releases: HTTP 429",
         "Katalog: Pashanim releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Noe Jr",
@@ -36966,8 +36969,9 @@
         "Katalog: Noe Jr releases: HTTP 429",
         "Katalog: Noe Jr releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Sosa La M",
@@ -36978,8 +36982,9 @@
         "Katalog: Sosa La M releases: HTTP 429",
         "Katalog: Sosa La M releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "YC",
@@ -38406,8 +38411,9 @@
         "Katalog: Thizzy52 releases: HTTP 429",
         "Katalog: Thizzy52 releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Luciano",
@@ -47858,8 +47864,9 @@
       "errors": [
         "Katalog: PaulK releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Amo",
@@ -47869,8 +47876,9 @@
       "errors": [
         "Katalog: Amo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Aymen",
@@ -47880,8 +47888,9 @@
       "errors": [
         "Katalog: Aymen releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Nimo",
@@ -47891,8 +47900,9 @@
       "errors": [
         "Katalog: Nimo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Boondawg",
@@ -47902,8 +47912,9 @@
       "errors": [
         "Katalog: Boondawg releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Benno!",
@@ -47913,8 +47924,9 @@
       "errors": [
         "Katalog: Benno! releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Pajel",
@@ -47924,8 +47936,9 @@
       "errors": [
         "Katalog: Pajel releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Pepino",
@@ -47935,8 +47948,9 @@
       "errors": [
         "Katalog: Pepino releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Marlo",
@@ -47946,8 +47960,9 @@
       "errors": [
         "Katalog: Marlo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Idolinjo",
@@ -47957,8 +47972,9 @@
       "errors": [
         "Katalog: Idolinjo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Billa Joe",
@@ -47968,8 +47984,9 @@
       "errors": [
         "Katalog: Billa Joe releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Faroon",
@@ -47979,8 +47996,9 @@
       "errors": [
         "Katalog: Faroon releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Summer Cem",
@@ -47990,8 +48008,9 @@
       "errors": [
         "Katalog: Summer Cem releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Sampagne",
@@ -48001,8 +48020,9 @@
       "errors": [
         "Katalog: Sampagne releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Dardan",
@@ -48012,8 +48032,9 @@
       "errors": [
         "Katalog: Dardan releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Azet",
@@ -48023,8 +48044,9 @@
       "errors": [
         "Katalog: Azet releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Drake",
@@ -48034,8 +48056,9 @@
       "errors": [
         "Katalog: Drake releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Don Toliver",
@@ -48045,8 +48068,9 @@
       "errors": [
         "Katalog: Don Toliver releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "PARTYNEXTDOOR",
@@ -48056,8 +48080,9 @@
       "errors": [
         "Katalog: PARTYNEXTDOOR releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     },
     {
       "name": "Chris Brown",
@@ -48067,11 +48092,12 @@
       "errors": [
         "Katalog: Chris Brown releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "error",
-      "status": "error"
+      "primaryStatus": "pending",
+      "status": "pending",
+      "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:16.136Z",
+  "updatedAt": "2026-12-25T16:36:12.692Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
