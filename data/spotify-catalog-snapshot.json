@@ -37821,7 +37821,4370 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Luciano",
+      "spotifyArtistId": "3CJKkU0XuElRT1z8rEtIYg",
+      "releases": [
+        {
+          "id": "1GRCiDDDgMNf3jWnM9efjJ",
+          "name": "STARBOYZ",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-09-10",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ba03a348f2e0d03c5ed31f09",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ",
+          "tracklist": {
+            "id": "1GRCiDDDgMNf3jWnM9efjJ",
+            "name": "STARBOYZ",
+            "release_date": "2026-09-10",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ba03a348f2e0d03c5ed31f09",
+            "label": "Ninetynine Music/Good Kid Records/Ventura",
+            "spotify_url": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ",
+            "tracks": [
+              {
+                "id": "5eZPioYE26KnP64VAkZgDD",
+                "name": "THUG LIFE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5eZPioYE26KnP64VAkZgDD"
+              },
+              {
+                "id": "5fDdNOHnci1QCC2cAdh4n6",
+                "name": "NIAKHATÉ",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5fDdNOHnci1QCC2cAdh4n6"
+              },
+              {
+                "id": "5j76C1T72FEeBW4HUB3IyY",
+                "name": "HOLD ME DOWN",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5j76C1T72FEeBW4HUB3IyY"
+              },
+              {
+                "id": "5hXp8E9ZJyg0L6yIdPSFJ6",
+                "name": "LET ME LOVE YOU",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5hXp8E9ZJyg0L6yIdPSFJ6"
+              },
+              {
+                "id": "0cT59YNF9GApl7SXYeTWXa",
+                "name": "MAKE IT BOUNCE",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0cT59YNF9GApl7SXYeTWXa"
+              },
+              {
+                "id": "3L3gjaGUsqpvWxi17lFLL9",
+                "name": "GYALDEM",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3L3gjaGUsqpvWxi17lFLL9"
+              },
+              {
+                "id": "5pgyhr6nbpQypz5Qmotk5c",
+                "name": "MONEY",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5pgyhr6nbpQypz5Qmotk5c"
+              },
+              {
+                "id": "6ku5l7SyMxoqepxsRIC5td",
+                "name": "WER BIST DU DENN?",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ku5l7SyMxoqepxsRIC5td"
+              },
+              {
+                "id": "5uhCBsZrMRwp6Q3TRiywIy",
+                "name": "SO BAD",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5uhCBsZrMRwp6Q3TRiywIy"
+              },
+              {
+                "id": "3i8j1TCBM7VEQjKNcwzU6m",
+                "name": "gimme luv <3",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3i8j1TCBM7VEQjKNcwzU6m"
+              },
+              {
+                "id": "6FDhCazC8LPEkl9UylUMmQ",
+                "name": "VACATION",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6FDhCazC8LPEkl9UylUMmQ"
+              },
+              {
+                "id": "3dNad0jdm2ebr5ZM4fYRVW",
+                "name": "WATERFALL",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3dNad0jdm2ebr5ZM4fYRVW"
+              },
+              {
+                "id": "0z8UY69WMFkMbnrTi4JgXA",
+                "name": "STERN",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0z8UY69WMFkMbnrTi4JgXA"
+              },
+              {
+                "id": "7CmwUH1cDzfNlCAqJZTWfj",
+                "name": "WARUM HAST DU DAS GEMACHT?",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7CmwUH1cDzfNlCAqJZTWfj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097868067
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "53ihPT5MZWX8CX317eTSNe",
+          "name": "gimme luv <3",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273782b42eacfc05aaa09ff9058",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/53ihPT5MZWX8CX317eTSNe",
+          "tracklist": {
+            "id": "53ihPT5MZWX8CX317eTSNe",
+            "name": "gimme luv <3",
+            "release_date": "2026-07-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273782b42eacfc05aaa09ff9058",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/53ihPT5MZWX8CX317eTSNe",
+            "tracks": [
+              {
+                "id": "1UeTyrfK5QChYU0kOJqv1z",
+                "name": "gimme luv <3",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1UeTyrfK5QChYU0kOJqv1z"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408229
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Mt1cLyfFmHKPFevznGbwL",
+          "name": "THUG LIFE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273817ac39c5c5ba3726fe0ce8c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Mt1cLyfFmHKPFevznGbwL",
+          "tracklist": {
+            "id": "5Mt1cLyfFmHKPFevznGbwL",
+            "name": "THUG LIFE",
+            "release_date": "2026-06-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273817ac39c5c5ba3726fe0ce8c",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/5Mt1cLyfFmHKPFevznGbwL",
+            "tracks": [
+              {
+                "id": "6M3CMKJnzTrlezfUrIsGDe",
+                "name": "THUG LIFE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6M3CMKJnzTrlezfUrIsGDe"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408293
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "32AdtNsHkF7EOKUdXZrlla",
+          "name": "Unlock",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-11-27",
+          "release_date_precision": "day",
+          "total_tracks": 27,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273420dd296cf3f5d4af4c8d056",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/32AdtNsHkF7EOKUdXZrlla",
+          "tracklist": {
+            "id": "32AdtNsHkF7EOKUdXZrlla",
+            "name": "Unlock",
+            "release_date": "2025-11-27",
+            "total_tracks": 27,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273420dd296cf3f5d4af4c8d056",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/32AdtNsHkF7EOKUdXZrlla",
+            "tracks": [
+              {
+                "id": "34JkQ5v4ed6kwDCraBmyG6",
+                "name": "Intro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/34JkQ5v4ed6kwDCraBmyG6"
+              },
+              {
+                "id": "01a7O1PKUSMLUikXm0P6Al",
+                "name": "Hit One",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01a7O1PKUSMLUikXm0P6Al"
+              },
+              {
+                "id": "6zq04b7ULsal0xFTiV5VTb",
+                "name": "Que Rico",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6zq04b7ULsal0xFTiV5VTb"
+              },
+              {
+                "id": "4nBfq4hPT6U8Qs4gAx0mv8",
+                "name": "Miami",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1cKyknhftNKXCjMBd2hDrG",
+                    "name": "DYSTINCT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4nBfq4hPT6U8Qs4gAx0mv8"
+              },
+              {
+                "id": "1apOAL3CoAJ8enbBvXLGFY",
+                "name": "Verdrängen",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1apOAL3CoAJ8enbBvXLGFY"
+              },
+              {
+                "id": "0tfNOtlCRSL5tN0TejEBlC",
+                "name": "Geh hier nicht weg",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0tfNOtlCRSL5tN0TejEBlC"
+              },
+              {
+                "id": "2W8EqDwsJkFwFXxKJhC6Sz",
+                "name": "Pole Position",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2W8EqDwsJkFwFXxKJhC6Sz"
+              },
+              {
+                "id": "6ZQYySwGT4QgRgCJ0HFDyA",
+                "name": "Leave it",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ZQYySwGT4QgRgCJ0HFDyA"
+              },
+              {
+                "id": "2zF0YIYxqN0sABf2Ovj5B2",
+                "name": "Pretty Woman",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2K5nCggbhSZ00YCYP5qkZS",
+                    "name": "Shiva"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2zF0YIYxqN0sABf2Ovj5B2"
+              },
+              {
+                "id": "0r336v5KaBDcGgQGepZEVT",
+                "name": "Love in Paradise",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0r336v5KaBDcGgQGepZEVT"
+              },
+              {
+                "id": "2bGBtq3lRdep2F1jAnM9Lx",
+                "name": "To The Sky",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "7gU9VyFRN3JWPJ5oHOil60",
+                    "name": "Tayc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bGBtq3lRdep2F1jAnM9Lx"
+              },
+              {
+                "id": "3luHlBrls1J2C7dXRSl9NQ",
+                "name": "Jolie",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3luHlBrls1J2C7dXRSl9NQ"
+              },
+              {
+                "id": "63yZSB7DIiFfcYfC73xgk2",
+                "name": "In a minute",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/63yZSB7DIiFfcYfC73xgk2"
+              },
+              {
+                "id": "5FHZOiAvLkBgZ01mvJR63p",
+                "name": "Certain / NoSantos",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5FHZOiAvLkBgZ01mvJR63p"
+              },
+              {
+                "id": "5DEvvvqNZ7pZaoc26gBbOa",
+                "name": "Unlock",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DEvvvqNZ7pZaoc26gBbOa"
+              },
+              {
+                "id": "3JuMWNhRBgBgfK5BzXkg7n",
+                "name": "G-Unit",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3JuMWNhRBgBgfK5BzXkg7n"
+              },
+              {
+                "id": "370mebQ55AhfHO5LkfdfzM",
+                "name": "Expensive",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/370mebQ55AhfHO5LkfdfzM"
+              },
+              {
+                "id": "3p4kiz2Gr2bRkTZzKRDb28",
+                "name": "Medicine",
+                "track_number": 18,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "3WTrdbZU99dgTtt3ZkyamT",
+                    "name": "Oxlade"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3p4kiz2Gr2bRkTZzKRDb28"
+              },
+              {
+                "id": "5NFib0smE65eYhlnxQ5AnK",
+                "name": "Rich Forever",
+                "track_number": 19,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "396eHybVCEUr0PcED4yFga",
+                    "name": "Young Adz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5NFib0smE65eYhlnxQ5AnK"
+              },
+              {
+                "id": "602tMKfYavQur2TOnIp0OA",
+                "name": "Lanxess",
+                "track_number": 20,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/602tMKfYavQur2TOnIp0OA"
+              },
+              {
+                "id": "7sqY47Gnfqm1CvttBA490C",
+                "name": "Effizient",
+                "track_number": 21,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7sqY47Gnfqm1CvttBA490C"
+              },
+              {
+                "id": "74v46xWhQcGaoISpQYHoA4",
+                "name": "Yellow",
+                "track_number": 22,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/74v46xWhQcGaoISpQYHoA4"
+              },
+              {
+                "id": "16JQorZEG8rOo1UpcSX0YO",
+                "name": "Who you with",
+                "track_number": 23,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/16JQorZEG8rOo1UpcSX0YO"
+              },
+              {
+                "id": "6fd5YVSSB02NQtbcaBzQ6W",
+                "name": "Bullets",
+                "track_number": 24,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6fd5YVSSB02NQtbcaBzQ6W"
+              },
+              {
+                "id": "3uAA8smeD4PtdfSAQUNZs3",
+                "name": "Understand",
+                "track_number": 25,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3uAA8smeD4PtdfSAQUNZs3"
+              },
+              {
+                "id": "6qnJ5An0D66GKVQnXK2HPP",
+                "name": "Khaleesi",
+                "track_number": 26,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6qnJ5An0D66GKVQnXK2HPP"
+              },
+              {
+                "id": "0mCVDsnaVRMozLTZij5Cx3",
+                "name": "Memories",
+                "track_number": 27,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0mCVDsnaVRMozLTZij5Cx3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416216
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5uLOMJab207RjQBtayElnE",
+          "name": "Push It (Ueberrest Remix)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "7JipAMuZSlPJtbRVbi5vnS",
+              "name": "Ueberrest"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273364f58c01baec870b54c8356",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5uLOMJab207RjQBtayElnE",
+          "tracklist": {
+            "id": "5uLOMJab207RjQBtayElnE",
+            "name": "Push It (Ueberrest Remix)",
+            "release_date": "2025-11-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "7JipAMuZSlPJtbRVbi5vnS",
+                "name": "Ueberrest"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273364f58c01baec870b54c8356",
+            "label": "44 LABEL GROUP",
+            "spotify_url": "https://open.spotify.com/album/5uLOMJab207RjQBtayElnE",
+            "tracks": [
+              {
+                "id": "6XZQXS0D9wwI24I3hQZFrw",
+                "name": "Push It - Ueberrest Remix",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "7JipAMuZSlPJtbRVbi5vnS",
+                    "name": "Ueberrest"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6XZQXS0D9wwI24I3hQZFrw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416171
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0thEH6s5KK3D4yJz1ss6Ep",
+          "name": "To The Sky",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "7gU9VyFRN3JWPJ5oHOil60",
+              "name": "Tayc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734ddca27c650ef02ef481c5f0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0thEH6s5KK3D4yJz1ss6Ep",
+          "tracklist": {
+            "id": "0thEH6s5KK3D4yJz1ss6Ep",
+            "name": "To The Sky",
+            "release_date": "2025-10-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "7gU9VyFRN3JWPJ5oHOil60",
+                "name": "Tayc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734ddca27c650ef02ef481c5f0",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/0thEH6s5KK3D4yJz1ss6Ep",
+            "tracks": [
+              {
+                "id": "6vHWANJBLPKJLxo3hc4JlA",
+                "name": "To The Sky",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "7gU9VyFRN3JWPJ5oHOil60",
+                    "name": "Tayc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6vHWANJBLPKJLxo3hc4JlA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416190
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5JSNMtTqZNLIp0ro62PvLQ",
+          "name": "Ma Shawty",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27383a093c2d91176d052eb1f2f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5JSNMtTqZNLIp0ro62PvLQ",
+          "tracklist": {
+            "id": "5JSNMtTqZNLIp0ro62PvLQ",
+            "name": "Ma Shawty",
+            "release_date": "2025-10-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27383a093c2d91176d052eb1f2f",
+            "label": "NINETYNINE MUSIC x Good Kid Records x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/5JSNMtTqZNLIp0ro62PvLQ",
+            "tracks": [
+              {
+                "id": "56DjIeqZidDufg6H3yoTr5",
+                "name": "Ma Shawty",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56DjIeqZidDufg6H3yoTr5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120410691
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "63mqkFwL6GiyvqXAweVeHT",
+          "name": "Memories",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dbcfdfbc2bbaef7017ec296a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/63mqkFwL6GiyvqXAweVeHT",
+          "tracklist": {
+            "id": "63mqkFwL6GiyvqXAweVeHT",
+            "name": "Memories",
+            "release_date": "2025-10-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dbcfdfbc2bbaef7017ec296a",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/63mqkFwL6GiyvqXAweVeHT",
+            "tracks": [
+              {
+                "id": "4PFe51A35tfRKVzAl5Jzig",
+                "name": "Memories",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4PFe51A35tfRKVzAl5Jzig"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416792
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "22RP1h38s3HzXr9T8c7nJ8",
+          "name": "Like That",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3MhC8h0ocHe2fbl66I1pho",
+              "name": "Afshin Momadi"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27304856d53753a2f93c78fdc02",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/22RP1h38s3HzXr9T8c7nJ8",
+          "tracklist": {
+            "id": "22RP1h38s3HzXr9T8c7nJ8",
+            "name": "Like That",
+            "release_date": "2025-09-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3MhC8h0ocHe2fbl66I1pho",
+                "name": "Afshin Momadi"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27304856d53753a2f93c78fdc02",
+            "label": "MOATA",
+            "spotify_url": "https://open.spotify.com/album/22RP1h38s3HzXr9T8c7nJ8",
+            "tracks": [
+              {
+                "id": "2rEJhTfHaRsUWwoIvRWA2m",
+                "name": "Like That",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3MhC8h0ocHe2fbl66I1pho",
+                    "name": "Afshin Momadi"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2rEJhTfHaRsUWwoIvRWA2m"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120416699
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "363EXqb8TO4SsY1XqR8Kfn",
+          "name": "Pole Position",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9c64db7d8af9126e00fd0ad",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/363EXqb8TO4SsY1XqR8Kfn",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Pole Position: HTTP 429"
+        },
+        {
+          "id": "1MRdWNh2d1HGfayGvHdaip",
+          "name": "Banditorinho 2",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-08-14",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ee2b5b19ea4873b5c9a26834",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1MRdWNh2d1HGfayGvHdaip",
+          "tracklist": {
+            "id": "1MRdWNh2d1HGfayGvHdaip",
+            "name": "Banditorinho 2",
+            "release_date": "2025-08-14",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee2b5b19ea4873b5c9a26834",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/1MRdWNh2d1HGfayGvHdaip",
+            "tracks": [
+              {
+                "id": "1hJGQh1vEUBDAXGsmWruf8",
+                "name": "Intro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1hJGQh1vEUBDAXGsmWruf8"
+              },
+              {
+                "id": "0f52RbXtwrwBhFxvw8vyCb",
+                "name": "Big Boy",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0f52RbXtwrwBhFxvw8vyCb"
+              },
+              {
+                "id": "2Ed0ve2x6FVzEVKYVbPfGq",
+                "name": "Sauvage",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Ed0ve2x6FVzEVKYVbPfGq"
+              },
+              {
+                "id": "6dnT8NkpNISxKNFfD2R1LV",
+                "name": "Soldado",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6dnT8NkpNISxKNFfD2R1LV"
+              },
+              {
+                "id": "145uxzh2s1SJLjUVVViIhc",
+                "name": "Tranquilo",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5hV6TRKQwmvIWKTlsob1z8",
+                    "name": "Bobbyezz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/145uxzh2s1SJLjUVVViIhc"
+              },
+              {
+                "id": "55Yc6XTjYSYLsO5SfIYguP",
+                "name": "Finesse",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/55Yc6XTjYSYLsO5SfIYguP"
+              },
+              {
+                "id": "2bW6Ir2ZHO32KJHyYdI46u",
+                "name": "Uncut",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "78iJ2FMbYAFY3djO4PbWZi",
+                    "name": "La Mano 1.9"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bW6Ir2ZHO32KJHyYdI46u"
+              },
+              {
+                "id": "2rus6RzlKwTYPod5pFBcUU",
+                "name": "Sure Shots",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2rus6RzlKwTYPod5pFBcUU"
+              },
+              {
+                "id": "01zBgMYMVYWIJTNnmDHHgx",
+                "name": "Fancy Shit",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01zBgMYMVYWIJTNnmDHHgx"
+              },
+              {
+                "id": "5XVWGPw4D58umTJASfbGFL",
+                "name": "Haaland",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5XVWGPw4D58umTJASfbGFL"
+              },
+              {
+                "id": "1S1ewImhmbU6xI7tKYAect",
+                "name": "Demons",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1EpUTpT8KmlB2uDzLNK9d5",
+                    "name": "Mali"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1S1ewImhmbU6xI7tKYAect"
+              },
+              {
+                "id": "3hp6a3AGZ0eM0qwgxN5dqT",
+                "name": "AC Milan",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3hp6a3AGZ0eM0qwgxN5dqT"
+              },
+              {
+                "id": "4JckfQUWNlyijiXXp2F5Ku",
+                "name": "No Time",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4JckfQUWNlyijiXXp2F5Ku"
+              },
+              {
+                "id": "5pjHyOFsqi5rwIwxQGhu3u",
+                "name": "Venom",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5pjHyOFsqi5rwIwxQGhu3u"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120417256
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1CyUPArRWz3Tniz8tzQmr0",
+          "name": "Sauvage",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27307c5b4e9e45da5f8f5b444fb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CyUPArRWz3Tniz8tzQmr0",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Sauvage: HTTP 429"
+        },
+        {
+          "id": "17O5lB1crIROppolN6toHG",
+          "name": "Sure Shots",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734be64f92fcd3435ff0aca6b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/17O5lB1crIROppolN6toHG",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Sure Shots: HTTP 429"
+        },
+        {
+          "id": "6YRiKZgNzHLq23shJOCIqR",
+          "name": "Big Boy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273999f225fde173dfc0420651e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6YRiKZgNzHLq23shJOCIqR",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Big Boy: HTTP 429"
+        },
+        {
+          "id": "3z6CXw7UiNQKZ2ZRSN6wfi",
+          "name": "Hit One",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c916ccd3f2582341faba23d7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3z6CXw7UiNQKZ2ZRSN6wfi",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Hit One: HTTP 429"
+        },
+        {
+          "id": "6L5BcJg08kcM8klBT8Z2k4",
+          "name": "Energy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6V6mxrGG67IyLFy2l4poNZ",
+              "name": "Dafina Zeqiri"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b3b3f3e80b66a931b0f4e88e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6L5BcJg08kcM8klBT8Z2k4",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Energy: HTTP 429"
+        },
+        {
+          "id": "3VhpdyplaWKQDIe9dpJJrA",
+          "name": "Unlock",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27350238b490fa074d1aa0b292f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3VhpdyplaWKQDIe9dpJJrA",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Unlock: HTTP 429"
+        },
+        {
+          "id": "28znTBZh9uV0BCoJ0w6xuk",
+          "name": "Gesegnet",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-01-17",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "1qQLhymHXFPtP5U8KNKsm6",
+              "name": "Apache 207"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735fbfc1b83b13eecadc51fb46",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/28znTBZh9uV0BCoJ0w6xuk",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Gesegnet: HTTP 429"
+        },
+        {
+          "id": "71Xdk4hTiAbzeCMfm4oo6X",
+          "name": "Butcher",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a36e7f30665a992fa301cc45",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/71Xdk4hTiAbzeCMfm4oo6X",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Butcher: HTTP 429"
+        },
+        {
+          "id": "5gNgu3Ox6iTaOx20mTozph",
+          "name": "In a minute",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fc533724113bd924f567e825",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5gNgu3Ox6iTaOx20mTozph",
+          "tracklist": {
+            "id": "5gNgu3Ox6iTaOx20mTozph",
+            "name": "In a minute",
+            "release_date": "2024-11-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fc533724113bd924f567e825",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/5gNgu3Ox6iTaOx20mTozph",
+            "tracks": [
+              {
+                "id": "1LNoGh5OXX51mulO24mfg1",
+                "name": "In a minute",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1LNoGh5OXX51mulO24mfg1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120418813
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4lDrSQvca6n6iTHqY60Px3",
+          "name": "PLAYBOYBUNNIES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "76dRoxKtDwYkgCQePok9cU",
+              "name": "Miksu / Macloud"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27372dd024746b3a0d2ea4dc71a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4lDrSQvca6n6iTHqY60Px3",
+          "tracklist": {
+            "id": "4lDrSQvca6n6iTHqY60Px3",
+            "name": "PLAYBOYBUNNIES",
+            "release_date": "2024-10-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "76dRoxKtDwYkgCQePok9cU",
+                "name": "Miksu / Macloud"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27372dd024746b3a0d2ea4dc71a",
+            "label": "NINETYNINE MUSIC x Good Kid Records x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/4lDrSQvca6n6iTHqY60Px3",
+            "tracks": [
+              {
+                "id": "77p59nG1oU5pzd20rPxBwC",
+                "name": "PLAYBOYBUNNIES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/77p59nG1oU5pzd20rPxBwC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414366
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1NiBNFqgyaSatkYqDZqTtG",
+          "name": "Starboy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273abcd7f5243af3b96ee4fa5a3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1NiBNFqgyaSatkYqDZqTtG",
+          "tracklist": {
+            "id": "1NiBNFqgyaSatkYqDZqTtG",
+            "name": "Starboy",
+            "release_date": "2024-07-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273abcd7f5243af3b96ee4fa5a3",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/1NiBNFqgyaSatkYqDZqTtG",
+            "tracks": [
+              {
+                "id": "0Rgdhptwk0A3Clbu5RpYI1",
+                "name": "Starboy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Rgdhptwk0A3Clbu5RpYI1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120414867
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5d9hiyIU2IDdzuAL24hjUn",
+          "name": "Baddies",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2PJEagPIxaBugeMjIyKVXF",
+              "name": "Aitch"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eed970c386333e5a954b5d0b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5d9hiyIU2IDdzuAL24hjUn",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Baddies: HTTP 429"
+        },
+        {
+          "id": "0JWlJth4NYgiuyfTz0jjya",
+          "name": "BLAQ ON BLAQ (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1Wic7dyEeEpQXDBbDf6HKm",
+              "name": "HoodBlaq"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27342c661de34d80de7dd8dda04",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0JWlJth4NYgiuyfTz0jjya",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / BLAQ ON BLAQ (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "61yaAal97fPX0VPTIUhTYE",
+          "name": "ETA (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-03-14",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "3DHtfeD4PsmR9YGhCP4VF7",
+              "name": "Nemzzz"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273972b9c70c16220533189b0f2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/61yaAal97fPX0VPTIUhTYE",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / ETA (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "75bi4SlFkQJ2zogYEjlHK5",
+          "name": "Seductive",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-02-22",
+          "release_date_precision": "day",
+          "total_tracks": 29,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d811db49fcc425d11b713498",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/75bi4SlFkQJ2zogYEjlHK5",
+          "tracklist": {
+            "id": "75bi4SlFkQJ2zogYEjlHK5",
+            "name": "Seductive",
+            "release_date": "2024-02-22",
+            "total_tracks": 29,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d811db49fcc425d11b713498",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/75bi4SlFkQJ2zogYEjlHK5",
+            "tracks": [
+              {
+                "id": "2DKHXkbUubVzXimKiyicrL",
+                "name": "Intro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2DKHXkbUubVzXimKiyicrL"
+              },
+              {
+                "id": "1rGafpRTEtQcafjjGnA64x",
+                "name": "Intro II",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1rGafpRTEtQcafjjGnA64x"
+              },
+              {
+                "id": "5Z7SsHOmzIeWh38QOEdHQK",
+                "name": "Time",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Z7SsHOmzIeWh38QOEdHQK"
+              },
+              {
+                "id": "0bBJIGAr2c8kHB37lJuePw",
+                "name": "DTMS",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0bBJIGAr2c8kHB37lJuePw"
+              },
+              {
+                "id": "1sNQMj0Dq0UHrryEQqP4OY",
+                "name": "Another Vibe (feat. Omah Lay)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5yOvAmpIR7hVxiS6Ls5DPO",
+                    "name": "OMAH LAY"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1sNQMj0Dq0UHrryEQqP4OY"
+              },
+              {
+                "id": "49eUJPgw2cLb2rWxNlk20q",
+                "name": "What Happened",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/49eUJPgw2cLb2rWxNlk20q"
+              },
+              {
+                "id": "1eber6H0szZkFmoPkqcUaK",
+                "name": "Soldier (feat. Aitch)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2PJEagPIxaBugeMjIyKVXF",
+                    "name": "Aitch"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1eber6H0szZkFmoPkqcUaK"
+              },
+              {
+                "id": "5I9MeNTAA3yKPc80DIJtOG",
+                "name": "Young And Dangerous",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5I9MeNTAA3yKPc80DIJtOG"
+              },
+              {
+                "id": "4WIuwZwC0wocpK8DKNwYgC",
+                "name": "Love You More (feat. Nemzzz)",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                    "name": "Nemzzz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4WIuwZwC0wocpK8DKNwYgC"
+              },
+              {
+                "id": "0fu8IDTHrJgnUMgJmhrWRa",
+                "name": "Mami (feat. BIA)",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "6veh5zbFpm31XsPdjBgPER",
+                    "name": "BIA"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fu8IDTHrJgnUMgJmhrWRa"
+              },
+              {
+                "id": "6QKfINPFxlWTbWj5bVzuwM",
+                "name": "Beverly Hills Freestyle",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6QKfINPFxlWTbWj5bVzuwM"
+              },
+              {
+                "id": "5QX1473aoYEtP2Bi0BI0HL",
+                "name": "Cold Princess",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5QX1473aoYEtP2Bi0BI0HL"
+              },
+              {
+                "id": "5HrTFBZUpOLBHAqK0c4aHj",
+                "name": "Blue Porsche (feat. Niska)",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "7CUFPNi1TU8RowpnFRSsZV",
+                    "name": "Niska"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5HrTFBZUpOLBHAqK0c4aHj"
+              },
+              {
+                "id": "0ilv9z83lQUzinVaznibpJ",
+                "name": "Facts",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ilv9z83lQUzinVaznibpJ"
+              },
+              {
+                "id": "4L1pzX4XiJFqQxV2zk6ORD",
+                "name": "Bracelet Van Cleef",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4L1pzX4XiJFqQxV2zk6ORD"
+              },
+              {
+                "id": "3bYADKpgBpTUAYYPOslHtW",
+                "name": "Risk (feat. UZI & Sfera Ebbasta)",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "51DevdOxIJin6DB1FXJpD1",
+                    "name": "UZI"
+                  },
+                  {
+                    "id": "23TFHmajVfBtlRx5MXqgoz",
+                    "name": "Sfera Ebbasta"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3bYADKpgBpTUAYYPOslHtW"
+              },
+              {
+                "id": "5N2PQVuiKOh1yxtBwfln4P",
+                "name": "We Too Deep",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5N2PQVuiKOh1yxtBwfln4P"
+              },
+              {
+                "id": "4SDDY8WE6TsOqvoBK4I3iW",
+                "name": "All I Need",
+                "track_number": 18,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4SDDY8WE6TsOqvoBK4I3iW"
+              },
+              {
+                "id": "336hurNu8lfA6PgtwsD28A",
+                "name": "Bars Afrique (feat. Stefflon Don & HoodBlaq)",
+                "track_number": 19,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2ExGrw6XpbtUAJHTLtUXUD",
+                    "name": "Stefflon Don"
+                  },
+                  {
+                    "id": "1Wic7dyEeEpQXDBbDf6HKm",
+                    "name": "HoodBlaq"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/336hurNu8lfA6PgtwsD28A"
+              },
+              {
+                "id": "11sME7QBXXMvBmjNr6sPIv",
+                "name": "Familia (feat. Morad)",
+                "track_number": 20,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "4az97MtWmBQ5Db3GfDh9j9",
+                    "name": "Morad"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/11sME7QBXXMvBmjNr6sPIv"
+              },
+              {
+                "id": "7vNbK2YAOFznFg404ZGTeG",
+                "name": "Big Dream",
+                "track_number": 21,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vNbK2YAOFznFg404ZGTeG"
+              },
+              {
+                "id": "6jIv0gF05ZdTZPoZaipFx0",
+                "name": "2 Germans (feat. Gzuz)",
+                "track_number": 22,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5eioJDe26lOqkAMbuhzZYs",
+                    "name": "Gzuz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jIv0gF05ZdTZPoZaipFx0"
+              },
+              {
+                "id": "5aQAdN9DFFt9dEAGwU8N9I",
+                "name": "Darling",
+                "track_number": 23,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5aQAdN9DFFt9dEAGwU8N9I"
+              },
+              {
+                "id": "3SILkN0zS4vcSGsm8AHpeS",
+                "name": "Seductive - Skit",
+                "track_number": 24,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3SILkN0zS4vcSGsm8AHpeS"
+              },
+              {
+                "id": "2AXcPH5VZuk5ApFgxCGH6s",
+                "name": "Kinder der Streets (feat. RAF Camora)",
+                "track_number": 25,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+                    "name": "RAF Camora"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2AXcPH5VZuk5ApFgxCGH6s"
+              },
+              {
+                "id": "34Gd0Lhs8pH08JOCkRROQN",
+                "name": "Al-Fayed",
+                "track_number": 26,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/34Gd0Lhs8pH08JOCkRROQN"
+              },
+              {
+                "id": "6I4tQRbendtNgtmIIPIELZ",
+                "name": "The One",
+                "track_number": 27,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6I4tQRbendtNgtmIIPIELZ"
+              },
+              {
+                "id": "2mnkgopUgJq09Na8JXgMIh",
+                "name": "Love Ya (feat. Mario)",
+                "track_number": 28,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "20s0P9QLxGqKuCsGwFsp7w",
+                    "name": "Mario"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2mnkgopUgJq09Na8JXgMIh"
+              },
+              {
+                "id": "1Yp24NivTbDRBjqQJcpwqi",
+                "name": "Outro",
+                "track_number": 29,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Yp24NivTbDRBjqQJcpwqi"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120419668
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3cawKdKtM97thqBmQBuAnN",
+          "name": "Blue Porsche (feat. Niska)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "7CUFPNi1TU8RowpnFRSsZV",
+              "name": "Niska"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27318dfdae0ea8c7623c91db70b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3cawKdKtM97thqBmQBuAnN",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Blue Porsche (feat. Niska): HTTP 429"
+        },
+        {
+          "id": "3dAGTCVoLXIZrBvgY2tsEB",
+          "name": "WONDERFUL LIFE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "3w4VAlllkAWI6m0AV0Gn6a",
+              "name": "Hurts"
+            },
+            {
+              "id": "3PeXrPTDFpmBfdfBR8nDAj",
+              "name": "6PM RECORDS"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733508c9bff6f20d8b4c1f4dd2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3dAGTCVoLXIZrBvgY2tsEB",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / WONDERFUL LIFE: HTTP 429"
+        },
+        {
+          "id": "3Ctd2ddTiU8jNBexIFQE8d",
+          "name": "Wiedaa",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-11-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5K8xEsO2oPspkkkdpTBQWo",
+              "name": "Stickle"
+            },
+            {
+              "id": "4PvnP3yCzrT289cX3wCdOx",
+              "name": "Yung Hurn"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273350cdc8bfe569df3be118a9c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Ctd2ddTiU8jNBexIFQE8d",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Wiedaa: HTTP 429"
+        },
+        {
+          "id": "6dc7nDuZ7996UGqsG4knwC",
+          "name": "PAY PER VIEW (feat. Luciano, Murda & K-Trap)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "2y1VzMKAa5nmfXKtJL9jnj",
+              "name": "Murda"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d4ac411a969dd2befde0ed22",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6dc7nDuZ7996UGqsG4knwC",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429"
+        },
+        {
+          "id": "4xOrBPnjsnhqJTFujzStu1",
+          "name": "Sadio (feat. Offset) [Remix]",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5gs4Sm2WQUkcGeikMcVHbh",
+              "name": "Hamza"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e2fb7dd2c90cfcd4b5024f84",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4xOrBPnjsnhqJTFujzStu1",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Sadio (feat. Offset) [Remix]: HTTP 429"
+        },
+        {
+          "id": "4vyLq81eCLym8QJtOrtTVP",
+          "name": "EXPENSIVE SHIT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27325f60189cbc3ad7e8b8861f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4vyLq81eCLym8QJtOrtTVP",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / EXPENSIVE SHIT: HTTP 429"
+        },
+        {
+          "id": "356cpEJ1ccLK6aAx99hWJK",
+          "name": "Orange",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-04-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "23TFHmajVfBtlRx5MXqgoz",
+              "name": "Sfera Ebbasta"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27315cc3d9c9ad7ee9ca91ccc10",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/356cpEJ1ccLK6aAx99hWJK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Orange: HTTP 429"
+        },
+        {
+          "id": "5YX1KuyERTN67FxoqcLUQm",
+          "name": "All Night",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+              "name": "RAF Camora"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731720aab3da95b707a8099c63",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5YX1KuyERTN67FxoqcLUQm",
+          "tracklist": {
+            "id": "5YX1KuyERTN67FxoqcLUQm",
+            "name": "All Night",
+            "release_date": "2023-03-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+                "name": "RAF Camora"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731720aab3da95b707a8099c63",
+            "label": "Indipendenza",
+            "spotify_url": "https://open.spotify.com/album/5YX1KuyERTN67FxoqcLUQm",
+            "tracks": [
+              {
+                "id": "4taclmQm9wFcK4dKQjR5ny",
+                "name": "All Night",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+                    "name": "RAF Camora"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4taclmQm9wFcK4dKQjR5ny"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120420937
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "30kXAk1a431VEUdoKtIjQA",
+          "name": "Ay Lala (feat. Baby Gang)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1Kjs5u8GQf6zCFdTj6SI9E",
+              "name": "Malik Montana"
+            },
+            {
+              "id": "14CHVeJGrR5xgUGQFV5BVM",
+              "name": "Fivio Foreign"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273104eb8379b3daf5725536279",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/30kXAk1a431VEUdoKtIjQA",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Ay Lala (feat. Baby Gang): HTTP 429"
+        },
+        {
+          "id": "7qNuJ1DoCy9au1vdip0f7o",
+          "name": "Majestic",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2022-09-29",
+          "release_date_precision": "day",
+          "total_tracks": 20,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27348064ef6df8fad8a52219c32",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7qNuJ1DoCy9au1vdip0f7o",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Majestic: HTTP 429"
+        },
+        {
+          "id": "6IPGU91CypmQcli3TALmpL",
+          "name": "West Connect (feat. Central Cee)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-09-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "5H4yInM5zmHqpKIoMNAx4r",
+              "name": "Central Cee"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273be487593ef0aed17307f1bc3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6IPGU91CypmQcli3TALmpL",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / West Connect (feat. Central Cee): HTTP 429"
+        },
+        {
+          "id": "1JDv8KLnWuBtwmrT3zY3Nl",
+          "name": "SUVs (DJ JEEZY REMIX)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-09-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735adc72d65525ee1eb261588b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1JDv8KLnWuBtwmrT3zY3Nl",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / SUVs (DJ JEEZY REMIX): HTTP 429"
+        },
+        {
+          "id": "3cOBmVLauHdg4S3F7sJHyF",
+          "name": "Bamba (feat. Aitch & BIA)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-09-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "2PJEagPIxaBugeMjIyKVXF",
+              "name": "Aitch"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e708ec797e40cf7d04713c19",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3cOBmVLauHdg4S3F7sJHyF",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Bamba (feat. Aitch & BIA): HTTP 429"
+        },
+        {
+          "id": "7A4isE4XqwVLsCUC7SSkyN",
+          "name": "Präsi Suite - A COLORS SHOW",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-08-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273172007abde458d5e779ff050",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7A4isE4XqwVLsCUC7SSkyN",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Präsi Suite - A COLORS SHOW: HTTP 429"
+        },
+        {
+          "id": "5pJiXMEhtyXo3v9wfJcDAA",
+          "name": "Frozen Tears",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-07-28",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273538e7a98bab3c0255c4a8d39",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5pJiXMEhtyXo3v9wfJcDAA",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Frozen Tears: HTTP 429"
+        },
+        {
+          "id": "67bLwGrXGnZrC1YUdsLzle",
+          "name": "Adrenalina",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-07-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6t7U7sYlVCtlMWzbecJcHd",
+              "name": "Dhurata Dora"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dea2a7014952f7e9a2d4e3e1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/67bLwGrXGnZrC1YUdsLzle",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Adrenalina: HTTP 429"
+        },
+        {
+          "id": "5jsEezy9hIeLncVxwDl1ZJ",
+          "name": "Push It",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-06-23",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738d0d83e190a60e0caa4dc68b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5jsEezy9hIeLncVxwDl1ZJ",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Push It: HTTP 429"
+        },
+        {
+          "id": "2pckppGAwqQM0KtrnS5Itc",
+          "name": "Cloud",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6UCQYrcJ6wab6gnQ89OJFh",
+              "name": "Headie One"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734ed368e4a823db7d768bd598",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2pckppGAwqQM0KtrnS5Itc",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Cloud: HTTP 429"
+        },
+        {
+          "id": "2dG0GF5ikINJmc7nTRKSBk",
+          "name": "Beautiful Girl",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-04-28",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738d1b8ae3f4008106dee15046",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2dG0GF5ikINJmc7nTRKSBk",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Beautiful Girl: HTTP 429"
+        },
+        {
+          "id": "0N2ofctiZSUaGYfETW5nMz",
+          "name": "DUNYA (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-03-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3c1lMwxxFOWKz9Dl7HFhtf",
+              "name": "IAM"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fd28550497b42abe6a916541",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0N2ofctiZSUaGYfETW5nMz",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / DUNYA (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "4CZgcx76lE1b3VIVLiZjCG",
+          "name": "Majestic",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-03-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27374ea59e6f22731e555562a17",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4CZgcx76lE1b3VIVLiZjCG",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Majestic: HTTP 429"
+        },
+        {
+          "id": "78qLX2ToMCHZfYokHOC2GJ",
+          "name": "Sweet Dreams",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-03-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dc77848de06638b7a07daf71",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/78qLX2ToMCHZfYokHOC2GJ",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Sweet Dreams: HTTP 429"
+        },
+        {
+          "id": "0l9JaG4c0PwyPsBfVN03lq",
+          "name": "10von10 (Remix)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-12-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "6UCQYrcJ6wab6gnQ89OJFh",
+              "name": "Headie One"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f57088fe64cbfa3e47fa8c78",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0l9JaG4c0PwyPsBfVN03lq",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / 10von10 (Remix): HTTP 429"
+        },
+        {
+          "id": "6dYHhV1ES2wfdoxvWXI5Ld",
+          "name": "SUVs",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-12-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273383cfbbba4dbd2cf3da6efb5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6dYHhV1ES2wfdoxvWXI5Ld",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / SUVs: HTTP 429"
+        },
+        {
+          "id": "1NBubuyGtIfNP3REv2hUq3",
+          "name": "BLEIB' ÜBER NACHT (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ac3f9b231578daa00c7d0928",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1NBubuyGtIfNP3REv2hUq3",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "2XvCd8HkN01dUvCAqSVoNr",
+          "name": "2CB",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-09-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+              "name": "RAF Camora"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732528745bf5efb7ddbbe9766b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2XvCd8HkN01dUvCAqSVoNr",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / 2CB: HTTP 429"
+        },
+        {
+          "id": "4Bf4YbkcmXRxMlELeoJVzz",
+          "name": "OHA Remix (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-08-20",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "3drqpTL4sQOckmAfF9i1wg",
+              "name": "Summer Cem"
+            },
+            {
+              "id": "2y1VzMKAa5nmfXKtJL9jnj",
+              "name": "Murda"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a9c46dcfec78050042a788ca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Bf4YbkcmXRxMlELeoJVzz",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / OHA Remix (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "5F98AKKJf6xc9cpVQhyU8G",
+          "name": "AQUA",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2021-07-01",
+          "release_date_precision": "day",
+          "total_tracks": 23,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739f04dab055abfe4f1efdae0c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5F98AKKJf6xc9cpVQhyU8G",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / AQUA: HTTP 429"
+        },
+        {
+          "id": "5g5MrW0VTQxK0wa7Tnn1al",
+          "name": "SCHMETTERLING",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-06-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273318feebada919973b706cbca",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5g5MrW0VTQxK0wa7Tnn1al",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / SCHMETTERLING: HTTP 429"
+        },
+        {
+          "id": "2919KjlfEClwiI2aPZryV8",
+          "name": "DRILLA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273efb91fc565ed9b77b70d2b80",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2919KjlfEClwiI2aPZryV8",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / DRILLA: HTTP 429"
+        },
+        {
+          "id": "3I9p3UhZEHa6jmZyHhveco",
+          "name": "ELMAS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-05-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "7Gx2wDVHyW5HJh7dc2t5h7",
+              "name": "Lil Zey"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738865a626051f895a335debb0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3I9p3UhZEHa6jmZyHhveco",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / ELMAS: HTTP 429"
+        },
+        {
+          "id": "29usCRl97IbEQACNshGC5A",
+          "name": "KIDS FROM THE BLOCK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-04-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734885a5bcef748c0f026c2ab3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/29usCRl97IbEQACNshGC5A",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / KIDS FROM THE BLOCK: HTTP 429"
+        },
+        {
+          "id": "14irAMXDqbPUqlF26zehi7",
+          "name": "Melodien",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0GICHCgSgJrRnanaNRFIMX",
+              "name": "Undacava"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273110ac32eddf74118095488c3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/14irAMXDqbPUqlF26zehi7",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Melodien: HTTP 429"
+        },
+        {
+          "id": "4SjKfWuaqoEvX3m1HdYij3",
+          "name": "PEPPERMINT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-03-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f7d6c6338716039916f7f254",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4SjKfWuaqoEvX3m1HdYij3",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / PEPPERMINT: HTTP 429"
+        },
+        {
+          "id": "2OOkal4shLzrFfb5GOL3vi",
+          "name": "ON A (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5gqmbbfjcikQBzPB5Hv13I",
+              "name": "Gazo"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27397a7b0010b3c223292e6fbef",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2OOkal4shLzrFfb5GOL3vi",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / ON A (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "1IspgyaPEgZEvvKDT1MCMm",
+          "name": "BAD EYEZ",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b59dd52f918267e6997ff824",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1IspgyaPEgZEvvKDT1MCMm",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / BAD EYEZ: HTTP 429"
+        },
+        {
+          "id": "4tI8E4OxNSugtkatNStIzZ",
+          "name": "Wings 2.0",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+              "name": "Ufo361"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f47e0ca90df2565499c73f34",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4tI8E4OxNSugtkatNStIzZ",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Wings 2.0: HTTP 429"
+        },
+        {
+          "id": "1cAnLg5kKzJqIIR150vRd1",
+          "name": "NICHT WACH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a42a18d24c6af97feff9a422",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1cAnLg5kKzJqIIR150vRd1",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / NICHT WACH: HTTP 429"
+        },
+        {
+          "id": "4jnyzm6bGOLXlBzsOA0wrh",
+          "name": "Birkin Bag (feat. Luciano, reezy & KALIM)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-01-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6Ql5ZUhTCAn62skkbRJWCq",
+              "name": "DJ JEEZY"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "2NJWI8byqTSqDaJRnqJY2z",
+              "name": "KALIM"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736923c9bd47d186dc74b7e979",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4jnyzm6bGOLXlBzsOA0wrh",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429"
+        },
+        {
+          "id": "6CE3VlzX849hzqo8C4ZSKt",
+          "name": "SUICIDE DOORS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-01-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27315cdcaa7dcd4ad6bb1f0614d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6CE3VlzX849hzqo8C4ZSKt",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / SUICIDE DOORS: HTTP 429"
+        },
+        {
+          "id": "1r1PpHQ1trHmUehE44XQBc",
+          "name": "SHAWTY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-12-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a163f0b5dd14e35ab971e8c3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1r1PpHQ1trHmUehE44XQBc",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / SHAWTY: HTTP 429"
+        },
+        {
+          "id": "1CauwHMxFUSyUGqJEu25wG",
+          "name": "AQUA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-11-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c048a7910c2e72d9595fab2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CauwHMxFUSyUGqJEu25wG",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / AQUA: HTTP 429"
+        },
+        {
+          "id": "5xJAVbhs1MtESs9eDA7X2v",
+          "name": "Devam (feat. Luciano & Ezhel)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5tlNJfV9UIpgnbWmvUEFu7",
+              "name": "Gentleman"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "6LnJKrtFnTEGdbWQ2riWCL",
+              "name": "Ezhel"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273edef5b95da8795d80cfb70f7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5xJAVbhs1MtESs9eDA7X2v",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Devam (feat. Luciano & Ezhel): HTTP 429"
+        },
+        {
+          "id": "5lFYrEJiNHgmkIXnkb9R5q",
+          "name": "BAD",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734dcb572cab2c9e54c594955f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5lFYrEJiNHgmkIXnkb9R5q",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / BAD: HTTP 429"
+        },
+        {
+          "id": "4DVaUBuNRMoiMdJeBn4Wwq",
+          "name": "Ain't It Different (feat. AJ Tracey, Stormzy & Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6UCQYrcJ6wab6gnQ89OJFh",
+              "name": "Headie One"
+            },
+            {
+              "id": "2SrSdSvpminqmStGELCSNd",
+              "name": "Stormzy"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f7158d541530eada61f61556",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4DVaUBuNRMoiMdJeBn4Wwq",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): HTTP 429"
+        },
+        {
+          "id": "7C1YIhs1E4nYbaLxIbGK9l",
+          "name": "EXOT",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-07-23",
+          "release_date_precision": "day",
+          "total_tracks": 21,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273448a6a981773a36ff8ce3100",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7C1YIhs1E4nYbaLxIbGK9l",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / EXOT: HTTP 429"
+        },
+        {
+          "id": "0FWWR2pJqB6ViHco9BerSo",
+          "name": "Never Know (feat. SHIRIN DAVID)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "0JBdTCGs111JKKYfLqOEBa",
+              "name": "Shirin David"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ddb6451803c2972c999e1139",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0FWWR2pJqB6ViHco9BerSo",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Never Know (feat. SHIRIN DAVID): HTTP 429"
+        },
+        {
+          "id": "6aXFOwewufB0nGve3wlPNl",
+          "name": "Nacht zu kurz",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-07-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273512cd94857ad931d42de7926",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6aXFOwewufB0nGve3wlPNl",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Nacht zu kurz: HTTP 429"
+        },
+        {
+          "id": "2Qhq1PHID06iBhMUzryH8Z",
+          "name": "VALLA NEIN (feat. Luciano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5p7mWeX4RlvqBCxylfiXdE",
+              "name": "KC Rebell"
+            },
+            {
+              "id": "3drqpTL4sQOckmAfF9i1wg",
+              "name": "Summer Cem"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27399456eccfc4f10c169dfb0eb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Qhq1PHID06iBhMUzryH8Z",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / VALLA NEIN (feat. Luciano): HTTP 429"
+        },
+        {
+          "id": "3NHTNHvv08p1bicDj4NpDF",
+          "name": "XXL",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76dRoxKtDwYkgCQePok9cU",
+              "name": "Miksu / Macloud"
+            },
+            {
+              "id": "3drqpTL4sQOckmAfF9i1wg",
+              "name": "Summer Cem"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d610c241765d2053094920fb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3NHTNHvv08p1bicDj4NpDF",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / XXL: HTTP 429"
+        },
+        {
+          "id": "6Ds2YHve1f4YfmqhauoBJh",
+          "name": "Maison",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273de0fea311f3f12520c0412e2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Ds2YHve1f4YfmqhauoBJh",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Maison: HTTP 429"
+        },
+        {
+          "id": "31eEoJ3Sz73OpK2zd620NR",
+          "name": "Late Night",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-04-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738817e86a9b696ce0ca8ae7ee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/31eEoJ3Sz73OpK2zd620NR",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Late Night: HTTP 429"
+        },
+        {
+          "id": "5uoqQNrF1JPAOtXGzClANK",
+          "name": "Trippin’",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c14bf53722c014cf8d3283fd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5uoqQNrF1JPAOtXGzClANK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Trippin’: HTTP 429"
+        },
+        {
+          "id": "28nfM5BGirjjktZdrxFVVg",
+          "name": "Sip",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a6fba68ea03749ff38967b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/28nfM5BGirjjktZdrxFVVg",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Sip: HTTP 429"
+        },
+        {
+          "id": "0sAvIHK7pMTrz5HOabzNIn",
+          "name": "Mios mit Bars",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-02-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734646e70dcef6de5cc1516cd9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0sAvIHK7pMTrz5HOabzNIn",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Mios mit Bars: HTTP 429"
+        },
+        {
+          "id": "6AZ7kBNm59oBUWAieZoA6T",
+          "name": "Himmel grau",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4lDiJcOJ2GLCK6p9q5BgfK",
+              "name": "Kontra K"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "3pVfscwg2QxhdHtk966inb",
+              "name": "The Cratez"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735b1d7c3dccb579d577bd9a1c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6AZ7kBNm59oBUWAieZoA6T",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Himmel grau: HTTP 429"
+        },
+        {
+          "id": "69Q2n0lkJs0yh6aLx9BGBe",
+          "name": "Athen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-11-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4sVieJlKgpZ2k9ESNS5IdN",
+              "name": "Jamule"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734e5599ac6076c726d5a8de89",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/69Q2n0lkJs0yh6aLx9BGBe",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Athen: HTTP 429"
+        },
+        {
+          "id": "1vb7b2AGw1Ko98yX0gJaN1",
+          "name": "MILLIES",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2019-08-29",
+          "release_date_precision": "day",
+          "total_tracks": 17,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27332c2808dfe7f9a59a2fcbedc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1vb7b2AGw1Ko98yX0gJaN1",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / MILLIES: HTTP 429"
+        },
+        {
+          "id": "1n1OlItmYhBFV4neHli4WE",
+          "name": "Yeah",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-08-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730e37872c4b1b05bd646659b3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1n1OlItmYhBFV4neHli4WE",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Yeah: HTTP 429"
+        },
+        {
+          "id": "5g6YyZIVeDZ7TXJOhm660F",
+          "name": "Im Film",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-07-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733926f0c4498c77f2b459d901",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5g6YyZIVeDZ7TXJOhm660F",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Im Film: HTTP 429"
+        },
+        {
+          "id": "5qiEWI2nieUF9B0cBoUuyG",
+          "name": "Im Plus",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737b0fce89acb89a6f1f382ebe",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5qiEWI2nieUF9B0cBoUuyG",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Im Plus: HTTP 429"
+        },
+        {
+          "id": "1sSEjB1cw5aogoyZrZc2H4",
+          "name": "La Haine",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27370e6d158206d5f8a754483b4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1sSEjB1cw5aogoyZrZc2H4",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / La Haine: HTTP 429"
+        },
+        {
+          "id": "51Xmij3HtNGIaFiY5HAiQb",
+          "name": "Gib Gas",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-05-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+              "name": "Ufo361"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735c474457d34869474cfeb075",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/51Xmij3HtNGIaFiY5HAiQb",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Gib Gas: HTTP 429"
+        },
+        {
+          "id": "2u6u39kkVD1VxPV0jiHLTb",
+          "name": "Millies",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-04-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273044882f64ff573975165b11d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2u6u39kkVD1VxPV0jiHLTb",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Millies: HTTP 429"
+        },
+        {
+          "id": "6eih3pFCfHSVfo7rIzOrfu",
+          "name": "Ya Salame",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-03-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "6h1s4i4XKIYv4ErDelLDN0",
+              "name": "Samra"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273718232cec212ee80c42e217c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6eih3pFCfHSVfo7rIzOrfu",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Ya Salame: HTTP 429"
+        },
+        {
+          "id": "3rzUKliLRz4HbfmPiK7u2i",
+          "name": "Diablo",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-03-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273943830ee91e2cf4ba4416445",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3rzUKliLRz4HbfmPiK7u2i",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Diablo: HTTP 429"
+        },
+        {
+          "id": "0JBOzsIzrlq7ZHsj1NCZfq",
+          "name": "L.O.C.O.",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2018-11-23",
+          "release_date_precision": "day",
+          "total_tracks": 18,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27363abbce173d88db0e2841782",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0JBOzsIzrlq7ZHsj1NCZfq",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / L.O.C.O.: HTTP 429"
+        },
+        {
+          "id": "3s9oi0dMKk90DsMponMxYq",
+          "name": "L.O.C.O. (Instrumental)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2018-11-22",
+          "release_date_precision": "day",
+          "total_tracks": 17,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734cd45481039f2e39c93499b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3s9oi0dMKk90DsMponMxYq",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / L.O.C.O. (Instrumental): HTTP 429"
+        },
+        {
+          "id": "1zH3M49oNtjnhOHRKexeco",
+          "name": "Valentino Camouflage",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-11-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27311a69b8df5182551946674dc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1zH3M49oNtjnhOHRKexeco",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Valentino Camouflage: HTTP 429"
+        },
+        {
+          "id": "2MZbXobOfLHVNTNOiKgYcf",
+          "name": "Meer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-10-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c3258d3383a42c75a244d680",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2MZbXobOfLHVNTNOiKgYcf",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Meer: HTTP 429"
+        },
+        {
+          "id": "7xWz8fgYxdNP4PlqJrdCWV",
+          "name": "MoneyGram",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-09-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d442c4814514b8a9a4790256",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7xWz8fgYxdNP4PlqJrdCWV",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / MoneyGram: HTTP 429"
+        },
+        {
+          "id": "4alfUflz7RQWjPz9gqcreM",
+          "name": "Ballin",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-07-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eaf57764393b929536d710d8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4alfUflz7RQWjPz9gqcreM",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Ballin: HTTP 429"
+        },
+        {
+          "id": "4Fo13E7d13h6fW1QZDD2FI",
+          "name": "Klick",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-06-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7EWemnOZ5SxADQ1z8bf0r9",
+              "name": "Adesse"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c623f69df153a62d8cd704d0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Fo13E7d13h6fW1QZDD2FI",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Klick: HTTP 429"
+        },
+        {
+          "id": "3k1wdE2S8vXqpdYMGTyEe6",
+          "name": "Mwaka Moon (Remix)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-05-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3J7r4VsNmuWixU0nXvyPd8",
+              "name": "Kalash"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737ac5ef2677a7176b66792f1f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3k1wdE2S8vXqpdYMGTyEe6",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Mwaka Moon (Remix): HTTP 429"
+        },
+        {
+          "id": "2db1L1pJ1ba7ldZUQG2GQ3",
+          "name": "Roli",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2018-04-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d267e7a4a39af94b2aab7f8f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2db1L1pJ1ba7ldZUQG2GQ3",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Roli: HTTP 429"
+        },
+        {
+          "id": "4ADIqpPBchOMHfHYRL9HU1",
+          "name": "Eiskalt",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2017-11-17",
+          "release_date_precision": "day",
+          "total_tracks": 24,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27326ab1049e6484127be4e214f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4ADIqpPBchOMHfHYRL9HU1",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Eiskalt: HTTP 429"
+        },
+        {
+          "id": "30QHdl684XVnnuEao8ZIjO",
+          "name": "Die Straße ein Teil",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-11-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731aefdc341fe9bd356e89bcc4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/30QHdl684XVnnuEao8ZIjO",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Die Straße ein Teil: HTTP 429"
+        },
+        {
+          "id": "1JNW7gUnOEBYSfU4XRwyGD",
+          "name": "Vorankommen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-10-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f17cc72106c5398e6fa12b89",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1JNW7gUnOEBYSfU4XRwyGD",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Vorankommen: HTTP 429"
+        },
+        {
+          "id": "72LmY8o6IshONi7BbwkbZ2",
+          "name": "Flex",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-09-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27334ca7cee7e442139e0e22ab0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/72LmY8o6IshONi7BbwkbZ2",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Flex: HTTP 429"
+        },
+        {
+          "id": "6z38yP0gSofmV2S77gGJ9f",
+          "name": "Hawaii",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-07-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27394a4e1412600dd08038e03d6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6z38yP0gSofmV2S77gGJ9f",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Hawaii: HTTP 429"
+        },
+        {
+          "id": "6JH4KYYdzmJyJzdgVpyWky",
+          "name": "Banditorinho",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2017-03-31",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730ff55bd6dba6074d3804e53c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6JH4KYYdzmJyJzdgVpyWky",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Banditorinho: HTTP 429"
+        },
+        {
+          "id": "5oLmbrsgB8hgoZmFCirtj2",
+          "name": "Locosquad präsentiert 12812",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2016-10-21",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "7ptddrxOpfsiwkwqb91Fuz",
+              "name": "Nikky Santoro"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d1a91315bc5d8c9ad6f2168c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5oLmbrsgB8hgoZmFCirtj2",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Luciano / Locosquad präsentiert 12812: HTTP 429"
+        }
+      ],
+      "features": null,
+      "errors": [
+        "Tracklist Pole Position: Luciano / Pole Position: HTTP 429",
+        "Tracklist Sauvage: Luciano / Sauvage: HTTP 429",
+        "Tracklist Sure Shots: Luciano / Sure Shots: HTTP 429",
+        "Tracklist Big Boy: Luciano / Big Boy: HTTP 429",
+        "Tracklist Hit One: Luciano / Hit One: HTTP 429",
+        "Tracklist Energy: Luciano / Energy: HTTP 429",
+        "Tracklist Unlock: Luciano / Unlock: HTTP 429",
+        "Tracklist Gesegnet: Luciano / Gesegnet: HTTP 429",
+        "Tracklist Butcher: Luciano / Butcher: HTTP 429",
+        "Tracklist Baddies: Luciano / Baddies: HTTP 429",
+        "Tracklist BLAQ ON BLAQ (feat. Luciano): Luciano / BLAQ ON BLAQ (feat. Luciano): HTTP 429",
+        "Tracklist ETA (feat. Luciano): Luciano / ETA (feat. Luciano): HTTP 429",
+        "Tracklist Blue Porsche (feat. Niska): Luciano / Blue Porsche (feat. Niska): HTTP 429",
+        "Tracklist WONDERFUL LIFE: Luciano / WONDERFUL LIFE: HTTP 429",
+        "Tracklist Wiedaa: Luciano / Wiedaa: HTTP 429",
+        "Tracklist PAY PER VIEW (feat. Luciano, Murda & K-Trap): Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429",
+        "Tracklist Sadio (feat. Offset) [Remix]: Luciano / Sadio (feat. Offset) [Remix]: HTTP 429",
+        "Tracklist EXPENSIVE SHIT: Luciano / EXPENSIVE SHIT: HTTP 429",
+        "Tracklist Orange: Luciano / Orange: HTTP 429",
+        "Tracklist Ay Lala (feat. Baby Gang): Luciano / Ay Lala (feat. Baby Gang): HTTP 429",
+        "Tracklist Majestic: Luciano / Majestic: HTTP 429",
+        "Tracklist West Connect (feat. Central Cee): Luciano / West Connect (feat. Central Cee): HTTP 429",
+        "Tracklist SUVs (DJ JEEZY REMIX): Luciano / SUVs (DJ JEEZY REMIX): HTTP 429",
+        "Tracklist Bamba (feat. Aitch & BIA): Luciano / Bamba (feat. Aitch & BIA): HTTP 429",
+        "Tracklist Präsi Suite - A COLORS SHOW: Luciano / Präsi Suite - A COLORS SHOW: HTTP 429",
+        "Tracklist Frozen Tears: Luciano / Frozen Tears: HTTP 429",
+        "Tracklist Adrenalina: Luciano / Adrenalina: HTTP 429",
+        "Tracklist Push It: Luciano / Push It: HTTP 429",
+        "Tracklist Cloud: Luciano / Cloud: HTTP 429",
+        "Tracklist Beautiful Girl: Luciano / Beautiful Girl: HTTP 429",
+        "Tracklist DUNYA (feat. Luciano): Luciano / DUNYA (feat. Luciano): HTTP 429",
+        "Tracklist Majestic: Luciano / Majestic: HTTP 429",
+        "Tracklist Sweet Dreams: Luciano / Sweet Dreams: HTTP 429",
+        "Tracklist 10von10 (Remix): Luciano / 10von10 (Remix): HTTP 429",
+        "Tracklist SUVs: Luciano / SUVs: HTTP 429",
+        "Tracklist BLEIB' ÜBER NACHT (feat. Luciano): Luciano / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429",
+        "Tracklist 2CB: Luciano / 2CB: HTTP 429",
+        "Tracklist OHA Remix (feat. Luciano): Luciano / OHA Remix (feat. Luciano): HTTP 429",
+        "Tracklist AQUA: Luciano / AQUA: HTTP 429",
+        "Tracklist SCHMETTERLING: Luciano / SCHMETTERLING: HTTP 429",
+        "Tracklist DRILLA: Luciano / DRILLA: HTTP 429",
+        "Tracklist ELMAS: Luciano / ELMAS: HTTP 429",
+        "Tracklist KIDS FROM THE BLOCK: Luciano / KIDS FROM THE BLOCK: HTTP 429",
+        "Tracklist Melodien: Luciano / Melodien: HTTP 429",
+        "Tracklist PEPPERMINT: Luciano / PEPPERMINT: HTTP 429",
+        "Tracklist ON A (feat. Luciano): Luciano / ON A (feat. Luciano): HTTP 429",
+        "Tracklist BAD EYEZ: Luciano / BAD EYEZ: HTTP 429",
+        "Tracklist Wings 2.0: Luciano / Wings 2.0: HTTP 429",
+        "Tracklist NICHT WACH: Luciano / NICHT WACH: HTTP 429",
+        "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429",
+        "Tracklist SUICIDE DOORS: Luciano / SUICIDE DOORS: HTTP 429",
+        "Tracklist SHAWTY: Luciano / SHAWTY: HTTP 429",
+        "Tracklist AQUA: Luciano / AQUA: HTTP 429",
+        "Tracklist Devam (feat. Luciano & Ezhel): Luciano / Devam (feat. Luciano & Ezhel): HTTP 429",
+        "Tracklist BAD: Luciano / BAD: HTTP 429",
+        "Tracklist Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): Luciano / Ain't It Different (feat. AJ Tracey, Stormzy & Luciano): HTTP 429",
+        "Tracklist EXOT: Luciano / EXOT: HTTP 429",
+        "Tracklist Never Know (feat. SHIRIN DAVID): Luciano / Never Know (feat. SHIRIN DAVID): HTTP 429",
+        "Tracklist Nacht zu kurz: Luciano / Nacht zu kurz: HTTP 429",
+        "Tracklist VALLA NEIN (feat. Luciano): Luciano / VALLA NEIN (feat. Luciano): HTTP 429",
+        "Tracklist XXL: Luciano / XXL: HTTP 429",
+        "Tracklist Maison: Luciano / Maison: HTTP 429",
+        "Tracklist Late Night: Luciano / Late Night: HTTP 429",
+        "Tracklist Trippin’: Luciano / Trippin’: HTTP 429",
+        "Tracklist Sip: Luciano / Sip: HTTP 429",
+        "Tracklist Mios mit Bars: Luciano / Mios mit Bars: HTTP 429",
+        "Tracklist Himmel grau: Luciano / Himmel grau: HTTP 429",
+        "Tracklist Athen: Luciano / Athen: HTTP 429",
+        "Tracklist MILLIES: Luciano / MILLIES: HTTP 429",
+        "Tracklist Yeah: Luciano / Yeah: HTTP 429",
+        "Tracklist Im Film: Luciano / Im Film: HTTP 429",
+        "Tracklist Im Plus: Luciano / Im Plus: HTTP 429",
+        "Tracklist La Haine: Luciano / La Haine: HTTP 429",
+        "Tracklist Gib Gas: Luciano / Gib Gas: HTTP 429",
+        "Tracklist Millies: Luciano / Millies: HTTP 429",
+        "Tracklist Ya Salame: Luciano / Ya Salame: HTTP 429",
+        "Tracklist Diablo: Luciano / Diablo: HTTP 429",
+        "Tracklist L.O.C.O.: Luciano / L.O.C.O.: HTTP 429",
+        "Tracklist L.O.C.O. (Instrumental): Luciano / L.O.C.O. (Instrumental): HTTP 429",
+        "Tracklist Valentino Camouflage: Luciano / Valentino Camouflage: HTTP 429",
+        "Tracklist Meer: Luciano / Meer: HTTP 429",
+        "Tracklist MoneyGram: Luciano / MoneyGram: HTTP 429",
+        "Tracklist Ballin: Luciano / Ballin: HTTP 429",
+        "Tracklist Klick: Luciano / Klick: HTTP 429",
+        "Tracklist Mwaka Moon (Remix): Luciano / Mwaka Moon (Remix): HTTP 429",
+        "Tracklist Roli: Luciano / Roli: HTTP 429",
+        "Tracklist Eiskalt: Luciano / Eiskalt: HTTP 429",
+        "Tracklist Die Straße ein Teil: Luciano / Die Straße ein Teil: HTTP 429",
+        "Tracklist Vorankommen: Luciano / Vorankommen: HTTP 429",
+        "Tracklist Flex: Luciano / Flex: HTTP 429",
+        "Tracklist Hawaii: Luciano / Hawaii: HTTP 429",
+        "Tracklist Banditorinho: Luciano / Banditorinho: HTTP 429",
+        "Tracklist Locosquad präsentiert 12812: Luciano / Locosquad präsentiert 12812: HTTP 429"
+      ],
+      "primaryStatus": "partial",
+      "status": "partial",
+      "artist": {
+        "id": "3CJKkU0XuElRT1z8rEtIYg",
+        "name": "Luciano",
+        "spotify_url": "https://open.spotify.com/artist/3CJKkU0XuElRT1z8rEtIYg",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb0c59540ecf9eb1ccc3377926",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": false,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:24:38.669Z"
+  "updatedAt": "2026-12-25T15:48:55.682Z"
 }
