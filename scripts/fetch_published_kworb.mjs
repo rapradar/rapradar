@@ -46,16 +46,40 @@ const catalog = JSON.parse(readFileSync(CATALOG, "utf8"));
 let totalTracks = 0, matchedTracks = 0, uniqueMatched = 0;
 for (const [name, id] of artists) {
   const url = `https://kworb.net/spotify/artist/${id}_songs.html`;
-  const response = await fetch(url, { headers: { "user-agent": "RAP-RADAR catalogue audit/1.0 (+https://rap-radar.github.io/rapradar/)" } });
-  if (!response.ok) throw new Error(`Kworb request failed for ${name}: HTTP ${response.status}`);
-  const html = await response.text();
-  if (!html.includes("Spotify Top Songs")) throw new Error(`Unexpected Kworb response for ${name}`);
-  const parsed = parseKworb(html, name, id);
-  if (!parsed.rows.size) throw new Error(`No Spotify track rows parsed for ${name}`);
   const artist = catalog.artists.find(x => x.name === name);
   if (!artist) throw new Error(`Artist missing from published catalog: ${name}`);
+  let parsed = null, lastError = null;
+  for (const host of ["https://www.kworb.net", "https://kworb.net"]) {
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const pageUrl = `${host}/spotify/artist/${id}_songs.html`;
+        const response = await fetch(pageUrl, { headers: {
+          "user-agent": "Mozilla/5.0 (compatible; RAP-RADAR/1.0; +https://rap-radar.github.io/rapradar/)",
+          "accept": "text/html,application/xhtml+xml"
+        } });
+        const html = await response.text();
+        if (!response.ok) throw new Error(`HTTP ${response.status}; ${html.slice(0, 180).replace(/\\s+/g," ")}`);
+        if (!html.includes("Spotify Top Songs")) throw new Error(`unexpected page (${html.length} chars): ${html.slice(0,180).replace(/\\s+/g," ")}`);
+        const candidate = parseKworb(html, name, id);
+        if (!candidate.rows.size) throw new Error(`page parsed but no linked Spotify track rows found (${html.length} chars)`);
+        parsed = candidate;
+        break;
+      } catch (error) {
+        lastError = error;
+        await sleep(1200 * attempt);
+      }
+    }
+    if (parsed) break;
+  }
+  if (!parsed) {
+    artist.kworbSource = { status: "fetch_or_parse_error", url, error: String(lastError) };
+    console.error(`${name}: Kworb-Seite nicht abrufbar/parsebar: ${String(lastError)}`);
+    writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\\n");
+    await sleep(900);
+    continue;
+  }
   const seen = new Set();
-  let matched = 0, count = 0;
+  let matched = 0;
   for (const release of artist.releases || []) {
     for (const track of release.tracklist?.tracks || []) {
       totalTracks++;
@@ -65,10 +89,11 @@ for (const [name, id] of artists) {
       matched++; seen.add(track.id);
     }
   }
-  artist.kworbSource = { updated: parsed.updated, url: parsed.source, rows: parsed.rows.size, matchedTrackOccurrences: matched, matchedUniqueTrackIds: seen.size };
+  artist.kworbSource = { status: "fetched", updated: parsed.updated, url: parsed.source, rows: parsed.rows.size, matchedTrackOccurrences: matched, matchedUniqueTrackIds: seen.size };
   matchedTracks += matched;
   uniqueMatched += seen.size;
   console.log(`${name}: ${matched} Tracklist-Einträge gemappt / ${seen.size} eindeutige IDs; Kworb-Stand ${parsed.updated || "unbekannt"}; ${parsed.rows.size} Kworb-Tracks`);
+  writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\\n");
   await sleep(900);
 }
 catalog.kworbUpdatedAt = new Date().toISOString();
