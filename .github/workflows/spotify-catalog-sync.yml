@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: spotify-catalog-sync-v2
+  group: spotify-catalog-sync-v3
   cancel-in-progress: true
 
 jobs:
