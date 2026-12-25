@@ -315,11 +315,17 @@ function initSongTournament(core){
    songs.forEach(song=>seen.add(song.id));
    if(songs.length)artistMap.get(artist).push({album:album,songs:songs});
   });
-  artistMap.forEach((buckets,artist)=>{
-   const sorted=core.shuffle(buckets).sort((a,b)=>String(a.album.release_date||"").localeCompare(String(b.album.release_date||"")));
+  const recentSet=new Set(recentIds);
+  const mixReleaseEras=list=>{
+   const sorted=core.shuffle(list).sort((a,b)=>String(a.album.release_date||"").localeCompare(String(b.album.release_date||"")));
    const balanced=[];let low=0,high=sorted.length-1;
    while(low<=high){balanced.push(sorted[low++]);if(low<=high)balanced.push(sorted[high--]);}
-   artistMap.set(artist,balanced);
+   return balanced;
+  };
+  artistMap.forEach((buckets,artist)=>{
+   const fresh=buckets.filter(bucket=>!bucket.songs.every(song=>recentSet.has(String(song.id))));
+   const recent=buckets.filter(bucket=>bucket.songs.every(song=>recentSet.has(String(song.id))));
+   artistMap.set(artist,mixReleaseEras(fresh).concat(mixReleaseEras(recent)));
   });
   const artistNames=core.shuffle(Array.from(artistMap.keys()).filter(name=>artistMap.get(name).some(bucket=>bucket.songs.length)));
   if(requireArtistDiversity){
