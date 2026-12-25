@@ -44272,7 +44272,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0E1phazz9cE7HgD4UlduN7",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / BUSS IT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6UbxIND0V7MdF0RtoVRo5p",
@@ -44292,7 +44293,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6UbxIND0V7MdF0RtoVRo5p",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / THOUGHTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1ymHEMZY8GHjwlqfw3srQx",
@@ -44312,7 +44314,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1ymHEMZY8GHjwlqfw3srQx",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / SKELLY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "71ZyKJJR0jHm0rsCB6SMsX",
@@ -44332,7 +44335,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/71ZyKJJR0jHm0rsCB6SMsX",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / SABÍA QUE NO - Acoustic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4WszholwoxRZHWYkRgsXKs",
@@ -44352,7 +44356,8 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4WszholwoxRZHWYkRgsXKs",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "error",
+          "tracklistError": "Reezy / SABÍA QUE NO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3DXbRemwBJTQ8cPybFBLXp",
@@ -45977,7 +45982,12 @@
         "Tracklist LNL: Reezy / LNL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist CONNECTED: Reezy / CONNECTED: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist DALÉ / FUNKEL: Reezy / DALÉ / FUNKEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist FULL IN LOVE: Reezy / FULL IN LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist FULL IN LOVE: Reezy / FULL IN LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BUSS IT: Reezy / BUSS IT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist THOUGHTS: Reezy / THOUGHTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SKELLY: Reezy / SKELLY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SABÍA QUE NO - Acoustic: Reezy / SABÍA QUE NO - Acoustic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SABÍA QUE NO: Reezy / SABÍA QUE NO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -45993,5 +46003,5 @@
       "catalogComplete": false
     }
   ],
-  "updatedAt": "2026-12-25T16:07:18.493Z"
+  "updatedAt": "2026-12-25T16:07:26.853Z"
 }
