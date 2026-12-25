@@ -16054,10 +16054,49 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "1E8mXBWN7AXZCOPYbOky4J",
+          "name": "Jazeek",
+          "spotify_url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 0,
+        "albums": [],
+        "collaboration_albums": [
+          {
+            "id": "1GRCiDDDgMNf3jWnM9efjJ",
+            "name": "STARBOYZ",
+            "album_type": "album",
+            "rr_type": "Kollabo-Album",
+            "release_date": "2026-09-10",
+            "release_date_precision": "day",
+            "total_tracks": 14,
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ba03a348f2e0d03c5ed31f09",
+            "spotify_url": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ"
+          }
+        ],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148638536,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "1E8mXBWN7AXZCOPYbOky4J",
         "name": "Jazeek",
@@ -16069,8 +16108,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 8,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:53:02.300Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:53:02.300Z",
+      "retrievedAt": "2026-12-25T16:10:08.036Z"
     },
     {
       "name": "Kane",
@@ -47790,5 +47830,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:06.241Z"
+  "updatedAt": "2026-12-25T16:10:08.036Z"
 }
