@@ -11574,18 +11574,390 @@
             "https://www.republicrecords.com/collections/drake/products/views-cd"
           ],
           "notes": "20-track edition and order cross-checked against Spotify, Apple Music, Universal Music Germany and Republic Records. Release date 29 April 2016. Exact Spotify track IDs and Kworb matches remain open."
+        },
+        {
+          "title": "Scorpion",
+          "releaseDate": "2018-06-29",
+          "type": "album",
+          "spotifyAlbumId": "1ATL5GLyefJaxhQzSPVrLX",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1ATL5GLyefJaxhQzSPVrLX",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 25,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Survival",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Nonstop",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Elevate",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Emotionless",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "God's Plan",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "I'm Upset",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "8 Out Of 10",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Mob Ties",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Can't Take A Joke",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Sandra's Rose",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Talk Up",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Is There More",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Peak",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Summer Games",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Jaded",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Nice For What",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "Finesse",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "Ratchet Happy Birthday",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "That's How You Feel",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "Blue Tint",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "In My Feelings",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 22,
+              "title": "Don't Matter To Me",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 23,
+              "title": "After Dark",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 24,
+              "title": "Final Fantasy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 25,
+              "title": "March 14",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/1ATL5GLyefJaxhQzSPVrLX",
+            "https://music.apple.com/us/album/scorpion/1418213110",
+            "https://www.republicrecords.com/collections/drake/products/scorpion-cd",
+            "https://tidal.com/album/scorpion/91298885"
+          ],
+          "notes": "25-track two-disc edition and order cross-checked against Apple Music, Republic Records and Tidal. Release date 29 June 2018 confirmed by Apple Music. Exact Spotify track IDs and Kworb matches remain open."
+        },
+        {
+          "title": "For All The Dogs",
+          "releaseDate": "2023-10-06",
+          "type": "album",
+          "spotifyAlbumId": "4czdORdCWP9umpbhFXK2fW",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/4czdORdCWP9umpbhFXK2fW",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 23,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Virginia Beach",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Amen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Calling For You",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Fear Of Heights",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Daylight",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "First Person Shooter",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "IDGAF",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "7969 Santa",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Slime You Out",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Bahamas Promises",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Tried Our Best",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Screw The World - Interlude",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Drew A Picasso",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Members Only",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "What Would Pluto Do",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "All The Parties",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "8am in Charlotte",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "BBL Love - Interlude",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "Gently",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "Rich Baby Daddy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "Another Late Night",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 22,
+              "title": "Away From Home",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 23,
+              "title": "Polar Opposites",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/4czdORdCWP9umpbhFXK2fW",
+            "https://music.apple.com/us/album/for-all-the-dogs/1710685602",
+            "https://tidal.com/album/for-all-the-dogs/320189583",
+            "https://www.universalmusic.com.br/2023/10/06/drake-lanca-for-all-the-dogs-seu-oitavo-album-com-23-faixas/"
+          ],
+          "notes": "23-track edition and order cross-checked against Spotify, Apple Music, Tidal and Universal Music. Release date 6 October 2023. Exact Spotify track IDs and Kworb matches remain open."
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 8,
+        "albumCount": 10,
         "epCount": 0,
-        "albumTrackCount": 130,
+        "albumTrackCount": 178,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 130
+        "tracksWithoutKworb": 178
       },
       "unresolved": [
         "Singles and original single release dates not yet audited",
@@ -11624,12 +11996,6 @@
           "tracklistStatus": "not_retrieved"
         },
         {
-          "title": "Scorpion",
-          "year": "2018",
-          "type": "album",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
           "title": "Certified Lover Boy",
           "year": "2021",
           "type": "album",
@@ -11645,12 +12011,6 @@
           "title": "Her Loss",
           "year": "2022",
           "type": "collaborative_album",
-          "tracklistStatus": "not_retrieved"
-        },
-        {
-          "title": "For All the Dogs",
-          "year": "2023",
-          "type": "album",
           "tracklistStatus": "not_retrieved"
         },
         {
