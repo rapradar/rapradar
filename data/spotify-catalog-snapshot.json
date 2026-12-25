@@ -35574,7 +35574,7 @@
           "spotify_url": "https://open.spotify.com/album/5WVh53vRERfwwXsMChSXBl",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / To the Moon: HTTP 429"
+          "tracklistError": "Lolito / To the Moon: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0NQVZa0BtQinOfLW3k3eVN",
@@ -35603,7 +35603,7 @@
           "spotify_url": "https://open.spotify.com/album/0NQVZa0BtQinOfLW3k3eVN",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / Countdown: HTTP 429"
+          "tracklistError": "Lolito / Countdown: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3jDJG5xnAe82cMjZ34Nq4w",
@@ -35632,7 +35632,7 @@
           "spotify_url": "https://open.spotify.com/album/3jDJG5xnAe82cMjZ34Nq4w",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / KOMPLEX: HTTP 429"
+          "tracklistError": "Lolito / KOMPLEX: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3cjg70DneSSZZjidNczg9G",
@@ -35653,7 +35653,7 @@
           "spotify_url": "https://open.spotify.com/album/3cjg70DneSSZZjidNczg9G",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / All Eyez on Me: HTTP 429"
+          "tracklistError": "Lolito / All Eyez on Me: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0qwJOnMgyMkNtiqzTlrFyk",
@@ -35674,7 +35674,7 @@
           "spotify_url": "https://open.spotify.com/album/0qwJOnMgyMkNtiqzTlrFyk",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / Weit Entfernt: HTTP 429"
+          "tracklistError": "Lolito / Weit Entfernt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "0NgOwAoU6SM9x9jGLoyCCY",
@@ -36413,7 +36413,12 @@
         "Tracklist GALLERY DEPT.: Lolito / GALLERY DEPT.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist DEFOE: Lolito / DEFOE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Location: Lolito / Location: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Fantasie: Lolito / Fantasie: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Fantasie: Lolito / Fantasie: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist To the Moon: Lolito / To the Moon: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Countdown: Lolito / Countdown: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist KOMPLEX: Lolito / KOMPLEX: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist All Eyez on Me: Lolito / All Eyez on Me: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Weit Entfernt: Lolito / Weit Entfernt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42266,5 +42271,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:02:35.222Z"
+  "updatedAt": "2026-12-25T16:02:43.639Z"
 }
