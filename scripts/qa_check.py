@@ -105,6 +105,8 @@ require("Favor well-known songs while retaining a meaningful chance for mid-tier
         "Higher or Lower song selection must favor popular songs")
 require("Spotify oEmbed artwork fallback" in worker,
         "track artwork needs a quota-safe Spotify oEmbed fallback")
+require("Trackliste offline; Kworb-Albumwert" in html,
+        "cached album catalogs must remain playable from verified Kworb totals during Spotify outages")
 
 # Rotation must never discard every remaining pair solely because of the right-card cooldown.
 require("function hlChooseUnplayedPair(reservedPairs=new Set(),recentOverride=null)" in html and "for(let cooldown=3;cooldown>=0;cooldown--)" in html and "recentBase.slice(-cooldown*2)" in html, "Rotation must prefer three-round freshness and relax safely for small catalogs")
