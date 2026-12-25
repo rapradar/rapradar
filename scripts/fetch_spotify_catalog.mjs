@@ -15,8 +15,8 @@ async function get(url, label, timeoutMs = 90000, attempts = 3) {
       catch { throw new Error(label + ": ungültige JSON-Antwort HTTP " + res.status + " " + raw.slice(0, 200)); }
       if (res.ok) return data;
       if (res.status !== 429 && res.status < 500) throw new Error(label + ": HTTP " + res.status + " " + (data.error || raw.slice(0, 200)));
-      const retry = Math.min(60000, Math.max(Number(res.headers.get("Retry-After") || 0) * 1000, 5000 * (n + 1)));
-      console.log("Retry", label, "in", retry, "ms");
+      const retry = Math.min(180000, Math.max(Number(res.headers.get("Retry-After") || 0) * 1000, 20000 * (2 ** n)));
+      console.log("Rate limit / Serverfehler", label, "HTTP", res.status, "Retry", n + 1, "in", retry, "ms");
       last = new Error(label + ": HTTP " + res.status);
       if (n + 1 < attempts) await sleep(retry);
     } catch (e) {
@@ -32,7 +32,9 @@ const audit = JSON.parse(await fs.readFile("data/discography-audit.json", "utf8"
 const artists = audit.artists.map(a => ({ name: a.name, id: a.spotifyArtistId })).filter(a => a.id);
 if (artists.length !== 39) throw new Error("Erwartet 39 Profile, erhalten: " + artists.length);
 
-const snap = {
+let previousSnapshot = null;
+try { previousSnapshot = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
+const snap = previousSnapshot && Array.isArray(previousSnapshot.artists) ? previousSnapshot : {
   schemaVersion: 2,
   source: "RAP RADAR Cloudflare Worker / Spotify Web API",
   scope: "Eigene Alben, EP-/Single-Veröffentlichungen, vollständige Tracklisten und Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",
@@ -77,6 +79,7 @@ for (let i = 0; i < artists.length; i++) {
   row = row || { name: a.name, spotifyArtistId: a.id, releases: [], features: null, errors: [] };
   row.primaryStatus = "started";
   row.status = "started";
+  row.errors = row.errors || [];
   console.log("\n[" + (i + 1) + "/39] " + a.name);
   try {
     const q = new URLSearchParams({ artist: a.name, artistId: a.id });
@@ -91,26 +94,35 @@ for (let i = 0; i < artists.length; i++) {
       !String(x.rr_type || "").startsWith("Feature") &&
       x.album_type !== "compilation" && x.rr_type !== "Compilation"
     );
-    row.releases = [];
-    for (let j = 0; j < items.length; j++) {
-      const rel = { ...items[j], tracklist: null, tracklistStatus: "pending" };
+    const previous = new Map((row.releases || []).map(x => [x.id, x]));
+    row.releases = items.map(x => previous.has(x.id)
+      ? { ...previous.get(x.id), ...x }
+      : { ...x, tracklist: null, tracklistStatus: "pending" });
+    for (let j = 0; j < row.releases.length; j++) {
+      const rel = row.releases[j];
+      if (rel.tracklistStatus === "complete" && rel.tracklist?.tracks?.length >= Number(rel.total_tracks || rel.tracklist.total_tracks || 0)) continue;
       try {
         const details = await get(API + "/api/album?id=" + encodeURIComponent(rel.id), a.name + " / " + rel.name, 90000, 3);
         rel.tracklist = details;
-        rel.tracklistStatus = details.tracks && details.tracks.length >= Number(details.total_tracks || 0) ? "complete" : "incomplete";
+        rel.tracklistStatus = details.tracks && details.tracks.length >= Number(details.total_tracks || rel.total_tracks || 0) ? "complete" : "incomplete";
+        delete rel.tracklistError;
       } catch (e) {
         rel.tracklistStatus = "error";
         rel.tracklistError = e.message;
         row.errors.push("Tracklist " + rel.name + ": " + e.message);
       }
-      row.releases.push(rel);
-      if ((j + 1) % 10 === 0 || j === items.length - 1) console.log("  Tracklists", j + 1, "/", items.length);
-      await sleep(120);
+      if ((j + 1) % 5 === 0 || j === row.releases.length - 1) {
+        const index = snap.artists.findIndex(x => x.spotifyArtistId === a.id);
+        if (index >= 0) snap.artists[index] = row; else snap.artists.push(row);
+        await checkpoint(a.name + " release " + (j + 1) + "/" + row.releases.length);
+      }
+      console.log("  Tracklists", j + 1, "/", row.releases.length, rel.tracklistStatus);
+      await sleep(1200);
     }
     const allTracksComplete = row.releases.every(r => r.tracklistStatus === "complete");
     row.primaryStatus = row.catalogComplete && allTracksComplete ? "complete" : "partial";
     row.status = row.primaryStatus;
-    row.featuresStatus = "pending";
+    row.featuresStatus = row.featuresStatus || "pending";
     row.primaryRetrievedAt = new Date().toISOString();
   } catch (e) {
     row.primaryStatus = "error";
