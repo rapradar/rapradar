@@ -13065,6 +13065,168 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "$ome $exy $ongs 4 U",
+          "releaseDate": "2025-02-14",
+          "type": "album",
+          "spotifyAlbumId": "2v6x8JNW3DdI0IBkKdrBvt",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/2v6x8JNW3DdI0IBkKdrBvt",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/album/2v6x8JNW3DdI0IBkKdrBvt",
+            "https://www.sonymusic.ca/press_release/partynextdoor-drake-some-sexy-songs-4-u"
+          ],
+          "notes": "Gemeinschaftsalbum PARTYNEXTDOOR & Drake; 21 Tracks und Reihenfolge gegen Spotify und Sony Music geprüft. Für Drake-Artistseite sichtbar, Game-Pool später per Spotify Track-ID deduplizieren.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "CN TOWER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "MOTH BALLS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "SOMEBODY LOVES ME",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "CELIBACY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "TEMPO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "GIMME A HUG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "RBB",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "LASERS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "MEET YOUR PADRE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "NOKIA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "DIE TRYING",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "SMALL TOWN FAME",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "PIMMIE'S DILEMMA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "BRIAN STEEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "GREEDY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "BBL LOVE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "OMW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "GLORIOUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 19,
+              "title": "WHEN HE'S GONE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 20,
+              "title": "YOU BROKE MY HEART",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 21,
+              "title": "SPIDER-MAN SUPERMAN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [
@@ -13135,7 +13297,7 @@
         },
         {
           "title": "100 GIGS",
-          "releaseDate": "2024-08-30",
+          "releaseDate": "2024-08-10",
           "type": "ep",
           "spotifyAlbumId": null,
           "spotifyAlbumUrl": null,
@@ -13144,7 +13306,7 @@
             "https://www.classicrockhistory.com/complete-list-of-drake-albums-and-songs/",
             "https://music.apple.com/us/artist/drake/271256"
           ],
-          "notes": "Streaming-Neufassung vom 30.08.2024 mit Circadian Rhythm anstelle von Blue Green Red; drei Tracks. Spotify-ID/Artwork der konkreten Edition noch offen.",
+          "notes": "Offizielles EP-/Single-Paket vom 10.08.2024; drei Tracks: Circadian Rhythm, It's Up, Housekeeping Knows. Spotify-ID und Cover der konkreten Edition noch offen.",
           "tracks": [
             {
               "position": 1,
@@ -13168,17 +13330,67 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "The Best in the World Pack",
+          "releaseDate": "2019-06-15",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://en.wikipedia.org/wiki/Drake_albums_discography",
+            "https://musicbrainz.org/artist/9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+          ],
+          "notes": "Offizielles 2-Track-Paket mit Omertà und Money in the Grave. Spotify-Edition/Album-ID noch offen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Omertà",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Money in the Grave",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "5 AM in Toronto",
+          "releaseDate": "2013-09-12",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://musicbrainz.org/artist/9fff2f8a-21e6-47de-a2b8-7f449929d43f"
+          ],
+          "notes": "MusicBrainz klassifiziert die offizielle Veröffentlichung als EP + Mixtape/Street; ein Track. Streaming-Produkt-ID und Cover noch offen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "5 AM in Toronto",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 18,
-        "epCount": 3,
-        "albumTrackCount": 315,
+        "albumCount": 19,
+        "epCount": 5,
+        "albumTrackCount": 339,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 315
+        "tracksWithoutKworb": 339
       },
       "unresolved": [
         "Singles and original single release dates not yet audited",
