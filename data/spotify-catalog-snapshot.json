@@ -34192,7 +34192,2165 @@
       "catalogPages": 10,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T15:11:03.307Z"
+    },
+    {
+      "name": "Lolito",
+      "spotifyArtistId": "76LT1zhDz5oUDEwc8RQmBm",
+      "releases": [
+        {
+          "id": "1dvrlcVIN5qIti3QSYtaQO",
+          "name": "don't lie",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-12-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "697ZbUKLJSEWWhtayAGxBY",
+              "name": "Faroon"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732d8304d648bee6ad9ef398c7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1dvrlcVIN5qIti3QSYtaQO",
+          "tracklist": {
+            "id": "1dvrlcVIN5qIti3QSYtaQO",
+            "name": "don't lie",
+            "release_date": "2026-12-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "697ZbUKLJSEWWhtayAGxBY",
+                "name": "Faroon"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732d8304d648bee6ad9ef398c7",
+            "label": "Faroon",
+            "spotify_url": "https://open.spotify.com/album/1dvrlcVIN5qIti3QSYtaQO",
+            "tracks": [
+              {
+                "id": "5OdcuFOAmYE34QZZxlV5WD",
+                "name": "don't lie",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5OdcuFOAmYE34QZZxlV5WD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658405
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3lQnzSlVgnH9zKwLiQvr1A",
+          "name": "TOLEKA",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-06",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "5hV6TRKQwmvIWKTlsob1z8",
+              "name": "Bobbyezz"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b4fd74293328bd34806206af",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3lQnzSlVgnH9zKwLiQvr1A",
+          "tracklist": {
+            "id": "3lQnzSlVgnH9zKwLiQvr1A",
+            "name": "TOLEKA",
+            "release_date": "2026-11-06",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "5hV6TRKQwmvIWKTlsob1z8",
+                "name": "Bobbyezz"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b4fd74293328bd34806206af",
+            "label": "Atlantic Records Germany",
+            "spotify_url": "https://open.spotify.com/album/3lQnzSlVgnH9zKwLiQvr1A",
+            "tracks": [
+              {
+                "id": "6GWnG3BDOsh95ja12aDneu",
+                "name": "TOLEKA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "5hV6TRKQwmvIWKTlsob1z8",
+                    "name": "Bobbyezz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6GWnG3BDOsh95ja12aDneu"
+              },
+              {
+                "id": "2W6CXvXnS0oHmbUcwhfhSd",
+                "name": "FINE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2W6CXvXnS0oHmbUcwhfhSd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658447
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4PXceGxLxyso7XLQw2oB3h",
+          "name": "fast schon frei",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6QzzeKV0VcnT2vJMYDPuL4",
+              "name": "Trettmann"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a238513f088a041d5312d9bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4PXceGxLxyso7XLQw2oB3h",
+          "tracklist": {
+            "id": "4PXceGxLxyso7XLQw2oB3h",
+            "name": "fast schon frei",
+            "release_date": "2026-10-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6QzzeKV0VcnT2vJMYDPuL4",
+                "name": "Trettmann"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a238513f088a041d5312d9bf",
+            "label": "BMG Rights Management GmbH",
+            "spotify_url": "https://open.spotify.com/album/4PXceGxLxyso7XLQw2oB3h",
+            "tracks": [
+              {
+                "id": "6MYE0gOvIj9PjJHdsCgRBw",
+                "name": "fast schon frei",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6QzzeKV0VcnT2vJMYDPuL4",
+                    "name": "Trettmann"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6MYE0gOvIj9PjJHdsCgRBw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148658482
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "40K5yuX1WXN7eWrR5HZuEp",
+          "name": "FINE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fdb1e5224581a0b7476eee07",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/40K5yuX1WXN7eWrR5HZuEp",
+          "tracklist": {
+            "id": "40K5yuX1WXN7eWrR5HZuEp",
+            "name": "FINE",
+            "release_date": "2026-09-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fdb1e5224581a0b7476eee07",
+            "label": "Atlantic Records Germany",
+            "spotify_url": "https://open.spotify.com/album/40K5yuX1WXN7eWrR5HZuEp",
+            "tracks": [
+              {
+                "id": "06oT8X2XzUrPFi9RyBoEWh",
+                "name": "FINE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/06oT8X2XzUrPFi9RyBoEWh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659204
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0RzYExk2y1QkR0tbKfmFuq",
+          "name": "MISSED CALLS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-25",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273657c02af57d23f70a02b7f10",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0RzYExk2y1QkR0tbKfmFuq",
+          "tracklist": {
+            "id": "0RzYExk2y1QkR0tbKfmFuq",
+            "name": "MISSED CALLS",
+            "release_date": "2026-06-25",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273657c02af57d23f70a02b7f10",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0RzYExk2y1QkR0tbKfmFuq",
+            "tracks": [
+              {
+                "id": "1QWPFPhoprnTeXgAXbamrL",
+                "name": "MISSED CALLS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1QWPFPhoprnTeXgAXbamrL"
+              },
+              {
+                "id": "2xk90Atpl1Ee0qawhbqIoX",
+                "name": "LMB",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2xk90Atpl1Ee0qawhbqIoX"
+              },
+              {
+                "id": "1OKdUrsxCsfVPNdima4S7E",
+                "name": "MEDUSA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1OKdUrsxCsfVPNdima4S7E"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659044
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6WteyE8Mqm1kSq0RyfJBVu",
+          "name": "LMB",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-05-28",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27333b2f3d0b3d141eeb721faff",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6WteyE8Mqm1kSq0RyfJBVu",
+          "tracklist": {
+            "id": "6WteyE8Mqm1kSq0RyfJBVu",
+            "name": "LMB",
+            "release_date": "2026-05-28",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27333b2f3d0b3d141eeb721faff",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6WteyE8Mqm1kSq0RyfJBVu",
+            "tracks": [
+              {
+                "id": "6VhPb0tg0misPf3v2Usj24",
+                "name": "LMB",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6VhPb0tg0misPf3v2Usj24"
+              },
+              {
+                "id": "7qKSb96AKuLll8AM0oAJbn",
+                "name": "MEDUSA",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qKSb96AKuLll8AM0oAJbn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659087
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2f7XRBtCSoPMg4NfCq7J5I",
+          "name": "MEDUSA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-04-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "76dRoxKtDwYkgCQePok9cU",
+              "name": "Miksu / Macloud"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273497a232a31f3eb50bb528aac",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2f7XRBtCSoPMg4NfCq7J5I",
+          "tracklist": {
+            "id": "2f7XRBtCSoPMg4NfCq7J5I",
+            "name": "MEDUSA",
+            "release_date": "2026-04-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "76dRoxKtDwYkgCQePok9cU",
+                "name": "Miksu / Macloud"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273497a232a31f3eb50bb528aac",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2f7XRBtCSoPMg4NfCq7J5I",
+            "tracks": [
+              {
+                "id": "26RKV1H3UgGzLyq4Y9cTI5",
+                "name": "MEDUSA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/26RKV1H3UgGzLyq4Y9cTI5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659923
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3tWjryb8nE7FcS10Evked8",
+          "name": "GENERATION NIKE TECH",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273278dd05dddd8d9136a466495",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3tWjryb8nE7FcS10Evked8",
+          "tracklist": {
+            "id": "3tWjryb8nE7FcS10Evked8",
+            "name": "GENERATION NIKE TECH",
+            "release_date": "2026-04-02",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273278dd05dddd8d9136a466495",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3tWjryb8nE7FcS10Evked8",
+            "tracks": [
+              {
+                "id": "6FUBmk4aEf9vG5wGNUtUbs",
+                "name": "GENERATION NIKE TECH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6FUBmk4aEf9vG5wGNUtUbs"
+              },
+              {
+                "id": "0LmVY5soY6GPZMhZOa1OaP",
+                "name": "OSIMHEN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0LmVY5soY6GPZMhZOa1OaP"
+              },
+              {
+                "id": "7rn8W5nnRDBFEbj1VmJ82A",
+                "name": "ESTATHÉ",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7rn8W5nnRDBFEbj1VmJ82A"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659785
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0qQHVhDupC6v2qOmSUIDm6",
+          "name": "OSIMHEN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-01-29",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b4a681616c58466d5a9d7852",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0qQHVhDupC6v2qOmSUIDm6",
+          "tracklist": {
+            "id": "0qQHVhDupC6v2qOmSUIDm6",
+            "name": "OSIMHEN",
+            "release_date": "2026-01-29",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b4a681616c58466d5a9d7852",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0qQHVhDupC6v2qOmSUIDm6",
+            "tracks": [
+              {
+                "id": "1mAa16UpGAKfxChfOffH4a",
+                "name": "OSIMHEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1mAa16UpGAKfxChfOffH4a"
+              },
+              {
+                "id": "49jhd94d2koIHIyNhIwRKd",
+                "name": "ESTATHÉ",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/49jhd94d2koIHIyNhIwRKd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148659723
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3UFi0L9gyPbY5qyQfCv8nO",
+          "name": "ESTATHÉ",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733dda26812fe045634cbcbdd9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3UFi0L9gyPbY5qyQfCv8nO",
+          "tracklist": {
+            "id": "3UFi0L9gyPbY5qyQfCv8nO",
+            "name": "ESTATHÉ",
+            "release_date": "2026-01-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733dda26812fe045634cbcbdd9",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3UFi0L9gyPbY5qyQfCv8nO",
+            "tracks": [
+              {
+                "id": "4g7FCM6QbunJ5U0cKy04Zk",
+                "name": "ESTATHÉ",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4g7FCM6QbunJ5U0cKy04Zk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660424
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1eYQeTGQRDP0qgP7oLR31c",
+          "name": "DOPAMIN FREESTYLE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-04",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273100f60fbc800f71b142b03f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1eYQeTGQRDP0qgP7oLR31c",
+          "tracklist": {
+            "id": "1eYQeTGQRDP0qgP7oLR31c",
+            "name": "DOPAMIN FREESTYLE",
+            "release_date": "2025-12-04",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273100f60fbc800f71b142b03f3",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1eYQeTGQRDP0qgP7oLR31c",
+            "tracks": [
+              {
+                "id": "07Q9pqS44bvVPkgHRPYGll",
+                "name": "DOPAMIN FREESTYLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/07Q9pqS44bvVPkgHRPYGll"
+              },
+              {
+                "id": "5s2xHtBXsYLqU2zFGXS0k4",
+                "name": "SQUATS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5s2xHtBXsYLqU2zFGXS0k4"
+              },
+              {
+                "id": "1izggEUl6nNndidwKJJ8UU",
+                "name": "RUN",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1izggEUl6nNndidwKJJ8UU"
+              },
+              {
+                "id": "5N3hij3Bvscj4eL6qQNZ1A",
+                "name": "VOSSI BOP",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5N3hij3Bvscj4eL6qQNZ1A"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660461
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1vaj3GmcUCJxd16QZvFa8N",
+          "name": "SQUATS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f0459b00667238e5d5687cd2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1vaj3GmcUCJxd16QZvFa8N",
+          "tracklist": {
+            "id": "1vaj3GmcUCJxd16QZvFa8N",
+            "name": "SQUATS",
+            "release_date": "2025-11-20",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f0459b00667238e5d5687cd2",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1vaj3GmcUCJxd16QZvFa8N",
+            "tracks": [
+              {
+                "id": "7meC5nnlI24vvqN2FYO9TD",
+                "name": "SQUATS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7meC5nnlI24vvqN2FYO9TD"
+              },
+              {
+                "id": "2JstdhB6uIoixRAftQSnE5",
+                "name": "RUN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2JstdhB6uIoixRAftQSnE5"
+              },
+              {
+                "id": "0nufpJHsASeORu5idQu20q",
+                "name": "VOSSI BOP",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0nufpJHsASeORu5idQu20q"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148660548
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "76WnrWrsQPxCxKu5ZLG4UJ",
+          "name": "EXCUSEZ MOI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27345d5c5daeb352211514db8fb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/76WnrWrsQPxCxKu5ZLG4UJ",
+          "tracklist": {
+            "id": "76WnrWrsQPxCxKu5ZLG4UJ",
+            "name": "EXCUSEZ MOI",
+            "release_date": "2025-10-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27345d5c5daeb352211514db8fb",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/76WnrWrsQPxCxKu5ZLG4UJ",
+            "tracks": [
+              {
+                "id": "4LlRkBeeKwnnlZOtYzQyjn",
+                "name": "EXCUSEZ MOI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LlRkBeeKwnnlZOtYzQyjn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148661174
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3GXyWVh2L0T7AQY68heClB",
+          "name": "RUN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-09",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734fbb1203ca4e56948c9cf182",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3GXyWVh2L0T7AQY68heClB",
+          "tracklist": {
+            "id": "3GXyWVh2L0T7AQY68heClB",
+            "name": "RUN",
+            "release_date": "2025-10-09",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734fbb1203ca4e56948c9cf182",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3GXyWVh2L0T7AQY68heClB",
+            "tracks": [
+              {
+                "id": "4pzBipd7kV7UvfVm4A6MsI",
+                "name": "RUN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pzBipd7kV7UvfVm4A6MsI"
+              },
+              {
+                "id": "0FtyjALAUVx9jVI5AjBadu",
+                "name": "VOSSI BOP",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0FtyjALAUVx9jVI5AjBadu"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148661095
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0C6GWTGu6APM3TXSHNh5t3",
+          "name": "VOSSI BOP",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730358494f3dc01a82005e3e08",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0C6GWTGu6APM3TXSHNh5t3",
+          "tracklist": {
+            "id": "0C6GWTGu6APM3TXSHNh5t3",
+            "name": "VOSSI BOP",
+            "release_date": "2025-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730358494f3dc01a82005e3e08",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0C6GWTGu6APM3TXSHNh5t3",
+            "tracks": [
+              {
+                "id": "379994ET5jJx2xydpIGxn6",
+                "name": "VOSSI BOP",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/379994ET5jJx2xydpIGxn6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148661161
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3TOhjHFLpsRMAWWHn2Lxs0",
+          "name": "THANG",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27352f8d3a82b70ef428f1c7bc5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3TOhjHFLpsRMAWWHn2Lxs0",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / THANG: HTTP 429"
+        },
+        {
+          "id": "6jIt57vT4RiRrIZz5oo2I9",
+          "name": "DIFFERENT TOUCH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738239ac9a5eb3da4b3c466397",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6jIt57vT4RiRrIZz5oo2I9",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / DIFFERENT TOUCH: HTTP 429"
+        },
+        {
+          "id": "1whln1vTBwfyCQldgjyxuX",
+          "name": "Stichwort",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273018ec965829ccacfd67717c3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1whln1vTBwfyCQldgjyxuX",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Stichwort: HTTP 429"
+        },
+        {
+          "id": "1iJi78Ssfe7vuhe6K5K1jx",
+          "name": "Shakira Freestyle",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732fda88e0d03c622e16f6bcaf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1iJi78Ssfe7vuhe6K5K1jx",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Shakira Freestyle: HTTP 429"
+        },
+        {
+          "id": "7xfky3SwApOXNwgZEYHsf6",
+          "name": "2k25",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273def8cc4fa006c9e14149b605",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7xfky3SwApOXNwgZEYHsf6",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / 2k25: HTTP 429"
+        },
+        {
+          "id": "1JLVjLOrEwoQpX5dOFG8IR",
+          "name": "Confiance",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "6Gp1AegbZ89bXSSkWUV0UA",
+              "name": "TANO77"
+            },
+            {
+              "id": "15N4o2rfEABILEVPXZIlo1",
+              "name": "Mortel"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737f394a81959d7207104b803f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1JLVjLOrEwoQpX5dOFG8IR",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Confiance: HTTP 429"
+        },
+        {
+          "id": "4xIbCtuVgPNESb4eWF8lFa",
+          "name": "GALLERY DEPT.",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e561e51c20a17a0b4064c5b7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4xIbCtuVgPNESb4eWF8lFa",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / GALLERY DEPT.: HTTP 429"
+        },
+        {
+          "id": "0WIRW61hp9qTuI91BHMk8u",
+          "name": "DEFOE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "3z9G13I73VCCZgf2j7i8q2",
+              "name": "Offica"
+            },
+            {
+              "id": "5uWT1NONby2BqNCu42fdDc",
+              "name": "A92"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27388f1e75341d4a2c8f2c6cebc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0WIRW61hp9qTuI91BHMk8u",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / DEFOE: HTTP 429"
+        },
+        {
+          "id": "1FGKcVzZFDp4iMxvogTtYK",
+          "name": "Location",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27375aa1e5a90ffc5cbe23b9fa9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1FGKcVzZFDp4iMxvogTtYK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Location: HTTP 429"
+        },
+        {
+          "id": "49jVUzrgHaOrXyuacjwd2t",
+          "name": "Fantasie",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "3m785bWzNnoLuIJP88DUN1",
+              "name": "SAMY"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c7fe3d10ab6e7593fadf8c9f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/49jVUzrgHaOrXyuacjwd2t",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Fantasie: HTTP 429"
+        },
+        {
+          "id": "5WVh53vRERfwwXsMChSXBl",
+          "name": "To the Moon",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "6pDY8TjyxdibHM2IpJAGA2",
+              "name": "RUFUZ"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c19dd19ecb9f4a641ee31ae5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5WVh53vRERfwwXsMChSXBl",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / To the Moon: HTTP 429"
+        },
+        {
+          "id": "0NQVZa0BtQinOfLW3k3eVN",
+          "name": "Countdown",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3g5QiiBmEWt5a3WaW1zArB",
+              "name": "jaynbeats"
+            },
+            {
+              "id": "3p5fc6bu54bLBRlv6ZbWlV",
+              "name": "Robin Rozay"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b5d1ed5d37038bc3752c9c4d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0NQVZa0BtQinOfLW3k3eVN",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Countdown: HTTP 429"
+        },
+        {
+          "id": "3jDJG5xnAe82cMjZ34Nq4w",
+          "name": "KOMPLEX",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "04NbywySr8MPMdRZI9vJ5r",
+              "name": "BAZU"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "6MdDUusn5bvREsqDJCD0RT",
+              "name": "J-Racks"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27342252dcbc5749a15c99c2c8d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3jDJG5xnAe82cMjZ34Nq4w",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / KOMPLEX: HTTP 429"
+        },
+        {
+          "id": "3cjg70DneSSZZjidNczg9G",
+          "name": "All Eyez on Me",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738a85b049e051b894b2c7ebbc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3cjg70DneSSZZjidNczg9G",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / All Eyez on Me: HTTP 429"
+        },
+        {
+          "id": "0qwJOnMgyMkNtiqzTlrFyk",
+          "name": "Weit Entfernt",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-11-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dab74c5bb3a6096508394569",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0qwJOnMgyMkNtiqzTlrFyk",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Weit Entfernt: HTTP 429"
+        },
+        {
+          "id": "0NgOwAoU6SM9x9jGLoyCCY",
+          "name": "6 Uhr Morgens",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "327HLWEW5lHsciwTnJK828",
+              "name": "Poppa Notnice"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e0c5dfc5ed9688e2e04007d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0NgOwAoU6SM9x9jGLoyCCY",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / 6 Uhr Morgens: HTTP 429"
+        },
+        {
+          "id": "2CjfGXuFKBNzdA2vTQ8RQA",
+          "name": "DON´T PLAY WITH ME",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-07-14",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27382e2b51a2856c6f559002af9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2CjfGXuFKBNzdA2vTQ8RQA",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / DON´T PLAY WITH ME: HTTP 429"
+        },
+        {
+          "id": "6TQVLAA3U6eUaICPk5RQYL",
+          "name": "OR'",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2023-03-17",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27377dfb500acf781206bff16b0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6TQVLAA3U6eUaICPk5RQYL",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / OR': HTTP 429"
+        },
+        {
+          "id": "1Lxv5BphsSuVOrcdGBi3jO",
+          "name": "Lauf Davon",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "140rt2E4rTCFAA6R6cbyYb",
+              "name": "Sarhad"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27385c896759b5d7dfc66e834bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Lxv5BphsSuVOrcdGBi3jO",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Lauf Davon: HTTP 429"
+        },
+        {
+          "id": "1NcqUYVRkGrymZxyTXJQzC",
+          "name": "Red Cups",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a409fa6f2c1095aa002a07bc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1NcqUYVRkGrymZxyTXJQzC",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Red Cups: HTTP 429"
+        },
+        {
+          "id": "0n7h8Lqy7cv6dwOgIPJevn",
+          "name": "Steig ein",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730b12976e39550a021e206fce",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0n7h8Lqy7cv6dwOgIPJevn",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Steig ein: HTTP 429"
+        },
+        {
+          "id": "2Eg5a5T1WDg4AyVign7sjV",
+          "name": "Hennessy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-01-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27383585338c2abfa355c608c09",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Eg5a5T1WDg4AyVign7sjV",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Hennessy: HTTP 429"
+        },
+        {
+          "id": "1fkuSINH7WF2MDEI1ylCQR",
+          "name": "Passenger",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-01-13",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d088217c6bd2f9d1dc94aacc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1fkuSINH7WF2MDEI1ylCQR",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Passenger: HTTP 429"
+        },
+        {
+          "id": "0AjIjgyhoLCnYgwTuGApxP",
+          "name": "Don't Trust Me",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273453f2fda015711715d2e7ed0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0AjIjgyhoLCnYgwTuGApxP",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Don't Trust Me: HTTP 429"
+        },
+        {
+          "id": "3VvfArHIbQQqkq7DApnLK0",
+          "name": "Bon Voyage",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e56d95b247d6f930ffa82185",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3VvfArHIbQQqkq7DApnLK0",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Bon Voyage: HTTP 429"
+        },
+        {
+          "id": "7afXEjhXtDNbha38zLbHSf",
+          "name": "Entourage",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-12-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735745c1ab56481ecfcef84832",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7afXEjhXtDNbha38zLbHSf",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Entourage: HTTP 429"
+        },
+        {
+          "id": "50W4AUFFkMd7M27LrNTqLr",
+          "name": "Randale",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-11-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "7M2ZGRhAsmh4On0JlVEyCX",
+              "name": "Madrane"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e78d021bc823176a9e0297a5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/50W4AUFFkMd7M27LrNTqLr",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Randale: HTTP 429"
+        },
+        {
+          "id": "3owVX0dEtXr6i7TJcU5tMK",
+          "name": "Gangster Paradise",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733c45c4a1d494db84975a59a0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3owVX0dEtXr6i7TJcU5tMK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Gangster Paradise: HTTP 429"
+        },
+        {
+          "id": "6Aogl3kI19WfzzaXbAkhfi",
+          "name": "La Police",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732268444a2e0744314d1f0c1c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Aogl3kI19WfzzaXbAkhfi",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / La Police: HTTP 429"
+        },
+        {
+          "id": "6BOxcNGIkpcPg6NBQUZ54t",
+          "name": "Mobb Deep",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-06-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0FnXMuXIFCntOtJiah7rLC",
+              "name": "Blacc Hippie"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273edd2c834a766776f2cf45b0a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6BOxcNGIkpcPg6NBQUZ54t",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Mobb Deep: HTTP 429"
+        },
+        {
+          "id": "0czPWFoykw2NedjZRyOvoU",
+          "name": "Blockparadies",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2021-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27392bceb64ac185e6cb96a6176",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0czPWFoykw2NedjZRyOvoU",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Blockparadies: HTTP 429"
+        },
+        {
+          "id": "2XMh148sN0QJJs1HxyQM0D",
+          "name": "Blockparadies",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-03-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fb38b2d1521235cb498a7de0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2XMh148sN0QJJs1HxyQM0D",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Blockparadies: HTTP 429"
+        },
+        {
+          "id": "0uKgadmfTMgvRoFpzsTHaW",
+          "name": "Dresscode Black",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a98f9cc3f00257fc529a748",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0uKgadmfTMgvRoFpzsTHaW",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Dresscode Black: HTTP 429"
+        },
+        {
+          "id": "2evl1ytDqoy7gIzUnF67Rz",
+          "name": "Hood",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "5TfpwNDNvEPPjWk65OrtmV",
+              "name": "Sugar MMFK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736ad859eaf1d9cc6885b99d7d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2evl1ytDqoy7gIzUnF67Rz",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Hood: HTTP 429"
+        },
+        {
+          "id": "3XJmvOSkefYrkUi5zulSSF",
+          "name": "Paranoia",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-01-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d89157fb76966a74bb0088b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3XJmvOSkefYrkUi5zulSSF",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Paranoia: HTTP 429"
+        },
+        {
+          "id": "1Ubni2SShP1Jd6BMq2bJ2e",
+          "name": "Gangsigns",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b03856e72c957415990eeb54",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Ubni2SShP1Jd6BMq2bJ2e",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Gangsigns: HTTP 429"
+        },
+        {
+          "id": "25EvzD1KF2RLrbfxU5H5Om",
+          "name": "Ein Fick auf die Bullen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-12-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3lXz8nwBGa8sY893p3AnO2",
+              "name": "Mufasa069"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731b078855c959a4116eeed0a0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/25EvzD1KF2RLrbfxU5H5Om",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Ein Fick auf die Bullen: HTTP 429"
+        },
+        {
+          "id": "4JdgFVevbu5BM78vVpCiGZ",
+          "name": "Siedlung",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b800bfcd1c07ff39a2e5782",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4JdgFVevbu5BM78vVpCiGZ",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Siedlung: HTTP 429"
+        },
+        {
+          "id": "5NOYN8SSDkceisnlRwLi3w",
+          "name": "Øriginal",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d7d678ee876700d68ab6d247",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5NOYN8SSDkceisnlRwLi3w",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Øriginal: HTTP 429"
+        },
+        {
+          "id": "5jTdN05Dz4duZ6JognH4ls",
+          "name": "Brennpunkt",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-04-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f41679b674e9f4583d1500ee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5jTdN05Dz4duZ6JognH4ls",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Brennpunkt: HTTP 429"
+        },
+        {
+          "id": "662rIzna3UyaqIz4wrM3fe",
+          "name": "W.I.P",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27328358bf1d50ddee51ccf0911",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/662rIzna3UyaqIz4wrM3fe",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / W.I.P: HTTP 429"
+        },
+        {
+          "id": "6Po6G8XLv11ceOBy2EPkkY",
+          "name": "Malade",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-02-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5TfpwNDNvEPPjWk65OrtmV",
+              "name": "Sugar MMFK"
+            },
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ed8589a4b98cd2b0b6bf0c4b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Po6G8XLv11ceOBy2EPkkY",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Malade: HTTP 429"
+        },
+        {
+          "id": "2ESWf0N198L46F88a0OPKA",
+          "name": "Ohne Respekt",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-08-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273772618d8f2ed253def9afcc4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2ESWf0N198L46F88a0OPKA",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Ohne Respekt: HTTP 429"
+        },
+        {
+          "id": "6uRbTavco05K1lG8yyHpxK",
+          "name": "Avance",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-04-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d42ab13667d911d0b2b604a6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6uRbTavco05K1lG8yyHpxK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Avance: HTTP 429"
+        },
+        {
+          "id": "73m0RQyr5QXWUfjW3XXgrK",
+          "name": "Bonjour",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-01-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ecdbbc515c3adb6949998cc9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/73m0RQyr5QXWUfjW3XXgrK",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Bonjour: HTTP 429"
+        },
+        {
+          "id": "5MxpxJjj6U3ZRgKj9Gb1Ut",
+          "name": "Gewissen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017",
+          "release_date_precision": "year",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ff14a6e059a2516f6dd46a66",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5MxpxJjj6U3ZRgKj9Gb1Ut",
+          "tracklist": null,
+          "tracklistStatus": "error",
+          "tracklistError": "Lolito / Gewissen: HTTP 429"
+        }
+      ],
+      "features": null,
+      "errors": [
+        "Tracklist THANG: Lolito / THANG: HTTP 429",
+        "Tracklist DIFFERENT TOUCH: Lolito / DIFFERENT TOUCH: HTTP 429",
+        "Tracklist Stichwort: Lolito / Stichwort: HTTP 429",
+        "Tracklist Shakira Freestyle: Lolito / Shakira Freestyle: HTTP 429",
+        "Tracklist 2k25: Lolito / 2k25: HTTP 429",
+        "Tracklist Confiance: Lolito / Confiance: HTTP 429",
+        "Tracklist GALLERY DEPT.: Lolito / GALLERY DEPT.: HTTP 429",
+        "Tracklist DEFOE: Lolito / DEFOE: HTTP 429",
+        "Tracklist Location: Lolito / Location: HTTP 429",
+        "Tracklist Fantasie: Lolito / Fantasie: HTTP 429",
+        "Tracklist To the Moon: Lolito / To the Moon: HTTP 429",
+        "Tracklist Countdown: Lolito / Countdown: HTTP 429",
+        "Tracklist KOMPLEX: Lolito / KOMPLEX: HTTP 429",
+        "Tracklist All Eyez on Me: Lolito / All Eyez on Me: HTTP 429",
+        "Tracklist Weit Entfernt: Lolito / Weit Entfernt: HTTP 429",
+        "Tracklist 6 Uhr Morgens: Lolito / 6 Uhr Morgens: HTTP 429",
+        "Tracklist DON´T PLAY WITH ME: Lolito / DON´T PLAY WITH ME: HTTP 429",
+        "Tracklist OR': Lolito / OR': HTTP 429",
+        "Tracklist Lauf Davon: Lolito / Lauf Davon: HTTP 429",
+        "Tracklist Red Cups: Lolito / Red Cups: HTTP 429",
+        "Tracklist Steig ein: Lolito / Steig ein: HTTP 429",
+        "Tracklist Hennessy: Lolito / Hennessy: HTTP 429",
+        "Tracklist Passenger: Lolito / Passenger: HTTP 429",
+        "Tracklist Don't Trust Me: Lolito / Don't Trust Me: HTTP 429",
+        "Tracklist Bon Voyage: Lolito / Bon Voyage: HTTP 429",
+        "Tracklist Entourage: Lolito / Entourage: HTTP 429",
+        "Tracklist Randale: Lolito / Randale: HTTP 429",
+        "Tracklist Gangster Paradise: Lolito / Gangster Paradise: HTTP 429",
+        "Tracklist La Police: Lolito / La Police: HTTP 429",
+        "Tracklist Mobb Deep: Lolito / Mobb Deep: HTTP 429",
+        "Tracklist Blockparadies: Lolito / Blockparadies: HTTP 429",
+        "Tracklist Blockparadies: Lolito / Blockparadies: HTTP 429",
+        "Tracklist Dresscode Black: Lolito / Dresscode Black: HTTP 429",
+        "Tracklist Hood: Lolito / Hood: HTTP 429",
+        "Tracklist Paranoia: Lolito / Paranoia: HTTP 429",
+        "Tracklist Gangsigns: Lolito / Gangsigns: HTTP 429",
+        "Tracklist Ein Fick auf die Bullen: Lolito / Ein Fick auf die Bullen: HTTP 429",
+        "Tracklist Siedlung: Lolito / Siedlung: HTTP 429",
+        "Tracklist Øriginal: Lolito / Øriginal: HTTP 429",
+        "Tracklist Brennpunkt: Lolito / Brennpunkt: HTTP 429",
+        "Tracklist W.I.P: Lolito / W.I.P: HTTP 429",
+        "Tracklist Malade: Lolito / Malade: HTTP 429",
+        "Tracklist Ohne Respekt: Lolito / Ohne Respekt: HTTP 429",
+        "Tracklist Avance: Lolito / Avance: HTTP 429",
+        "Tracklist Bonjour: Lolito / Bonjour: HTTP 429",
+        "Tracklist Gewissen: Lolito / Gewissen: HTTP 429"
+      ],
+      "primaryStatus": "partial",
+      "status": "partial",
+      "artist": {
+        "id": "76LT1zhDz5oUDEwc8RQmBm",
+        "name": "Lolito",
+        "spotify_url": "https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb06388ceea57d84d241840b8c",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 7,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T15:23:06.033Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:11:03.307Z"
+  "updatedAt": "2026-12-25T15:23:06.033Z"
 }
