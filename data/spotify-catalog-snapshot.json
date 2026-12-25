@@ -33450,7 +33450,7 @@
           "spotify_url": "https://open.spotify.com/album/2wnlZ7uF3XfUmRHhR704gD",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / 2 Glocks (feat. SHAFO): HTTP 429"
+          "tracklistError": "Kalim / 2 Glocks (feat. SHAFO): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "73p1u1NqBIZRHGlOlcM6bt",
@@ -33475,7 +33475,7 @@
           "spotify_url": "https://open.spotify.com/album/73p1u1NqBIZRHGlOlcM6bt",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Spaghetti (feat. XATAR): HTTP 429"
+          "tracklistError": "Kalim / Spaghetti (feat. XATAR): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "434ID1i06csub38icDWwrt",
@@ -33496,7 +33496,7 @@
           "spotify_url": "https://open.spotify.com/album/434ID1i06csub38icDWwrt",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / DOTY: HTTP 429"
+          "tracklistError": "Kalim / DOTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6nmWNCjP3sQphreMHAv0JB",
@@ -33521,7 +33521,7 @@
           "spotify_url": "https://open.spotify.com/album/6nmWNCjP3sQphreMHAv0JB",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / Baby (OG): HTTP 429"
+          "tracklistError": "Kalim / Baby (OG): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "27K2Wz7APmcj7mxDITeXga",
@@ -33542,7 +33542,7 @@
           "spotify_url": "https://open.spotify.com/album/27K2Wz7APmcj7mxDITeXga",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / T.O.T.Y.: HTTP 429"
+          "tracklistError": "Kalim / T.O.T.Y.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3X6Hrw0Nl1JtqUCX06xwaF",
@@ -34215,7 +34215,12 @@
         "Tracklist AirDrop: Kalim / AirDrop: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist UFF: Kalim / UFF: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist D.O.T.Y.: Kalim / D.O.T.Y.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Freunde von Niemand: Kalim / Freunde von Niemand: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Freunde von Niemand: Kalim / Freunde von Niemand: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 2 Glocks (feat. SHAFO): Kalim / 2 Glocks (feat. SHAFO): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Spaghetti (feat. XATAR): Kalim / Spaghetti (feat. XATAR): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DOTY: Kalim / DOTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Baby (OG): Kalim / Baby (OG): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist T.O.T.Y.: Kalim / T.O.T.Y.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42226,5 +42231,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:01:27.064Z"
+  "updatedAt": "2026-12-25T16:01:35.426Z"
 }
