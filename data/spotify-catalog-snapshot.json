@@ -40366,7 +40366,7 @@
           "spotify_url": "https://open.spotify.com/album/4xOrBPnjsnhqJTFujzStu1",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Sadio (feat. Offset) [Remix]: HTTP 429"
+          "tracklistError": "Luciano / Sadio (feat. Offset) [Remix]: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4vyLq81eCLym8QJtOrtTVP",
@@ -40391,7 +40391,7 @@
           "spotify_url": "https://open.spotify.com/album/4vyLq81eCLym8QJtOrtTVP",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / EXPENSIVE SHIT: HTTP 429"
+          "tracklistError": "Luciano / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "356cpEJ1ccLK6aAx99hWJK",
@@ -40416,7 +40416,7 @@
           "spotify_url": "https://open.spotify.com/album/356cpEJ1ccLK6aAx99hWJK",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Orange: HTTP 429"
+          "tracklistError": "Luciano / Orange: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5YX1KuyERTN67FxoqcLUQm",
@@ -40511,7 +40511,7 @@
           "spotify_url": "https://open.spotify.com/album/30kXAk1a431VEUdoKtIjQA",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Ay Lala (feat. Baby Gang): HTTP 429"
+          "tracklistError": "Luciano / Ay Lala (feat. Baby Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7qNuJ1DoCy9au1vdip0f7o",
@@ -42305,7 +42305,11 @@
         "Tracklist Blue Porsche (feat. Niska): Luciano / Blue Porsche (feat. Niska): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist WONDERFUL LIFE: Luciano / WONDERFUL LIFE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Wiedaa: Luciano / Wiedaa: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist PAY PER VIEW (feat. Luciano, Murda & K-Trap): Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist PAY PER VIEW (feat. Luciano, Murda & K-Trap): Luciano / PAY PER VIEW (feat. Luciano, Murda & K-Trap): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Sadio (feat. Offset) [Remix]: Luciano / Sadio (feat. Offset) [Remix]: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist EXPENSIVE SHIT: Luciano / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Orange: Luciano / Orange: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Ay Lala (feat. Baby Gang): Luciano / Ay Lala (feat. Baby Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42323,5 +42327,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:04:17.176Z"
+  "updatedAt": "2026-12-25T16:04:24.314Z"
 }
