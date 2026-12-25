@@ -229,7 +229,7 @@ for marker in (
     'matchedNames.length===2',
     'jedes Künstlerpaar'
 ):
-    require(marker in worker if marker in ('zwei bis vier RAP-RADAR-Künstler','gruppiertes Balkendiagramm','```chart','echte zeitliche Messpunkte','featureTotal: data.featureTotal','solo: data.solo') else marker in html,
+    require(marker in worker if marker in ('zwei bis vier RAP-RADAR-Künstler','gruppiertes Balkendiagramm','```chart','echte zeitliche Messpunkte','featureTotal: data.featureTotal','solo: data.solo','jedes Künstlerpaar') else marker in html,
             "missing AI comparison/chart invariant: " + marker)
 
 print("RAP RADAR QA invariants: PASS")
