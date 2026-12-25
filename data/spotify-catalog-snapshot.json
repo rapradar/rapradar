@@ -17453,7 +17453,4846 @@
       "catalogPages": 3,
       "featuresStatus": "pending",
       "primaryRetrievedAt": "2026-12-25T14:53:08.595Z"
+    },
+    {
+      "name": "Milano",
+      "spotifyArtistId": "4Jd9XCHzRXTB7ZPPVzJoUm",
+      "releases": [
+        {
+          "id": "4z5jshUbGSd2jPVwq5ZO4G",
+          "name": "Ich gebe dir mein Wort",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-09-24",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a30442a504225620d450ba24",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4z5jshUbGSd2jPVwq5ZO4G",
+          "tracklist": {
+            "id": "4z5jshUbGSd2jPVwq5ZO4G",
+            "name": "Ich gebe dir mein Wort",
+            "release_date": "2026-09-24",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a30442a504225620d450ba24",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/4z5jshUbGSd2jPVwq5ZO4G",
+            "tracks": [
+              {
+                "id": "21PPMwnh7W8dgk90PtKJOj",
+                "name": "Ich gebe dir mein Wort",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21PPMwnh7W8dgk90PtKJOj"
+              },
+              {
+                "id": "53vVOPEMsdsXnjF7O6ZoI2",
+                "name": "Mein Favourite",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/53vVOPEMsdsXnjF7O6ZoI2"
+              },
+              {
+                "id": "0EV837PZXIYrXbfNdrcDcI",
+                "name": "Deine Liebe",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0EV837PZXIYrXbfNdrcDcI"
+              },
+              {
+                "id": "5O7bNcmoAlBtNFHbU06EPH",
+                "name": "leer",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5O7bNcmoAlBtNFHbU06EPH"
+              },
+              {
+                "id": "56U2ZDstIQzcoIv4ZDbf8D",
+                "name": "Au Revoir",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56U2ZDstIQzcoIv4ZDbf8D"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641281
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1IiVPAZrxSQcTs4luR9bJ0",
+          "name": "Mein Favourite",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-08-13",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736efa49967f546e001ab26a39",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1IiVPAZrxSQcTs4luR9bJ0",
+          "tracklist": {
+            "id": "1IiVPAZrxSQcTs4luR9bJ0",
+            "name": "Mein Favourite",
+            "release_date": "2026-08-13",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736efa49967f546e001ab26a39",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1IiVPAZrxSQcTs4luR9bJ0",
+            "tracks": [
+              {
+                "id": "47SevnT0n5XoAY7xjK7w34",
+                "name": "Mein Favourite",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/47SevnT0n5XoAY7xjK7w34"
+              },
+              {
+                "id": "2hZBYs3CvheRAC3sofBlZw",
+                "name": "Deine Liebe",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2hZBYs3CvheRAC3sofBlZw"
+              },
+              {
+                "id": "0kfFFZmZDJdgr0L5CagkbI",
+                "name": "Je t'aime",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "7e52Ytzjj1q71DUj2cSlch",
+                    "name": "Sarah Connor"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kfFFZmZDJdgr0L5CagkbI"
+              },
+              {
+                "id": "6R7XcFnuOy2GNhvEchFpDF",
+                "name": "Au Revoir",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6R7XcFnuOy2GNhvEchFpDF"
+              },
+              {
+                "id": "2yxUGNo29F0V3UTS9RAT6S",
+                "name": "Denkst du an mich",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2yxUGNo29F0V3UTS9RAT6S"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641414
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6MqQFB7MUOSOYg86UOFfCT",
+          "name": "Deine Liebe",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-02-05",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273832affbdcc46c81d9d04ddf3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6MqQFB7MUOSOYg86UOFfCT",
+          "tracklist": {
+            "id": "6MqQFB7MUOSOYg86UOFfCT",
+            "name": "Deine Liebe",
+            "release_date": "2026-02-05",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273832affbdcc46c81d9d04ddf3",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/6MqQFB7MUOSOYg86UOFfCT",
+            "tracks": [
+              {
+                "id": "6Rj6N6sYzWjERndS9O0NSB",
+                "name": "Deine Liebe",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Rj6N6sYzWjERndS9O0NSB"
+              },
+              {
+                "id": "3baJVKVsykvB5ITI5wR2Tg",
+                "name": "Je t'aime",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "7e52Ytzjj1q71DUj2cSlch",
+                    "name": "Sarah Connor"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3baJVKVsykvB5ITI5wR2Tg"
+              },
+              {
+                "id": "2sKXG4oDmJXMzSMp6Z0tOk",
+                "name": "Au Revoir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2sKXG4oDmJXMzSMp6Z0tOk"
+              },
+              {
+                "id": "7azo1cGBjqYvveW3A5zz66",
+                "name": "Denkst du an mich",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7azo1cGBjqYvveW3A5zz66"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641361
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "64HHa1UHiIAaK9gnEe5vYY",
+          "name": "Je t'aime",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-01-01",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "7e52Ytzjj1q71DUj2cSlch",
+              "name": "Sarah Connor"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aff7fc4820bd44748f042d61",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/64HHa1UHiIAaK9gnEe5vYY",
+          "tracklist": {
+            "id": "64HHa1UHiIAaK9gnEe5vYY",
+            "name": "Je t'aime",
+            "release_date": "2026-01-01",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "7e52Ytzjj1q71DUj2cSlch",
+                "name": "Sarah Connor"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aff7fc4820bd44748f042d61",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/64HHa1UHiIAaK9gnEe5vYY",
+            "tracks": [
+              {
+                "id": "6YOCx2VG0PFBsZEhaS1jjY",
+                "name": "Je t'aime",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "7e52Ytzjj1q71DUj2cSlch",
+                    "name": "Sarah Connor"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6YOCx2VG0PFBsZEhaS1jjY"
+              },
+              {
+                "id": "0RWRDO39Q7bTCb6yl5x6EI",
+                "name": "Du hörst mir nicht zu",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0RWRDO39Q7bTCb6yl5x6EI"
+              },
+              {
+                "id": "7s3EMBXHoSDkkeizGjHaNG",
+                "name": "Au Revoir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7s3EMBXHoSDkkeizGjHaNG"
+              },
+              {
+                "id": "3YoXWAR2Az2Bkeax74G1Dq",
+                "name": "Denkst du an mich",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3YoXWAR2Az2Bkeax74G1Dq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148641933
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "508NCFlSpIjcx79Smaovkn",
+          "name": "Du hörst mir nicht zu",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-13",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273320378dd5a7efa4764649148",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/508NCFlSpIjcx79Smaovkn",
+          "tracklist": {
+            "id": "508NCFlSpIjcx79Smaovkn",
+            "name": "Du hörst mir nicht zu",
+            "release_date": "2025-11-13",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273320378dd5a7efa4764649148",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/508NCFlSpIjcx79Smaovkn",
+            "tracks": [
+              {
+                "id": "3hkEvfKjjzEMlUYEeOYMVV",
+                "name": "Du hörst mir nicht zu",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3hkEvfKjjzEMlUYEeOYMVV"
+              },
+              {
+                "id": "1HZ19VpZ2AKWvHpevRsRlu",
+                "name": "Denkst du an mich",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1HZ19VpZ2AKWvHpevRsRlu"
+              },
+              {
+                "id": "5fSFbG5seTj61M37nUSYs9",
+                "name": "Nur Du",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5fSFbG5seTj61M37nUSYs9"
+              },
+              {
+                "id": "0RhjRsXmD2f6LvA8CM91J2",
+                "name": "Au Revoir",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0RhjRsXmD2f6LvA8CM91J2"
+              },
+              {
+                "id": "3FusdzQSIsl7UXjdCajmk0",
+                "name": "Anderer Mann",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3FusdzQSIsl7UXjdCajmk0"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097868831
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2157MchKU1YNS35TFUTklg",
+          "name": "Ton Coeur",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-26",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "47PlThLkeouzT58n1Urjdm",
+              "name": "The Ironix"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dbeb4d1008f223ec28ebfc31",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2157MchKU1YNS35TFUTklg",
+          "tracklist": {
+            "id": "2157MchKU1YNS35TFUTklg",
+            "name": "Ton Coeur",
+            "release_date": "2025-09-26",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "47PlThLkeouzT58n1Urjdm",
+                "name": "The Ironix"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dbeb4d1008f223ec28ebfc31",
+            "label": "Between Worlds x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/2157MchKU1YNS35TFUTklg",
+            "tracks": [
+              {
+                "id": "0enEnNIIloRjE89FBYBXzL",
+                "name": "Ton Coeur",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "47PlThLkeouzT58n1Urjdm",
+                    "name": "The Ironix"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0enEnNIIloRjE89FBYBXzL"
+              },
+              {
+                "id": "1b8TOqFoB3cD9oXfWdg8aR",
+                "name": "You",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "47PlThLkeouzT58n1Urjdm",
+                    "name": "The Ironix"
+                  },
+                  {
+                    "id": "1ixqGowpDM21RwyJmJ7hpv",
+                    "name": "Skales"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1b8TOqFoB3cD9oXfWdg8aR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642022
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6zdyf58Jc0xBolxntserj9",
+          "name": "Ljubavi",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-04",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733fe5c7c9137cc1de135229c3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6zdyf58Jc0xBolxntserj9",
+          "tracklist": {
+            "id": "6zdyf58Jc0xBolxntserj9",
+            "name": "Ljubavi",
+            "release_date": "2025-09-04",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733fe5c7c9137cc1de135229c3",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/6zdyf58Jc0xBolxntserj9",
+            "tracks": [
+              {
+                "id": "2hTQGcjDVpgJNgN1SQMGvg",
+                "name": "Ljubavi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2hTQGcjDVpgJNgN1SQMGvg"
+              },
+              {
+                "id": "6iq90Y2OpmMf7YgQsYc0ZA",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6iq90Y2OpmMf7YgQsYc0ZA"
+              },
+              {
+                "id": "5YBI1Meip61yfhbnd7yxuF",
+                "name": "Denkst du an mich",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5YBI1Meip61yfhbnd7yxuF"
+              },
+              {
+                "id": "3PV53MKPRXlsBx6EyRGd1P",
+                "name": "Nur Du",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3PV53MKPRXlsBx6EyRGd1P"
+              },
+              {
+                "id": "4VFy2F184GC20W4dkJbGq9",
+                "name": "Maria",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4VFy2F184GC20W4dkJbGq9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097868958
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1gCpb6P29znhvymToiydUV",
+          "name": "Denkst du an mich",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730a74647b9b8f5140d687587c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1gCpb6P29znhvymToiydUV",
+          "tracklist": {
+            "id": "1gCpb6P29znhvymToiydUV",
+            "name": "Denkst du an mich",
+            "release_date": "2025-06-05",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a74647b9b8f5140d687587c",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1gCpb6P29znhvymToiydUV",
+            "tracks": [
+              {
+                "id": "1og1WUJtEFCnC7FxxHe0C0",
+                "name": "Denkst du an mich",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1og1WUJtEFCnC7FxxHe0C0"
+              },
+              {
+                "id": "2u7BhiF3vuPiY0uJi3emAv",
+                "name": "Nur Du",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2u7BhiF3vuPiY0uJi3emAv"
+              },
+              {
+                "id": "7hCX0RZpCJG0nnGN7qkwDe",
+                "name": "Au Revoir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7hCX0RZpCJG0nnGN7qkwDe"
+              },
+              {
+                "id": "7qZ2VoBCojiETvyEZMYEh1",
+                "name": "Maria",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qZ2VoBCojiETvyEZMYEh1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097869552
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2Zjc2eUja92RZG6f7dKfYT",
+          "name": "SPIEGLEIN SPIEGLEIN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3pMYJHAY5ErzmJQVWb8VX6",
+              "name": "Lune"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c9161bb336cb33e535df45e2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Zjc2eUja92RZG6f7dKfYT",
+          "tracklist": {
+            "id": "2Zjc2eUja92RZG6f7dKfYT",
+            "name": "SPIEGLEIN SPIEGLEIN",
+            "release_date": "2025-05-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                "name": "Lune"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c9161bb336cb33e535df45e2",
+            "label": "Columbia/Lune Records",
+            "spotify_url": "https://open.spotify.com/album/2Zjc2eUja92RZG6f7dKfYT",
+            "tracks": [
+              {
+                "id": "1qHhr8GD9YOMpuMz37nal8",
+                "name": "SPIEGLEIN SPIEGLEIN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                    "name": "Lune"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1qHhr8GD9YOMpuMz37nal8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148642535
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4oFnxFvcUhYzJCz2pQkvDk",
+          "name": "Nur Du",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-04-17",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734210cb5260182147813321f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4oFnxFvcUhYzJCz2pQkvDk",
+          "tracklist": {
+            "id": "4oFnxFvcUhYzJCz2pQkvDk",
+            "name": "Nur Du",
+            "release_date": "2025-04-17",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734210cb5260182147813321f3",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/4oFnxFvcUhYzJCz2pQkvDk",
+            "tracks": [
+              {
+                "id": "4O8cfDg1j2N0RnHkePORhM",
+                "name": "Nur Du",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4O8cfDg1j2N0RnHkePORhM"
+              },
+              {
+                "id": "4qJ1QAkMvh5UVkUJkwUCbG",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4qJ1QAkMvh5UVkUJkwUCbG"
+              },
+              {
+                "id": "33fnadAq7mw5zvVNCgfDWB",
+                "name": "Anderer Mann",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/33fnadAq7mw5zvVNCgfDWB"
+              },
+              {
+                "id": "1pkB8yemR0pBr2Q6Dw9DNh",
+                "name": "French Nails",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1pkB8yemR0pBr2Q6Dw9DNh"
+              },
+              {
+                "id": "0AmqCYwMZln1Tj5abtYwZ6",
+                "name": "100 Lieder (feat. Emilio)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1HFnM3rs2ZJWVL9q273DYF",
+                    "name": "Emilio"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0AmqCYwMZln1Tj5abtYwZ6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097870189
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6xyeJmcjISqeZJg8rZJgNu",
+          "name": "Maria",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739e432425bbac703117da1655",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6xyeJmcjISqeZJg8rZJgNu",
+          "tracklist": {
+            "id": "6xyeJmcjISqeZJg8rZJgNu",
+            "name": "Maria",
+            "release_date": "2025-02-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739e432425bbac703117da1655",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/6xyeJmcjISqeZJg8rZJgNu",
+            "tracks": [
+              {
+                "id": "2OUxMzweOQMQJy2VUFUatE",
+                "name": "Maria",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2OUxMzweOQMQJy2VUFUatE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643066
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6xcw0GtkbekrMTkdGiTscJ",
+          "name": "Alles was bleibt",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-21",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1ja6rO5jiXnkuG5E8WmmZD",
+              "name": "SAMIRA"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27311fde5f044ce49944b4eebf5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6xcw0GtkbekrMTkdGiTscJ",
+          "tracklist": {
+            "id": "6xcw0GtkbekrMTkdGiTscJ",
+            "name": "Alles was bleibt",
+            "release_date": "2025-02-21",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                "name": "SAMIRA"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27311fde5f044ce49944b4eebf5",
+            "label": "NTK Entertainment & Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/6xcw0GtkbekrMTkdGiTscJ",
+            "tracks": [
+              {
+                "id": "6sZQ7VOzMmsHUY1FiGD85w",
+                "name": "Alles was bleibt",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6sZQ7VOzMmsHUY1FiGD85w"
+              },
+              {
+                "id": "7BxsaMn6WcHh5SwID0tIuk",
+                "name": "Allein da - Radio Edit",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7BxsaMn6WcHh5SwID0tIuk"
+              },
+              {
+                "id": "1ndclOnMYkGRlthohZGblK",
+                "name": "Allein da - Long Version",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ndclOnMYkGRlthohZGblK"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643056
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2MQdsM0iR0xbYPcZEm2FjC",
+          "name": "100 Lieder (feat. Emilio)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-13",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "1HFnM3rs2ZJWVL9q273DYF",
+              "name": "Emilio"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e65e806aced074e8d83a9f80",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2MQdsM0iR0xbYPcZEm2FjC",
+          "tracklist": {
+            "id": "2MQdsM0iR0xbYPcZEm2FjC",
+            "name": "100 Lieder (feat. Emilio)",
+            "release_date": "2025-02-13",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "1HFnM3rs2ZJWVL9q273DYF",
+                "name": "Emilio"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e65e806aced074e8d83a9f80",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2MQdsM0iR0xbYPcZEm2FjC",
+            "tracks": [
+              {
+                "id": "3FbL8x2u8jTgDJPold5efe",
+                "name": "100 Lieder (feat. Emilio)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1HFnM3rs2ZJWVL9q273DYF",
+                    "name": "Emilio"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3FbL8x2u8jTgDJPold5efe"
+              },
+              {
+                "id": "3w1jed66EGMND0KwKUQXKD",
+                "name": "100 Lieder",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3w1jed66EGMND0KwKUQXKD"
+              },
+              {
+                "id": "2beAGW45zWucsyyg9kWiwA",
+                "name": "French Nails",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2beAGW45zWucsyyg9kWiwA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643656
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "27MfpZoTZHr8OWIsgjCXCB",
+          "name": "French Nails",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-01-30",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d92d8c085bfde877d3973d67",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/27MfpZoTZHr8OWIsgjCXCB",
+          "tracklist": {
+            "id": "27MfpZoTZHr8OWIsgjCXCB",
+            "name": "French Nails",
+            "release_date": "2025-01-30",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d92d8c085bfde877d3973d67",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/27MfpZoTZHr8OWIsgjCXCB",
+            "tracks": [
+              {
+                "id": "5mOuGEk24EcFEiucO9rKhZ",
+                "name": "French Nails",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5mOuGEk24EcFEiucO9rKhZ"
+              },
+              {
+                "id": "1s8OF5ZcjPP08K037GXpEG",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1s8OF5ZcjPP08K037GXpEG"
+              },
+              {
+                "id": "2jXMhhs2hzCQxbMQO0HOTs",
+                "name": "Voilà",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2jXMhhs2hzCQxbMQO0HOTs"
+              },
+              {
+                "id": "0slRwgKyyrumfacM4qGLlw",
+                "name": "100 Lieder",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0slRwgKyyrumfacM4qGLlw"
+              },
+              {
+                "id": "6f7dUnMbR8XROSYP5bwpsN",
+                "name": "Anderer Mann",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6f7dUnMbR8XROSYP5bwpsN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643588
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "103kanQ8e1mDOlNv4VNyMa",
+          "name": "Voilà",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-11-28",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b54cf046284de32b2f5178dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/103kanQ8e1mDOlNv4VNyMa",
+          "tracklist": {
+            "id": "103kanQ8e1mDOlNv4VNyMa",
+            "name": "Voilà",
+            "release_date": "2024-11-28",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b54cf046284de32b2f5178dd",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/103kanQ8e1mDOlNv4VNyMa",
+            "tracks": [
+              {
+                "id": "1WjKwBhjnAZ0xFqHtCFqbJ",
+                "name": "Voilà",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1WjKwBhjnAZ0xFqHtCFqbJ"
+              },
+              {
+                "id": "0dzWwpX8BaTFrSmvb9P3Oi",
+                "name": "100 Lieder",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0dzWwpX8BaTFrSmvb9P3Oi"
+              },
+              {
+                "id": "77c2S6SeYWntM7jBfus3Yz",
+                "name": "In anderen Armen",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "4TPAWIeZhHw6CnsoPe9vxY",
+                    "name": "Lucry & Suena"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/77c2S6SeYWntM7jBfus3Yz"
+              },
+              {
+                "id": "6EGrEtDPgKD7QRiXiAY3Of",
+                "name": "Anderer Mann",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6EGrEtDPgKD7QRiXiAY3Of"
+              },
+              {
+                "id": "0asP8xdDXASbkJyzIoTR4m",
+                "name": "So wie du",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0asP8xdDXASbkJyzIoTR4m"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148643599
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6SLMRhvaIObL1M45i7WtPT",
+          "name": "100 Lieder",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ecab88e06c9a81fed8d10c2a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6SLMRhvaIObL1M45i7WtPT",
+          "tracklist": {
+            "id": "6SLMRhvaIObL1M45i7WtPT",
+            "name": "100 Lieder",
+            "release_date": "2024-11-07",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ecab88e06c9a81fed8d10c2a",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/6SLMRhvaIObL1M45i7WtPT",
+            "tracks": [
+              {
+                "id": "3YzN8rggzWjdDEkK2WTUEx",
+                "name": "100 Lieder",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3YzN8rggzWjdDEkK2WTUEx"
+              },
+              {
+                "id": "3u3eW9HkrreZxdiNZMPsxM",
+                "name": "In anderen Armen",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "4TPAWIeZhHw6CnsoPe9vxY",
+                    "name": "Lucry & Suena"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3u3eW9HkrreZxdiNZMPsxM"
+              },
+              {
+                "id": "7v79af5d8f5kZZIBQyIb2W",
+                "name": "Anderer Mann",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7v79af5d8f5kZZIBQyIb2W"
+              },
+              {
+                "id": "2GOd2QIQAF44gMBQaDQRmy",
+                "name": "So wie du",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2GOd2QIQAF44gMBQaDQRmy"
+              },
+              {
+                "id": "1Py8p0leMsK6N7gUxMcqsw",
+                "name": "Au Revoir",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Py8p0leMsK6N7gUxMcqsw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644192
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2d5GhPYNkYPc90DrHPukVP",
+          "name": "In anderen Armen",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-10-03",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "4TPAWIeZhHw6CnsoPe9vxY",
+              "name": "Lucry & Suena"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734cd37a0a214e76ee1e6dffaa",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2d5GhPYNkYPc90DrHPukVP",
+          "tracklist": {
+            "id": "2d5GhPYNkYPc90DrHPukVP",
+            "name": "In anderen Armen",
+            "release_date": "2024-10-03",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "4TPAWIeZhHw6CnsoPe9vxY",
+                "name": "Lucry & Suena"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734cd37a0a214e76ee1e6dffaa",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2d5GhPYNkYPc90DrHPukVP",
+            "tracks": [
+              {
+                "id": "3HvuE5izgh6QG8dK3wqYsq",
+                "name": "In anderen Armen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "4TPAWIeZhHw6CnsoPe9vxY",
+                    "name": "Lucry & Suena"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3HvuE5izgh6QG8dK3wqYsq"
+              },
+              {
+                "id": "4Mb3N42h1Cgr2YpQPm9qWV",
+                "name": "Anderer Mann",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Mb3N42h1Cgr2YpQPm9qWV"
+              },
+              {
+                "id": "02mHDEpu0b5iOrGxwIaBkh",
+                "name": "So wie du",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/02mHDEpu0b5iOrGxwIaBkh"
+              },
+              {
+                "id": "1uOADHJOeyHhNE5Y8t6SQb",
+                "name": "Au Revoir",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1uOADHJOeyHhNE5Y8t6SQb"
+              },
+              {
+                "id": "05dSUwWv1IZhxfEXh79l0o",
+                "name": "On/Off",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "706cem551IzKiczuAQIEDw",
+                    "name": "Kauta"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/05dSUwWv1IZhxfEXh79l0o"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644260
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6fV2gDEnZrkEDz5ENTaL8x",
+          "name": "On/Off",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-06-13",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "706cem551IzKiczuAQIEDw",
+              "name": "Kauta"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a64538715ea9a24f974db040",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6fV2gDEnZrkEDz5ENTaL8x",
+          "tracklist": {
+            "id": "6fV2gDEnZrkEDz5ENTaL8x",
+            "name": "On/Off",
+            "release_date": "2024-06-13",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "706cem551IzKiczuAQIEDw",
+                "name": "Kauta"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a64538715ea9a24f974db040",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/6fV2gDEnZrkEDz5ENTaL8x",
+            "tracks": [
+              {
+                "id": "5X63FvEXgMGIt7LF6U7v2W",
+                "name": "On/Off",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "706cem551IzKiczuAQIEDw",
+                    "name": "Kauta"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5X63FvEXgMGIt7LF6U7v2W"
+              },
+              {
+                "id": "2ngK0YkvP9jKVCcYoCsFbD",
+                "name": "So wie du",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ngK0YkvP9jKVCcYoCsFbD"
+              },
+              {
+                "id": "6F2F4uFb3vHwupOqZ4A4O8",
+                "name": "Au Revoir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6F2F4uFb3vHwupOqZ4A4O8"
+              },
+              {
+                "id": "3gN08M3n86BSQtrpWHkVHu",
+                "name": "Anderer Mann",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3gN08M3n86BSQtrpWHkVHu"
+              },
+              {
+                "id": "5nnQ4ZkFhrocGXlB2pVplh",
+                "name": "leer",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5nnQ4ZkFhrocGXlB2pVplh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644245
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3mGUTfgRNeYKPt0fTCvGTh",
+          "name": "So wie du",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-05-23",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "5wyWp867LWGjFmYZXVSFnZ",
+              "name": "MERO"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e6d93537d4bce35b5f4a7516",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3mGUTfgRNeYKPt0fTCvGTh",
+          "tracklist": {
+            "id": "3mGUTfgRNeYKPt0fTCvGTh",
+            "name": "So wie du",
+            "release_date": "2024-05-23",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "5wyWp867LWGjFmYZXVSFnZ",
+                "name": "MERO"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e6d93537d4bce35b5f4a7516",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3mGUTfgRNeYKPt0fTCvGTh",
+            "tracks": [
+              {
+                "id": "4De7M9SBUs3UAPOigflw4U",
+                "name": "So wie du",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4De7M9SBUs3UAPOigflw4U"
+              },
+              {
+                "id": "1xMFahNHNd3DUm81L9GO45",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xMFahNHNd3DUm81L9GO45"
+              },
+              {
+                "id": "36XoEsxcyPR1ZWGwDjAy1a",
+                "name": "Anderer Mann",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/36XoEsxcyPR1ZWGwDjAy1a"
+              },
+              {
+                "id": "1DcETq3kZPPRInnuCVqMdb",
+                "name": "leer",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1DcETq3kZPPRInnuCVqMdb"
+              },
+              {
+                "id": "7lGiHt3h8TvqqY0a4f4Kn3",
+                "name": "Warum gibst du uns auf",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7lGiHt3h8TvqqY0a4f4Kn3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644887
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7rME8YpoxJ0bpSI8r8tLWI",
+          "name": "Do you lie",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ba61ac66d81f47025bb9ba55",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7rME8YpoxJ0bpSI8r8tLWI",
+          "tracklist": {
+            "id": "7rME8YpoxJ0bpSI8r8tLWI",
+            "name": "Do you lie",
+            "release_date": "2024-04-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ba61ac66d81f47025bb9ba55",
+            "label": "NINETYNINE MUSIC x Good Kid Records x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/7rME8YpoxJ0bpSI8r8tLWI",
+            "tracks": [
+              {
+                "id": "6xLxMr7gbDdz7VWSx0IBt7",
+                "name": "Do you lie",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6xLxMr7gbDdz7VWSx0IBt7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120415538
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7JKkzOWekP8logSW0Aoprz",
+          "name": "Warum gibst du uns auf",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-02-29",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732bf08107ded1c88f9b419ee5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7JKkzOWekP8logSW0Aoprz",
+          "tracklist": {
+            "id": "7JKkzOWekP8logSW0Aoprz",
+            "name": "Warum gibst du uns auf",
+            "release_date": "2024-02-29",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732bf08107ded1c88f9b419ee5",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/7JKkzOWekP8logSW0Aoprz",
+            "tracks": [
+              {
+                "id": "37r4vuzXcid39jlr6QwNvZ",
+                "name": "Warum gibst du uns auf",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/37r4vuzXcid39jlr6QwNvZ"
+              },
+              {
+                "id": "2779geo3LxnxKifXOcMmbm",
+                "name": "Anderer Mann",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2779geo3LxnxKifXOcMmbm"
+              },
+              {
+                "id": "4IXlSRBwQOhu9TUKA7OslB",
+                "name": "Au Revoir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4IXlSRBwQOhu9TUKA7OslB"
+              },
+              {
+                "id": "375SOszKf0vWp8IAjpD2de",
+                "name": "leer",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/375SOszKf0vWp8IAjpD2de"
+              },
+              {
+                "id": "0apKEXHo7ZqRzfLCjdOwIk",
+                "name": "Blind",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                    "name": "Lune"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0apKEXHo7ZqRzfLCjdOwIk"
+              },
+              {
+                "id": "2dgk5OiZgfzrlVY2mbi8YM",
+                "name": "Engel ohne Flügel",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2dgk5OiZgfzrlVY2mbi8YM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644845
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4gI2vFMDTWeR7awhqWIrMg",
+          "name": "Anderer Mann",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-12-23",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734d24039b8aab7aa59ca399ae",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4gI2vFMDTWeR7awhqWIrMg",
+          "tracklist": {
+            "id": "4gI2vFMDTWeR7awhqWIrMg",
+            "name": "Anderer Mann",
+            "release_date": "2023-12-23",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d24039b8aab7aa59ca399ae",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/4gI2vFMDTWeR7awhqWIrMg",
+            "tracks": [
+              {
+                "id": "2aDAIq3vLuLFUUTOy1aZqY",
+                "name": "Anderer Mann",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2aDAIq3vLuLFUUTOy1aZqY"
+              },
+              {
+                "id": "1ujbAPkCoTWH3Hs3SkgZ29",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ujbAPkCoTWH3Hs3SkgZ29"
+              },
+              {
+                "id": "6suWDWt1zuvlp3hiJKA8ei",
+                "name": "leer",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6suWDWt1zuvlp3hiJKA8ei"
+              },
+              {
+                "id": "0H7s5HJViRbWtLglHlcDec",
+                "name": "Blind",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                    "name": "Lune"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0H7s5HJViRbWtLglHlcDec"
+              },
+              {
+                "id": "7MoEiWyk4Cp9wF2U4cs6Mr",
+                "name": "Engel ohne Flügel",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7MoEiWyk4Cp9wF2U4cs6Mr"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645418
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2MCKlpxpuEW4MikzIEleT0",
+          "name": "Casanova",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-11-02",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0GgY7hjMoGDsX8ZDe2mwds",
+              "name": "Soolking"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dcc71d7b79b16a043d9d85d5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2MCKlpxpuEW4MikzIEleT0",
+          "tracklist": {
+            "id": "2MCKlpxpuEW4MikzIEleT0",
+            "name": "Casanova",
+            "release_date": "2023-11-02",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0GgY7hjMoGDsX8ZDe2mwds",
+                "name": "Soolking"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dcc71d7b79b16a043d9d85d5",
+            "label": "Universal Music MENA Distributed Labels",
+            "spotify_url": "https://open.spotify.com/album/2MCKlpxpuEW4MikzIEleT0",
+            "tracks": [
+              {
+                "id": "532RKYRatoz40vu6t58COG",
+                "name": "Casanova",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0GgY7hjMoGDsX8ZDe2mwds",
+                    "name": "Soolking"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/532RKYRatoz40vu6t58COG"
+              },
+              {
+                "id": "0mC3nR1amapM6OKfQxewkS",
+                "name": "Casanova",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0GgY7hjMoGDsX8ZDe2mwds",
+                    "name": "Soolking"
+                  },
+                  {
+                    "id": "5gqmbbfjcikQBzPB5Hv13I",
+                    "name": "Gazo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0mC3nR1amapM6OKfQxewkS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645407
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2JJdaw8BOogWc20f4Eaciu",
+          "name": "Au Revoir (Level Space Edition)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "2Diqn1jFkehRd9MVDGKGdq",
+              "name": "Eddin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27317f8b2dbd5c6f4412ca64134",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2JJdaw8BOogWc20f4Eaciu",
+          "tracklist": {
+            "id": "2JJdaw8BOogWc20f4Eaciu",
+            "name": "Au Revoir (Level Space Edition)",
+            "release_date": "2023-10-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "2Diqn1jFkehRd9MVDGKGdq",
+                "name": "Eddin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27317f8b2dbd5c6f4412ca64134",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2JJdaw8BOogWc20f4Eaciu",
+            "tracks": [
+              {
+                "id": "7fIg8p4voxnMLa2PD5FCKE",
+                "name": "Au Revoir - Level Space Edition",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fIg8p4voxnMLa2PD5FCKE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645408
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0EWsfdWmmppOlmwkTrU02d",
+          "name": "Au Revoir (Sped Up)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-09-28",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "2Diqn1jFkehRd9MVDGKGdq",
+              "name": "Eddin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731c89ca8a59ae9b337738875e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0EWsfdWmmppOlmwkTrU02d",
+          "tracklist": {
+            "id": "0EWsfdWmmppOlmwkTrU02d",
+            "name": "Au Revoir (Sped Up)",
+            "release_date": "2023-09-28",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "2Diqn1jFkehRd9MVDGKGdq",
+                "name": "Eddin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c89ca8a59ae9b337738875e",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0EWsfdWmmppOlmwkTrU02d",
+            "tracks": [
+              {
+                "id": "6aOhVZIHefYChaiiRLN3Gg",
+                "name": "Au Revoir - Sped Up",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6aOhVZIHefYChaiiRLN3Gg"
+              },
+              {
+                "id": "7MyT5FPsIvprEA3DQzlqJd",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7MyT5FPsIvprEA3DQzlqJd"
+              },
+              {
+                "id": "1M2G2cPcBlSTqvV1dq6O2W",
+                "name": "Engel ohne Flügel",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1M2G2cPcBlSTqvV1dq6O2W"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645943
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0t9oB43zJ3ketE92V9ae6B",
+          "name": "Engel ohne Flügel",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ab30592b00277d69c46bc5f5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0t9oB43zJ3ketE92V9ae6B",
+          "tracklist": {
+            "id": "0t9oB43zJ3ketE92V9ae6B",
+            "name": "Engel ohne Flügel",
+            "release_date": "2023-09-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ab30592b00277d69c46bc5f5",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0t9oB43zJ3ketE92V9ae6B",
+            "tracks": [
+              {
+                "id": "7wuP75qHpqC6u4hHOMcx67",
+                "name": "Engel ohne Flügel",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7wuP75qHpqC6u4hHOMcx67"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645989
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2u3BNhLQcPqTogaOFSyY0O",
+          "name": "Nicht für immer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-08-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27312f547a0a2c751bc9ddaac55",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2u3BNhLQcPqTogaOFSyY0O",
+          "tracklist": {
+            "id": "2u3BNhLQcPqTogaOFSyY0O",
+            "name": "Nicht für immer",
+            "release_date": "2023-08-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27312f547a0a2c751bc9ddaac55",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2u3BNhLQcPqTogaOFSyY0O",
+            "tracks": [
+              {
+                "id": "7uMO7MgJZSjPUWoMw10auQ",
+                "name": "Nicht für immer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7uMO7MgJZSjPUWoMw10auQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645945
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "52tFciXtjUOvuZt8RV8GC9",
+          "name": "Es tut mir doch so leid",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-06-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "2qMezKrAKRh2Z2uR3fCqHt",
+              "name": "PA Sports"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ca649f53d75f4c1b3d6c0c32",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/52tFciXtjUOvuZt8RV8GC9",
+          "tracklist": {
+            "id": "52tFciXtjUOvuZt8RV8GC9",
+            "name": "Es tut mir doch so leid",
+            "release_date": "2023-06-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "2qMezKrAKRh2Z2uR3fCqHt",
+                "name": "PA Sports"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ca649f53d75f4c1b3d6c0c32",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/52tFciXtjUOvuZt8RV8GC9",
+            "tracks": [
+              {
+                "id": "4M9exR07GmlQBqk1HyNTrx",
+                "name": "Es tut mir doch so leid",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2qMezKrAKRh2Z2uR3fCqHt",
+                    "name": "PA Sports"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4M9exR07GmlQBqk1HyNTrx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646538
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Se6dcBYvAp9IPFeML6SkJ",
+          "name": "NICHT VERDIENT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0oxWjDXa2iXcVB11n8RY3U",
+              "name": "BOJAN"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273711209864e636272b2fb1b4c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Se6dcBYvAp9IPFeML6SkJ",
+          "tracklist": {
+            "id": "6Se6dcBYvAp9IPFeML6SkJ",
+            "name": "NICHT VERDIENT",
+            "release_date": "2023-05-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0oxWjDXa2iXcVB11n8RY3U",
+                "name": "BOJAN"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273711209864e636272b2fb1b4c",
+            "label": "Cataleya Edition",
+            "spotify_url": "https://open.spotify.com/album/6Se6dcBYvAp9IPFeML6SkJ",
+            "tracks": [
+              {
+                "id": "2tgfKEPq98YVkHv1S7FgBM",
+                "name": "NICHT VERDIENT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0oxWjDXa2iXcVB11n8RY3U",
+                    "name": "BOJAN"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2tgfKEPq98YVkHv1S7FgBM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646511
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3IntWnD2ZnXoxwLwwNOS4b",
+          "name": "Blind",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-04-27",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "3pMYJHAY5ErzmJQVWb8VX6",
+              "name": "Lune"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273305421680440652e4d890432",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3IntWnD2ZnXoxwLwwNOS4b",
+          "tracklist": {
+            "id": "3IntWnD2ZnXoxwLwwNOS4b",
+            "name": "Blind",
+            "release_date": "2023-04-27",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                "name": "Lune"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273305421680440652e4d890432",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3IntWnD2ZnXoxwLwwNOS4b",
+            "tracks": [
+              {
+                "id": "46TNrxrt8FqTp4r5StPkCN",
+                "name": "Blind",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                    "name": "Lune"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46TNrxrt8FqTp4r5StPkCN"
+              },
+              {
+                "id": "5r0u50w3thXITSzqPVfLAw",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5r0u50w3thXITSzqPVfLAw"
+              },
+              {
+                "id": "66OLCg8lObhqVP1dhSlLGB",
+                "name": "leer",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/66OLCg8lObhqVP1dhSlLGB"
+              },
+              {
+                "id": "0NmpZSYlKe1xOfHhcS3tKC",
+                "name": "Sag mir",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NmpZSYlKe1xOfHhcS3tKC"
+              },
+              {
+                "id": "69zyLxPmL0g9BURUnw6H6o",
+                "name": "Du & Ich",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/69zyLxPmL0g9BURUnw6H6o"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148646599
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2G5Br6Mss7KlXe63hM3th7",
+          "name": "Sag mir",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-02-16",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738849756987362c1a3feed78b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2G5Br6Mss7KlXe63hM3th7",
+          "tracklist": {
+            "id": "2G5Br6Mss7KlXe63hM3th7",
+            "name": "Sag mir",
+            "release_date": "2023-02-16",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738849756987362c1a3feed78b",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2G5Br6Mss7KlXe63hM3th7",
+            "tracks": [
+              {
+                "id": "0SW8Xe0J3LtX7kr9DcLpir",
+                "name": "Sag mir",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0SW8Xe0J3LtX7kr9DcLpir"
+              },
+              {
+                "id": "23ExvFSDM4Hte2ttH4Z1CW",
+                "name": "Au Revoir",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/23ExvFSDM4Hte2ttH4Z1CW"
+              },
+              {
+                "id": "2XHFk2ax5EJHhua1wocXjg",
+                "name": "Toi et moi",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2XHFk2ax5EJHhua1wocXjg"
+              },
+              {
+                "id": "1nme1uqZRIJiIXUq5LShEk",
+                "name": "Du & Ich",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1nme1uqZRIJiIXUq5LShEk"
+              },
+              {
+                "id": "7HjDdBZM1AbsT6UQayJyzq",
+                "name": "leer",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7HjDdBZM1AbsT6UQayJyzq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647220
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3PE0mVKw3fqzBxS1mZBI9Z",
+          "name": "Au Revoir",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-01-05",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "2Diqn1jFkehRd9MVDGKGdq",
+              "name": "Eddin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d3b6d453716dce371920a677",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3PE0mVKw3fqzBxS1mZBI9Z",
+          "tracklist": {
+            "id": "3PE0mVKw3fqzBxS1mZBI9Z",
+            "name": "Au Revoir",
+            "release_date": "2023-01-05",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "2Diqn1jFkehRd9MVDGKGdq",
+                "name": "Eddin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d3b6d453716dce371920a677",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3PE0mVKw3fqzBxS1mZBI9Z",
+            "tracks": [
+              {
+                "id": "4HkRGYJYn1Y99uXpqTyOI6",
+                "name": "Au Revoir",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4HkRGYJYn1Y99uXpqTyOI6"
+              },
+              {
+                "id": "5lFK3NBIQPUqBNYP1Ban32",
+                "name": "Toi et moi",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5lFK3NBIQPUqBNYP1Ban32"
+              },
+              {
+                "id": "497U4p22M29VOojV69g8p4",
+                "name": "Du & Ich",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/497U4p22M29VOojV69g8p4"
+              },
+              {
+                "id": "3BxKGdQP8Mo36YCCHkLzom",
+                "name": "Zu lange weg",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3BxKGdQP8Mo36YCCHkLzom"
+              },
+              {
+                "id": "2FTbV3mwDEXzoNO5boqBQ7",
+                "name": "leer",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2FTbV3mwDEXzoNO5boqBQ7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647122
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5CFkGR3vpx11HY8U9Lq7Wz",
+          "name": "Toi et moi",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27390d12a1342c456ac95ee07bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5CFkGR3vpx11HY8U9Lq7Wz",
+          "tracklist": {
+            "id": "5CFkGR3vpx11HY8U9Lq7Wz",
+            "name": "Toi et moi",
+            "release_date": "2022-12-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27390d12a1342c456ac95ee07bf",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/5CFkGR3vpx11HY8U9Lq7Wz",
+            "tracks": [
+              {
+                "id": "50Enr6vNu1EWlSDx5s3wck",
+                "name": "Toi et moi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/50Enr6vNu1EWlSDx5s3wck"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647107
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3NdGR7fyjLB0k3G7f1qLwp",
+          "name": "Zu lange weg",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-11-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bd75e459c3bce1ee04ee0a1b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3NdGR7fyjLB0k3G7f1qLwp",
+          "tracklist": {
+            "id": "3NdGR7fyjLB0k3G7f1qLwp",
+            "name": "Zu lange weg",
+            "release_date": "2022-11-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bd75e459c3bce1ee04ee0a1b",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3NdGR7fyjLB0k3G7f1qLwp",
+            "tracks": [
+              {
+                "id": "6jfQy1ZDFxNDgf9ZpxY4vu",
+                "name": "Zu lange weg",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jfQy1ZDFxNDgf9ZpxY4vu"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647747
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "46CtggUYOS72FCfVD8VME9",
+          "name": "5 MINUTEN (feat. Milano)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3pMYJHAY5ErzmJQVWb8VX6",
+              "name": "Lune"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273deb5f880007da25a837df417",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/46CtggUYOS72FCfVD8VME9",
+          "tracklist": {
+            "id": "46CtggUYOS72FCfVD8VME9",
+            "name": "5 MINUTEN (feat. Milano)",
+            "release_date": "2022-10-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                "name": "Lune"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273deb5f880007da25a837df417",
+            "label": "Lune/WM Germany",
+            "spotify_url": "https://open.spotify.com/album/46CtggUYOS72FCfVD8VME9",
+            "tracks": [
+              {
+                "id": "73BFUfIAtKrIm06m095wd3",
+                "name": "5 MINUTEN (feat. Milano)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                    "name": "Lune"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/73BFUfIAtKrIm06m095wd3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647755
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3rHhMDzZs6SHCC46UCi42O",
+          "name": "Du & Ich",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-09-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739b305c46022f98210f01f22b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3rHhMDzZs6SHCC46UCi42O",
+          "tracklist": {
+            "id": "3rHhMDzZs6SHCC46UCi42O",
+            "name": "Du & Ich",
+            "release_date": "2022-09-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739b305c46022f98210f01f22b",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3rHhMDzZs6SHCC46UCi42O",
+            "tracks": [
+              {
+                "id": "03mHwyDBNxrTSJsEptynLb",
+                "name": "Du & Ich",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/03mHwyDBNxrTSJsEptynLb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148647798
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7iNUnK9DYe99DbzuZkELzq",
+          "name": "Dale Dale",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-08-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27344ff6bc2415528f0f13d7746",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7iNUnK9DYe99DbzuZkELzq",
+          "tracklist": {
+            "id": "7iNUnK9DYe99DbzuZkELzq",
+            "name": "Dale Dale",
+            "release_date": "2022-08-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27344ff6bc2415528f0f13d7746",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/7iNUnK9DYe99DbzuZkELzq",
+            "tracks": [
+              {
+                "id": "6yA6GpxSblMKDrfat23knw",
+                "name": "Dale Dale",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6yA6GpxSblMKDrfat23knw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148648324
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0x9URA8tYgXsCFwHIeAUUo",
+          "name": "Allô",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-07-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2Diqn1jFkehRd9MVDGKGdq",
+              "name": "Eddin"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e7df0337b9b9f8bee944f1fb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0x9URA8tYgXsCFwHIeAUUo",
+          "tracklist": {
+            "id": "0x9URA8tYgXsCFwHIeAUUo",
+            "name": "Allô",
+            "release_date": "2022-07-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2Diqn1jFkehRd9MVDGKGdq",
+                "name": "Eddin"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e7df0337b9b9f8bee944f1fb",
+            "label": "Epic/Eddin",
+            "spotify_url": "https://open.spotify.com/album/0x9URA8tYgXsCFwHIeAUUo",
+            "tracks": [
+              {
+                "id": "47CHYHIwkvzRRCUzmPioqC",
+                "name": "Allô",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2Diqn1jFkehRd9MVDGKGdq",
+                    "name": "Eddin"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/47CHYHIwkvzRRCUzmPioqC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148648456
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0gyochv9dtNUlHSZPOdozV",
+          "name": "Für Dich EP",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-06-23",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f8a10e81530563e56f81e344",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0gyochv9dtNUlHSZPOdozV",
+          "tracklist": {
+            "id": "0gyochv9dtNUlHSZPOdozV",
+            "name": "Für Dich EP",
+            "release_date": "2022-06-23",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f8a10e81530563e56f81e344",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0gyochv9dtNUlHSZPOdozV",
+            "tracks": [
+              {
+                "id": "6ZFfNSfbZv1NQZdc7J5YyL",
+                "name": "Es tut mir leid",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ZFfNSfbZv1NQZdc7J5YyL"
+              },
+              {
+                "id": "0NmgOBZjvHNxeVeFgFhHx1",
+                "name": "Down",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NmgOBZjvHNxeVeFgFhHx1"
+              },
+              {
+                "id": "3cbCERCIWOdfduWh1MSdaL",
+                "name": "Fick dich",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3cbCERCIWOdfduWh1MSdaL"
+              },
+              {
+                "id": "3TNND5srPNuXa4tO0OnfMR",
+                "name": "Je vois",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3TNND5srPNuXa4tO0OnfMR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148648477
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "37DBNS6vafOzaBRYo9EbJx",
+          "name": "FENDI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4hdsAoRTkGU11DynAg7iTw",
+              "name": "poobon"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273973e22518a944ee5abb07356",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/37DBNS6vafOzaBRYo9EbJx",
+          "tracklist": {
+            "id": "37DBNS6vafOzaBRYo9EbJx",
+            "name": "FENDI",
+            "release_date": "2022-06-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4hdsAoRTkGU11DynAg7iTw",
+                "name": "poobon"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273973e22518a944ee5abb07356",
+            "label": "TETROPARJA",
+            "spotify_url": "https://open.spotify.com/album/37DBNS6vafOzaBRYo9EbJx",
+            "tracks": [
+              {
+                "id": "03kRClVw6BNKerM2cybuFC",
+                "name": "FENDI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4hdsAoRTkGU11DynAg7iTw",
+                    "name": "poobon"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/03kRClVw6BNKerM2cybuFC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148649032
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1P1yyV1TeNB0eChRFVRGGB",
+          "name": "FEUER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-05-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27301d6f175b3a16924c8b1c480",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1P1yyV1TeNB0eChRFVRGGB",
+          "tracklist": {
+            "id": "1P1yyV1TeNB0eChRFVRGGB",
+            "name": "FEUER",
+            "release_date": "2022-05-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27301d6f175b3a16924c8b1c480",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1P1yyV1TeNB0eChRFVRGGB",
+            "tracks": [
+              {
+                "id": "3DvdvTdcMB9irjQcxmxEuk",
+                "name": "FEUER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3DvdvTdcMB9irjQcxmxEuk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148649072
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Ng35JoXiHWGYoskoJXQZ0",
+          "name": "Weck mich nicht auf",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-04-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6be53695ccc60b1ecce844d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Ng35JoXiHWGYoskoJXQZ0",
+          "tracklist": {
+            "id": "0Ng35JoXiHWGYoskoJXQZ0",
+            "name": "Weck mich nicht auf",
+            "release_date": "2022-04-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6be53695ccc60b1ecce844d",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0Ng35JoXiHWGYoskoJXQZ0",
+            "tracks": [
+              {
+                "id": "6YXOJuTVhHGmfm9eOWT7ty",
+                "name": "Weck mich nicht auf",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6YXOJuTVhHGmfm9eOWT7ty"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148649018
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0fGMzzrrffnikRaYd7FH9L",
+          "name": "Bleib",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-03-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2rEVnwCPBeGkWMv425KoG1",
+              "name": "AYLIVA"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27337837bedbf19fbd2a5730718",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0fGMzzrrffnikRaYd7FH9L",
+          "tracklist": {
+            "id": "0fGMzzrrffnikRaYd7FH9L",
+            "name": "Bleib",
+            "release_date": "2022-03-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2rEVnwCPBeGkWMv425KoG1",
+                "name": "AYLIVA"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27337837bedbf19fbd2a5730718",
+            "label": "Whiteheart Records/WM Germany",
+            "spotify_url": "https://open.spotify.com/album/0fGMzzrrffnikRaYd7FH9L",
+            "tracks": [
+              {
+                "id": "5DqvoUR0STVl6qmXGTpYtK",
+                "name": "Bleib",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2rEVnwCPBeGkWMv425KoG1",
+                    "name": "AYLIVA"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DqvoUR0STVl6qmXGTpYtK"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148649727
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Gc5ycHpGbzWkNTcoQlLnK",
+          "name": "Abschiedsbrief",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-03-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273892b0ebabdb2ea66b26323f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Gc5ycHpGbzWkNTcoQlLnK",
+          "tracklist": {
+            "id": "0Gc5ycHpGbzWkNTcoQlLnK",
+            "name": "Abschiedsbrief",
+            "release_date": "2022-03-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273892b0ebabdb2ea66b26323f3",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0Gc5ycHpGbzWkNTcoQlLnK",
+            "tracks": [
+              {
+                "id": "2PrL60n6QxHuvt0FjCHOuY",
+                "name": "Abschiedsbrief",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2PrL60n6QxHuvt0FjCHOuY"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148649597
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1SBbvclYQGVJ6pL5YtRu8K",
+          "name": "Unter die Haut",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-01-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273193a92ed70745e9277b59896",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1SBbvclYQGVJ6pL5YtRu8K",
+          "tracklist": {
+            "id": "1SBbvclYQGVJ6pL5YtRu8K",
+            "name": "Unter die Haut",
+            "release_date": "2022-01-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273193a92ed70745e9277b59896",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1SBbvclYQGVJ6pL5YtRu8K",
+            "tracks": [
+              {
+                "id": "3zWHhFzHBL3JWAbdetIDR6",
+                "name": "Unter die Haut",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3zWHhFzHBL3JWAbdetIDR6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148649547
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2l6fQJ0Hl1xVJWtdPfEa24",
+          "name": "leer (piano version)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-01-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27364cd59dccd98af9b4fa9fd1a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2l6fQJ0Hl1xVJWtdPfEa24",
+          "tracklist": {
+            "id": "2l6fQJ0Hl1xVJWtdPfEa24",
+            "name": "leer (piano version)",
+            "release_date": "2022-01-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27364cd59dccd98af9b4fa9fd1a",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2l6fQJ0Hl1xVJWtdPfEa24",
+            "tracks": [
+              {
+                "id": "4wUd6WkPoo446UQT3MBVTy",
+                "name": "leer - piano version",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4wUd6WkPoo446UQT3MBVTy"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148650281
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "324amUQaYP4V6UkawdNz5i",
+          "name": "Fallschirm",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-12-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27322b8689ec0bd45d0c6a4c323",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/324amUQaYP4V6UkawdNz5i",
+          "tracklist": {
+            "id": "324amUQaYP4V6UkawdNz5i",
+            "name": "Fallschirm",
+            "release_date": "2021-12-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27322b8689ec0bd45d0c6a4c323",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/324amUQaYP4V6UkawdNz5i",
+            "tracks": [
+              {
+                "id": "2glai0hHNmfVw1lLITQOdN",
+                "name": "Fallschirm",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2glai0hHNmfVw1lLITQOdN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148650212
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Xc0jMWsV1NtCmR10Toxmv",
+          "name": "Ohne Dich",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-11-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734a3ec28b95a080f9d40a124f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Xc0jMWsV1NtCmR10Toxmv",
+          "tracklist": {
+            "id": "3Xc0jMWsV1NtCmR10Toxmv",
+            "name": "Ohne Dich",
+            "release_date": "2021-11-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734a3ec28b95a080f9d40a124f",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3Xc0jMWsV1NtCmR10Toxmv",
+            "tracks": [
+              {
+                "id": "4auP175uMyRRltwM7EIW98",
+                "name": "Ohne Dich",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4auP175uMyRRltwM7EIW98"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148650250
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1frs5pHJZxh3SfPOqdF5pS",
+          "name": "leer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-09-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734d24e61a5bf91111ac78e41d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1frs5pHJZxh3SfPOqdF5pS",
+          "tracklist": {
+            "id": "1frs5pHJZxh3SfPOqdF5pS",
+            "name": "leer",
+            "release_date": "2021-09-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d24e61a5bf91111ac78e41d",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1frs5pHJZxh3SfPOqdF5pS",
+            "tracks": [
+              {
+                "id": "1jPwPEVmlrI4mjkr8HGkAz",
+                "name": "leer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1jPwPEVmlrI4mjkr8HGkAz"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148650822
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7GcqKsGO8hV9MSyHui2CD0",
+          "name": "Perlweiss",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-08-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            },
+            {
+              "id": "3PP4drc6wQuyKstnJfXpu1",
+              "name": "JAZN"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d3684d0459044d13ce97ec2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7GcqKsGO8hV9MSyHui2CD0",
+          "tracklist": {
+            "id": "7GcqKsGO8hV9MSyHui2CD0",
+            "name": "Perlweiss",
+            "release_date": "2021-08-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              },
+              {
+                "id": "3PP4drc6wQuyKstnJfXpu1",
+                "name": "JAZN"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733d3684d0459044d13ce97ec2",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/7GcqKsGO8hV9MSyHui2CD0",
+            "tracks": [
+              {
+                "id": "5dXFnDvWJkJKr7doj2L1za",
+                "name": "Perlweiss",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "3PP4drc6wQuyKstnJfXpu1",
+                    "name": "JAZN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dXFnDvWJkJKr7doj2L1za"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148650768
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1LvZATtKie3dC0uST4m7q0",
+          "name": "Moula",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-07-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27328b693d2c064e61e7e0a2e2c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1LvZATtKie3dC0uST4m7q0",
+          "tracklist": {
+            "id": "1LvZATtKie3dC0uST4m7q0",
+            "name": "Moula",
+            "release_date": "2021-07-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27328b693d2c064e61e7e0a2e2c",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/1LvZATtKie3dC0uST4m7q0",
+            "tracks": [
+              {
+                "id": "65OCT7RghVRh27KuSAlWwg",
+                "name": "Moula",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/65OCT7RghVRh27KuSAlWwg"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148650829
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2bk6oLbgiuadW2NEM0vSPm",
+          "name": "Zu spät",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-07-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cc41dae2531de4fda3e50625",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2bk6oLbgiuadW2NEM0vSPm",
+          "tracklist": {
+            "id": "2bk6oLbgiuadW2NEM0vSPm",
+            "name": "Zu spät",
+            "release_date": "2021-07-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cc41dae2531de4fda3e50625",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2bk6oLbgiuadW2NEM0vSPm",
+            "tracks": [
+              {
+                "id": "6GoDR2zjYu2IMr9XYt1j3g",
+                "name": "Zu spät",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6GoDR2zjYu2IMr9XYt1j3g"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148651386
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3l6KsbubrWHRMSRx2a6v6J",
+          "name": "HABIBA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-05-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273527c80fbe92e84e991ef541b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3l6KsbubrWHRMSRx2a6v6J",
+          "tracklist": {
+            "id": "3l6KsbubrWHRMSRx2a6v6J",
+            "name": "HABIBA",
+            "release_date": "2021-05-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273527c80fbe92e84e991ef541b",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/3l6KsbubrWHRMSRx2a6v6J",
+            "tracks": [
+              {
+                "id": "6ZRqgwAygjg1j6Rj18Zbd6",
+                "name": "HABIBA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ZRqgwAygjg1j6Rj18Zbd6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148651377
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4jWETkIhvw23VbHSD028oy",
+          "name": "Eine Nachricht",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-04-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27327431f7451cec28b1422f866",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4jWETkIhvw23VbHSD028oy",
+          "tracklist": {
+            "id": "4jWETkIhvw23VbHSD028oy",
+            "name": "Eine Nachricht",
+            "release_date": "2021-04-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27327431f7451cec28b1422f866",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/4jWETkIhvw23VbHSD028oy",
+            "tracks": [
+              {
+                "id": "5TMB45af3casVMfivuWLSE",
+                "name": "Eine Nachricht",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5TMB45af3casVMfivuWLSE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148651511
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2T837RKXnDkGi3hSwXVSut",
+          "name": "FAKE LOVE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-03-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730281191ec0a2b350e62b3570",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2T837RKXnDkGi3hSwXVSut",
+          "tracklist": {
+            "id": "2T837RKXnDkGi3hSwXVSut",
+            "name": "FAKE LOVE",
+            "release_date": "2021-03-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730281191ec0a2b350e62b3570",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2T837RKXnDkGi3hSwXVSut",
+            "tracks": [
+              {
+                "id": "1T3Q4nl6ieIwvswHkZJLcC",
+                "name": "FAKE LOVE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1T3Q4nl6ieIwvswHkZJLcC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148652086
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2n9tvW1lNbCKxaG3XOypH3",
+          "name": "SLS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c63c0ad6b90eb7e8ed96aa2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2n9tvW1lNbCKxaG3XOypH3",
+          "tracklist": {
+            "id": "2n9tvW1lNbCKxaG3XOypH3",
+            "name": "SLS",
+            "release_date": "2021-02-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737c63c0ad6b90eb7e8ed96aa2",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/2n9tvW1lNbCKxaG3XOypH3",
+            "tracks": [
+              {
+                "id": "6hVOTLNGXPckz7NYQEDSDN",
+                "name": "SLS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6hVOTLNGXPckz7NYQEDSDN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148652175
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7zcuQv7dUraO4HZxOCPrZe",
+          "name": "Zwischen den Zeilen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-11-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ea474bbbbec22ac14ae53aa9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7zcuQv7dUraO4HZxOCPrZe",
+          "tracklist": {
+            "id": "7zcuQv7dUraO4HZxOCPrZe",
+            "name": "Zwischen den Zeilen",
+            "release_date": "2020-11-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea474bbbbec22ac14ae53aa9",
+            "label": "DEUX FRÈRES MUSIC & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/7zcuQv7dUraO4HZxOCPrZe",
+            "tracks": [
+              {
+                "id": "6ms5YOrwN8YZfC9oXLRprJ",
+                "name": "Zwischen den Zeilen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ms5YOrwN8YZfC9oXLRprJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148652085
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "70OzHU2fav7grXVCRfLKCG",
+          "name": "Cappuccino",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-07-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5hNRMsMMDlMIvEwu4UvjQO",
+              "name": "Sinan-G"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e2013e08711aba0bf47b0744",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/70OzHU2fav7grXVCRfLKCG",
+          "tracklist": {
+            "id": "70OzHU2fav7grXVCRfLKCG",
+            "name": "Cappuccino",
+            "release_date": "2020-07-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5hNRMsMMDlMIvEwu4UvjQO",
+                "name": "Sinan-G"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e2013e08711aba0bf47b0744",
+            "label": "7M2-Music",
+            "spotify_url": "https://open.spotify.com/album/70OzHU2fav7grXVCRfLKCG",
+            "tracks": [
+              {
+                "id": "5j5f4nqHMuLHDXp7vYC31G",
+                "name": "Cappuccino",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5hNRMsMMDlMIvEwu4UvjQO",
+                    "name": "Sinan-G"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5j5f4nqHMuLHDXp7vYC31G"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148652869
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4V6G8ByHFXDR3onM0U3hGW",
+          "name": "Maria",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5PLCJ2Wlc2BV0d4gCYdRTc",
+              "name": "Mikael"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273689ff4ef2b5e12e7788dd1a7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4V6G8ByHFXDR3onM0U3hGW",
+          "tracklist": {
+            "id": "4V6G8ByHFXDR3onM0U3hGW",
+            "name": "Maria",
+            "release_date": "2020-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5PLCJ2Wlc2BV0d4gCYdRTc",
+                "name": "Mikael"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273689ff4ef2b5e12e7788dd1a7",
+            "label": "Husla Music",
+            "spotify_url": "https://open.spotify.com/album/4V6G8ByHFXDR3onM0U3hGW",
+            "tracks": [
+              {
+                "id": "1vGaiqauUeQDnm7RK4tvJg",
+                "name": "Maria",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5PLCJ2Wlc2BV0d4gCYdRTc",
+                    "name": "Mikael"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1vGaiqauUeQDnm7RK4tvJg"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148652670
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4DzhBUPqdqHCCHbUWLgyHW",
+          "name": "ICH WEISS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fac7be5a87535612ab3dcf3c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4DzhBUPqdqHCCHbUWLgyHW",
+          "tracklist": {
+            "id": "4DzhBUPqdqHCCHbUWLgyHW",
+            "name": "ICH WEISS",
+            "release_date": "2020-05-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fac7be5a87535612ab3dcf3c",
+            "label": "7M2-Music",
+            "spotify_url": "https://open.spotify.com/album/4DzhBUPqdqHCCHbUWLgyHW",
+            "tracks": [
+              {
+                "id": "1mYh9lsgyUgP2KefvuFpzD",
+                "name": "ICH WEISS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1mYh9lsgyUgP2KefvuFpzD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148652690
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1qRVD42xSRzGVBoE8WKbtG",
+          "name": "Capitaine",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-12-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d561fcd29b1b436a9604d75f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1qRVD42xSRzGVBoE8WKbtG",
+          "tracklist": {
+            "id": "1qRVD42xSRzGVBoE8WKbtG",
+            "name": "Capitaine",
+            "release_date": "2019-12-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d561fcd29b1b436a9604d75f",
+            "label": "7M2-Music",
+            "spotify_url": "https://open.spotify.com/album/1qRVD42xSRzGVBoE8WKbtG",
+            "tracks": [
+              {
+                "id": "1bt5YR5wXfqGTJFTCPeUDu",
+                "name": "Capitaine",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1bt5YR5wXfqGTJFTCPeUDu"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148653436
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3hC7aYRjWtF7yhf2Xr7Pso",
+          "name": "Très jolie",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-09-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "22qcssYcY9HKu3mgcXXEGq",
+              "name": "Rooz"
+            },
+            {
+              "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+              "name": "Milano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734a8812d917c9abbb29fdda80",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3hC7aYRjWtF7yhf2Xr7Pso",
+          "tracklist": {
+            "id": "3hC7aYRjWtF7yhf2Xr7Pso",
+            "name": "Très jolie",
+            "release_date": "2019-09-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "22qcssYcY9HKu3mgcXXEGq",
+                "name": "Rooz"
+              },
+              {
+                "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                "name": "Milano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734a8812d917c9abbb29fdda80",
+            "label": "People Like Us",
+            "spotify_url": "https://open.spotify.com/album/3hC7aYRjWtF7yhf2Xr7Pso",
+            "tracks": [
+              {
+                "id": "07TpiwuB4vo3PElSmE0yWt",
+                "name": "Très jolie",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "22qcssYcY9HKu3mgcXXEGq",
+                    "name": "Rooz"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/07TpiwuB4vo3PElSmE0yWt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148653417
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
+      "features": null,
+      "errors": [],
+      "primaryStatus": "complete",
+      "status": "complete",
+      "artist": {
+        "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+        "name": "Milano",
+        "spotify_url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb661d44f8cb1df1cd302a479f",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 7,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-25T14:53:23.426Z"
     }
   ],
-  "updatedAt": "2026-12-25T14:53:08.596Z"
+  "updatedAt": "2026-12-25T14:53:23.426Z"
 }
