@@ -1296,10 +1296,21 @@ async function loadAlbums(a,chosenArtistId=null){
   let path="/api/artist-releases?artist="+encodeURIComponent(a);
   if(savedId)path+="&artistId="+encodeURIComponent(savedId);
   const catalog=await api(path);
-  const fresh=(catalog.items||[]).filter(x=>x.id&&x.name);
+  // Only primary-artist releases belong in Diskografie. Guest appearances,
+  // compilations and editorial playlist-style collections are excluded for every artist.
+  const primaryArtistId=catalog.artist?.id||savedId||"";
+  const isPrimaryRelease=item=>{
+   if(!item?.id||!item?.name)return false;
+   if(item.album_type==="compilation"||item.rr_type==="Compilation"||/^Feature\\b/i.test(item.rr_type||""))return false;
+   if(/(?:mega\\s*sommer|sommer\\s*hits|playlist|best\\s*of|various\\s*artists)/i.test(item.name))return false;
+   const credits=item.artists||[];
+   if(primaryArtistId&&credits.length&&!credits.some(credit=>credit.id===primaryArtistId))return false;
+   return true;
+  };
+  const fresh=(catalog.items||[]).filter(isPrimaryRelease);
   const previous=SPOTIFY_CATALOG_CACHE[a]||(()=>{try{return JSON.parse(localStorage.getItem(spotifyCatalogStorageKey(a))||"[]");}catch(_){return [];}})();
   const byId=new Map();
-  [...previous,...fresh].forEach(item=>{if(item?.id)byId.set(item.id,item);});
+  [...previous,...fresh].filter(isPrimaryRelease).forEach(item=>{byId.set(item.id,item);});
   const unique=[...byId.values()].sort((x,y)=>String(y.release_date||"").localeCompare(String(x.release_date||"")));
   SPOTIFY_CATALOG_CACHE[a]=unique;
   try{localStorage.setItem(spotifyCatalogStorageKey(a),JSON.stringify(unique));}catch(_){};
