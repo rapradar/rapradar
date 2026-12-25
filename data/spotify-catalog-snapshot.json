@@ -41238,7 +41238,7 @@
           "spotify_url": "https://open.spotify.com/album/6CE3VlzX849hzqo8C4ZSKt",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / SUICIDE DOORS: HTTP 429"
+          "tracklistError": "Luciano / SUICIDE DOORS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1r1PpHQ1trHmUehE44XQBc",
@@ -41259,7 +41259,7 @@
           "spotify_url": "https://open.spotify.com/album/1r1PpHQ1trHmUehE44XQBc",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / SHAWTY: HTTP 429"
+          "tracklistError": "Luciano / SHAWTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1CauwHMxFUSyUGqJEu25wG",
@@ -41280,7 +41280,7 @@
           "spotify_url": "https://open.spotify.com/album/1CauwHMxFUSyUGqJEu25wG",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / AQUA: HTTP 429"
+          "tracklistError": "Luciano / AQUA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5xJAVbhs1MtESs9eDA7X2v",
@@ -41309,7 +41309,7 @@
           "spotify_url": "https://open.spotify.com/album/5xJAVbhs1MtESs9eDA7X2v",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / Devam (feat. Luciano & Ezhel): HTTP 429"
+          "tracklistError": "Luciano / Devam (feat. Luciano & Ezhel): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5lFYrEJiNHgmkIXnkb9R5q",
@@ -41334,7 +41334,7 @@
           "spotify_url": "https://open.spotify.com/album/5lFYrEJiNHgmkIXnkb9R5q",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Luciano / BAD: HTTP 429"
+          "tracklistError": "Luciano / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "4DVaUBuNRMoiMdJeBn4Wwq",
@@ -42339,7 +42339,12 @@
         "Tracklist BAD EYEZ: Luciano / BAD EYEZ: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Wings 2.0: Luciano / Wings 2.0: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist NICHT WACH: Luciano / NICHT WACH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist Birkin Bag (feat. Luciano, reezy & KALIM): Luciano / Birkin Bag (feat. Luciano, reezy & KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SUICIDE DOORS: Luciano / SUICIDE DOORS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SHAWTY: Luciano / SHAWTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist AQUA: Luciano / AQUA: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Devam (feat. Luciano & Ezhel): Luciano / Devam (feat. Luciano & Ezhel): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BAD: Luciano / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42357,5 +42362,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:05:14.437Z"
+  "updatedAt": "2026-12-25T16:05:22.880Z"
 }
