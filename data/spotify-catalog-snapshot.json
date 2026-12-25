@@ -35340,7 +35340,7 @@
           "spotify_url": "https://open.spotify.com/album/3TOhjHFLpsRMAWWHn2Lxs0",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / THANG: HTTP 429"
+          "tracklistError": "Lolito / THANG: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "6jIt57vT4RiRrIZz5oo2I9",
@@ -35361,7 +35361,7 @@
           "spotify_url": "https://open.spotify.com/album/6jIt57vT4RiRrIZz5oo2I9",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / DIFFERENT TOUCH: HTTP 429"
+          "tracklistError": "Lolito / DIFFERENT TOUCH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1whln1vTBwfyCQldgjyxuX",
@@ -35382,7 +35382,7 @@
           "spotify_url": "https://open.spotify.com/album/1whln1vTBwfyCQldgjyxuX",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / Stichwort: HTTP 429"
+          "tracklistError": "Lolito / Stichwort: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1iJi78Ssfe7vuhe6K5K1jx",
@@ -35403,7 +35403,7 @@
           "spotify_url": "https://open.spotify.com/album/1iJi78Ssfe7vuhe6K5K1jx",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / Shakira Freestyle: HTTP 429"
+          "tracklistError": "Lolito / Shakira Freestyle: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "7xfky3SwApOXNwgZEYHsf6",
@@ -35424,7 +35424,7 @@
           "spotify_url": "https://open.spotify.com/album/7xfky3SwApOXNwgZEYHsf6",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Lolito / 2k25: HTTP 429"
+          "tracklistError": "Lolito / 2k25: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1JLVjLOrEwoQpX5dOFG8IR",
@@ -36403,10 +36403,15 @@
         "Tracklist Ohne Respekt: Lolito / Ohne Respekt: HTTP 429",
         "Tracklist Avance: Lolito / Avance: HTTP 429",
         "Tracklist Bonjour: Lolito / Bonjour: HTTP 429",
-        "Tracklist Gewissen: Lolito / Gewissen: HTTP 429"
+        "Tracklist Gewissen: Lolito / Gewissen: HTTP 429",
+        "Tracklist THANG: Lolito / THANG: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist DIFFERENT TOUCH: Lolito / DIFFERENT TOUCH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Stichwort: Lolito / Stichwort: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist Shakira Freestyle: Lolito / Shakira Freestyle: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist 2k25: Lolito / 2k25: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "partial",
-      "status": "partial",
+      "primaryStatus": "started",
+      "status": "started",
       "artist": {
         "id": "76LT1zhDz5oUDEwc8RQmBm",
         "name": "Lolito",
@@ -42256,5 +42261,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:02:19.724Z"
+  "updatedAt": "2026-12-25T16:02:26.837Z"
 }
