@@ -12434,18 +12434,245 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "Honestly, Nevermind",
+          "releaseDate": "2022-06-17",
+          "type": "album",
+          "spotifyAlbumId": "3cf4iSSKd8ffTncbtKljXw",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/3cf4iSSKd8ffTncbtKljXw",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/3cf4iSSKd8ffTncbtKljXw",
+            "https://music.apple.com/us/album/honestly-nevermind/1630230040",
+            "https://pitchfork.com/news/drake-releasing-new-album-honestly-nevermind-tonight/"
+          ],
+          "notes": "Spotify-Album-ID, 14 Tracks und Reihenfolge mit Apple Music und Pitchfork gegengeprüft.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Intro",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Falling Back",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Texts Go Green",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Currents",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "A Keeper",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Calling My Name",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Sticky",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Massive",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Flight's Booked",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Overdrive",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Down Hill",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Tie That Binds",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Liability",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Jimmy Cooks (feat. 21 Savage)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "Dark Lane Demo Tapes",
+          "releaseDate": "2020-05-01",
+          "type": "mixtape",
+          "spotifyAlbumId": "45c1tgTktunRMmfh3WVh8U",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/45c1tgTktunRMmfh3WVh8U",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/45c1tgTktunRMmfh3WVh8U",
+            "https://pitchfork.com/news/drake-releasing-new-music-tonight-sources-say/"
+          ],
+          "notes": "Spotify-Tracklist mit 14 Titeln und Release-Datum 01.05.2020 anhand Pitchfork gegengeprüft. Spotify führt weitere regionale/Deluxe-Edition; genaue Standard-Edition vor finaler Cover-/ID-Freigabe nochmals abgleichen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Deep Pockets",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "When To Say When",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Chicago Freestyle (feat. Giveon)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Not You Too (feat. Chris Brown)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Toosie Slide",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Desires (with Future)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Time Flies",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Landed",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "D4L",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Pain 1993 (with Playboi Carti)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Losses",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "From Florida With Love",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Demons (feat. Fivio Foreign & Sosa Geek)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "War",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 13,
+        "albumCount": 15,
         "epCount": 0,
-        "albumTrackCount": 228,
+        "albumTrackCount": 256,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 228
+        "tracksWithoutKworb": 256
       },
       "unresolved": [
         "Singles and original single release dates not yet audited",
