@@ -290,26 +290,420 @@
     },
     {
       "name": "Saliou",
-      "status": "not_started",
-      "albums": [],
+      "status": "partial",
+      "albums": [
+        {
+          "title": "Dresscode Berlin",
+          "releaseDate": "2022-07-22",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 10,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Windowshopper",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Jiggy Flow",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Havana",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Seh mein Weg",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Dufflebag",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Dresscode Berlin",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Toxisch",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Knock Knock",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Gotti",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Pussy Island",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/0HNxzI93iXREoPGBuAuydd",
+            "https://www.deutscherapper.net/release/dresscode-berlin"
+          ],
+          "notes": "Tracklist from Spotify track page and linked album context; album-level Spotify ID still to resolve."
+        },
+        {
+          "title": "Jiggy in Berlin",
+          "releaseDate": "2024-05-31",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 10,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "OMG!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Tiana",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Frozen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "I Get Money",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "808",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Angelina Jolie",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Que lo que Mami",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Black Justin Bieber",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Hotel Room",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Glock 9 Milli",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/us/album/jiggy-in-berlin/1766561192",
+            "https://music.amazon.com/albums/B0DG3YKFGZ",
+            "https://www.deutscherapper.net/release/jiggy-in-berlin"
+          ],
+          "notes": "10-track list cross-checked across Apple Music, Amazon Music and Deutscherapper; Spotify album ID not yet resolved."
+        },
+        {
+          "title": "For the Culture",
+          "releaseDate": "2025-05-02",
+          "type": "album",
+          "spotifyAlbumId": "3cntp7zfKJNKWDhdi7e9xF",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/3cntp7zfKJNKWDhdi7e9xF",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 12,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Or nah",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Papillon Freestyle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Lost",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Batmobil",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Baby Mama",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "G wagon",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "So in love (feat. Dante YN)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Gangstas",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Ziggy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Did You See (feat. Jazeek)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Pimp",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Ting",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/3cntp7zfKJNKWDhdi7e9xF"
+          ],
+          "notes": "Spotify album page confirms release date and all 12 tracks."
+        },
+        {
+          "title": "For The Culture II",
+          "releaseDate": "2026-02-13",
+          "type": "album",
+          "spotifyAlbumId": "06eTXfddxOxGgNb9QQhcwh",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/06eTXfddxOxGgNb9QQhcwh",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 15,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Scammers & Shooters",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Traphouse Open",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Thierry Henry",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Heavyweight",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Wavy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Tommy Lee",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Shot",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Bayern",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Shy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "WTF",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Mission",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Was ein Life",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "Blockboy",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Spielzeit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Marseille",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/06eTXfddxOxGgNb9QQhcwh"
+          ],
+          "notes": "Spotify album page confirms release date and all 15 tracks."
+        }
+      ],
       "eps": [],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
+        "albumCount": 4,
         "epCount": 0,
-        "albumTrackCount": 0,
+        "albumTrackCount": 47,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 47
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Singles and earlier single release dates not yet audited",
+        "Feature appearances outside own albums not yet audited",
+        "Exact Spotify track IDs for Dresscode Berlin and Jiggy in Berlin not yet resolved",
+        "Kworb mapping for all 47 album tracks not yet audited",
+        "Search for additional EPs/mixtapes and deluxe/reissue versions still required"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "Shindy",
@@ -405,26 +799,408 @@
     },
     {
       "name": "Pashanim",
-      "status": "not_started",
-      "albums": [],
-      "eps": [],
+      "status": "partial",
+      "albums": [
+        {
+          "title": "Himmel über Berlin",
+          "releaseDate": "2022-09-28",
+          "type": "album",
+          "spotifyAlbumId": "68uZ1QirB4TtAyHzcoLGWK",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/68uZ1QirB4TtAyHzcoLGWK",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 9,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "2019 (justbars rmx)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "sme (sei ma ehrlich)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Milano",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Doppel G",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Tourlife.mp3",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Marseille",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "BMW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "21",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Ferragamo",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/68uZ1QirB4TtAyHzcoLGWK",
+            "https://musicbrainz.org/release/7a4beabb-1e39-47b9-849b-052ace3f1ee9",
+            "https://music.amazon.de/albums/B0BGLXWY5B"
+          ],
+          "notes": "Spotify, MusicBrainz and Amazon Music agree on 9-track order."
+        },
+        {
+          "title": "2000",
+          "releaseDate": "2024-06-13",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 14,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Intro",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Florenz",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "GTA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "Mittelmeer",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Moltisanti",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "TXL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "2000",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Bis hierhin liefs noch ganz gut",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Duty Free",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "2007 skit (hk beatz)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Jede Saison",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "U1 Freestyle",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "1. Mai",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "Nokia 3310 (Bonus Track)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://pashanim.lnk.to/2000",
+            "https://music.amazon.de/albums/B0D6D4CTMX"
+          ],
+          "notes": "14-track order and release date cross-checked on official release landing page and Amazon Music; Spotify album ID still to resolve."
+        },
+        {
+          "title": "Lounge Musik",
+          "releaseDate": "2026-07-23",
+          "type": "album",
+          "spotifyAlbumId": "1pLdJggyPTWxxbmxTQBJi8",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 17,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Boss Green",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Goldrichtig",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "RondoNumbaNine",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "giorgio armani flow",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Augenblick",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Maradona",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Promi Party",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Lounge City",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Light Blue",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Gucci Tom Ford",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "Berlin calling",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "Kalter Krieg",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "90 Minuten",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "2013 (feat. Azero)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "Es wird ein heißer Sommer (feat. Nizi19)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "Boss Orange (feat. RB030)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "Ohne dich (feat. Selim61)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8",
+            "https://musicbrainz.org/release/9f95d1d4-d41e-40db-8f26-7a5d6b35aaa7"
+          ],
+          "notes": "Spotify and MusicBrainz confirm 17-track order and release date."
+        }
+      ],
+      "eps": [
+        {
+          "title": "Tage vor 2000",
+          "releaseDate": "2023-12-21",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "type": "ep",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 5,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Erster Song",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Airberlin",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Japan Trikot",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "draußen essen spät schlafen 💤",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Superjung",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.chartoo.de/apple-music/album/1721869304-tage-vor-2000-ep"
+          ],
+          "notes": "5-track order and release date from Apple Music listing."
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
+        "albumCount": 3,
+        "epCount": 1,
+        "albumTrackCount": 45,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 45
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "All remaining EPs (including grünewürfelflow and junge ceos 1) need complete verification",
+        "Single release chronology and standalone singles not audited",
+        "Features outside own releases not audited",
+        "Exact Spotify track IDs and Kworb mappings not audited",
+        "Check whether 2000 has multiple editions and additional releases"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "Noe Jr",
@@ -451,26 +1227,152 @@
     },
     {
       "name": "Sosa La M",
-      "status": "not_started",
-      "albums": [],
-      "eps": [],
+      "status": "partial",
+      "albums": [
+        {
+          "title": "Rookie de l'année",
+          "releaseDate": "2025-10-10",
+          "type": "album",
+          "spotifyAlbumId": "7DnUxvmq4OTTlAE88P7TAq",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/7DnUxvmq4OTTlAE88P7TAq",
+          "tracklistStatus": "partial",
+          "trackCount": null,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Paparazzi",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Rookie de l'année",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Doué",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "No Limit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "Üblich",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "Häagen Dazs",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "Monkey D",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "Céline Dion",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "Verstappen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "Back outside",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/7DnUxvmq4OTTlAE88P7TAq",
+            "https://www.allmusic.com/artist/sosa-la-m-mn0004456969"
+          ],
+          "notes": "Spotify embed confirms at least these first 10 tracks; remaining tracklist and exact release date still require retrieval."
+        }
+      ],
+      "eps": [
+        {
+          "title": "1789",
+          "releaseDate": "2025-02-21",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "type": "ep",
+          "tracklistStatus": "partial",
+          "trackCount": null,
+          "tracks": [
+            {
+              "position": 1,
+              "title": "SLDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Northside",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Baddies & Bares",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/67BCQheytWe0XdQ67LuRP0",
+            "https://tidal.com/artist/sosa-la-m/35911455"
+          ],
+          "notes": "Spotify track context and TIDAL biography confirm the EP and three tracks are visible; complete EP tracklist and exact Spotify album ID still need verification."
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
-        "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
+        "albumCount": 1,
+        "epCount": 1,
+        "albumTrackCount": 10,
         "standaloneSingleCount": 0,
         "featureCount": 0,
         "tracksWithoutKworb": 0
       },
       "unresolved": [
-        "Full album/EP catalogue not yet audited",
-        "Singles and original single release dates not yet audited",
-        "Feature appearances not yet audited",
-        "Exact Spotify track IDs and Kworb mapping not yet audited"
+        "Complete Rookie de l'année tracklist and release date to verify",
+        "1789 complete tracklist and Spotify album ID to verify",
+        "Singles chronology and standalone singles not audited",
+        "Feature appearances not audited",
+        "Exact Kworb mapping not audited"
       ],
-      "lastResearchedAt": null
+      "lastResearchedAt": "2026-12-25"
     },
     {
       "name": "YC",
