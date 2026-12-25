@@ -1,0 +1,87 @@
+import { readFileSync, writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+
+const CATALOG = "data/published-spotify-catalog.json";
+const artists = [
+  ["CAVE", "2LAMcjEMXfL8mWohcAkCF9"],
+  ["Ché Salah", "6WOkXoxrbPnZXLHVcNqJCT"],
+  ["Dorian", "3Wxidvy1joh0HaRNyvpIdb"],
+  ["Jazeek", "1E8mXBWN7AXZCOPYbOky4J"],
+  ["Kane", "7g8mQetiw4nzFyy0i9RTvf"],
+  ["Milano", "4Jd9XCHzRXTB7ZPPVzJoUm"],
+  ["Saliou", "0IVTMmy722V3uUa9dqIHnY"],
+  ["Shindy", "5j21TGkrNEAJe3gG9VlS34"]
+];
+
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const decode = s => s.replace(/&amp;/g, "&").replace(/&quot;/g, '"')
+  .replace(/&#0*39;/g, "'").replace(/&#x0*27;/gi, "'")
+  .replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+const textOf = html => decode(html.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim());
+
+function parseKworb(html, artist, artistId) {
+  const updated = html.match(/Last updated:\s*(\d{4}\/\d{2}\/\d{2})/i)?.[1] || null;
+  const rows = new Map();
+  const trMatches = html.match(/<tr\b[\s\S]*?<\/tr>/gi) || [];
+  for (const tr of trMatches) {
+    const spotifyId = tr.match(/open\.spotify\.com\/track\/([A-Za-z0-9]+)/i)?.[1];
+    if (!spotifyId) continue;
+    const cells = [...tr.matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(m => m[1]);
+    const title = textOf(cells[0] || "");
+    const numeric = cells.slice(1).map(textOf).map(x => x.replace(/,/g, "").trim())
+      .filter(x => /^\d+$/.test(x)).map(Number);
+    if (!numeric.length) continue;
+    rows.set(spotifyId, {
+      streams: numeric[0],
+      daily: numeric.length > 1 ? numeric[1] : null,
+      title,
+      updated,
+      source: `https://kworb.net/spotify/artist/${artistId}_songs.html`
+    });
+  }
+  return { artist, artistId, updated, source: `https://kworb.net/spotify/artist/${artistId}_songs.html`, rows };
+}
+
+const catalog = JSON.parse(readFileSync(CATALOG, "utf8"));
+let totalTracks = 0, matchedTracks = 0, uniqueMatched = 0;
+for (const [name, id] of artists) {
+  const url = `https://kworb.net/spotify/artist/${id}_songs.html`;
+  const response = await fetch(url, { headers: { "user-agent": "RAP-RADAR catalogue audit/1.0 (+https://rap-radar.github.io/rapradar/)" } });
+  if (!response.ok) throw new Error(`Kworb request failed for ${name}: HTTP ${response.status}`);
+  const html = await response.text();
+  if (!html.includes("Spotify Top Songs")) throw new Error(`Unexpected Kworb response for ${name}`);
+  const parsed = parseKworb(html, name, id);
+  if (!parsed.rows.size) throw new Error(`No Spotify track rows parsed for ${name}`);
+  const artist = catalog.artists.find(x => x.name === name);
+  if (!artist) throw new Error(`Artist missing from published catalog: ${name}`);
+  const seen = new Set();
+  let matched = 0, count = 0;
+  for (const release of artist.releases || []) {
+    for (const track of release.tracklist?.tracks || []) {
+      totalTracks++;
+      const value = parsed.rows.get(track.id);
+      if (!value) continue;
+      track.kworb = { ...value, artist: name, status: "matched_by_spotify_track_id" };
+      matched++; seen.add(track.id);
+    }
+  }
+  artist.kworbSource = { updated: parsed.updated, url: parsed.source, rows: parsed.rows.size, matchedTrackOccurrences: matched, matchedUniqueTrackIds: seen.size };
+  matchedTracks += matched;
+  uniqueMatched += seen.size;
+  console.log(`${name}: ${matched} Tracklist-Einträge gemappt / ${seen.size} eindeutige IDs; Kworb-Stand ${parsed.updated || "unbekannt"}; ${parsed.rows.size} Kworb-Tracks`);
+  await sleep(900);
+}
+catalog.kworbUpdatedAt = new Date().toISOString();
+catalog.kworbMapping = { method: "exact_spotify_track_id", artists: artists.length, trackOccurrences: totalTracks, matchedTrackOccurrences: matchedTracks, matchedUniqueTrackIdsSummed: uniqueMatched };
+writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\n");
+execFileSync("git", ["config", "user.name", "github-actions[bot]"]);
+execFileSync("git", ["config", "user.email", "41898282+users.noreply.github.com"]);
+execFileSync("git", ["add", CATALOG]);
+try {
+  execFileSync("git", ["diff", "--cached", "--quiet"], { stdio: "ignore" });
+  console.log("No new Kworb values to save.");
+} catch {
+  execFileSync("git", ["commit", "-m", "Add exact Kworb stream mappings for published artists"]);
+  execFileSync("git", ["push", "origin", "HEAD:main"]);
+}
+console.log(`TOTAL: ${matchedTracks}/${totalTracks} tracklist entries mapped across eight artists.`);
