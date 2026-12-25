@@ -22520,10 +22520,55 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+          "name": "Milano",
+          "spotify_url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 1,
+        "albums": [
+          {
+            "id": "0zgrSUOZl6OdK4pwGBrY8v",
+            "name": "MOST VALUABLE PLAYA",
+            "release_date": "2025-03-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b273994c295dc193fa50dde7f13d",
+            "album_type": "album",
+            "total_tracks": 19,
+            "spotify_url": "https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v",
+            "tracks": [
+              {
+                "id": "5gGSJ7wAmXfAUGBNCMp0Na",
+                "name": "Do you lie",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "release_date": "2025-03-28",
+                "spotify_url": "https://open.spotify.com/track/5gGSJ7wAmXfAUGBNCMp0Na"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
+        "_rr_cache": {
+          "cached": true,
+          "stale": true,
+          "cachedAt": 1798148654047,
+          "reason": "QUOTA_EXCEEDED"
+        }
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
         "name": "Milano",
@@ -22535,8 +22580,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 7,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T14:53:23.426Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-25T14:53:23.426Z",
+      "retrievedAt": "2026-12-25T16:10:11.383Z"
     },
     {
       "name": "Saliou",
@@ -47848,5 +47894,5 @@
       "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:10:09.745Z"
+  "updatedAt": "2026-12-25T16:10:11.383Z"
 }
