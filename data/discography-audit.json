@@ -155,13 +155,63 @@
       "status": "not_started",
       "albums": [],
       "eps": [],
-      "standaloneSingles": [],
+      "standaloneSingles": [
+        {
+          "title": "Wo du",
+          "releaseDate": "2025-02-14",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/wo-du-single/1793804546",
+            "https://www.qobuz.com/us-en/album/wo-du-che-salah/"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Standalone single release confirmed by Apple Music / Qobuz / official artist listing."
+        },
+        {
+          "title": "7araga",
+          "releaseDate": "2025-04-18",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/7araga-single/1807384361",
+            "https://www.qobuz.com/at-de/album/7araga-che-salah/u01f6cskekd5a"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Standalone single release confirmed by Apple Music / Qobuz / official artist listing."
+        },
+        {
+          "title": "Khapta",
+          "releaseDate": "2025-05-09",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/khapta-single/1811102129",
+            "https://www.qobuz.com/us-en/album/khapta-che-salah/e08rb9s46nk3a"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Standalone single release confirmed by Apple Music / Qobuz / official artist listing."
+        },
+        {
+          "title": "Mon Chéri",
+          "releaseDate": "2025-08-08",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/mon-ch%C3%A9ri-single/1829730513",
+            "https://www.qobuz.com/us-en/album/mon-cheri-che-salah/qhzz1mffyeq6a"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Standalone single release confirmed by Apple Music / Qobuz / official artist listing."
+        },
+        {
+          "title": "Planet Vegeta",
+          "releaseDate": "2025-12-19",
+          "sourceUrls": [
+            "https://music.apple.com/us/album/planet-vegeta-single/1860827168"
+          ],
+          "verificationStatus": "cross_checked",
+          "notes": "Standalone single release confirmed by Apple Music / Qobuz / official artist listing."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 0,
         "epCount": 0,
         "albumTrackCount": 0,
-        "standaloneSingleCount": 0,
+        "standaloneSingleCount": 5,
         "featureCount": 0,
         "tracksWithoutKworb": 0
       },
@@ -6990,16 +7040,151 @@
       "name": "Sampagne",
       "status": "not_started",
       "albums": [],
-      "eps": [],
+      "eps": [
+        {
+          "title": "Daytrip",
+          "releaseDate": "2019-12-27",
+          "type": "ep",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.qobuz.com/us-en/album/daytrip-sampagne/bhvasdw6bg33a"
+          ],
+          "notes": "Qobuz confirms release date and all three tracks.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Lady",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Finesse",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Champagne",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "Simulation",
+          "releaseDate": "2023-08-25",
+          "type": "ep",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.qobuz.com/us-en/album/simulation-sampagne/njkhj9z6lp4ja"
+          ],
+          "notes": "Qobuz confirms release date and all three tracks.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "Alcatraz",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "Viertel vor 6",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "Magenta",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "immerjung",
+          "releaseDate": "2025-03-27",
+          "type": "ep",
+          "tracklistStatus": "cross_checked",
+          "sourceUrls": [
+            "https://www.universalmusic.it/popular-music/album/immerjung_38020936539/"
+          ],
+          "notes": "Universal Music official listing confirms date and 8-track sequence.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "immerjung",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "farbenblind",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "katamaran",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "guten morgen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "getrennte weg",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "forbidden fruit",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "boomerang",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "sixteen",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "standaloneSingles": [],
       "features": [],
       "metrics": {
         "albumCount": 0,
-        "epCount": 0,
-        "albumTrackCount": 0,
+        "epCount": 3,
+        "albumTrackCount": 14,
         "standaloneSingleCount": 0,
         "featureCount": 0,
-        "tracksWithoutKworb": 0
+        "tracksWithoutKworb": 14
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
