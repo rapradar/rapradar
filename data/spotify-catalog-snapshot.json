@@ -47438,7 +47438,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Benno!",
+      "spotifyArtistId": "1EZIni3W4CmC2bTy75Q053",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Benno! releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:38.351Z"
+  "updatedAt": "2026-12-25T16:09:39.818Z"
 }
