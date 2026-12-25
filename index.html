@@ -1653,7 +1653,19 @@ function hlChooseUnplayedPair(reservedPairs=new Set(),recentOverride=null){
  const minRight=balanced.reduce((min,pair)=>Math.min(min,Number(artistCounts[pair[1].artist])||0),Infinity);
  const fair=balanced.filter(pair=>(Number(artistCounts[pair[1].artist])||0)===minRight);
  const choices=fair.length?fair:balanced;
- return choices[Math.floor(Math.random()*choices.length)]||null;
+ if(!choices.length)return null;
+ if(hlMode!=="single")return choices[Math.floor(Math.random()*choices.length)]||null;
+ // Favor well-known songs while retaining a meaningful chance for mid-tier tracks.
+ const maxStreams=hlAllSongs.reduce((max,item)=>Math.max(max,Number(item.streams)||0),1);
+ const weights=choices.map(pair=>{
+  const left=Math.max(.15,(Number(pair[0].streams)||1)/maxStreams);
+  const right=Math.max(.15,(Number(pair[1].streams)||1)/maxStreams);
+  return Math.pow(left,.38)*Math.pow(right,.38);
+ });
+ const totalWeight=weights.reduce((sum,value)=>sum+value,0);
+ let pick=Math.random()*totalWeight;
+ for(let i=0;i<choices.length;i++){pick-=weights[i];if(pick<=0)return choices[i];}
+ return choices[choices.length-1]||null;
 }
 const HL_QUEUE_TARGET=100,HL_QUEUE_LOW_WATER=60;
 function hlScheduleQueueRefill(){
@@ -1858,11 +1870,13 @@ async function hlLoadAlbumPool(){
      }
      const coverage=expected?matched/expected:0;
      if(tracks.length<expected)missing.push((expected-tracks.length)+" weitere Tracks konnten von Spotify nicht geladen werden");
-     if(coverage<MIN_COVERAGE){audit.missing++;audit.missingTitles.push(item.name+" ("+matched+"/"+expected+" Songs, "+Math.round(coverage*100)+"%)");continue;}
+     // Verified album totals stand on their own; track coverage is only needed
+     // when the album value has to be reconstructed from individual songs.
      let direct=albumById.get(String(item.id))||null;
      if(!direct){const matches=albumTitles.get(hlNormalizeAlbumTitle(item.name))||[];if(matches.length===1)direct=matches[0];}
+     if(!direct&&coverage<MIN_COVERAGE){audit.missing++;audit.missingTitles.push(item.name+" ("+matched+"/"+expected+" Songs, "+Math.round(coverage*100)+"%)");continue;}
      const total=direct?direct.streams:trackSum;
-     if(!Number.isFinite(total)||total<=0){audit.missing++;audit.missingTitles.push(item.name+" (kein gültiger Streamwert)");continue;}
+      if(!Number.isFinite(total)||total<=0){audit.missing++;audit.missingTitles.push(item.name+" (kein gültiger Streamwert)");continue;}
      results[index]={id:item.id,title:data.name||item.name,artist,streams:total,releaseDate:data.release_date||item.release_date||null,cover:data.image||item.image||null,kind:"album",trackCount:expected,matchedTracks:matched,missingTracks:missing,releaseType:String(item.album_type||"").toLowerCase()==="single"?"EP":"Album",coveragePercent:Math.round(coverage*100),partial:matched<expected,streamSource:direct?"kworb_album":"track_sum",spotifyUrl:data.spotify_url||item.spotify_url||("https://open.spotify.com/album/"+item.id)};
      audit.playable++;
      if(matched<expected)audit.missingTitles.push(item.name+" (spielbar mit "+matched+"/"+expected+" Songs)");
