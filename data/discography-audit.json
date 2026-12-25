@@ -13382,13 +13382,86 @@
           ]
         }
       ],
-      "standaloneSingles": [],
+      "standaloneSingles": [
+        {
+          "title": "Push Ups",
+          "releaseDate": "2024-04-19",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "Family Matters",
+          "releaseDate": "2024-05-03",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "Sideways",
+          "releaseDate": "2024-07-26",
+          "sourceUrls": [
+            "https://dutchcharts.nl/artist/Drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "No Face",
+          "releaseDate": "2024-08-31",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "What Did I Miss?",
+          "releaseDate": "2025-07-05",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "Which One",
+          "releaseDate": "2025-07-25",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "SOMEBODY LOVES ME PT. 2",
+          "releaseDate": "2025-09-05",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        },
+        {
+          "title": "DOG HOUSE",
+          "releaseDate": "2025-09-09",
+          "sourceUrls": [
+            "https://www.radaar.app/artists/drake"
+          ],
+          "verificationStatus": "source_listed",
+          "notes": "Release-Historie laut Streaming-Künstlerkatalog und Release-Datumsquelle aufgenommen. Prüfen, ob spätere Album-/EP-Zuordnung vorliegt; Single-Historie bleibt separat."
+        }
+      ],
       "features": [],
       "metrics": {
         "albumCount": 19,
         "epCount": 5,
         "albumTrackCount": 339,
-        "standaloneSingleCount": 0,
+        "standaloneSingleCount": 8,
         "featureCount": 0,
         "tracksWithoutKworb": 339
       },
