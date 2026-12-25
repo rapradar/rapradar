@@ -136,6 +136,8 @@ try {
   console.log("No new Kworb values to save.");
 } catch {
   execFileSync("git", ["commit", "-m", "Add exact Kworb stream mappings for published artists"]);
+  execFileSync("git", ["fetch", "origin", "main"]);
+  execFileSync("git", ["rebase", "origin/main"]);
   execFileSync("git", ["push", "origin", "HEAD:main"]);
 }
 console.log(`TOTAL: ${matchedTracks}/${totalTracks} tracklist entries mapped across eight artists.`);
