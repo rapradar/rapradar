@@ -47570,7 +47570,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Don Toliver",
+      "spotifyArtistId": "4Gso3d4CscCijv0lmajZWs",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Don Toliver releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T16:09:56.600Z"
+  "updatedAt": "2026-12-25T16:09:58.207Z"
 }
