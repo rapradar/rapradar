@@ -36361,7 +36361,18 @@
       ],
       "primaryStatus": "error",
       "status": "error"
+    },
+    {
+      "name": "Pashanim",
+      "spotifyArtistId": "34LetYSjEuG2fBb4Z8PwPg",
+      "releases": [],
+      "features": null,
+      "errors": [
+        "Katalog: Pashanim releases: HTTP 429"
+      ],
+      "primaryStatus": "error",
+      "status": "error"
     }
   ],
-  "updatedAt": "2026-12-25T15:23:23.151Z"
+  "updatedAt": "2026-12-25T15:23:40.463Z"
 }
