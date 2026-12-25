@@ -4646,7 +4646,738 @@
     {
       "name": "Reezy",
       "status": "partial",
-      "albums": [],
+      "albums": [
+        {
+          "title": "TEENAGER FOREVER",
+          "releaseDate": "2019-03-22",
+          "type": "album",
+          "spotifyAlbumId": "3hDYac5U72o7ZyFeBq490h",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/3hDYac5U72o7ZyFeBq490h",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 13,
+          "sourceUrls": [
+            "https://open.spotify.com/album/3hDYac5U72o7ZyFeBq490h",
+            "https://hiphop.de/release/reezy-teenager-forever"
+          ],
+          "notes": "13 Titel und Reihenfolge stimmen bei Spotify und hiphop.de überein.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "TEENAGER FOREVER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "NORTHERN LIGHTS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "GEFÜHL FÜR DIE ZEIT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "FLEX",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "PMW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "SÜCHTIG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "RHYTHM OF THE NIGHT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "PARANOIA2",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "SCHMERZ",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "AMOR",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "GATE ZU GATE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "FRANKFURT CITY BLUES",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "VIEL STRESS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "WEISSWEIN & HEARTBREAKS",
+          "releaseDate": "2020-09-18",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 13,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/weisswein-heartbreaks/1499842913",
+            "https://music.amazon.de/albums/B085121ZCV",
+            "https://www.qobuz.com/de-de/album/weisswein-heartbreaks-reezy/egisbxbrvcmma"
+          ],
+          "notes": "13 Titel und Reihenfolge über Apple Music, Amazon Music und Qobuz abgeglichen.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "1+1",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "WEISSWEIN INTERLUDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "CHROME HEARTS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "PHANTOM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "WO DU?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "BAD",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "EXCEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "AFTERSHOW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "SANDMANN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "HEARTBREAK INTERLUDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "MY LITTLE SUNSHINE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "FRAU VON WELT / NO CAP",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "WEISSWEIN & HEARTBREAKS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "LOYALTY OVER LOVE",
+          "releaseDate": "2022-04-29",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 13,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/loyalty-over-love/1619353020",
+            "https://music.amazon.de/albums/B09XYWMC2D"
+          ],
+          "notes": "13 Titel und Reihenfolge durch Apple Music und Amazon Music bestätigt.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "KLEINER BROSKI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "MANCHESTER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "DILEMMA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "NOCH EINMAL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "LOYALTY OVER LOVE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "STICKS & SEEDS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "BITCH BACK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "VORSICHT!",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "LASTSCHRIFT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "ITACHI FLOW",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "SORGEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "LIFE'S NE B****",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "DIAMONDS AUS AFRIKA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "BORN SPINNER",
+          "releaseDate": "2025-08-08",
+          "type": "album",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 17,
+          "sourceUrls": [
+            "https://music.amazon.de/albums/B0FCSMLNQD",
+            "https://musicbrainz.org/release/503f8397-473b-481e-8822-cab62e358e27",
+            "https://www.chartoo.de/apple-music/album/1819938667-born-spinner"
+          ],
+          "notes": "17 Titel und Reihenfolge über Amazon Music, MusicBrainz und Apple-Music-Katalog gegengeprüft.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "HIDE & SEEK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "DALÉ",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "FUNKEL",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "TWINS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "GANGSTAAA (GLS CLASS)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "SASHIMI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "TO BE HONEST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "TRAPPER'S LULLABY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "KOORDINIEREN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "BORN SPINNER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "CAUGHT UP",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "ALLEZ LES BLEUS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "THOUGHTS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "REWIND",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "LIONEL/RICKYS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "888",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "SABÍA QUE NO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "RAHEEM",
+          "releaseDate": "2026-08-14",
+          "type": "album",
+          "spotifyAlbumId": "7Erm1ZwzWeyyvDs0KMK6ha",
+          "spotifyAlbumUrl": "https://open.spotify.com/album/7Erm1ZwzWeyyvDs0KMK6ha",
+          "tracklistStatus": "cross_checked",
+          "trackCount": 18,
+          "sourceUrls": [
+            "https://open.spotify.com/album/7Erm1ZwzWeyyvDs0KMK6ha",
+            "https://music.amazon.de/albums/B0H7T18R4V",
+            "https://music.apple.com/us/album/raheem/6788080886"
+          ],
+          "notes": "18 Titel inklusive zweiter Disc; Spotify und Amazon Music bestätigen Reihenfolge und Release am 14.08.2026.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "RAHEEM",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "PIANO REEZ (SRT)",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "OOOO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "BRITNEY SPEARS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "GORDON RAMSAY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "JORDAN BELFORT INTERLUDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "ZAHA HADID",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "JANE BIRKIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "GREAT GATSBY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "MONEYTREES",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "BETTY BOO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "ROSEWOOD INTERLUDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "VICTORIA'S SECRET",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "FABRIZIO ROMANO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "ARDA SAATÇI",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "KARIM BENZEMA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 17,
+              "title": "7OO PFERDE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 18,
+              "title": "UP SEHEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "NUR DAMIT DU WEISST 3",
+          "releaseDate": "2026-10-16",
+          "type": "mixtape",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 16,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/nur-damit-du-weisst-3/6820130643",
+            "https://www.eventim.de/magazin/rock-pop/nur-damit-du-weisst-3-reezy-ueberrascht-fans-mit-16-neuen-songs",
+            "https://www.chartoo.de/apple-music/album/6820130643-nur-damit-du-weisst-3"
+          ],
+          "notes": "16 Titel und Reihenfolge mit Apple Music und Eventim abgeglichen; als Tape/Mixtape geführt.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "OD OD",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "SPICY MARGARITA",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "NINA / FUMBLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "TOSEINA SPRITE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "C.A.P. / FO SHO SHO",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "DAVE CHAPPELLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "RIDE OR DIE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 8,
+              "title": "THE MARATHON",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 9,
+              "title": "PUSH IT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 10,
+              "title": "TIEFER ALS UNTEN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 11,
+              "title": "MAÑAN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 12,
+              "title": "CAKE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 13,
+              "title": "FINE SHYT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 14,
+              "title": "OUT OF SIGHT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 15,
+              "title": "ARE U REALLY WIMMEE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 16,
+              "title": "SLIM SHADY CRAZY",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        }
+      ],
       "eps": [
         {
           "title": "NO ALBUM",
@@ -4742,6 +5473,160 @@
               "kworbStatus": "not_matched"
             }
           ]
+        },
+        {
+          "title": "NUR DAMIT DU WEISST",
+          "releaseDate": "2023-10-20",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 3,
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=YqyZFx_fIYI",
+            "https://music.amazon.de/albums/B0CL77THXB"
+          ],
+          "notes": "Offizieller reezy-Kanal bezeichnet die Veröffentlichung ausdrücklich als EP; drei Tracks bestätigt.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "14 PASSENGER",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "NUR DAMIT DU WEISST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "U CAN'T C ME",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "NUR DAMIT DU WEISST 2",
+          "releaseDate": "2025-09-07",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 7,
+          "sourceUrls": [
+            "https://open.spotify.com/embed/album/spotify:album:24Oq72JnkdXeUgxZhKRxFr",
+            "https://music.apple.com/us/album/nur-damit-du-weisst-2/1837394448",
+            "https://music.amazon.de/albums/B0FPMB3MJ6"
+          ],
+          "notes": "Sieben Tracks und Reihenfolge bei Spotify, Apple Music und Amazon Music bestätigt.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "NIEMALS GEDACHT",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "GELD VERDIEN'",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "WHAT'S HATTNIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "GERVONTA DAVIS",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "BIEST",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 6,
+              "title": "OK GARMIN",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 7,
+              "title": "OBSESSED FREESTYLE",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
+        },
+        {
+          "title": "HOT GYAL SUMMER",
+          "releaseDate": "2026-06-28",
+          "type": "ep",
+          "spotifyAlbumId": null,
+          "spotifyAlbumUrl": null,
+          "tracklistStatus": "cross_checked",
+          "trackCount": 5,
+          "sourceUrls": [
+            "https://music.apple.com/us/album/hot-gyal-summer-ep/6783826716",
+            "https://music.amazon.de/albums/B0H6K6Y1Q9"
+          ],
+          "notes": "Fünf Tracks und Reihenfolge bei Apple Music und Amazon Music bestätigt.",
+          "tracks": [
+            {
+              "position": 1,
+              "title": "GANGGANG",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 2,
+              "title": "COMEBACCC",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 3,
+              "title": "DUUU",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 4,
+              "title": "WHAT ABOUT UUU?",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            },
+            {
+              "position": 5,
+              "title": "ROMANTIKKK",
+              "spotifyTrackId": null,
+              "kworbStreams": null,
+              "kworbStatus": "not_matched"
+            }
+          ]
         }
       ],
       "standaloneSingles": [
@@ -4829,12 +5714,12 @@
       ],
       "features": [],
       "metrics": {
-        "albumCount": 0,
-        "epCount": 2,
-        "albumTrackCount": 9,
+        "albumCount": 6,
+        "epCount": 5,
+        "albumTrackCount": 114,
         "standaloneSingleCount": 9,
         "featureCount": 0,
-        "tracksWithoutKworb": 9
+        "tracksWithoutKworb": 114
       },
       "unresolved": [
         "Full album/EP catalogue not yet audited",
