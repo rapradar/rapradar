@@ -1850,9 +1850,23 @@ async function hlLoadAlbumPool(){
   const workers=Array.from({length:Math.min(2,items.length)},async()=>{
    while(cursor<items.length){
     const index=cursor++,item=items[index];
-    try{
-     const data=await api("/api/album?id="+encodeURIComponent(item.id));
-     const tracks=Array.isArray(data.tracks)?data.tracks:[];
+     try{
+      let data;
+      try{data=await api("/api/album?id="+encodeURIComponent(item.id));}
+      catch(error){
+       // A previously saved Spotify catalog plus an exact Kworb album total
+       // is enough to keep the comparison playable while track details are offline.
+       const cachedArtists=Array.isArray(item.artists)?item.artists:[];
+       const cachedPrimary=cachedArtists.some(a=>(artistId&&String(a.id||"")===String(artistId))||String(a.name||"").trim().toLowerCase()===artist.toLowerCase());
+       const cachedTracks=Number(item.total_tracks)||0;
+       if(direct&&cachedTracks>0&&cachedPrimary){
+        results[index]={id:item.id,title:item.name,artist,streams:direct.streams,releaseDate:item.release_date||null,cover:item.image||null,kind:"album",trackCount:cachedTracks,matchedTracks:0,missingTracks:[],releaseType:String(item.album_type||"").toLowerCase()==="single"?"EP":"Album",coveragePercent:0,partial:true,streamSource:"kworb_album",spotifyUrl:item.spotify_url||("https://open.spotify.com/album/"+item.id)};
+        audit.playable++;audit.missingTitles.push(item.name+" (Trackliste offline; Kworb-Albumwert)");
+        continue;
+       }
+       throw error;
+      }
+      const tracks=Array.isArray(data.tracks)?data.tracks:[];
      const expected=Number(data.total_tracks)||tracks.length||Number(item.total_tracks)||0;
      if(!expected){audit.missing++;audit.missingTitles.push(item.name+" (Trackliste fehlt)");continue;}
      const albumArtists=Array.isArray(data.artists)?data.artists:[];
