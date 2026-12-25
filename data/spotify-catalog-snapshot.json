@@ -33567,7 +33567,7 @@
           "spotify_url": "https://open.spotify.com/album/3X6Hrw0Nl1JtqUCX06xwaF",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / IN DER HOOD (feat. KALIM): HTTP 429"
+          "tracklistError": "Kalim / IN DER HOOD (feat. KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "1NBubuyGtIfNP3REv2hUq3",
@@ -33592,7 +33592,7 @@
           "spotify_url": "https://open.spotify.com/album/1NBubuyGtIfNP3REv2hUq3",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429"
+          "tracklistError": "Kalim / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "13DVLKwcom75AYvP98WvXs",
@@ -33613,7 +33613,7 @@
           "spotify_url": "https://open.spotify.com/album/13DVLKwcom75AYvP98WvXs",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / BLUEPRINT: HTTP 429"
+          "tracklistError": "Kalim / BLUEPRINT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "5DThPIrsPXEZuPSDztXTF3",
@@ -33638,7 +33638,7 @@
           "spotify_url": "https://open.spotify.com/album/5DThPIrsPXEZuPSDztXTF3",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / OZEAN: HTTP 429"
+          "tracklistError": "Kalim / OZEAN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "2RTFI4qSONK5XOwV7JTMWi",
@@ -33663,7 +33663,7 @@
           "spotify_url": "https://open.spotify.com/album/2RTFI4qSONK5XOwV7JTMWi",
           "tracklist": null,
           "tracklistStatus": "error",
-          "tracklistError": "Kalim / SAVAGE: HTTP 429"
+          "tracklistError": "Kalim / SAVAGE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "66hYvqzvKX7fVNr3CqfxZD",
@@ -34220,7 +34220,12 @@
         "Tracklist Spaghetti (feat. XATAR): Kalim / Spaghetti (feat. XATAR): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist DOTY: Kalim / DOTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Baby (OG): Kalim / Baby (OG): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
-        "Tracklist T.O.T.Y.: Kalim / T.O.T.Y.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Tracklist T.O.T.Y.: Kalim / T.O.T.Y.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist IN DER HOOD (feat. KALIM): Kalim / IN DER HOOD (feat. KALIM): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BLEIB' ÜBER NACHT (feat. Luciano): Kalim / BLEIB' ÜBER NACHT (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist BLUEPRINT: Kalim / BLUEPRINT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist OZEAN: Kalim / OZEAN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Tracklist SAVAGE: Kalim / SAVAGE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "started",
       "status": "started",
@@ -42231,5 +42236,5 @@
       "primaryRetrievedAt": "2026-12-25T15:48:55.682Z"
     }
   ],
-  "updatedAt": "2026-12-25T16:01:35.426Z"
+  "updatedAt": "2026-12-25T16:01:43.803Z"
 }
