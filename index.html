@@ -1923,7 +1923,7 @@ async function hlRenderCard(side,item){
  const artist=$(side==="left"?"gameLeftArtist":"gameRightArtist");
  const title=$(side==="left"?"gameLeftTitle":"gameRightTitle");
  const streams=$(side==="left"?"gameLeftStreams":"gameRightStreams");
- cover.innerHTML=item.cover?'<img src="'+esc(item.cover)+'" alt="'+esc(item.title)+' Cover">':'<span>RAP RADAR</span>';
+ cover.innerHTML=item.cover?'<img src="'+esc(item.cover)+'" alt="'+esc(item.title)+' Cover" loading="eager" decoding="async" fetchpriority="high">':'<span>RAP RADAR</span>';
  artist.textContent=item.artist+(item.kind==="album"?" · "+(item.releaseType||"Album")+(item.releaseDate?" · "+String(item.releaseDate).slice(0,4):""):"");
  title.textContent=item.title;
  streams.textContent=side==="left"?hlDisplayNumber(item.streams)+(item.kind==="album"&&item.partial?"*":""):"?";
