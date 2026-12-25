@@ -1269,7 +1269,7 @@ async function loadArtistFeatures(a){
   const collabEntries=collaborationAlbums.map(album=>({...album,collaboration:true,tracks:[]}));
   const merged=[...albums,...collabEntries,...(kworbAlbum.tracks.length?[kworbAlbum]:[])].sort((a,b)=>String(b.release_date||"").localeCompare(String(a.release_date||"")));
   const count=albums.reduce((n,x)=>n+(x.tracks||[]).length,0)+kworbAlbum.tracks.length;
-  $("artistFeatures").innerHTML='<p class="mutednote">'+esc(data.note||"Spotify-Suchergebnisse")+' · '+count+' gefundene Gastauftritte'+(kworbAlbum.tracks.length?' · davon '+kworbAlbum.tracks.length+' aus Kworb':'')+'.</p>'+
+  $("artistFeatures").innerHTML='<p class="mutednote">'+esc(data.note||"Spotify-Suchergebnisse")+' · '+count+' gefundene Gastauftritte'+(kworbAlbum.tracks.length?' · davon '+kworbAlbum.tracks.length+' aus Kworb':'')+'. '+Number(data.appears_on_releases_checked||0)+' Feature-Veröffentlichungen geprüft; '+Number(data.tracklists_incomplete||0)+' Tracklists unvollständig.</p>'+
    (merged.map((album,i)=>'<div class="section"><div class="sectionhead"><h3>'+esc(album.name)+'</h3><small>'+esc(album.release_date||"Datum unbekannt")+'</small></div>'+
     (album.collaboration?'<button class="track feature-collab-album" data-feature-album="'+i+'"><span class="n">▣</span><div><b>'+esc((album.artists||[]).map(x=>x.name).join(" & "))+'</b><small>Kollabo-Album · '+(album.total_tracks||"–")+' Tracks</small></div><span class="streams">↗</span></button>':
     (album.tracks||[]).map(track=>{const kw=track.kworb;return '<div class="track"><span class="n">♪</span><div><button class="track-open" data-feature-track="'+esc(track.id)+'">'+esc(track.name)+'</button><small>'+esc((track.artists||[]).map(x=>x.name).join(", "))+(kw?' · Kworb-Feature':'')+'</small></div><span class="streams">'+(kw?Number(kw.streams).toLocaleString("de-DE"):"–")+(kw?'<small>'+Number(kw.daily||0).toLocaleString("de-DE")+' täglich</small>':'')+'</span></div>';}).join(""))+'</div>').join("")||'<div class="release">In den geprüften Treffern wurden keine Gastauftritte oder gemeinsamen Alben gefunden.</div>');
@@ -1368,7 +1368,7 @@ async function openAlbum(a){
    const guests=(t.artists||[]).map(x=>x.name).filter(n=>!(a.artists||[]).some(z=>z.name===n));
    const link=t.spotify_url||("https://open.spotify.com/track/"+encodeURIComponent(t.id));
    const isShared=Array.isArray(a.sharedTrackIds)&&a.sharedTrackIds.includes(t.id);
-   return '<div class="track'+(isShared?' compare-shared-track':'')+'"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b><button class="track-open" data-track="'+esc(t.id)+'">'+esc(t.name)+'</button></b>'+(guests.length?'<small>feat. '+esc(guests.join(", "))+'</small>':"")+(isShared?'<small class="shared-track-tag">Gemeinsamer Song</small>':"")+'</div><div class="streams">'+(hit?Number(hit.streams).toLocaleString("de-DE"):"–")+'<small>'+(hit&&hit.daily!=null?Number(hit.daily).toLocaleString("de-DE")+" täglich":"")+'</small></div></div>';
+   return '<div class="track'+(isShared?' compare-shared-track':'')+'"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b><button class="track-open" data-track="'+esc(t.id)+'">'+esc(t.name)+'</button></b>'+(guests.length?'<small>feat. '+esc(guests.join(", "))+'</small>':"")+(isShared?'<small class="shared-track-tag">Gemeinsamer Song</small>':"")+'</div><div class="streams">'+(hit?Number(hit.streams).toLocaleString("de-DE"):"–")+'<small>'+(hit?(hit.daily!=null?Number(hit.daily).toLocaleString("de-DE")+" täglich":"Kworb-Wert vorhanden"):"Keine Streamingdaten verfügbar")+'</small></div></div>';
   }).join("")||'<div class="track">Keine Tracklist verfügbar.</div>';
   [...$("trackRows").querySelectorAll("[data-track]")].forEach(btn=>{const t=tracks.find(x=>x.id===btn.dataset.track);if(t)btn.onclick=()=>openTrack({...t,release_date:d.release_date,album:{name:d.name,image:d.image}});});
 
@@ -1376,10 +1376,10 @@ async function openAlbum(a){
    $("albumTotal").textContent=total.toLocaleString("de-DE")+(matched<tracks.length?" · Teil-Summe":"");
    const dates=[...new Set(hitRows.map(x=>x.source.updated).filter(Boolean))];
    $("streamDate").textContent="Kworb-Snapshot · "+(dates.length===1?dates[0]:dates.length>1?"mehrere Datenstände":"Datum nicht angegeben");
-   $("streamNote").textContent=matched+" von "+tracks.length+" Tracks über exakte Spotify-Track-IDs zugeordnet. "+(matched===tracks.length?"Vollständige Zuordnung.":"Die Summe ist ausdrücklich nur eine Teil-Summe.");
+   $("streamNote").textContent=matched+" von "+tracks.length+" Tracks haben exakte Kworb-Streamingdaten. "+(tracks.length-matched)+" Tracks sind in der Tracklist enthalten, für sie liegen aber keine Streamingzahlen vor. "+(matched===tracks.length?"Vollständige Zuordnung.":"Die Album-Summe ist ausdrücklich nur eine Teil-Summe.");
   }else{
    $("streamDate").textContent=hitRows.length?"Kworb-Snapshot":"Keine passenden Kworb-Songdaten";
-   $("streamNote").textContent="Keine Kworb-Zeilen mit identischer Spotify-Track-ID gefunden. Es wird nicht anhand ähnlicher Songtitel geraten.";
+   $("streamNote").textContent="Die vollständige Tracklist wird angezeigt, aber für keinen dieser "+tracks.length+" Tracks liegt derzeit ein exakter Kworb-Streamingwert vor. Es wird kein Wert geschätzt.";
   }
  }catch(e){$("trackRows").innerHTML='<div class="track">Tracklist gerade nicht verfügbar.</div>';$("streamNote").textContent=esc(e.message||"Spotify-Backend nicht erreichbar.");}
 }
