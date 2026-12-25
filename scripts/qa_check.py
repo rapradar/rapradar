@@ -214,7 +214,7 @@ require('song-tournament.js' in sw, "Song Tournament script must be included in 
 
 # AI chat: concise multi-artist comparisons and structured chart rendering.
 for marker in (
-    'two bis vier RAP-RADAR-Künstler',
+    'zwei bis vier RAP-RADAR-Künstler',
     'gruppiertes Balkendiagramm',
     '```chart',
     'echte zeitliche Messpunkte',
