@@ -615,6 +615,36 @@ header .right{flex-wrap:nowrap;gap:8px}
 #artistFeatures .track small{overflow-wrap:anywhere}
 #artistFeatures .feature-collab-album{border-top:1px solid var(--line);padding:10px 2px}
 @media(max-width:680px){#artistFeatures[style*="block"]{grid-template-columns:1fr;gap:10px}#artistFeatures>.section{padding:12px}}
+
+/* RAP RADAR AI – fullscreen, high-contrast chat layout */
+body.rr-ai-open{overflow:hidden;background:#000}
+body.rr-ai-open>.wrap>header{visibility:hidden}
+body.rr-ai-open #aiAnswerPanel{position:fixed;inset:0;z-index:3000;display:flex;flex-direction:column;gap:0;margin:0;padding:calc(env(safe-area-inset-top,0px) + 18px) max(16px,calc((100vw - 820px)/2)) 112px;background:#000;color:#fff;border:0;border-radius:0;box-shadow:none;overflow:hidden}
+body.rr-ai-open #aiAnswerPanel[hidden]{display:none!important}
+body.rr-ai-open .ai-answer-head{flex:0 0 auto;min-height:44px;margin:0 0 12px;color:#fff;font-size:17px;letter-spacing:.01em}
+body.rr-ai-open .ai-answer-head button{color:#fff;font-size:28px}
+body.rr-ai-open #chatLog{flex:1 1 auto;min-height:0;height:auto;max-height:none;overflow-y:auto;overscroll-behavior:contain;padding:12px 0 22px;margin:0;border:0;gap:13px}
+body.rr-ai-open .bubble{max-width:min(88%,720px);padding:13px 17px;border-radius:17px;font-size:16px;line-height:1.55}
+body.rr-ai-open .bubble.bot{align-self:flex-start;background:#171717;color:#fff;border:1px solid #292929;border-bottom-left-radius:5px}
+body.rr-ai-open .bubble.user{align-self:flex-end;background:#176b3a;color:#fff;border:1px solid #25864d;border-bottom-right-radius:5px}
+body.rr-ai-open .bubble.bot code{background:#303030;color:#fff}
+body.rr-ai-open .bubble.bot h3{font-size:18px}
+body.rr-ai-open .bubble.bot table{font-size:14px}
+body.rr-ai-open .chattools{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin:8px 0 0;color:#a7a7a7}
+body.rr-ai-open #chatStatus{font-size:12px;color:#aaa}
+body.rr-ai-open .chat-actions{gap:7px}
+body.rr-ai-open .chat-actions button,body.rr-ai-open .chat-actions select{font-size:12px;padding:8px 10px;background:#171717;color:#eee;border:1px solid #393939;border-radius:9px}
+body.rr-ai-open #mainSearchBox{position:fixed;z-index:3001;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);transform:translateX(-50%);width:min(920px,calc(100vw - 24px));min-height:68px;display:flex;align-items:center;gap:9px;padding:8px 10px 8px 17px;margin:0;background:#252525;border:1px solid #494949;border-radius:28px;box-shadow:0 8px 30px #0009}
+body.rr-ai-open #mainSearchBox .search-glyph{display:none}
+body.rr-ai-open #search{min-height:42px;max-height:120px;padding:10px 2px;color:#fff;font-size:16px;line-height:1.4;background:transparent}
+body.rr-ai-open #search::placeholder{color:#aaa}
+body.rr-ai-open #mainSearchBox #aiModeToggle{width:46px;height:46px;min-width:46px;display:grid;place-items:center;padding:0;border-radius:50%;background:#176b3a;color:#fff}
+body.rr-ai-open #aiModeToggle svg,body.rr-ai-open #aiVoiceToggle svg{width:23px;height:23px;display:block}
+body.rr-ai-open #mainSearchBox #aiVoiceToggle{width:42px;height:46px;display:grid;place-items:center;padding:0;border:0;background:transparent;color:#fff}
+body.rr-ai-open #mainSearchBox #searchClose{font-size:24px;color:#ddd;padding:4px 7px}
+body.rr-ai-open #mainSearchBox #aiVoiceToggle[hidden],body.rr-ai-open #mainSearchBox #searchClose[hidden]{display:none}
+@media(min-width:700px){body.rr-ai-open #aiAnswerPanel{padding-top:28px}body.rr-ai-open #chatLog{padding-left:12px;padding-right:12px}}
+@media(max-width:420px){body.rr-ai-open .bubble{max-width:94%;font-size:16px;padding:12px 14px}body.rr-ai-open #mainSearchBox{min-height:64px}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -2422,23 +2452,33 @@ async function runCatalogSearch(raw){
  renderSearchResults(data);
 }
 let aiMode=false;
-function setAIMode(enabled){aiMode=enabled;$("aiModeToggle").textContent=enabled?"Senden ↑":"KI fragen";$("search").placeholder=enabled?"Frag RAP RADAR AI …":"Artist, Song oder Album suchen …";$("searchClose").hidden=!enabled;$("aiVoiceToggle").hidden=!enabled;$("searchResults").hidden=true;$("mainSearchBox").classList.toggle("ai-active",enabled);if(enabled){$("aiAnswerPanel").hidden=false;}else{$("aiAnswerPanel").hidden=true;$("search").value="";}$("search").focus();}
+function setAIMode(enabled){aiMode=enabled;document.body.classList.toggle("rr-ai-open",enabled);$("aiModeToggle").innerHTML=enabled?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>':"KI fragen";$("aiModeToggle").setAttribute("aria-label",enabled?"Nachricht senden":"RAP RADAR AI öffnen");$("search").placeholder=enabled?"Frag RAP RADAR AI …":"Artist, Song oder Album suchen …";$("searchClose").hidden=!enabled;$("aiVoiceToggle").hidden=!enabled;$("searchResults").hidden=true;$("mainSearchBox").classList.toggle("ai-active",enabled);if(enabled){$("aiAnswerPanel").hidden=false;}else{$("aiAnswerPanel").hidden=true;$("search").value="";if(rrRecognitionActive&&rrRecognition){rrRecognitionActive=false;try{rrRecognition.stop();}catch(_){}}}$("search").focus();}
 $("aiModeToggle").onclick=()=>{if(aiMode)sendChat();else setAIMode(true);};
 $("searchClose").onclick=()=>setAIMode(false);$("closeAI").onclick=()=>setAIMode(false);
 $("savedChatSelect").onchange=e=>{if(e.target.value)rrRestoreChat(e.target.value);};
 $("saveChat").onclick=()=>{rrPersistChat(true);$("chatStatus").textContent="Chat auf diesem Gerät gespeichert.";};
 $("renameChat").onclick=()=>rrRenameActiveChat();
 $("newChat").onclick=()=>rrStartNewChat();
-let rrRecognition=null;
+let rrRecognition=null,rrRecognitionActive=false,rrRecognitionRestart=null;
+const rrMicIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2.5" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
+const rrStopIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>';
+$("aiVoiceToggle").innerHTML=rrMicIcon;
 $("aiVoiceToggle").onclick=()=>{
  const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!Speech){$("chatStatus").textContent="Spracheingabe wird von diesem Browser nicht unterstützt.";return;}
- if(rrRecognition){try{rrRecognition.stop();}catch(_){}rrRecognition=null;$("aiVoiceToggle").textContent="🎙";return;}
- rrRecognition=new Speech();rrRecognition.lang="de-DE";rrRecognition.interimResults=true;rrRecognition.continuous=false;
- rrRecognition.onresult=event=>{let finalText="",interim="";for(let i=event.resultIndex;i<event.results.length;i++){const part=event.results[i][0].transcript;if(event.results[i].isFinal)finalText+=part;else interim+=part;}if(finalText){const input=$("search");input.value=(input.value+" "+finalText).trim();input.dispatchEvent(new Event("input"));}$("chatStatus").textContent=interim?"Erkannt: "+interim:"Spracheingabe erkannt.";};
- rrRecognition.onerror=()=>{$("chatStatus").textContent="Spracheingabe konnte nicht gestartet werden.";rrRecognition=null;$("aiVoiceToggle").textContent="🎙";};
- rrRecognition.onend=()=>{rrRecognition=null;$("aiVoiceToggle").textContent="🎙";};
- try{rrRecognition.start();$("aiVoiceToggle").textContent="■";$("chatStatus").textContent="Ich höre zu …";}catch(_){rrRecognition=null;$("chatStatus").textContent="Spracheingabe konnte nicht gestartet werden.";}
+ if(rrRecognitionActive){rrRecognitionActive=false;if(rrRecognitionRestart)clearTimeout(rrRecognitionRestart);try{rrRecognition?.stop();}catch(_){}$("aiVoiceToggle").innerHTML=rrMicIcon;$("aiVoiceToggle").setAttribute("aria-label","Spracheingabe starten");$("chatStatus").textContent="Spracheingabe gestoppt.";return;}
+ rrRecognitionActive=true;
+ const startRecognition=()=>{
+  if(!rrRecognitionActive)return;
+  try{
+   rrRecognition=new Speech();rrRecognition.lang="de-DE";rrRecognition.interimResults=true;rrRecognition.continuous=true;
+   rrRecognition.onresult=event=>{let finalText="",interim="";for(let i=event.resultIndex;i<event.results.length;i++){const part=event.results[i][0].transcript;if(event.results[i].isFinal)finalText+=part;else interim+=part;}if(finalText){const input=$("search");input.value=(input.value+" "+finalText).trim();input.dispatchEvent(new Event("input"));}$("chatStatus").textContent=interim?"Erkannt: "+interim:"Spracheingabe läuft …";};
+   rrRecognition.onerror=event=>{if(event.error==="not-allowed"||event.error==="service-not-allowed"){rrRecognitionActive=false;$("aiVoiceToggle").innerHTML=rrMicIcon;$("chatStatus").textContent="Mikrofonzugriff wurde nicht erlaubt."; } };
+   rrRecognition.onend=()=>{if(rrRecognitionActive){rrRecognitionRestart=setTimeout(startRecognition,180);}else{rrRecognition=null;$("aiVoiceToggle").innerHTML=rrMicIcon;}};
+   rrRecognition.start();$("aiVoiceToggle").innerHTML=rrStopIcon;$("aiVoiceToggle").setAttribute("aria-label","Spracheingabe stoppen");$("chatStatus").textContent="Ich höre zu · zum Stoppen erneut tippen.";
+  }catch(_){if(rrRecognitionActive){rrRecognitionRestart=setTimeout(startRecognition,350);}}
+ };
+ startRecognition();
 };
 $("search").addEventListener("input",()=>{$("searchResults").hidden=true;const el=$("search");el.style.height="auto";el.style.height=Math.min(el.scrollHeight,120)+"px";});
 $("search").addEventListener("keydown",async e=>{if(e.key!=="Enter"||e.shiftKey)return;e.preventDefault();const q=e.target.value.trim();if(!q)return;if(aiMode){sendChat();return;}const normalized=norm(q),artist=ARTISTS.find(x=>norm(x)===normalized);if(artist){$("searchResults").hidden=true;openArtist(artist);return;}try{await runCatalogSearch(q);}catch(error){$("searchResults").hidden=false;$("searchResults").innerHTML='<div class="search-results-head">'+esc(error.message||"Suche gerade nicht verfügbar.")+'</div>';}});
