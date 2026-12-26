@@ -92,3 +92,12 @@ assert.ok(tournament.includes("stCustomSlots.filter(Boolean)") && html.includes(
 assert.ok(html.includes("#songTournamentPlay .st-progress-card *") && html.includes("#songTournamentPlay .st-bracket-match>div"), "Progress and bracket labels must have readable contrast");
 assert.ok(html.includes("#songTournamentSetup .game-panel-head p") && html.includes("background:#111!important;color:#fff!important"), "Song Battle description must be white on black");
 console.log("Song Battle available tournament sizes and artist counts: PASS");
+
+// AI chat: exact artist-token matching, multi-pair collaboration checks and validated charts.
+assert.ok(html.includes('function rrArtistNamesInQuestion(question)') && html.includes('tokens.every((token,index)=>q[start+index]===token)'), 'AI artist detection must match complete name tokens, not arbitrary substrings');
+assert.ok(html.includes('unique.length>=2&&unique.length<=4') && html.includes('for(let i=0;i<artists.length;i++)for(let j=i+1;j<artists.length;j++)'), 'AI collaboration questions must support every pair among two to four artists');
+assert.ok(html.includes('series.some(s=>!Array.isArray(s.values)||s.values.length!==labels.length') && html.includes('series.length!==1||series[0].values.some(v=>Number(v)<0)'), 'AI charts must reject malformed series and invalid pie values');
+assert.ok(html.includes('if(type==="line"&&labels.length<2)') && html.includes('const all=series.flatMap(s=>(s.values||[]).map(Number)),min=Math.min(0,...all)'), 'AI line charts need multiple data points and charts must scale negative values correctly');
+assert.ok(html.includes('if(/release|erschein|drop|kommt|neu|kalender|veröffentlich|release date/i.test(q))'), 'AI should not fetch the release calendar for unrelated questions');
+assert.ok(worker.includes('Begrenze Künstlervergleiche auf maximal vier Künstler') && worker.includes('ersetze ihn nicht durch Schätzungen'), 'AI must cap comparisons at four artists and disclose missing data');
+console.log('AI artist matching, multi-artist collaboration, chart validation and latency guards: PASS');
