@@ -102,5 +102,7 @@ assert.ok(html.includes('if(/release|erschein|drop|kommt|neu|kalender|veröffent
 assert.ok(worker.includes('Begrenze Künstlervergleiche auf maximal vier Künstler') && worker.includes('ersetze ihn nicht durch Schätzungen'), 'AI must cap comparisons at four artists and disclose missing data');
 console.log('AI artist matching, multi-artist collaboration, chart validation and latency guards: PASS');
 
-assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])') && !html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)])'), 'Higher or Lower must paint cards immediately and preload covers without blocking round transitions');
-console.log('Higher or Lower non-blocking cover preload: PASS');
+assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])'), 'Higher or Lower must preload both covers before painting a round');
+assert.ok(html.includes('translate("+shiftX+"px,"+shiftY+"px)') && html.includes('if(hlMode==="single")await hlEnrichItem(hlRight)'), 'Higher or Lower must move the complete right card left and preload the next cover before transition');
+assert.ok(html.includes('if(!candidates.length)return null;'), 'Higher or Lower must not replace the carried song with an unrelated queued pair');
+console.log('Higher or Lower atomic card transition and cover preload: PASS');
