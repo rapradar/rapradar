@@ -2478,6 +2478,9 @@ function addBubble(role,text){
     while(lineIndex<lines.length&&!/^\x60\x60\x60\s*$/.test(lines[lineIndex])){raw+=lines[lineIndex]+"\n";lineIndex++;}
     try{
      const spec=JSON.parse(raw),type=String(spec.type||"bar").toLowerCase(),labels=Array.isArray(spec.labels)?spec.labels:[],series=Array.isArray(spec.series)?spec.series:[];
+     if(!["bar","line","pie"].includes(type)||!labels.length||labels.length>(type==="pie"?6:18)||!series.length||series.length>4||series.some(s=>!Array.isArray(s.values)||s.values.length!==labels.length||s.values.some(v=>!Number.isFinite(Number(v)))))throw new Error("Ungültige Diagrammdaten");
+     if(type==="pie"&&(series.length!==1||series[0].values.some(v=>Number(v)<0)))throw new Error("Ein Kreisdiagramm benötigt genau eine Reihe mit nichtnegativen Werten");
+     if(type==="line"&&labels.length<2)throw new Error("Ein Liniendiagramm benötigt mindestens zwei Zeitpunkte");
      const wrap=document.createElement("section");wrap.className="rr-ai-chart";
      const heading=document.createElement("h3");heading.textContent=String(spec.title||"RAP-RADAR-Diagramm");wrap.appendChild(heading);
      const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 720 320");svg.setAttribute("role","img");svg.setAttribute("aria-label",String(spec.title||"Diagramm"));svg.setAttribute("preserveAspectRatio","xMidYMid meet");
@@ -2488,13 +2491,13 @@ function addBubble(role,text){
       if(sum>0)vals.forEach((v,i)=>{const next=angle+v/sum*Math.PI*2,x1=160+105*Math.cos(angle),y1=150+105*Math.sin(angle),x2=160+105*Math.cos(next),y2=150+105*Math.sin(next),large=next-angle>Math.PI?1:0;node("path",{d:"M 160 150 L "+x1+" "+y1+" A 105 105 0 "+large+" 1 "+x2+" "+y2+" Z",fill:colors[i%colors.length],stroke:"#20231f","stroke-width":2});angle=next;});
       labels.forEach((label,i)=>{node("rect",{x:330,y:65+i*38,width:13,height:13,rx:3,fill:colors[i%colors.length]});node("text",{x:353,y:77+i*38,fill:"currentColor","font-size":15},svg).textContent=String(label)+" · "+(vals[i]??0);});
      }else{
-      const all=series.flatMap(s=>(s.values||[]).map(v=>Number(v)||0)),max=Math.max(1,...all),base=260,left=54,top=30,plotW=630,plotH=220;
-      for(let tick=0;tick<=4;tick++){const y=base-tick*plotH/4;node("line",{x1:left,y1:y,x2:left+plotW,y2:y,stroke:"currentColor","stroke-opacity":.13});node("text",{x:44,y:y+4,"text-anchor":"end",fill:"currentColor","font-size":11}).textContent=Math.round(max*tick/4).toLocaleString("de-DE");}
+      const all=series.flatMap(s=>(s.values||[]).map(Number)),min=Math.min(0,...all),max=Math.max(1,...all),range=Math.max(1,max-min),left=54,top=30,plotW=630,plotH=220,base=top+plotH-(0-min)/range*plotH;
+      for(let tick=0;tick<=4;tick++){const value=min+range*tick/4,y=top+plotH-(value-min)/range*plotH;node("line",{x1:left,y1:y,x2:left+plotW,y2:y,stroke:"currentColor","stroke-opacity":.13});node("text",{x:44,y:y+4,"text-anchor":"end",fill:"currentColor","font-size":11}).textContent=Math.round(value).toLocaleString("de-DE");}
       if(type==="line"){
-       series.forEach((s,si)=>{const vals=s.values||[],pts=vals.map((v,i)=>[left+(labels.length<=1?plotW/2:i*plotW/(labels.length-1)),base-(Number(v)||0)/max*plotH]);if(pts.length>1)node("polyline",{points:pts.map(p=>p.join(",")).join(" "),fill:"none",stroke:colors[si%colors.length],"stroke-width":3,"stroke-linecap":"round","stroke-linejoin":"round"});pts.forEach(p=>node("circle",{cx:p[0],cy:p[1],r:4,fill:colors[si%colors.length]}));});
+       series.forEach((s,si)=>{const vals=s.values||[],pts=vals.map((v,i)=>[left+(labels.length<=1?plotW/2:i*plotW/(labels.length-1)),top+plotH-(Number(v)-min)/range*plotH]);if(pts.length>1)node("polyline",{points:pts.map(p=>p.join(",")).join(" "),fill:"none",stroke:colors[si%colors.length],"stroke-width":3,"stroke-linecap":"round","stroke-linejoin":"round"});pts.forEach(p=>node("circle",{cx:p[0],cy:p[1],r:4,fill:colors[si%colors.length]}));});
       }else{
        const groups=Math.max(1,labels.length),groupW=plotW/groups,barW=Math.min(34,groupW/(series.length+1));
-       series.forEach((s,si)=>(s.values||[]).forEach((v,i)=>{const x=left+i*groupW+groupW/2+(si-(series.length-1)/2)*barW-barW/2,height=Math.max(0,(Number(v)||0)/max*plotH);node("rect",{x,y:base-height,width:barW-3,height,rx:4,fill:colors[si%colors.length]});}));
+       series.forEach((s,si)=>(s.values||[]).forEach((v,i)=>{const x=left+i*groupW+groupW/2+(si-(series.length-1)/2)*barW-barW/2,valueY=top+plotH-(Number(v)-min)/range*plotH,y=Math.min(base,valueY),height=Math.abs(base-valueY);node("rect",{x,y,width:Math.max(1,barW-3),height,rx:4,fill:colors[si%colors.length]});}));
       }
       labels.forEach((label,i)=>node("text",{x:left+(labels.length<=1?plotW/2:i*plotW/(labels.length-1)),y:282,"text-anchor":"middle",fill:"currentColor","font-size":11}).textContent=String(label).slice(0,18));
       series.forEach((s,si)=>{node("rect",{x:65+si*170,y:300,width:10,height:10,rx:2,fill:colors[si%colors.length]});node("text",{x:81+si*170,y:309,fill:"currentColor","font-size":11}).textContent=String(s.name||"Reihe "+(si+1));});
