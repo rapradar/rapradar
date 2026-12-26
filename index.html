@@ -1770,12 +1770,13 @@ function hlNextRight(){
   let candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!recent.has(String(item.id))&&!played.has(hlPairKey(carried,item)));
   if(!candidates.length)candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
   if(!candidates.length)candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
-  if(!candidates.length)return null;
-  const opponent=candidates[Math.floor(Math.random()*candidates.length)],key=hlPairKey(carried,opponent);
-  // A prebuilt pair may already reserve this exact duel; remove it from the queue.
-  const queuedIndex=hlPreparedQueue.findIndex(pair=>hlPairKey(pair[0],pair[1])===key);
-  if(queuedIndex>=0)hlPreparedQueue.splice(queuedIndex,1);
-  chosen=[carried,opponent,key];
+  if(candidates.length){
+   const opponent=candidates[Math.floor(Math.random()*candidates.length)],key=hlPairKey(carried,opponent);
+   // A prebuilt pair may already reserve this exact duel; remove it from the queue.
+   const queuedIndex=hlPreparedQueue.findIndex(pair=>hlPairKey(pair[0],pair[1])===key);
+   if(queuedIndex>=0)hlPreparedQueue.splice(queuedIndex,1);
+   chosen=[carried,opponent,key];
+  }
  }
  if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();
  if(!chosen)return null;
@@ -2093,15 +2094,22 @@ function hlFinish(correctAnswer){
  $("higherLowerPlay").classList.add("game-lost");
 }
 let hlGuessInProgress=false;
-async function hlAnimateAdvance(){
+async function hlAnimateAdvance(carryRightToLeft=true){
  const left=$("gameLeftCard"),right=$("gameRightCard");
  if(!left||!right||!right.animate)return;
  const leftRect=left.getBoundingClientRect(),rightRect=right.getBoundingClientRect();
- const shiftX=leftRect.left-rightRect.left,shiftY=leftRect.top-rightRect.top;
- left.style.willChange="opacity,transform";right.style.willChange="transform";
- // The complete right card (cover, title, artist and stream value) travels together into the left slot.
- const a=left.animate([{transform:"translateX(0)",opacity:1},{transform:"translateX(-12px)",opacity:0}],{duration:250,easing:"cubic-bezier(.2,.75,.25,1)"});
- const b=right.animate([{transform:"translate(0,0) scale(1)"},{transform:"translate("+shiftX+"px,"+shiftY+"px) scale("+Math.min(.98,leftRect.width/rightRect.width)+")"}],{duration:300,easing:"cubic-bezier(.2,.75,.25,1)"});
+ left.style.willChange="opacity,transform";right.style.willChange="opacity,transform";
+ let a,b;
+ if(carryRightToLeft){
+  const shiftX=leftRect.left-rightRect.left,shiftY=leftRect.top-rightRect.top;
+  // The complete right card (cover, title, artist and stream value) travels together into the left slot.
+  a=left.animate([{transform:"translateX(0)",opacity:1},{transform:"translateX(-12px)",opacity:0}],{duration:250,easing:"cubic-bezier(.2,.75,.25,1)"});
+  b=right.animate([{transform:"translate(0,0) scale(1)"},{transform:"translate("+shiftX+"px,"+shiftY+"px) scale("+Math.min(.98,leftRect.width/rightRect.width)+")"}],{duration:300,easing:"cubic-bezier(.2,.75,.25,1)"});
+ }else{
+  // If the carried song has no unused opponent left, change both cards together without mixing metadata.
+  a=left.animate([{opacity:1},{opacity:0}],{duration:180,easing:"ease-out"});
+  b=right.animate([{opacity:1},{opacity:0}],{duration:180,easing:"ease-out"});
+ }
  await Promise.all([a.finished.catch(()=>{}),b.finished.catch(()=>{})]);
  left.style.willChange="";right.style.willChange="";
 }
@@ -2114,9 +2122,9 @@ async function hlGuess(guess){
  if(guess!==correct){hlScreenFeedback(false);hlFinish(correct);return;}
  hlScreenFeedback(true);
  hlStreak++;hlScore++;hlUpdateBest();
+ const previousRightId=String(hlRight.id);
  hlIndex++;
  if(!hlNextRight()){
-  await hlAnimateAdvance();
   hlOver=true;hlSaveBest();$("gameResult").hidden=false;
   const stats=hlRotationStats();
   if(hlMode==="album"){
@@ -2127,9 +2135,9 @@ async function hlGuess(guess){
   }
   $("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;
  }
- // Resolve the next cover while the old pair is still intact; then move the complete right card left.
- if(hlMode==="single")await hlEnrichItem(hlRight);
- await hlAnimateAdvance();
+ // Resolve the next pair's covers while the old pair is still intact.
+ if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)]);
+ await hlAnimateAdvance(hlMode!=="single"||String(hlLeft.id)===previousRightId);
  await hlShowPair();
  }finally{
   hlGuessInProgress=false;
