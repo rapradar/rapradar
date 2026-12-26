@@ -2563,6 +2563,7 @@ async function answerCollaborationQuestion(question){
    try{results[index]=await api(url);}catch(error){results[index]={error:error.message||"Suche fehlgeschlagen",tracks:[],found_count:0,search_results_checked:0};}
   }
  }));
+ const kworbByTrackId=new Map();for(const [artist,source] of Object.entries(KWORB_STREAMS)){for(const song of source.songs||[]){const id=String(song.url||song.spotify_url||"").match(/track\/([A-Za-z0-9]+)/)?.[1];if(id&&!kworbByTrackId.has(id))kworbByTrackId.set(id,{artist,source,song});}}
  let answer="**Gemeinsame Songs: "+artists.join(" × ")+"**\n\n";
  for(let i=0;i<pairs.length;i++){
   const [artist1,artist2]=pairs[i],data=results[i]||{},tracks=Array.isArray(data.tracks)?data.tracks:[];
@@ -2573,8 +2574,8 @@ async function answerCollaborationQuestion(question){
    answer+=tracks.slice(0,12).map((track,index)=>{
     let line="  "+(index+1)+". ["+track.name+"](rapradar-track:"+track.id+")";
     if(track.release_date)line+=" · "+track.release_date;
-    const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
-    if(hit)line+=" · "+Number(hit.match.streams).toLocaleString("de-DE")+" Streams (Kworb, "+(hit.source.updated||"Datenstand unbekannt")+")";
+    const hit=kworbByTrackId.get(String(track.id));
+    if(hit&&Number.isFinite(Number(hit.song.streams)))line+=" · "+Number(hit.song.streams).toLocaleString("de-DE")+" Streams (Kworb, "+(hit.source.updated||"Datenstand unbekannt")+")";
     return line;
    }).join("\n")+"\n";
   }else if(!data.error)answer+="  Keine gemeinsamen Songs in den geprüften Ergebnissen gefunden.\n";
@@ -2624,7 +2625,7 @@ async function sendChat(){
    }));
   }
   const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
-  let releaseCalendar=null;try{releaseCalendar=await api("/api/releases");}catch(_){}
+  let releaseCalendar=null;if(/release|erschein|drop|kommt|neu|kalender|veröffentlich|release date/i.test(q)){try{releaseCalendar=await api("/api/releases");}catch(_){}}
   const gameStats={higherLowerSingles:Number(localStorage.getItem("rr-higher-lower-best-v2:single")||0),higherLowerAlbums:Number(localStorage.getItem("rr-higher-lower-best-v2:album")||0),releaseOrder:Number(localStorage.getItem("rr-release-order-best")||0),tracklistDetective:Number(localStorage.getItem("rr-tracklist-best")||0)};
   const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles,gameStats,releaseCalendar};
   const localCommand=rrHandleLocalAssistantCommand(q);
