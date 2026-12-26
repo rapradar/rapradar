@@ -50,5 +50,9 @@ jobs:
               config = tomllib.load(f)
           crons = config.get("triggers", {}).get("crons", [])
           assert len(crons) == 4, crons
-          print("Wrangler TOML OK:", crons)
+          model = config.get("vars", {}).get("WORKERS_AI_MODEL")
+          assert model == "@cf/google/gemma-4-26b-a4b-it", model
+          worker = Path("worker/src/index.js").read_text(encoding="utf-8")
+          assert "env.WORKERS_AI_MODEL ||" in worker
+          print("Wrangler TOML and Workers AI model configuration OK:", crons, model)
           PY
