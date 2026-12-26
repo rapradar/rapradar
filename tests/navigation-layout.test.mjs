@@ -101,3 +101,6 @@ assert.ok(html.includes('if(type==="line"&&labels.length<2)') && html.includes('
 assert.ok(html.includes('if(/release|erschein|drop|kommt|neu|kalender|veröffentlich|release date/i.test(q))'), 'AI should not fetch the release calendar for unrelated questions');
 assert.ok(worker.includes('Begrenze Künstlervergleiche auf maximal vier Künstler') && worker.includes('ersetze ihn nicht durch Schätzungen'), 'AI must cap comparisons at four artists and disclose missing data');
 console.log('AI artist matching, multi-artist collaboration, chart validation and latency guards: PASS');
+
+assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])') && !html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)])'), 'Higher or Lower must paint cards immediately and preload covers without blocking round transitions');
+console.log('Higher or Lower non-blocking cover preload: PASS');
