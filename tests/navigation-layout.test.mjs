@@ -104,5 +104,11 @@ console.log('AI artist matching, multi-artist collaboration, chart validation an
 
 assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])'), 'Higher or Lower must preload both covers before painting a round');
 assert.ok(html.includes('translate("+shiftX+"px,"+shiftY+"px)') && html.includes('if(hlMode==="single")await hlEnrichItem(hlRight)'), 'Higher or Lower must move the complete right card left and preload the next cover before transition');
-assert.ok(html.includes('if(!candidates.length)return null;'), 'Higher or Lower must not replace the carried song with an unrelated queued pair');
+assert.ok(html.includes('if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();') && html.includes('hlAnimateAdvance(hlMode!=="single"||String(hlLeft.id)===previousRightId)'), 'Higher or Lower must use a clean paired fallback when the carried song has no unused opponent');
 console.log('Higher or Lower atomic card transition and cover preload: PASS');
+
+// Full-screen AI chat, green user messages and explicit voice stop control.
+assert.ok(html.includes('body.rr-ai-open #aiAnswerPanel{position:fixed;inset:0') && html.includes('background:#000;color:#fff'), 'AI chat must open as a full-screen black, white-text view');
+assert.ok(html.includes('background:#176b3a;color:#fff') && html.includes('rrMicIcon') && html.includes('rrRecognitionActive'), 'AI user messages must be green and voice input must use a tappable microphone/stop control');
+assert.ok(html.includes('aria-label', html.indexOf('const rrMicIcon')) && html.includes('Zum Stoppen erneut tippen') || html.includes('zum Stoppen erneut tippen'), 'voice input must remain active until the user taps stop');
+console.log('Fullscreen AI chat and voice controls: PASS');
