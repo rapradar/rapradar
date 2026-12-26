@@ -2532,7 +2532,7 @@ function addBubble(role,text){
 
 function normalizeArtistForSearch(value){return String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");}
 function rrArtistNamesInQuestion(question){
- const words=value=>String(value||"").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(/\\s+/).filter(Boolean);
+ const words=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(/\s+/).filter(Boolean);
  const q=words(question),found=[];
  for(const name of ARTISTS){
   const tokens=words(name);if(!tokens.length)continue;
@@ -2546,7 +2546,7 @@ function collaborationArtistsFromQuestion(question){
  return unique.length>=2&&unique.length<=4?unique:null;
 }
 async function answerCollaborationQuestion(question){
- if(!/(gemeinsam|zusammen|miteinander|collab|feature|feat\\.?)/i.test(question))return null;
+ if(!/(gemeinsam|zusammen|miteinander|collab|feature|feat\.?)/i.test(question))return null;
  const artists=collaborationArtistsFromQuestion(question);if(!artists)return null;
  const pairs=[];
  for(let i=0;i<artists.length;i++)for(let j=i+1;j<artists.length;j++)pairs.push([artists[i],artists[j]]);
@@ -2570,7 +2570,7 @@ async function answerCollaborationQuestion(question){
    answer+=tracks.slice(0,12).map((track,index)=>{
     let line="  "+(index+1)+". ["+track.name+"](rapradar-track:"+track.id+")";
     if(track.release_date)line+=" · "+track.release_date;
-    const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
+    const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
     if(hit)line+=" · "+Number(hit.match.streams).toLocaleString("de-DE")+" Streams (Kworb, "+(hit.source.updated||"Datenstand unbekannt")+")";
     return line;
    }).join("\n")+"\n";
