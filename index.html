@@ -2114,9 +2114,9 @@ async function hlGuess(guess){
  if(guess!==correct){hlScreenFeedback(false);hlFinish(correct);return;}
  hlScreenFeedback(true);
  hlStreak++;hlScore++;hlUpdateBest();
- await hlAnimateAdvance();
  hlIndex++;
  if(!hlNextRight()){
+  await hlAnimateAdvance();
   hlOver=true;hlSaveBest();$("gameResult").hidden=false;
   const stats=hlRotationStats();
   if(hlMode==="album"){
@@ -2127,6 +2127,9 @@ async function hlGuess(guess){
   }
   $("guessHigher").disabled=true;$("guessLower").disabled=true;$("restartHigherLower").hidden=false;$("changeGameSetup").hidden=false;return;
  }
+ // Resolve the next cover while the old pair is still intact; then move the complete right card left.
+ if(hlMode==="single")await hlEnrichItem(hlRight);
+ await hlAnimateAdvance();
  await hlShowPair();
  }finally{
   hlGuessInProgress=false;
