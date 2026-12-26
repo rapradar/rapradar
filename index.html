@@ -645,6 +645,19 @@ body.rr-ai-open #mainSearchBox #searchClose{font-size:24px;color:#ddd;padding:4p
 body.rr-ai-open #mainSearchBox #aiVoiceToggle[hidden],body.rr-ai-open #mainSearchBox #searchClose[hidden]{display:none}
 @media(min-width:700px){body.rr-ai-open #aiAnswerPanel{padding-top:28px}body.rr-ai-open #chatLog{padding-left:12px;padding-right:12px}}
 @media(max-width:420px){body.rr-ai-open .bubble{max-width:94%;font-size:16px;padding:12px 14px}body.rr-ai-open #mainSearchBox{min-height:64px}}
+
+/* Compact release calendar and focused release detail. */
+.release-tiles{display:grid;gap:6px;min-width:0}
+.release-detail-trigger{width:100%;text-align:left;cursor:pointer;padding:9px 11px;display:flex;flex-direction:column;gap:4px}
+.release-detail-trigger .release-kind{font-size:12px;font-weight:700}
+.release-detail-trigger small{font-size:10px;color:var(--muted)}
+.release-detail-panel{position:relative;margin:14px 0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel,#fffefa);color:var(--ink)}
+.release-detail-panel h2{font-size:19px;margin:7px 34px 14px 0}
+.release-detail-panel p{font-size:12px;margin:7px 0}
+.release-detail-panel h3{font-size:11px;letter-spacing:.12em;margin:16px 0 7px}
+.release-detail-close{position:absolute;right:10px;top:10px;border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--ink);font-size:22px;width:32px;height:32px}
+.release-art-placeholder{height:110px;margin:13px 0;border-radius:10px;background:radial-gradient(ellipse at 70% 30%,#42463f 0,#20231f 38%,#10110f 100%);position:relative;overflow:hidden}
+.release-art-placeholder:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 35%,rgba(255,255,255,.07) 36%,transparent 65%)}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -1010,6 +1023,16 @@ async function loadArtistDirectory(force=false){
 let liveCalendarReleases=[];
 function calendarDate(value){const m=String(value||"").match(/^(\d{4})-(\d{2})-(\d{2})$/);return m?new Date(Number(m[1]),Number(m[2])-1,Number(m[3])):null;}
 function calendarSourceLink(item){return item.sourceUrl||item.source_url||"";}
+function isCalendarConfirmed(item){return /^(bestätigt|confirmed)$/i.test(String(item.status||"").trim())||item.confirmed===true;}
+function openCalendarRelease(item){
+ const host=$("releaseCalendar");if(!host||!item)return;
+ const existing=$("releaseDetailPanel");if(existing)existing.remove();
+ const source=calendarSourceLink(item),date=calendarDate(item.date);
+ const dateLabel=date?date.toLocaleDateString("de-DE",{day:"2-digit",month:"long",year:"numeric"}):item.date||"Unbekannt";
+ const panel=document.createElement("section");panel.id="releaseDetailPanel";panel.className="release-detail-panel";
+ panel.innerHTML='<button type="button" class="release-detail-close" aria-label="Schließen">×</button><div class="sub">RELEASE-DETAILS</div><h2>'+esc(item.artist||"Artist")+' – '+esc(item.title||"Unbekannter Titel")+'</h2><p><b>Typ:</b> '+esc(item.type||"Release")+'</p><p><b>Veröffentlichung:</b> '+esc(dateLabel)+'</p><p><b>Status:</b> '+(isCalendarConfirmed(item)?"Bestätigt":"Nicht bestätigt")+'</p>'+(item.albumPromo?'<p><b>Album-Zusammenhang:</b> '+esc(item.albumPromo)+'</p>':"")+(item.features?'<p><b>Features:</b> '+esc(Array.isArray(item.features)?item.features.join(", "):item.features)+'</p>':"")+'<div class="release-art-placeholder" aria-label="Artwork noch nicht hinterlegt"></div><h3>QUELLEN</h3>'+(source?'<p><a href="'+esc(source)+'" target="_blank" rel="noopener">'+esc(item.source||"Quelle öffnen")+' ↗</a></p>':'<p>Für diesen Eintrag ist noch kein direkter Quellenlink hinterlegt.</p>')+'<small>Quellen-Veröffentlichungsdatum: '+esc(item.sourcePublishedAt||item.sourceDate||"Nicht hinterlegt")+'</small>';
+ host.prepend(panel);panel.querySelector(".release-detail-close").addEventListener("click",()=>panel.remove());panel.scrollIntoView({behavior:"smooth",block:"start"});
+}
 function renderReleaseCalendar(){
  const host=$("releaseCalendar");if(!host)return;
  const now=new Date(),startYear=now.getFullYear(),endYear=startYear+1;
@@ -1034,14 +1057,18 @@ function renderReleaseCalendar(){
     const d=calendarDate(date),items=monthItems.filter(x=>x.date===date);
     const weekday=d.toLocaleDateString("de-DE",{weekday:"short"});
     html+='<div class="calendar-date-row"><div class="calendar-date '+(d.getDay()===5?"friday":"")+'">'+weekday+' · '+d.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})+'</div>';
-    if(items.length){html+='<div class="calendar-tiles">'+items.map(x=>'<article class="release-tile"><span class="release-kind">'+esc(x.type||"Release")+'</span><b>'+esc(x.title)+'</b><small>'+esc(x.artist)+' · '+esc(x.status||"Angekündigt")+'</small>'+(calendarSourceLink(x)?'<a href="'+esc(calendarSourceLink(x))+'" target="_blank" rel="noopener">Quelle ↗</a>':'<small>'+esc(x.source||"Quelle nicht hinterlegt")+'</small>')+'</article>').join("")+'</div>';}
-    else html+='<div class="calendar-empty">Noch kein bestätigter Release eingetragen</div>';
+    if(items.length){html+='<div class="calendar-tiles">'+items.map((x,index)=>'<button type="button" class="release-tile release-detail-trigger" data-release-date="'+esc(x.date)+'" data-release-index="'+index+'" data-release-artist="'+esc(x.artist)+'" data-release-title="'+esc(x.title)+'"><span class="release-kind">'+esc(x.artist)+' · '+esc(x.title)+'</span><small>'+esc(x.type||"Release")+' · '+(isCalendarConfirmed(x)?"Bestätigt":"Nicht bestätigt")+'</small></button>').join("")+'</div>';}
+    else html+='<div class="calendar-empty">Noch nichts angekündigt</div>';
     html+='</div>';
    }
    html+='</div></details>';
   }
  }
  host.innerHTML=html;
+ host.querySelectorAll(".release-detail-trigger").forEach(button=>button.addEventListener("click",()=>{
+  const item=unique.find(x=>x.date===button.dataset.releaseDate&&norm(x.artist)===norm(button.dataset.releaseArtist)&&norm(x.title)===norm(button.dataset.releaseTitle));
+  openCalendarRelease(item);
+ }));
 }
 async function loadReleaseCalendar(){
  const status=$("releaseCalendarStatus");
