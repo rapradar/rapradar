@@ -1593,7 +1593,7 @@ $("backAlbum").onclick=()=>rrGoBack(albumReturn||"home");$("backTrack").onclick=
 
 /* Higher or Lower — stream figures are only used when an exact Kworb Spotify track ID is available. */
 let hlMode="single",hlSelected=[],hlPool=[],hlAllSongs=[],hlPairs=[],hlLeft=null,hlRight=null,hlStreak=0,hlBest=0,hlScore=0,hlOver=false,hlIndex=0,hlAlbumAudit=[],hlSongAudit={rows:0,unique:0,excluded:0,missingId:0,invalidStreams:0,duplicates:0};
-let hlPreparedQueue=[],hlQueueBuilding=false,hlQueueRefillTimer=null,hlQueueBuildToken=0;
+let hlPreparedQueue=[],hlQueueBuilding=false,hlQueueRefillTimer=null,hlQueueBuildToken=0,hlCoverEnrichmentToken=0;
 const hlTrackInfoCache=new Map();
 const hlBestKey=()=> "rr-higher-lower-best-v2:"+hlMode;
 function hlSetScreen(screen){
@@ -2020,7 +2020,7 @@ function hlRenderCard(side,item){
  title.textContent=item.title;
  streams.textContent=side==="left"?hlDisplayNumber(item.streams)+(item.kind==="album"&&item.partial?"*":""):"?";
 }
-async function hlShowPair(){
+function hlShowPair(){
  if(!hlLeft||!hlRight)return;
  const audit=$("gameCatalogAudit");
  if(hlMode==="album"&&hlAlbumAudit.length){audit.hidden=false;audit.innerHTML="<b>Diskografie geprüft</b> · "+hlPool.length+" Alben/EPs · "+hlAlbumAudit.map(x=>esc(x.artist)+" "+x.playable+"/"+x.checked+(x.incomplete?" · unvollständig":"")).join(" · ");}else if(hlMode==="single"){const s=hlSongAudit,r=hlRotationStats();audit.hidden=false;audit.innerHTML="<b>Song-Pool</b> · "+hlAllSongs.length+" eindeutige Songs · "+r.played.toLocaleString("de-DE")+"/"+r.total.toLocaleString("de-DE")+" Duelle heute gespielt · "+s.rows+" Kworb-Zeilen geprüft · "+s.excluded+" ausgeschlossen (keine ID: "+s.missingId+", ungültige Streams: "+s.invalidStreams+", Duplikate: "+s.duplicates+") · "+hlSelected.length+" Artists";}else{audit.hidden=true;audit.innerHTML="";}
@@ -2033,8 +2033,13 @@ async function hlShowPair(){
  };
  renderMissingTracks(missing,hlLeft);
  renderMissingTracks(rightMissing,hlRight);
- if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)]);
- hlRenderCard("left",hlLeft);hlRenderCard("right",hlRight);
+ const shownLeft=hlLeft,shownRight=hlRight,coverToken=++hlCoverEnrichmentToken;
+ // Paint the duel immediately; cover lookup/preload happens without blocking the next round.
+ hlRenderCard("left",shownLeft);hlRenderCard("right",shownRight);
+ if(hlMode==="single")Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)]).then(()=>{
+  if(coverToken!==hlCoverEnrichmentToken||hlLeft?.id!==shownLeft.id||hlRight?.id!==shownRight.id)return;
+  hlRenderCard("left",shownLeft);hlRenderCard("right",shownRight);
+ }).catch(()=>{});
  $("gameStreak").textContent=String(hlStreak);
  $("gameHighscore").textContent=String(hlBest);
  $("gameRightStreams").textContent="?";
