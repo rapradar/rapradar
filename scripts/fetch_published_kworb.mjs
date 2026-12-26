@@ -120,7 +120,7 @@ for (const [name, id] of artists) {
   const seen = new Set();
   const catalogTrackIds = new Set();
   let matched = 0;
-  for (const release of artist.releases || []) {
+  for (const release of artist?.releases || []) {
     for (const track of release.tracklist?.tracks || []) {
       totalTracks++;
       catalogTrackIds.add(String(track.id));
