@@ -2531,31 +2531,52 @@ function addBubble(role,text){
 }
 
 function normalizeArtistForSearch(value){return String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");}
+function rrArtistNamesInQuestion(question){
+ const words=value=>String(value||"").normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim().split(/\\s+/).filter(Boolean);
+ const q=words(question),found=[];
+ for(const name of ARTISTS){
+  const tokens=words(name);if(!tokens.length)continue;
+  const match=q.some((_,start)=>tokens.every((token,index)=>q[start+index]===token));
+  if(match)found.push(name);
+ }
+ return [...new Set(found)].sort((a,b)=>words(b).length-words(a).length||normalizeArtistForSearch(b).length-normalizeArtistForSearch(a).length);
+}
 function collaborationArtistsFromQuestion(question){
- const q=normalizeArtistForSearch(question);
- const found=ARTISTS.filter(name=>{const n=normalizeArtistForSearch(name);return n.length>=3&&q.includes(n);});
- const unique=[...new Set(found)].sort((a,b)=>normalizeArtistForSearch(b).length-normalizeArtistForSearch(a).length);
- return unique.length>=2?unique.slice(0,2):null;
+ const unique=rrArtistNamesInQuestion(question);
+ return unique.length>=2&&unique.length<=4?unique:null;
 }
 async function answerCollaborationQuestion(question){
- if(!/(gemeinsam|zusammen|miteinander|collab|feature|feat\.?)/i.test(question))return null;
- const pair=collaborationArtistsFromQuestion(question);if(!pair)return null;
- const [artist1,artist2]=pair;
- const id1=localStorage.getItem("rr-spotify-artist:"+artist1.toLowerCase())||"";
- const id2=localStorage.getItem("rr-spotify-artist:"+artist2.toLowerCase())||"";
- const url="/api/collaborations?artist1="+encodeURIComponent(artist1)+"&artist2="+encodeURIComponent(artist2)+(id1?"&artistId1="+encodeURIComponent(id1):"")+(id2?"&artistId2="+encodeURIComponent(id2):"");
- const data=await api(url);
- let answer="**"+artist1+" × "+artist2+"**\n\nIch habe **"+data.found_count+" gemeinsame Songs** in den durchsuchten Spotify-Ergebnissen gefunden. Geprüft wurden "+data.search_results_checked+" Suchtreffer.\n\n";
- if(data.tracks.length){
-  answer+=data.tracks.map((track,index)=>{
-   let line=(index+1)+". ["+track.name+"](rapradar-track:"+track.id+")";
-   if(track.release_date)line+=" · "+track.release_date;
-   const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
-   if(hit)line+=" · "+Number(hit.match.streams).toLocaleString("de-DE")+" Streams (Kworb, "+(hit.source.updated||"Datenstand unbekannt")+")";
-   return line;
-  }).join("\n");
- }else answer+="In den geprüften Ergebnissen wurde kein gemeinsamer Song mit beiden Künstlern in den Track-Credits gefunden.";
- answer+="\n\n_Hinweis: Das ist die Zahl der gefundenen Treffer, keine garantierte vollständige Zählung der gesamten Karriere._";
+ if(!/(gemeinsam|zusammen|miteinander|collab|feature|feat\\.?)/i.test(question))return null;
+ const artists=collaborationArtistsFromQuestion(question);if(!artists)return null;
+ const pairs=[];
+ for(let i=0;i<artists.length;i++)for(let j=i+1;j<artists.length;j++)pairs.push([artists[i],artists[j]]);
+ const results=new Array(pairs.length);let cursor=0;
+ await Promise.all(Array.from({length:Math.min(2,pairs.length)},async()=>{
+  while(cursor<pairs.length){
+   const index=cursor++,[artist1,artist2]=pairs[index];
+   const id1=localStorage.getItem("rr-spotify-artist:"+artist1.toLowerCase())||"";
+   const id2=localStorage.getItem("rr-spotify-artist:"+artist2.toLowerCase())||"";
+   const url="/api/collaborations?artist1="+encodeURIComponent(artist1)+"&artist2="+encodeURIComponent(artist2)+(id1?"&artistId1="+encodeURIComponent(id1):"")+(id2?"&artistId2="+encodeURIComponent(id2):"");
+   try{results[index]=await api(url);}catch(error){results[index]={error:error.message||"Suche fehlgeschlagen",tracks:[],found_count:0,search_results_checked:0};}
+  }
+ }));
+ let answer="**Gemeinsame Songs: "+artists.join(" × ")+"**\n\n";
+ for(let i=0;i<pairs.length;i++){
+  const [artist1,artist2]=pairs[i],data=results[i]||{},tracks=Array.isArray(data.tracks)?data.tracks:[];
+  answer+="**"+artist1+" × "+artist2+"** — ";
+  if(data.error){answer+="Suche gerade fehlgeschlagen.\n";continue;}
+  answer+="**"+Number(data.found_count??tracks.length)+" Treffer** ("+Number(data.search_results_checked||0)+" Spotify-Suchtreffer geprüft)\n";
+  if(tracks.length){
+   answer+=tracks.slice(0,12).map((track,index)=>{
+    let line="  "+(index+1)+". ["+track.name+"](rapradar-track:"+track.id+")";
+    if(track.release_date)line+=" · "+track.release_date;
+    const hit=Object.entries(KWORB_STREAMS).map(([artist,source])=>({artist,source,match:(source.songs||[]).find(song=>String(song.url||"").match(/track\\/([A-Za-z0-9]+)/)?.[1]===track.id)})).find(x=>x.match);
+    if(hit)line+=" · "+Number(hit.match.streams).toLocaleString("de-DE")+" Streams (Kworb, "+(hit.source.updated||"Datenstand unbekannt")+")";
+    return line;
+   }).join("\n")+"\n";
+  }else if(!data.error)answer+="  Keine gemeinsamen Songs in den geprüften Ergebnissen gefunden.\n";
+ }
+ answer+="\n_Hinweis: Die Spotify-Suche ist nicht garantiert vollständig. Keine Treffer bedeuten nicht, dass es nie eine Zusammenarbeit gab._";
  return answer;
 }
 function rrHandleLocalAssistantCommand(question){
@@ -2588,7 +2609,7 @@ async function sendChat(){
  chatHistory.push({role:"user",text:q});addBubble("user",q);
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
-  const requestedCompareArtists=ARTISTS.filter(name=>normalizeArtistForSearch(q).includes(normalizeArtistForSearch(name)));
+  const requestedCompareArtists=rrArtistNamesInQuestion(q);
   const focusedCompare=/(vergleich|vergleiche|vergleich mir|compare|diagramm|balken|linie|kreis)/i.test(q)&&/(stream|kworb|artist|künstler|vergleich)/i.test(q);
   if(focusedCompare&&requestedCompareArtists.length>=2&&requestedCompareArtists.length<=4&&(requestedCompareArtists.length>=3||/(nur|ausschließlich|allein|diagramm|balken|linie|kreis)/i.test(q))){
    let cursor=0;
