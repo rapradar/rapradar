@@ -6,7 +6,7 @@ compatibility_date = "2026-12-21"
 binding = "AI"
 
 [vars]
-OPENAI_MODEL = "gpt-4.1-mini"
+WORKERS_AI_MODEL = "@cf/google/gemma-4-26b-a4b-it"
 OPENAI_RESEARCH_MODEL = "gpt-6.3-astra"
 OPENAI_WEB_SEARCH_ENABLED = "false"
 ALLOWED_ORIGIN = "https://rapradar.github.io"
