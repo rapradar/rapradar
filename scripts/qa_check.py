@@ -76,7 +76,7 @@ require("Tracklist nicht abrufbar" in worker and "tracklist_available: false" in
 require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v48"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v49"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
@@ -232,6 +232,19 @@ for marker in (
     require(marker in worker if marker in ('zwei bis vier RAP-RADAR-Künstler','gruppiertes Balkendiagramm','```chart','echte zeitliche Messpunkte','featureTotal: data.featureTotal','solo: data.solo','jedes Künstlerpaar') else marker in html,
             "missing AI comparison/chart invariant: " + marker)
 
+
+# AI reliability and multi-artist comparison safeguards.
+for marker in (
+    'function rrArtistNamesInQuestion(question)',
+    'tokens.every((token,index)=>q[start+index]===token)',
+    'unique.length>=2&&unique.length<=4',
+    'series.length!==1||series[0].values.some(v=>Number(v)<0)',
+    'if(type==="line"&&labels.length<2)',
+    'Begrenze Künstlervergleiche auf maximal vier Künstler',
+):
+    require(marker in html if marker != 'Begrenze Künstlervergleiche auf maximal vier Künstler' else marker in worker,
+            'missing AI reliability invariant: ' + marker)
+
 print("RAP RADAR QA invariants: PASS")
 print("Game selection: Higher or Lower + Missing Track + Song Tournament")
 print("Concerts tile and previous-page navigation: present")
@@ -254,7 +267,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v48' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v49' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
@@ -267,4 +280,4 @@ require('button.disabled=pending||unavailable' in song_tournament, "Song Battle 
 require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
-require('rap-radar-shell-v48' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+require('rap-radar-shell-v49' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
