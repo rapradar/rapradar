@@ -2,15 +2,47 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 
 const CATALOG = "data/published-spotify-catalog.json";
+const SNAPSHOT = "data/kworb-catalog-snapshot.json";
 const artists = [
   ["CAVE", "2LAMcjEMXfL8mWohcAkCF9"],
   ["Ché Salah", "6WOkXoxrbPnZXLHVcNqJCT"],
   ["Dorian", "3Wxidvy1joh0HaRNyvpIdb"],
+  ["Jamin", "742hF8NzfLAfwg7pwSh1x9"],
   ["Jazeek", "1E8mXBWN7AXZCOPYbOky4J"],
   ["Kane", "7g8mQetiw4nzFyy0i9RTvf"],
   ["Milano", "4Jd9XCHzRXTB7ZPPVzJoUm"],
   ["Saliou", "0IVTMmy722V3uUa9dqIHnY"],
-  ["Shindy", "5j21TGkrNEAJe3gG9VlS34"]
+  ["Shindy", "5j21TGkrNEAJe3gG9VlS34"],
+  ["Kalim", "2NJWI8byqTSqDaJRnqJY2z"],
+  ["Lolito", "76LT1zhDz5oUDEwc8RQmBm"],
+  ["Sean OK", "1bsrTaW6CckCpXMVCVRD2y"],
+  ["Pashanim", "34LetYSjEuG2fBb4Z8PwPg"],
+  ["Noe Jr", "0hCPrQ4xXYlfnTMfOkzgXk"],
+  ["Sosa La M", "6bM6rpwjhvxuKSQ2OJ2eQC"],
+  ["YC", "2F0M1eZ2BZFNFPCq3eKCtA"],
+  ["Thizzy52", "1dVKBw8iMPpS1almxwIVI3"],
+  ["Luciano", "3CJKkU0XuElRT1z8rEtIYg"],
+  ["Reezy", "1ul8iLt2WnFe2UIyovjg7q"],
+  ["PaulK", "721tVsXwxU1C96H1BQM5P6"],
+  ["Amo", "3F2BUPEkX9IDaRYAeJN0Gh"],
+  ["Aymen", "28TqrmNSPiKo5w3WVb3A3N"],
+  ["Nimo", "3ZuBEj9ppJe8GSdKaMTfMN"],
+  ["Boondawg", "46RrxZVxLkgEbraenPAmbz"],
+  ["Benno!", "1EZIni3W4CmC2bTy75Q053"],
+  ["Pajel", "1bpI6QDUqmfKmV0Tlhj0Jm"],
+  ["Pepino", "0lE1by0S3JE5W2BrEopkUh"],
+  ["Marlo", "6ioU7VVUMpOhlsD1b9A4xP"],
+  ["Idolinjo", "7slJ8mgbVwvyPEzQMJ5qYO"],
+  ["Billa Joe", "72y6W9pGy97xTM44dwy3F6"],
+  ["Faroon", "39KEQQAG9JhIt71g9NEVhh"],
+  ["Summer Cem", "697ZbUKLJSEWWhtayAGxBY"],
+  ["Sampagne", "3drqpTL4sQOckmAfF9i1wg"],
+  ["Dardan", "3pjq2pDV9RR6VY55wBjVnp"],
+  ["Azet", "7vohy1W7YNLxHynG44UFjS"],
+  ["Drake", "3TVXtAsR1Inumwj472S9r4"],
+  ["Don Toliver", "4Gso3d4CscCijv0lmajZWs"],
+  ["PARTYNEXTDOOR", "2HPaUgqeutzr3jx5a9WyDV"],
+  ["Chris Brown", "7bXgB6jMjp9ATFy66eO08Z"]
 ];
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -46,11 +78,13 @@ function parseKworb(html, artist, artistId) {
 }
 
 const catalog = JSON.parse(readFileSync(CATALOG, "utf8"));
-let totalTracks = 0, matchedTracks = 0, uniqueMatched = 0;
+let kworbSnapshot = { schemaVersion: 1, source: "Kworb public Spotify artist song pages", updatedAt: null, artists: {} };
+try { kworbSnapshot = JSON.parse(readFileSync(SNAPSHOT, "utf8")); } catch {}
+kworbSnapshot.artists ||= {};
+let totalTracks = 0, matchedTracks = 0, uniqueMatched = 0, publishedArtists = 0;
 for (const [name, id] of artists) {
   const url = `https://kworb.net/spotify/artist/${id}_songs.html`;
-  const artist = catalog.artists.find(x => x.name === name);
-  if (!artist) throw new Error(`Artist missing from published catalog: ${name}`);
+  const artist = catalog.artists.find(x => x.name === name) || null;
   let parsed = null, lastError = null;
   for (const host of ["https://www.kworb.net", "https://kworb.net"]) {
     for (let attempt = 1; attempt <= 3; attempt++) {
@@ -75,8 +109,10 @@ for (const [name, id] of artists) {
     if (parsed) break;
   }
   if (!parsed) {
-    artist.kworbSource = { status: "fetch_or_parse_error", url, error: String(lastError) };
+    kworbSnapshot.artists[name] = { status: "fetch_or_parse_error", artistId: id, url, checkedAt: new Date().toISOString(), error: String(lastError) };
+    if (artist) artist.kworbSource = { status: "fetch_or_parse_error", url, error: String(lastError) };
     console.error(`${name}: Kworb-Seite nicht abrufbar/parsebar: ${String(lastError)}`);
+    writeFileSync(SNAPSHOT, JSON.stringify(kworbSnapshot, null, 2) + "\\n");
     writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\\n");
     await sleep(900);
     continue;
@@ -101,6 +137,17 @@ for (const [name, id] of artists) {
     artist: name,
     status: "kworb_track_id_verified"
   }));
+  kworbSnapshot.artists[name] = {
+    status: "fetched", artistId: id, updated: parsed.updated, source: parsed.source,
+    checkedAt: new Date().toISOString(), rows: kworbCatalog
+  };
+  if (!artist) {
+    console.log(`${name}: ${kworbCatalog.length} Kworb-Tracks gesichert; Diskografie noch nicht im veröffentlichten Katalog.`);
+    writeFileSync(SNAPSHOT, JSON.stringify(kworbSnapshot, null, 2) + "\\n");
+    await sleep(900);
+    continue;
+  }
+  publishedArtists++;
   artist.kworbCatalog = kworbCatalog;
   artist.kworbFeatureTracks = kworbCatalog.filter(row => row.feature);
   artist.kworbStandaloneTracks = kworbCatalog.filter(row => !row.feature && !catalogTrackIds.has(String(row.spotifyTrackId)));
@@ -117,9 +164,11 @@ for (const [name, id] of artists) {
   await sleep(900);
 }
 catalog.kworbUpdatedAt = new Date().toISOString();
+kworbSnapshot.updatedAt = catalog.kworbUpdatedAt;
 catalog.kworbMapping = {
   method: "exact_spotify_track_id",
   artists: artists.length,
+  artistsWithPublishedCatalog: publishedArtists,
   trackOccurrences: totalTracks,
   matchedTrackOccurrences: matchedTracks,
   matchedUniqueTrackIdsSummed: uniqueMatched,
@@ -130,7 +179,7 @@ catalog.kworbMapping = {
 writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\n");
 execFileSync("git", ["config", "user.name", "github-actions[bot]"]);
 execFileSync("git", ["config", "user.email", "41898282+users.noreply.github.com"]);
-execFileSync("git", ["add", CATALOG]);
+execFileSync("git", ["add", CATALOG, SNAPSHOT]);
 try {
   execFileSync("git", ["diff", "--cached", "--quiet"], { stdio: "ignore" });
   console.log("No new Kworb values to save.");
@@ -140,4 +189,4 @@ try {
   execFileSync("git", ["rebase", "origin/main"]);
   execFileSync("git", ["push", "origin", "HEAD:main"]);
 }
-console.log(`TOTAL: ${matchedTracks}/${totalTracks} tracklist entries mapped across eight artists.`);
+console.log(`TOTAL: ${matchedTracks}/${totalTracks} tracklist entries mapped across ${publishedArtists} published artists; Kworb checked for ${artists.length} artists.`);
