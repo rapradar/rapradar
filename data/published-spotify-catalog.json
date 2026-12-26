@@ -48809,10 +48809,11 @@
       ]
     }
   ],
-  "kworbUpdatedAt": "2026-12-25T17:37:54.523Z",
+  "kworbUpdatedAt": "2026-12-26T11:17:13.922Z",
   "kworbMapping": {
     "method": "exact_spotify_track_id",
-    "artists": 8,
+    "artists": 39,
+    "artistsWithPublishedCatalog": 8,
     "trackOccurrences": 972,
     "matchedTrackOccurrences": 361,
     "matchedUniqueTrackIdsSummed": 361,
