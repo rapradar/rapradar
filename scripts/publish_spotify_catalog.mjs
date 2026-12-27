@@ -78,7 +78,7 @@ const catalog = {
   ...(previous.kworbUpdatedAt ? { kworbUpdatedAt: previous.kworbUpdatedAt } : {}),
   ...(previous.kworbMapping ? { kworbMapping: previous.kworbMapping } : {})
 };
-writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\\n");
+writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\n");
 console.log("PUBLISHED COMPLETE ARTISTS:", artists.length);
 console.log("PUBLISHED RELEASES:", artists.reduce((n, a) => n + a.releases.length, 0));
 console.log("PUBLISHED TRACKS:", artists.reduce((n, a) => n + a.releases.reduce((m, r) => m + (r.tracklist?.tracks?.length || 0), 0), 0));
