@@ -48086,15 +48086,725 @@
     {
       "name": "Sean OK",
       "spotifyArtistId": "1bsrTaW6CckCpXMVCVRD2y",
-      "releases": [],
+      "releases": [
+        {
+          "id": "2Nft9J5lkQWdmk6qXBOOvJ",
+          "name": "XXX TAPES",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736de4cb28b1787f10175bcc60",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Nft9J5lkQWdmk6qXBOOvJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2Nft9J5lkQWdmk6qXBOOvJ",
+            "name": "XXX TAPES",
+            "release_date": "2026-12-18",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736de4cb28b1787f10175bcc60",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/2Nft9J5lkQWdmk6qXBOOvJ",
+            "tracks": [
+              {
+                "id": "6IRoaOTHDTFXaOzxJlY9RD",
+                "name": "Freak",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IRoaOTHDTFXaOzxJlY9RD"
+              },
+              {
+                "id": "2gXV29nvHckkdIwnXjnwMR",
+                "name": "Mercedes",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gXV29nvHckkdIwnXjnwMR"
+              },
+              {
+                "id": "2yEKeNVxQ8MKh2EP9fi6sk",
+                "name": "One Night in Paris",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2yEKeNVxQ8MKh2EP9fi6sk"
+              },
+              {
+                "id": "2TA6bCvztK8dwIlJqEQDu1",
+                "name": "XXX (SKIT)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2TA6bCvztK8dwIlJqEQDu1"
+              },
+              {
+                "id": "5OIRAlbhvxNoSpGlyuF3VC",
+                "name": "Was du willst",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5OIRAlbhvxNoSpGlyuF3VC"
+              },
+              {
+                "id": "6uTCg6lsqq1uXpXWuWXqSx",
+                "name": "Rainshower",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6uTCg6lsqq1uXpXWuWXqSx"
+              },
+              {
+                "id": "4yu0nj81P90bRLoMWL3Ray",
+                "name": "Nummer 1 (Piano Version) - Acoustic",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4yu0nj81P90bRLoMWL3Ray"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235094962
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4tyWe4sgq5eEOyJBosup40",
+          "name": "My Girl",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273589aec530f194cb18f26c978",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4tyWe4sgq5eEOyJBosup40",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4tyWe4sgq5eEOyJBosup40",
+            "name": "My Girl",
+            "release_date": "2026-09-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273589aec530f194cb18f26c978",
+            "label": "23HOURS GmbH",
+            "spotify_url": "https://open.spotify.com/album/4tyWe4sgq5eEOyJBosup40",
+            "tracks": [
+              {
+                "id": "4aoIIMEnYjE5ZDVNuP7FKg",
+                "name": "My Girl",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4aoIIMEnYjE5ZDVNuP7FKg"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235094863
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4O63U4ZrGiA54XDkg8FAGR",
+          "name": "Monday 2 Friday",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273be46073a0f046676b7127702",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4O63U4ZrGiA54XDkg8FAGR",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4O63U4ZrGiA54XDkg8FAGR",
+            "name": "Monday 2 Friday",
+            "release_date": "2026-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273be46073a0f046676b7127702",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/4O63U4ZrGiA54XDkg8FAGR",
+            "tracks": [
+              {
+                "id": "5Oj852xfF88hYYtKhTDgFq",
+                "name": "Monday 2 Friday",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Oj852xfF88hYYtKhTDgFq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235094912
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0u9q6mA6u7pU7Ww2aPaMkD",
+          "name": "Du Fehlst",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736e18da0e6dca89ea8985b468",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0u9q6mA6u7pU7Ww2aPaMkD",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0u9q6mA6u7pU7Ww2aPaMkD",
+            "name": "Du Fehlst",
+            "release_date": "2026-07-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736e18da0e6dca89ea8985b468",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/0u9q6mA6u7pU7Ww2aPaMkD",
+            "tracks": [
+              {
+                "id": "2sdfV4TZjUpplpMoBRC0kt",
+                "name": "Du Fehlst",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2sdfV4TZjUpplpMoBRC0kt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235095413
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2WJ3i4AlmSL73VyxObueJf",
+          "name": "NUMMER 1",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-05-08",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f615924c10ab85c433eaef30",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2WJ3i4AlmSL73VyxObueJf",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2WJ3i4AlmSL73VyxObueJf",
+            "name": "NUMMER 1",
+            "release_date": "2026-05-08",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f615924c10ab85c433eaef30",
+            "label": "23HOURS GmbH",
+            "spotify_url": "https://open.spotify.com/album/2WJ3i4AlmSL73VyxObueJf",
+            "tracks": [
+              {
+                "id": "0uTnbkaOoH3bM3V3u7bxxF",
+                "name": "Nummer 1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0uTnbkaOoH3bM3V3u7bxxF"
+              },
+              {
+                "id": "6871rbOkLMOpI73hr2JZew",
+                "name": "Tape",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6871rbOkLMOpI73hr2JZew"
+              },
+              {
+                "id": "1I1xYyX0gw2ZLqRIKCt9xd",
+                "name": "Mit Dir",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1I1xYyX0gw2ZLqRIKCt9xd"
+              },
+              {
+                "id": "3CofXTmr1da8lc4JAYWsWD",
+                "name": "Pretty Baby",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3CofXTmr1da8lc4JAYWsWD"
+              },
+              {
+                "id": "3FKmKzV8ip5ppDxvgEpsjj",
+                "name": "Chanel",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3FKmKzV8ip5ppDxvgEpsjj"
+              },
+              {
+                "id": "46O1P3CflEUusaAEENVgke",
+                "name": "111 (Skit)",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46O1P3CflEUusaAEENVgke"
+              },
+              {
+                "id": "4sqUQXMgWqPeSdAukursRs",
+                "name": "Sternenhimmel",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4sqUQXMgWqPeSdAukursRs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235095548
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6OsvLtneEKIZ9RVKf43x24",
+          "name": "Chanel",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c4ba9136284e003cc76663ae",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6OsvLtneEKIZ9RVKf43x24",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6OsvLtneEKIZ9RVKf43x24",
+            "name": "Chanel",
+            "release_date": "2026-03-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c4ba9136284e003cc76663ae",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/6OsvLtneEKIZ9RVKf43x24",
+            "tracks": [
+              {
+                "id": "1nooOeQGpIO2QpyAmJvB55",
+                "name": "Chanel",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1nooOeQGpIO2QpyAmJvB55"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235095550
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7826zI710TsTIJM2jao3EE",
+          "name": "Mit Dir",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730f0b57de202976cc5feb2770",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7826zI710TsTIJM2jao3EE",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7826zI710TsTIJM2jao3EE",
+            "name": "Mit Dir",
+            "release_date": "2026-01-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730f0b57de202976cc5feb2770",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/7826zI710TsTIJM2jao3EE",
+            "tracks": [
+              {
+                "id": "6TyQQqKQpaBCXPkhM7QmGq",
+                "name": "Mit Dir",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6TyQQqKQpaBCXPkhM7QmGq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235096070
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6ny9qOPfo8o81i7svBapYi",
+          "name": "Tape",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730b03a173ae9671a37176fee3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6ny9qOPfo8o81i7svBapYi",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6ny9qOPfo8o81i7svBapYi",
+            "name": "Tape",
+            "release_date": "2025-11-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730b03a173ae9671a37176fee3",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/6ny9qOPfo8o81i7svBapYi",
+            "tracks": [
+              {
+                "id": "2bFM0yLQXHa1sPufHH0LEM",
+                "name": "Tape",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bFM0yLQXHa1sPufHH0LEM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235096034
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2Y0g5O9Go3qINH6r7KUnoC",
+          "name": "Pretty Baby",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b139ed1180ff5227ba2d817c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Y0g5O9Go3qINH6r7KUnoC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2Y0g5O9Go3qINH6r7KUnoC",
+            "name": "Pretty Baby",
+            "release_date": "2025-09-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b139ed1180ff5227ba2d817c",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/2Y0g5O9Go3qINH6r7KUnoC",
+            "tracks": [
+              {
+                "id": "2TWSmTPQPfzwITl15v5elJ",
+                "name": "Pretty Baby",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2TWSmTPQPfzwITl15v5elJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235096123
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1RsAqbCBGIHCkrPYWu3zmz",
+          "name": "Nummer 1",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bsrTaW6CckCpXMVCVRD2y",
+              "name": "Sean Ok"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273470b2d91eeda1f084c33db17",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1RsAqbCBGIHCkrPYWu3zmz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1RsAqbCBGIHCkrPYWu3zmz",
+            "name": "Nummer 1",
+            "release_date": "2025-06-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bsrTaW6CckCpXMVCVRD2y",
+                "name": "Sean Ok"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273470b2d91eeda1f084c33db17",
+            "label": "23HOURS",
+            "spotify_url": "https://open.spotify.com/album/1RsAqbCBGIHCkrPYWu3zmz",
+            "tracks": [
+              {
+                "id": "51zhIJyuvAtfXMae5elsv4",
+                "name": "Nummer 1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bsrTaW6CckCpXMVCVRD2y",
+                    "name": "Sean Ok"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/51zhIJyuvAtfXMae5elsv4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235096622
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Sean OK releases: HTTP 429",
         "Katalog: Sean OK releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "1bsrTaW6CckCpXMVCVRD2y",
+        "name": "Sean Ok",
+        "spotify_url": "https://open.spotify.com/artist/1bsrTaW6CckCpXMVCVRD2y",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebe114b2608428510ee646b8e4",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 1,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T10:59:03.389Z"
     },
     {
       "name": "Pashanim",
@@ -59246,7 +59956,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T10:58:46.624Z",
+  "updatedAt": "2026-12-27T10:59:03.389Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
