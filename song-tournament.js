@@ -68,7 +68,7 @@
 function initSongTournament(core){
  const $=id=>document.getElementById(id);
  if(!$("songTournamentSetup")||typeof api!=="function"||typeof rrShowNewGame!=="function")return;
- let stMode="random",stScope="allSingles",stRandomSize=16,stSizeTouched=false,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stAlbumCatalogIncomplete=false,stArtistSongCounts=new Map(),stArtistCountToken=0,stArtistCountPending=false,stArtistCountFailed=false,stCustomSongs=[],stCustomItems=[],stCustomSlots=[],stCustomActiveSlot=0,stCustomCategory="singles",stCustomSize=16,stCustomSizeTouched=false,stSearchResults=[],stRandomEntries=[],stRandomAlbums=[],stRandomAvailable=0,stRandomPending=false,stRandomFailed=false,stRandomPoolToken=0,stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
+ let stPublishedCatalogPromise=null,stMode="random",stScope="allSingles",stRandomSize=16,stSizeTouched=false,stSelectedArtists=new Set(),stSelectedAlbums=new Set(),stAvailableAlbums=[],stAlbumCatalogIncomplete=false,stArtistSongCounts=new Map(),stArtistCountToken=0,stArtistCountPending=false,stArtistCountFailed=false,stCustomSongs=[],stCustomItems=[],stCustomSlots=[],stCustomActiveSlot=0,stCustomCategory="singles",stCustomSize=16,stCustomSizeTouched=false,stSearchResults=[],stRandomEntries=[],stRandomAlbums=[],stRandomAvailable=0,stRandomPending=false,stRandomFailed=false,stRandomPoolToken=0,stTournament=null,stPickTimer=null,stPickLocked=false,stLoading=false,stSearchTimer=null,stLoadToken=0,stSearchSequence=0;
  const validCount=n=>core.isValidSize(n);
  const lang=(de,en)=>typeof rrGameLang==="function"?rrGameLang(de,en):de;
  const escapeText=value=>typeof esc==="function"?esc(value):String(value??"");
@@ -197,21 +197,51 @@ function initSongTournament(core){
   });
   await Promise.all(workers);return output;
  }
- async function stGetPublishedKworbRows(artist){
+ async function stGetPublishedArtistCatalog(artist){
   try{
-   const response=await fetch("./data/published-spotify-catalog.json",{cache:"no-store"});
-   if(!response.ok)return [];
-   const published=await response.json();
-   const entry=(published.artists||[]).find(x=>String(x.name||"").toLowerCase()===String(artist).toLowerCase());
-   return Array.isArray(entry?.kworbCatalog)?entry.kworbCatalog:[];
-  }catch(_){return [];}
+   if(!stPublishedCatalogPromise)stPublishedCatalogPromise=fetch("./data/published-spotify-catalog.json",{cache:"no-store"}).then(response=>{if(!response.ok)throw new Error("Published catalogue unavailable");return response.json();});
+   const published=await stPublishedCatalogPromise;
+   return (published.artists||[]).find(x=>String(x.name||"").toLowerCase()===String(artist).toLowerCase())||null;
+  }catch(_){stPublishedCatalogPromise=null;return null;}
+ }
+ async function stGetPublishedKworbRows(artist){
+  const entry=await stGetPublishedArtistCatalog(artist);
+  return Array.isArray(entry?.kworbCatalog)?entry.kworbCatalog:[];
  }
  async function stLoadArtistTournamentCatalog(artist,includeSingles){
-  const cacheKey="rr-song-tournament-catalog-v4:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
+  const cacheKey="rr-song-tournament-catalog-v5:"+artist.toLowerCase()+":"+(includeSingles?"full":"albums");
   try{
    const cached=JSON.parse(localStorage.getItem(cacheKey)||"null");
    if(cached?.albums?.length&&cached.complete!==false&&Date.now()-cached.savedAt<3*86400000)return {albums:cached.albums,complete:true};
   }catch(_){}
+  // Prefer the complete, persistent Spotify catalogue so games do not depend on
+  // a fresh API quota or partially refreshed artist-release responses.
+  const publishedEntry=await stGetPublishedArtistCatalog(artist);
+  if(publishedEntry?.catalogComplete&&Array.isArray(publishedEntry.releases)&&publishedEntry.releases.length){
+   const artistId=String(publishedEntry.spotifyArtistId||"");
+   const albums=publishedEntry.releases.filter(release=>{
+    const type=String(release.album_type||"").toLowerCase();
+    const credits=Array.isArray(release.artists)?release.artists:[];
+    const primary=credits.some(a=>(artistId&&String(a.id||"")===artistId)||String(a.name||"").trim().toLowerCase()===artist.toLowerCase());
+    const tracks=release.tracklist?.tracks||[];
+    const total=Number(release.total_tracks||release.tracklist?.total_tracks||0);
+    return primary&&(type==="album"||(includeSingles&&type==="single"))&&release.tracklistStatus==="complete"&&tracks.length>0&&(!total||tracks.length>=total);
+   }).map(release=>({
+    id:String(release.id),name:release.name,artist,release_date:release.release_date||"",
+    image:release.image||"",album_type:release.album_type,rr_type:release.rr_type||"Release",
+    tracks:(release.tracklist.tracks||[]).map(track=>({...track,album:release.name,album_image:release.image||"",release_date:release.release_date||""}))
+   }));
+   if(includeSingles){
+    const knownIds=new Set(albums.flatMap(album=>(album.tracks||[]).map(track=>String(track.id))));
+    const extras=(publishedEntry.kworbStandaloneTracks||[]).filter(row=>row.spotifyTrackId&&!knownIds.has(String(row.spotifyTrackId)));
+    if(extras.length)albums.push({id:"kworb-extra-"+artist,name:"Weitere Kworb-Songs",artist,release_date:"",image:"",album_type:"kworb",rr_type:"Kworb-Trackpool",tracks:extras.map(row=>({id:String(row.spotifyTrackId),name:row.title,artists:[],album:"Weitere Kworb-Songs",kworb:row,isKworb:true}))});
+   }
+   albums.sort((a,b)=>String(b.release_date).localeCompare(String(a.release_date))||a.name.localeCompare(b.name));
+   if(albums.length){
+    try{localStorage.setItem(cacheKey,JSON.stringify({savedAt:Date.now(),complete:true,albums}));}catch(_){}
+    return {albums,complete:true,source:"published"};
+   }
+  }
   const artistIdStored=localStorage.getItem("rr-spotify-artist:"+artist.toLowerCase())||"";
   let data;
   try{data=await api("/api/artist-releases?artist="+encodeURIComponent(artist)+(artistIdStored?"&artistId="+encodeURIComponent(artistIdStored):""));}
