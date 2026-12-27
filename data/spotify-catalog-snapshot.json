@@ -76534,14 +76534,1840 @@
     {
       "name": "PaulK",
       "spotifyArtistId": "721tVsXwxU1C96H1BQM5P6",
-      "releases": [],
+      "releases": [
+        {
+          "id": "01XhLe4adlbjOEwPWYuxDJ",
+          "name": "BONN NUIT",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-11-27",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a35b00bff6cb3ace741d8997",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/01XhLe4adlbjOEwPWYuxDJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "01XhLe4adlbjOEwPWYuxDJ",
+            "name": "BONN NUIT",
+            "release_date": "2026-11-27",
+            "total_tracks": 9,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a35b00bff6cb3ace741d8997",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/01XhLe4adlbjOEwPWYuxDJ",
+            "tracks": [
+              {
+                "id": "3Stltx9JgiXRw47AZ8xu4U",
+                "name": "ON SOME BOSS SHIT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Stltx9JgiXRw47AZ8xu4U"
+              },
+              {
+                "id": "47MvIm0Xi6rjs9VZtdCW3u",
+                "name": "BLUNTS IM REGEN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0qudezVgvl4Chd9BgNFB83",
+                    "name": "Chilly Gonzales"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/47MvIm0Xi6rjs9VZtdCW3u"
+              },
+              {
+                "id": "6DQu2ljU0gfAw4IkXFvoYM",
+                "name": "MONTAÑA ROJA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6DQu2ljU0gfAw4IkXFvoYM"
+              },
+              {
+                "id": "0eJ50MGWaaAVVOtl9sdGjR",
+                "name": "NIMM EIN HIT",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0eJ50MGWaaAVVOtl9sdGjR"
+              },
+              {
+                "id": "4oww42TmzXKBhICWC0yNRV",
+                "name": "LIEBEN OHNE LEIDEN",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4oww42TmzXKBhICWC0yNRV"
+              },
+              {
+                "id": "4RY3aES3KfOTguSWi9Hq8l",
+                "name": "OKTOBER",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0qudezVgvl4Chd9BgNFB83",
+                    "name": "Chilly Gonzales"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4RY3aES3KfOTguSWi9Hq8l"
+              },
+              {
+                "id": "4EspcAB96LoM88z4AuVeuf",
+                "name": "LET THAT SINK IN",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4EspcAB96LoM88z4AuVeuf"
+              },
+              {
+                "id": "15aZzz29xWvydeWD0gcWaZ",
+                "name": "YUKON",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/15aZzz29xWvydeWD0gcWaZ"
+              },
+              {
+                "id": "2AaR1hVW7VsEBC9wl7Qg0X",
+                "name": "SCHWERES HERZ",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2AaR1hVW7VsEBC9wl7Qg0X"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5EeLcQG7cmUCKmX3Z4uJFl",
+          "name": "YUKON",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f410e78921f7994ed4b6353",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5EeLcQG7cmUCKmX3Z4uJFl",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5EeLcQG7cmUCKmX3Z4uJFl",
+            "name": "YUKON",
+            "release_date": "2026-11-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f410e78921f7994ed4b6353",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/5EeLcQG7cmUCKmX3Z4uJFl",
+            "tracks": [
+              {
+                "id": "5oHAZXSM2zcrI2UkyqOE9D",
+                "name": "YUKON",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oHAZXSM2zcrI2UkyqOE9D"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6LucNEojrbXH1IZMEhQ2Aj",
+          "name": "OKTOBER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "0qudezVgvl4Chd9BgNFB83",
+              "name": "Chilly Gonzales"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b3db7675269b9a95acc97937",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6LucNEojrbXH1IZMEhQ2Aj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6LucNEojrbXH1IZMEhQ2Aj",
+            "name": "OKTOBER",
+            "release_date": "2026-11-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "0qudezVgvl4Chd9BgNFB83",
+                "name": "Chilly Gonzales"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b3db7675269b9a95acc97937",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/6LucNEojrbXH1IZMEhQ2Aj",
+            "tracks": [
+              {
+                "id": "5R2evfAiOrPxRBefMu17Hr",
+                "name": "OKTOBER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0qudezVgvl4Chd9BgNFB83",
+                    "name": "Chilly Gonzales"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5R2evfAiOrPxRBefMu17Hr"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5q2u59x9TTmN2Wg7FLb7WA",
+          "name": "MONTAÑA ROJA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273842f392b41eeec65d2ebe4e4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5q2u59x9TTmN2Wg7FLb7WA",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5q2u59x9TTmN2Wg7FLb7WA",
+            "name": "MONTAÑA ROJA",
+            "release_date": "2026-10-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273842f392b41eeec65d2ebe4e4",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/5q2u59x9TTmN2Wg7FLb7WA",
+            "tracks": [
+              {
+                "id": "7vfIEpyPXvbffjhjuLIfUH",
+                "name": "MONTAÑA ROJA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vfIEpyPXvbffjhjuLIfUH"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Iq7AekRmX5AwnzSB7cKL2",
+          "name": "BLUNTS IM REGEN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "0qudezVgvl4Chd9BgNFB83",
+              "name": "Chilly Gonzales"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273878fc7142aacd37ea918e65d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Iq7AekRmX5AwnzSB7cKL2",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Iq7AekRmX5AwnzSB7cKL2",
+            "name": "BLUNTS IM REGEN",
+            "release_date": "2026-09-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "0qudezVgvl4Chd9BgNFB83",
+                "name": "Chilly Gonzales"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273878fc7142aacd37ea918e65d",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/5Iq7AekRmX5AwnzSB7cKL2",
+            "tracks": [
+              {
+                "id": "6HAEx1a5G8OCNDxQrOnDzV",
+                "name": "BLUNTS IM REGEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0qudezVgvl4Chd9BgNFB83",
+                    "name": "Chilly Gonzales"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6HAEx1a5G8OCNDxQrOnDzV"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2rf1k2ALx7gq7OpTpy5xd0",
+          "name": "BONN CHANCE",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735a90ebd83855c446b457d4ec",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2rf1k2ALx7gq7OpTpy5xd0",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2rf1k2ALx7gq7OpTpy5xd0",
+            "name": "BONN CHANCE",
+            "release_date": "2026-04-24",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735a90ebd83855c446b457d4ec",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/2rf1k2ALx7gq7OpTpy5xd0",
+            "tracks": [
+              {
+                "id": "1cmRM2A42NSpQMp385DalK",
+                "name": "GETAUFT VOM REGEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1cmRM2A42NSpQMp385DalK"
+              },
+              {
+                "id": "1UrRDxnK0VVGjtjy66JRWZ",
+                "name": "ONLY CASH",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1UrRDxnK0VVGjtjy66JRWZ"
+              },
+              {
+                "id": "6x77leyrSgxT9mPFS27UGG",
+                "name": "WO FANG ICH AN?",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6x77leyrSgxT9mPFS27UGG"
+              },
+              {
+                "id": "2nMrKI0VTPZ6f5L9jz2qWx",
+                "name": "DAY-TO-DAY",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2nMrKI0VTPZ6f5L9jz2qWx"
+              },
+              {
+                "id": "7tT7wCJ4LL6H8ELJMbsssv",
+                "name": "GUCK IN DEN HIMMEL",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7tT7wCJ4LL6H8ELJMbsssv"
+              },
+              {
+                "id": "2Hf6W8ENC97RS0JeSDhw9v",
+                "name": "HANS RIEGEL BONN",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Hf6W8ENC97RS0JeSDhw9v"
+              },
+              {
+                "id": "3E3gPJT5TNGsBEn5iBbC37",
+                "name": "MÜDE VON GESTERN",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3E3gPJT5TNGsBEn5iBbC37"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3PdCxRn2eFi2uQEpGqNpR7",
+          "name": "MÜDE VON GESTERN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273671d9bc189749e29ae6a239d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3PdCxRn2eFi2uQEpGqNpR7",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3PdCxRn2eFi2uQEpGqNpR7",
+            "name": "MÜDE VON GESTERN",
+            "release_date": "2026-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273671d9bc189749e29ae6a239d",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/3PdCxRn2eFi2uQEpGqNpR7",
+            "tracks": [
+              {
+                "id": "2U9h4XqQ1gZqQdylJGFLFd",
+                "name": "MÜDE VON GESTERN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2U9h4XqQ1gZqQdylJGFLFd"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "636cexPKZZerHrE9BwgZnR",
+          "name": "DAY-TO-DAY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736486f8811997dd342f6a343a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/636cexPKZZerHrE9BwgZnR",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "636cexPKZZerHrE9BwgZnR",
+            "name": "DAY-TO-DAY",
+            "release_date": "2026-02-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736486f8811997dd342f6a343a",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/636cexPKZZerHrE9BwgZnR",
+            "tracks": [
+              {
+                "id": "0fqRE33wq7HhKKBUAlsj92",
+                "name": "DAY-TO-DAY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fqRE33wq7HhKKBUAlsj92"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6wIjdgCTpP0YmWx0HTD2He",
+          "name": "DROWN IM TRAUM",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-04-25",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c041f5202a86f4583b29fabe",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6wIjdgCTpP0YmWx0HTD2He",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6wIjdgCTpP0YmWx0HTD2He",
+            "name": "DROWN IM TRAUM",
+            "release_date": "2025-04-25",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c041f5202a86f4583b29fabe",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/6wIjdgCTpP0YmWx0HTD2He",
+            "tracks": [
+              {
+                "id": "34Y4wByNrh3cjNmfB5FRP3",
+                "name": "DROWN IM TRAUM",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/34Y4wByNrh3cjNmfB5FRP3"
+              },
+              {
+                "id": "79UN2kg1J51zt664IpBS7I",
+                "name": "PLOTTWIST",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/79UN2kg1J51zt664IpBS7I"
+              },
+              {
+                "id": "2tS24sT2VhDFgd8nX1x7wO",
+                "name": "GELD MACHEN EINFACH",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2tS24sT2VhDFgd8nX1x7wO"
+              },
+              {
+                "id": "7E9Ytx9iXV4EREEc0LHEul",
+                "name": "INTERLUDE",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7E9Ytx9iXV4EREEc0LHEul"
+              },
+              {
+                "id": "2DPMzK2Lr7jVJdAU4srHpG",
+                "name": "FULL IN LOVE",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2DPMzK2Lr7jVJdAU4srHpG"
+              },
+              {
+                "id": "0rWaQj97k81GZKnrzUu8rv",
+                "name": "BACK2BACK",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0rWaQj97k81GZKnrzUu8rv"
+              },
+              {
+                "id": "4d9JdD6psSS0sop6vlDnII",
+                "name": "GOOSEBUMPS (OL'DAYS)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4d9JdD6psSS0sop6vlDnII"
+              },
+              {
+                "id": "5hs4WQFThU7sB0w4dbXnnC",
+                "name": "ADHD",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5hs4WQFThU7sB0w4dbXnnC"
+              },
+              {
+                "id": "1bdbDUqSb2aBV6L5kRkVU2",
+                "name": "DEZEMBER",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1bdbDUqSb2aBV6L5kRkVU2"
+              },
+              {
+                "id": "6E8Hx4659cON4j8O7V7hyY",
+                "name": "OUTRO",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6E8Hx4659cON4j8O7V7hyY"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0oZq7hPUvt8RU882s0Vvzt",
+          "name": "FULL IN LOVE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273406f4acdbee57d65427f2e81",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0oZq7hPUvt8RU882s0Vvzt",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0oZq7hPUvt8RU882s0Vvzt",
+            "name": "FULL IN LOVE",
+            "release_date": "2025-04-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273406f4acdbee57d65427f2e81",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/0oZq7hPUvt8RU882s0Vvzt",
+            "tracks": [
+              {
+                "id": "1P8sXHNdNth4EMXDNk757U",
+                "name": "FULL IN LOVE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1P8sXHNdNth4EMXDNk757U"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798369564130
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6pe9SAtxvKkYFJE6AWTXu2",
+          "name": "PLOTTWIST",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735c0e2e250d87bc0da23df1e0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6pe9SAtxvKkYFJE6AWTXu2",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6pe9SAtxvKkYFJE6AWTXu2",
+            "name": "PLOTTWIST",
+            "release_date": "2025-02-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c0e2e250d87bc0da23df1e0",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/6pe9SAtxvKkYFJE6AWTXu2",
+            "tracks": [
+              {
+                "id": "5OBfG9IN6whagtxr7Yrt27",
+                "name": "PLOTTWIST",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5OBfG9IN6whagtxr7Yrt27"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "50fRpbdOhsivvVTAPIfooW",
+          "name": "GELD MACHEN EINFACH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c6fea6324fa7d96bd8062b42",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/50fRpbdOhsivvVTAPIfooW",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "50fRpbdOhsivvVTAPIfooW",
+            "name": "GELD MACHEN EINFACH",
+            "release_date": "2025-01-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c6fea6324fa7d96bd8062b42",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/50fRpbdOhsivvVTAPIfooW",
+            "tracks": [
+              {
+                "id": "1AqUBns5AI8hbdiSL34ivn",
+                "name": "GELD MACHEN EINFACH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1AqUBns5AI8hbdiSL34ivn"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0NbmR9ldtbNJAsgst2UCEe",
+          "name": "DEZEMBER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735d45363b092a7ca0ab8bf26d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0NbmR9ldtbNJAsgst2UCEe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0NbmR9ldtbNJAsgst2UCEe",
+            "name": "DEZEMBER",
+            "release_date": "2024-12-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735d45363b092a7ca0ab8bf26d",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/0NbmR9ldtbNJAsgst2UCEe",
+            "tracks": [
+              {
+                "id": "3I1QQT4MaEA0v2NwRLLG6o",
+                "name": "DEZEMBER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3I1QQT4MaEA0v2NwRLLG6o"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Hsv92CV6u0EN1dxvEOtrX",
+          "name": "BACK2BACK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27362a874726a45249711a68234",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Hsv92CV6u0EN1dxvEOtrX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Hsv92CV6u0EN1dxvEOtrX",
+            "name": "BACK2BACK",
+            "release_date": "2024-10-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27362a874726a45249711a68234",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/5Hsv92CV6u0EN1dxvEOtrX",
+            "tracks": [
+              {
+                "id": "7emHCS1fQ2jfSjmLQBb3az",
+                "name": "BACK2BACK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7emHCS1fQ2jfSjmLQBb3az"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "16n0gl4oarW6QzzRd5YAwf",
+          "name": "KALTER WESTEN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-07-19",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c6a37f9d2aa42dd8c92dd99f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/16n0gl4oarW6QzzRd5YAwf",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "16n0gl4oarW6QzzRd5YAwf",
+            "name": "KALTER WESTEN",
+            "release_date": "2024-07-19",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c6a37f9d2aa42dd8c92dd99f",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/16n0gl4oarW6QzzRd5YAwf",
+            "tracks": [
+              {
+                "id": "7w6oPEKbL2yhYqdG6L9U1n",
+                "name": "50K INTRO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7w6oPEKbL2yhYqdG6L9U1n"
+              },
+              {
+                "id": "1tKcXKs61UK02M85GSMHKa",
+                "name": "TNF",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1tKcXKs61UK02M85GSMHKa"
+              },
+              {
+                "id": "1sHo0mf4gmIFGNbmYgzFhB",
+                "name": "3 JOINTS",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1sHo0mf4gmIFGNbmYgzFhB"
+              },
+              {
+                "id": "18PuzvOX6BslCQUG58iuTh",
+                "name": "NIE IM CLUB",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/18PuzvOX6BslCQUG58iuTh"
+              },
+              {
+                "id": "7JWa5lT7j3FytrH5CvGQgI",
+                "name": "HELL OF A NIGHT",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7JWa5lT7j3FytrH5CvGQgI"
+              },
+              {
+                "id": "520rUVJJaAPrnOIrbuoL8z",
+                "name": "LASS MICH",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/520rUVJJaAPrnOIrbuoL8z"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "54alTuwBmFcETv9XTvlPka",
+          "name": "LASS MICH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            },
+            {
+              "id": "0TYQ05lXLfIhBrlAvId3sX",
+              "name": "TRIM"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa21e7f8dc3ed867c6f617d3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/54alTuwBmFcETv9XTvlPka",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "54alTuwBmFcETv9XTvlPka",
+            "name": "LASS MICH",
+            "release_date": "2024-05-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "0TYQ05lXLfIhBrlAvId3sX",
+                "name": "TRIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aa21e7f8dc3ed867c6f617d3",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/54alTuwBmFcETv9XTvlPka",
+            "tracks": [
+              {
+                "id": "73ZyemC3lmQqihd64IPDgt",
+                "name": "LASS MICH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/73ZyemC3lmQqihd64IPDgt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798369596741
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Wr1BVD7uI8vCEXXg2xTVX",
+          "name": "TNF",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bdbbd80e9a47d3b246a3b380",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Wr1BVD7uI8vCEXXg2xTVX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4Wr1BVD7uI8vCEXXg2xTVX",
+            "name": "TNF",
+            "release_date": "2024-04-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bdbbd80e9a47d3b246a3b380",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/4Wr1BVD7uI8vCEXXg2xTVX",
+            "tracks": [
+              {
+                "id": "09UZzoEUFo9UEkvhGX1rQT",
+                "name": "TNF",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09UZzoEUFo9UEkvhGX1rQT"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1XawRXve6ROYuyW3EJCljU",
+          "name": "DIAMANT IM DRECK",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2023-11-24",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a25ca83e8c26e372b6f662e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1XawRXve6ROYuyW3EJCljU",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1XawRXve6ROYuyW3EJCljU",
+            "name": "DIAMANT IM DRECK",
+            "release_date": "2023-11-24",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a25ca83e8c26e372b6f662e",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/1XawRXve6ROYuyW3EJCljU",
+            "tracks": [
+              {
+                "id": "29fVOd007oq0zRawrhQ3F1",
+                "name": "INTRO (OMA'S BOLOGNESE)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/29fVOd007oq0zRawrhQ3F1"
+              },
+              {
+                "id": "7joC1driEtyEyszYL07N7r",
+                "name": "13. STOCK",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7joC1driEtyEyszYL07N7r"
+              },
+              {
+                "id": "0tY5pMat94S3pqBLnrvTkx",
+                "name": "ZEIT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0tY5pMat94S3pqBLnrvTkx"
+              },
+              {
+                "id": "5AiuDqpQZCg9yPfCBM2JPZ",
+                "name": "VON DROPBOX ZU HYPE",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5AiuDqpQZCg9yPfCBM2JPZ"
+              },
+              {
+                "id": "3geG8zagb5aXai17tkmyQt",
+                "name": "SEPTEMBER",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3geG8zagb5aXai17tkmyQt"
+              },
+              {
+                "id": "6CBaJSumA4DPFj9TxgbTGS",
+                "name": "TOP OF THE MOUNTAIN",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6CBaJSumA4DPFj9TxgbTGS"
+              },
+              {
+                "id": "4zpwPa8I675w901lr9qALE",
+                "name": "GLAS",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4zpwPa8I675w901lr9qALE"
+              },
+              {
+                "id": "5L5C5UfwdudvsD7jhGBEAe",
+                "name": "BERTHA-VON-SUTTNER-PLATZ",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5L5C5UfwdudvsD7jhGBEAe"
+              },
+              {
+                "id": "0JEhfJ4bydKVAvVXIwRZXD",
+                "name": "PRAISE TO THE MOST HIGH",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0JEhfJ4bydKVAvVXIwRZXD"
+              },
+              {
+                "id": "6TqTIdbYNLAQH1T0VRzLRQ",
+                "name": "LOVE AT FIRST SIGHT",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6TqTIdbYNLAQH1T0VRzLRQ"
+              },
+              {
+                "id": "24EGuv9XJkSZo5yHJjgUex",
+                "name": "TIGER EYES",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/24EGuv9XJkSZo5yHJjgUex"
+              },
+              {
+                "id": "7KShfn0ZAPu5oFRqXhro3o",
+                "name": "BBB",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7KShfn0ZAPu5oFRqXhro3o"
+              },
+              {
+                "id": "5jONvdD80XoIbwdFpAmZt2",
+                "name": "HUNNIDS",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5jONvdD80XoIbwdFpAmZt2"
+              },
+              {
+                "id": "3vPlq25A1xmnyk6PqE7R0C",
+                "name": "FACTS",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3vPlq25A1xmnyk6PqE7R0C"
+              },
+              {
+                "id": "56RzrdDf7Jr1bLEuVifB0M",
+                "name": "OUTRO",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56RzrdDf7Jr1bLEuVifB0M"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2Swq095gNLUXS9ijnGKsdM",
+          "name": "INTRO (OMA'S BOLOGNESE)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b53e69aa5b7582088b972141",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Swq095gNLUXS9ijnGKsdM",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2Swq095gNLUXS9ijnGKsdM",
+            "name": "INTRO (OMA'S BOLOGNESE)",
+            "release_date": "2023-10-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b53e69aa5b7582088b972141",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/2Swq095gNLUXS9ijnGKsdM",
+            "tracks": [
+              {
+                "id": "4O3WLUBt5fHhLbLgAtkrqL",
+                "name": "INTRO (OMA'S BOLOGNESE)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4O3WLUBt5fHhLbLgAtkrqL"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3WGaCFRp0H62i0D5LiNu4v",
+          "name": "TIGER EYES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730d30b3fe51dd7d2722ed5479",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3WGaCFRp0H62i0D5LiNu4v",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3WGaCFRp0H62i0D5LiNu4v",
+            "name": "TIGER EYES",
+            "release_date": "2023-10-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730d30b3fe51dd7d2722ed5479",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/3WGaCFRp0H62i0D5LiNu4v",
+            "tracks": [
+              {
+                "id": "0dxq9bf8lIxhTwEixnvk0a",
+                "name": "TIGER EYES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0dxq9bf8lIxhTwEixnvk0a"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "20aEryMck93USa8BdphfwN",
+          "name": "SEPTEMBER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732ceb886cbd61d4358ba263dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/20aEryMck93USa8BdphfwN",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "20aEryMck93USa8BdphfwN",
+            "name": "SEPTEMBER",
+            "release_date": "2023-09-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732ceb886cbd61d4358ba263dd",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/20aEryMck93USa8BdphfwN",
+            "tracks": [
+              {
+                "id": "5A2gjjGF6QdVPKFf50rlSJ",
+                "name": "SEPTEMBER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5A2gjjGF6QdVPKFf50rlSJ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2pXf4XkbpzdxPa2XkkicAt",
+          "name": "TOP OF THE MOUNTAIN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-08-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273967839b45df58af08cbe2bd8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2pXf4XkbpzdxPa2XkkicAt",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2pXf4XkbpzdxPa2XkkicAt",
+            "name": "TOP OF THE MOUNTAIN",
+            "release_date": "2023-08-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273967839b45df58af08cbe2bd8",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/2pXf4XkbpzdxPa2XkkicAt",
+            "tracks": [
+              {
+                "id": "15eBOOjuzkk8ceFmjVI0y9",
+                "name": "TOP OF THE MOUNTAIN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/15eBOOjuzkk8ceFmjVI0y9"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6SZ4wfoTwNMss8jwuTSnRI",
+          "name": "VON DROPBOX ZU HYPE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d8e66cde3e8a3128ae5410c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6SZ4wfoTwNMss8jwuTSnRI",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6SZ4wfoTwNMss8jwuTSnRI",
+            "name": "VON DROPBOX ZU HYPE",
+            "release_date": "2023-07-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733d8e66cde3e8a3128ae5410c",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/6SZ4wfoTwNMss8jwuTSnRI",
+            "tracks": [
+              {
+                "id": "0aIQ2xkhjndWoT6VNLG008",
+                "name": "VON DROPBOX ZU HYPE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0aIQ2xkhjndWoT6VNLG008"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0jDpRWV2kxQRjeri3HszZ5",
+          "name": "13. STOCK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-06-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "721tVsXwxU1C96H1BQM5P6",
+              "name": "PaulK"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c14bcd94754c922942791bd1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0jDpRWV2kxQRjeri3HszZ5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0jDpRWV2kxQRjeri3HszZ5",
+            "name": "13. STOCK",
+            "release_date": "2023-06-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c14bcd94754c922942791bd1",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/0jDpRWV2kxQRjeri3HszZ5",
+            "tracks": [
+              {
+                "id": "0MVBSbvXckPeZLSwHSDjnZ",
+                "name": "13. STOCK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0MVBSbvXckPeZLSwHSDjnZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: PaulK releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "721tVsXwxU1C96H1BQM5P6",
+        "name": "PaulK",
+        "spotify_url": "https://open.spotify.com/artist/721tVsXwxU1C96H1BQM5P6",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb9396eecfc90c028564d9f30a",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 3,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T11:09:08.308Z"
     },
     {
       "name": "Amo",
@@ -76772,7 +78598,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T11:08:14.488Z",
+  "updatedAt": "2026-12-27T11:09:08.308Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
