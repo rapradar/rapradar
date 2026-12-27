@@ -112,8 +112,8 @@ for (const [name, id] of artists) {
     kworbSnapshot.artists[name] = { status: "fetch_or_parse_error", artistId: id, url, checkedAt: new Date().toISOString(), error: String(lastError) };
     if (artist) artist.kworbSource = { status: "fetch_or_parse_error", url, error: String(lastError) };
     console.error(`${name}: Kworb-Seite nicht abrufbar/parsebar: ${String(lastError)}`);
-    writeFileSync(SNAPSHOT, JSON.stringify(kworbSnapshot, null, 2) + "\\n");
-    writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\\n");
+    writeFileSync(SNAPSHOT, JSON.stringify(kworbSnapshot, null, 2) + "\n");
+    writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\n");
     await sleep(900);
     continue;
   }
@@ -178,7 +178,7 @@ for (const [name, id] of artists) {
   };
   if (!artist) {
     console.log(`${name}: ${kworbCatalog.length} Kworb-Tracks gesichert; Diskografie noch nicht im veröffentlichten Katalog.`);
-    writeFileSync(SNAPSHOT, JSON.stringify(kworbSnapshot, null, 2) + "\\n");
+    writeFileSync(SNAPSHOT, JSON.stringify(kworbSnapshot, null, 2) + "\n");
     await sleep(900);
     continue;
   }
@@ -195,7 +195,7 @@ for (const [name, id] of artists) {
   matchedTracks += matched;
   uniqueMatched += seen.size;
   console.log(`${name}: ${matched} Tracklist-Einträge gemappt / ${seen.size} eindeutige IDs; Kworb-Stand ${parsed.updated || "unbekannt"}; ${parsed.rows.size} Kworb-Tracks`);
-  writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\\n");
+  writeFileSync(CATALOG, JSON.stringify(catalog, null, 2) + "\n");
   await sleep(900);
 }
 catalog.kworbUpdatedAt = new Date().toISOString();
