@@ -43954,7 +43954,8 @@
               "cachedAt": 1798148658405
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3lQnzSlVgnH9zKwLiQvr1A",
@@ -44032,7 +44033,8 @@
               "cachedAt": 1798148658447
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4PXceGxLxyso7XLQw2oB3h",
@@ -44098,7 +44100,8 @@
               "cachedAt": 1798148658482
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "40K5yuX1WXN7eWrR5HZuEp",
@@ -44152,7 +44155,8 @@
               "cachedAt": 1798148659204
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0RzYExk2y1QkR0tbKfmFuq",
@@ -44234,7 +44238,8 @@
               "cachedAt": 1798148659044
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6WteyE8Mqm1kSq0RyfJBVu",
@@ -44304,7 +44309,8 @@
               "cachedAt": 1798148659087
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2f7XRBtCSoPMg4NfCq7J5I",
@@ -44370,7 +44376,8 @@
               "cachedAt": 1798148659923
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3tWjryb8nE7FcS10Evked8",
@@ -44452,7 +44459,8 @@
               "cachedAt": 1798148659785
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0qQHVhDupC6v2qOmSUIDm6",
@@ -44522,7 +44530,8 @@
               "cachedAt": 1798148659723
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3UFi0L9gyPbY5qyQfCv8nO",
@@ -44588,7 +44597,8 @@
               "cachedAt": 1798148660424
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1eYQeTGQRDP0qgP7oLR31c",
@@ -44678,7 +44688,8 @@
               "cachedAt": 1798148660461
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1vaj3GmcUCJxd16QZvFa8N",
@@ -44756,7 +44767,8 @@
               "cachedAt": 1798148660548
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "76WnrWrsQPxCxKu5ZLG4UJ",
@@ -44822,7 +44834,8 @@
               "cachedAt": 1798148661174
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3GXyWVh2L0T7AQY68heClB",
@@ -44888,7 +44901,8 @@
               "cachedAt": 1798148661095
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0C6GWTGu6APM3TXSHNh5t3",
@@ -44942,7 +44956,8 @@
               "cachedAt": 1798148661161
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3TOhjHFLpsRMAWWHn2Lxs0",
@@ -44961,9 +44976,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27352f8d3a82b70ef428f1c7bc5",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3TOhjHFLpsRMAWWHn2Lxs0",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / THANG: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3TOhjHFLpsRMAWWHn2Lxs0",
+            "name": "THANG",
+            "release_date": "2025-07-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27352f8d3a82b70ef428f1c7bc5",
+            "label": "Lolito",
+            "spotify_url": "https://open.spotify.com/album/3TOhjHFLpsRMAWWHn2Lxs0",
+            "tracks": [
+              {
+                "id": "0XENicmrq9XQevM3cBX2Ry",
+                "name": "THANG",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XENicmrq9XQevM3cBX2Ry"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235081494
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6jIt57vT4RiRrIZz5oo2I9",
@@ -44982,9 +45031,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738239ac9a5eb3da4b3c466397",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6jIt57vT4RiRrIZz5oo2I9",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / DIFFERENT TOUCH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6jIt57vT4RiRrIZz5oo2I9",
+            "name": "DIFFERENT TOUCH",
+            "release_date": "2025-05-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738239ac9a5eb3da4b3c466397",
+            "label": "Lolito",
+            "spotify_url": "https://open.spotify.com/album/6jIt57vT4RiRrIZz5oo2I9",
+            "tracks": [
+              {
+                "id": "6D6NGBz1crGV9GJHoatC34",
+                "name": "DIFFERENT TOUCH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6D6NGBz1crGV9GJHoatC34"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235081490
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1whln1vTBwfyCQldgjyxuX",
@@ -45003,9 +45086,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273018ec965829ccacfd67717c3",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1whln1vTBwfyCQldgjyxuX",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Stichwort: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1whln1vTBwfyCQldgjyxuX",
+            "name": "Stichwort",
+            "release_date": "2025-04-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273018ec965829ccacfd67717c3",
+            "label": "Lolito",
+            "spotify_url": "https://open.spotify.com/album/1whln1vTBwfyCQldgjyxuX",
+            "tracks": [
+              {
+                "id": "3qW15tLFWyW527A4iYIUXU",
+                "name": "Stichwort",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3qW15tLFWyW527A4iYIUXU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235081534
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1iJi78Ssfe7vuhe6K5K1jx",
@@ -45024,9 +45141,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2732fda88e0d03c622e16f6bcaf",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1iJi78Ssfe7vuhe6K5K1jx",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Shakira Freestyle: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1iJi78Ssfe7vuhe6K5K1jx",
+            "name": "Shakira Freestyle",
+            "release_date": "2025-02-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732fda88e0d03c622e16f6bcaf",
+            "label": "DIE WAHRHEIT",
+            "spotify_url": "https://open.spotify.com/album/1iJi78Ssfe7vuhe6K5K1jx",
+            "tracks": [
+              {
+                "id": "4K7TCCjtDGHGeAV9xDGfTv",
+                "name": "Shakira Freestyle",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4K7TCCjtDGHGeAV9xDGfTv"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235082078
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7xfky3SwApOXNwgZEYHsf6",
@@ -45045,9 +45196,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273def8cc4fa006c9e14149b605",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7xfky3SwApOXNwgZEYHsf6",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / 2k25: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7xfky3SwApOXNwgZEYHsf6",
+            "name": "2k25",
+            "release_date": "2025-01-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273def8cc4fa006c9e14149b605",
+            "label": "Lolito",
+            "spotify_url": "https://open.spotify.com/album/7xfky3SwApOXNwgZEYHsf6",
+            "tracks": [
+              {
+                "id": "7f4U8wtXnFnfFitDTR30w2",
+                "name": "2k25",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7f4U8wtXnFnfFitDTR30w2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235082075
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1JLVjLOrEwoQpX5dOFG8IR",
@@ -45074,9 +45259,59 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2737f394a81959d7207104b803f",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1JLVjLOrEwoQpX5dOFG8IR",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Confiance: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1JLVjLOrEwoQpX5dOFG8IR",
+            "name": "Confiance",
+            "release_date": "2024-09-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "6Gp1AegbZ89bXSSkWUV0UA",
+                "name": "TANO77"
+              },
+              {
+                "id": "15N4o2rfEABILEVPXZIlo1",
+                "name": "Mortel"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737f394a81959d7207104b803f",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/1JLVjLOrEwoQpX5dOFG8IR",
+            "tracks": [
+              {
+                "id": "0ueNWWL0HtcsB95oHUnRts",
+                "name": "Confiance",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "6Gp1AegbZ89bXSSkWUV0UA",
+                    "name": "TANO77"
+                  },
+                  {
+                    "id": "15N4o2rfEABILEVPXZIlo1",
+                    "name": "Mortel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ueNWWL0HtcsB95oHUnRts"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235082138
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4xIbCtuVgPNESb4eWF8lFa",
@@ -45095,9 +45330,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273e561e51c20a17a0b4064c5b7",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4xIbCtuVgPNESb4eWF8lFa",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / GALLERY DEPT.: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4xIbCtuVgPNESb4eWF8lFa",
+            "name": "GALLERY DEPT.",
+            "release_date": "2024-06-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e561e51c20a17a0b4064c5b7",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/4xIbCtuVgPNESb4eWF8lFa",
+            "tracks": [
+              {
+                "id": "5Ctdcvp8HfJdGVAcXJYHGF",
+                "name": "GALLERY DEPT.",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Ctdcvp8HfJdGVAcXJYHGF"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235082751
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0WIRW61hp9qTuI91BHMk8u",
@@ -45124,9 +45393,59 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27388f1e75341d4a2c8f2c6cebc",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0WIRW61hp9qTuI91BHMk8u",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / DEFOE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0WIRW61hp9qTuI91BHMk8u",
+            "name": "DEFOE",
+            "release_date": "2024-05-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "3z9G13I73VCCZgf2j7i8q2",
+                "name": "Offica"
+              },
+              {
+                "id": "5uWT1NONby2BqNCu42fdDc",
+                "name": "A92"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27388f1e75341d4a2c8f2c6cebc",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/0WIRW61hp9qTuI91BHMk8u",
+            "tracks": [
+              {
+                "id": "5wInaWAHnv7d2imtY5lkwb",
+                "name": "DEFOE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "3z9G13I73VCCZgf2j7i8q2",
+                    "name": "Offica"
+                  },
+                  {
+                    "id": "5uWT1NONby2BqNCu42fdDc",
+                    "name": "A92"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5wInaWAHnv7d2imtY5lkwb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235082615
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1FGKcVzZFDp4iMxvogTtYK",
@@ -45145,9 +45464,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27375aa1e5a90ffc5cbe23b9fa9",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1FGKcVzZFDp4iMxvogTtYK",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Location: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1FGKcVzZFDp4iMxvogTtYK",
+            "name": "Location",
+            "release_date": "2024-05-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27375aa1e5a90ffc5cbe23b9fa9",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/1FGKcVzZFDp4iMxvogTtYK",
+            "tracks": [
+              {
+                "id": "4MBJAEK43kkKrzLlyyjRKj",
+                "name": "Location",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4MBJAEK43kkKrzLlyyjRKj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235082698
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "49jVUzrgHaOrXyuacjwd2t",
@@ -45170,9 +45523,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273c7fe3d10ab6e7593fadf8c9f",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/49jVUzrgHaOrXyuacjwd2t",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Fantasie: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "49jVUzrgHaOrXyuacjwd2t",
+            "name": "Fantasie",
+            "release_date": "2024-03-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "3m785bWzNnoLuIJP88DUN1",
+                "name": "SAMY"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c7fe3d10ab6e7593fadf8c9f",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/49jVUzrgHaOrXyuacjwd2t",
+            "tracks": [
+              {
+                "id": "6JY6LDswOa0ZRMVlD5nzRX",
+                "name": "Fantasie",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "3m785bWzNnoLuIJP88DUN1",
+                    "name": "SAMY"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6JY6LDswOa0ZRMVlD5nzRX"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235083339
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5WVh53vRERfwwXsMChSXBl",
@@ -45195,9 +45590,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273c19dd19ecb9f4a641ee31ae5",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5WVh53vRERfwwXsMChSXBl",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / To the Moon: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5WVh53vRERfwwXsMChSXBl",
+            "name": "To the Moon",
+            "release_date": "2024-01-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "6pDY8TjyxdibHM2IpJAGA2",
+                "name": "RUFUZ"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c19dd19ecb9f4a641ee31ae5",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/5WVh53vRERfwwXsMChSXBl",
+            "tracks": [
+              {
+                "id": "7xA6xmoHwaBJAkIz7rnK8N",
+                "name": "To the Moon",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "6pDY8TjyxdibHM2IpJAGA2",
+                    "name": "RUFUZ"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7xA6xmoHwaBJAkIz7rnK8N"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235083196
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0NQVZa0BtQinOfLW3k3eVN",
@@ -45224,9 +45661,59 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273b5d1ed5d37038bc3752c9c4d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0NQVZa0BtQinOfLW3k3eVN",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Countdown: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0NQVZa0BtQinOfLW3k3eVN",
+            "name": "Countdown",
+            "release_date": "2023-12-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3g5QiiBmEWt5a3WaW1zArB",
+                "name": "jaynbeats"
+              },
+              {
+                "id": "3p5fc6bu54bLBRlv6ZbWlV",
+                "name": "Robin Rozay"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b5d1ed5d37038bc3752c9c4d",
+            "label": "Chapter One",
+            "spotify_url": "https://open.spotify.com/album/0NQVZa0BtQinOfLW3k3eVN",
+            "tracks": [
+              {
+                "id": "3z6XVhR5Xe9iPLC847ub2d",
+                "name": "Countdown",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3g5QiiBmEWt5a3WaW1zArB",
+                    "name": "jaynbeats"
+                  },
+                  {
+                    "id": "3p5fc6bu54bLBRlv6ZbWlV",
+                    "name": "Robin Rozay"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3z6XVhR5Xe9iPLC847ub2d"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235083231
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3jDJG5xnAe82cMjZ34Nq4w",
@@ -45253,9 +45740,59 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27342252dcbc5749a15c99c2c8d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3jDJG5xnAe82cMjZ34Nq4w",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / KOMPLEX: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3jDJG5xnAe82cMjZ34Nq4w",
+            "name": "KOMPLEX",
+            "release_date": "2023-12-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "04NbywySr8MPMdRZI9vJ5r",
+                "name": "BAZU"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "6MdDUusn5bvREsqDJCD0RT",
+                "name": "J-Racks"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27342252dcbc5749a15c99c2c8d",
+            "label": "BAZU",
+            "spotify_url": "https://open.spotify.com/album/3jDJG5xnAe82cMjZ34Nq4w",
+            "tracks": [
+              {
+                "id": "7vVGkwYePCQLrZlilX2Yik",
+                "name": "KOMPLEX",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "04NbywySr8MPMdRZI9vJ5r",
+                    "name": "BAZU"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "6MdDUusn5bvREsqDJCD0RT",
+                    "name": "J-Racks"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vVGkwYePCQLrZlilX2Yik"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235083862
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3cjg70DneSSZZjidNczg9G",
@@ -45274,9 +45811,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738a85b049e051b894b2c7ebbc",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3cjg70DneSSZZjidNczg9G",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / All Eyez on Me: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3cjg70DneSSZZjidNczg9G",
+            "name": "All Eyez on Me",
+            "release_date": "2023-12-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738a85b049e051b894b2c7ebbc",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/3cjg70DneSSZZjidNczg9G",
+            "tracks": [
+              {
+                "id": "4MO3i0P9b97zfy4cEQfYxV",
+                "name": "All Eyez On Me",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4MO3i0P9b97zfy4cEQfYxV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235083930
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0qwJOnMgyMkNtiqzTlrFyk",
@@ -45295,9 +45866,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273dab74c5bb3a6096508394569",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0qwJOnMgyMkNtiqzTlrFyk",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Weit Entfernt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0qwJOnMgyMkNtiqzTlrFyk",
+            "name": "Weit Entfernt",
+            "release_date": "2023-11-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dab74c5bb3a6096508394569",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/0qwJOnMgyMkNtiqzTlrFyk",
+            "tracks": [
+              {
+                "id": "2NpyGYg5a3WzUYNKotY27O",
+                "name": "Weit Entfernt",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2NpyGYg5a3WzUYNKotY27O"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235083933
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0NgOwAoU6SM9x9jGLoyCCY",
@@ -45320,9 +45925,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273e0c5dfc5ed9688e2e04007d9",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0NgOwAoU6SM9x9jGLoyCCY",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / 6 Uhr Morgens: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0NgOwAoU6SM9x9jGLoyCCY",
+            "name": "6 Uhr Morgens",
+            "release_date": "2023-09-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "327HLWEW5lHsciwTnJK828",
+                "name": "Poppa Notnice"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0c5dfc5ed9688e2e04007d9",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/0NgOwAoU6SM9x9jGLoyCCY",
+            "tracks": [
+              {
+                "id": "46LEK3PxXDRewrLbA5PpkO",
+                "name": "6 Uhr Morgens",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "327HLWEW5lHsciwTnJK828",
+                    "name": "Poppa Notnice"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46LEK3PxXDRewrLbA5PpkO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235084456
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2CjfGXuFKBNzdA2vTQ8RQA",
@@ -45341,9 +45988,95 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27382e2b51a2856c6f559002af9",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2CjfGXuFKBNzdA2vTQ8RQA",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / DON´T PLAY WITH ME: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2CjfGXuFKBNzdA2vTQ8RQA",
+            "name": "DON´T PLAY WITH ME",
+            "release_date": "2023-07-14",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27382e2b51a2856c6f559002af9",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/2CjfGXuFKBNzdA2vTQ8RQA",
+            "tracks": [
+              {
+                "id": "4L9kALWx9Urr5DIvwEgzKf",
+                "name": "DON'T PLAY WITH ME",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4L9kALWx9Urr5DIvwEgzKf"
+              },
+              {
+                "id": "27yBM5fGqmxFZ0vrpetMH0",
+                "name": "Lauf Davon (FEAT. Sarhad)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "140rt2E4rTCFAA6R6cbyYb",
+                    "name": "Sarhad"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/27yBM5fGqmxFZ0vrpetMH0"
+              },
+              {
+                "id": "46neJjkxMWzXK0eJch5CtB",
+                "name": "Red Cups",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46neJjkxMWzXK0eJch5CtB"
+              },
+              {
+                "id": "1RwvlGxcmp3MYMHw2nsYLg",
+                "name": "Hennessy",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1RwvlGxcmp3MYMHw2nsYLg"
+              },
+              {
+                "id": "2JOBHozVrkSl2NSgJwDS26",
+                "name": "Passenger",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2JOBHozVrkSl2NSgJwDS26"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235084501
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6TQVLAA3U6eUaICPk5RQYL",
@@ -45362,9 +46095,143 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27377dfb500acf781206bff16b0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6TQVLAA3U6eUaICPk5RQYL",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / OR': HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6TQVLAA3U6eUaICPk5RQYL",
+            "name": "OR'",
+            "release_date": "2023-03-17",
+            "total_tracks": 9,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27377dfb500acf781206bff16b0",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/6TQVLAA3U6eUaICPk5RQYL",
+            "tracks": [
+              {
+                "id": "5oe99Y8haE79dyIBR6tNpj",
+                "name": "Bon Voyage",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oe99Y8haE79dyIBR6tNpj"
+              },
+              {
+                "id": "5ShTg83CCQUah6FQMLj1Hg",
+                "name": "Passenger",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ShTg83CCQUah6FQMLj1Hg"
+              },
+              {
+                "id": "3Fu8N8ulFc1EqkEz6YUWH1",
+                "name": "Traum",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Fu8N8ulFc1EqkEz6YUWH1"
+              },
+              {
+                "id": "0DcOE5ChpKsaX6TDAaIPiM",
+                "name": "Hennessy",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0DcOE5ChpKsaX6TDAaIPiM"
+              },
+              {
+                "id": "1ZItTeXBRYbOJgqLQSiUg8",
+                "name": "Don´t Trust Me",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ZItTeXBRYbOJgqLQSiUg8"
+              },
+              {
+                "id": "6Ng38ElWWMd6GtSfTynqGw",
+                "name": "Steig ein",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Ng38ElWWMd6GtSfTynqGw"
+              },
+              {
+                "id": "6fjsunMyZ3Rfs18IKkf2te",
+                "name": "Geh deinen Weg",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6fjsunMyZ3Rfs18IKkf2te"
+              },
+              {
+                "id": "13UVE4x2k9HSlDPCHgwrF2",
+                "name": "Red Cups",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/13UVE4x2k9HSlDPCHgwrF2"
+              },
+              {
+                "id": "6qxpVC6Y3fYNEInvZ9Jk2m",
+                "name": "Lauf davon",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "140rt2E4rTCFAA6R6cbyYb",
+                    "name": "Sarhad"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6qxpVC6Y3fYNEInvZ9Jk2m"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235084585
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1Lxv5BphsSuVOrcdGBi3jO",
@@ -45387,9 +46254,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27385c896759b5d7dfc66e834bf",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1Lxv5BphsSuVOrcdGBi3jO",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Lauf Davon: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1Lxv5BphsSuVOrcdGBi3jO",
+            "name": "Lauf Davon",
+            "release_date": "2023-03-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "140rt2E4rTCFAA6R6cbyYb",
+                "name": "Sarhad"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27385c896759b5d7dfc66e834bf",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/1Lxv5BphsSuVOrcdGBi3jO",
+            "tracks": [
+              {
+                "id": "2JQqJ0T1c8g6PyqDpUAfOF",
+                "name": "Lauf davon",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "140rt2E4rTCFAA6R6cbyYb",
+                    "name": "Sarhad"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2JQqJ0T1c8g6PyqDpUAfOF"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235085153
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1NcqUYVRkGrymZxyTXJQzC",
@@ -45408,9 +46317,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a409fa6f2c1095aa002a07bc",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1NcqUYVRkGrymZxyTXJQzC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Red Cups: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1NcqUYVRkGrymZxyTXJQzC",
+            "name": "Red Cups",
+            "release_date": "2023-02-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a409fa6f2c1095aa002a07bc",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/1NcqUYVRkGrymZxyTXJQzC",
+            "tracks": [
+              {
+                "id": "24FSsC5Pe72RLsOSI4pDYk",
+                "name": "Red Cups",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/24FSsC5Pe72RLsOSI4pDYk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235085151
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0n7h8Lqy7cv6dwOgIPJevn",
@@ -45429,9 +46372,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2730b12976e39550a021e206fce",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0n7h8Lqy7cv6dwOgIPJevn",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Steig ein: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0n7h8Lqy7cv6dwOgIPJevn",
+            "name": "Steig ein",
+            "release_date": "2023-02-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730b12976e39550a021e206fce",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/0n7h8Lqy7cv6dwOgIPJevn",
+            "tracks": [
+              {
+                "id": "2LzuX4BtfQsmDl5gunIgK7",
+                "name": "Steig ein",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2LzuX4BtfQsmDl5gunIgK7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235085082
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2Eg5a5T1WDg4AyVign7sjV",
@@ -45450,9 +46427,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27383585338c2abfa355c608c09",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2Eg5a5T1WDg4AyVign7sjV",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Hennessy: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2Eg5a5T1WDg4AyVign7sjV",
+            "name": "Hennessy",
+            "release_date": "2023-01-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27383585338c2abfa355c608c09",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/2Eg5a5T1WDg4AyVign7sjV",
+            "tracks": [
+              {
+                "id": "0yyASw0dFo9SAzoD7UDigV",
+                "name": "Hennessy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0yyASw0dFo9SAzoD7UDigV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235085695
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1fkuSINH7WF2MDEI1ylCQR",
@@ -45471,9 +46482,67 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273d088217c6bd2f9d1dc94aacc",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1fkuSINH7WF2MDEI1ylCQR",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Passenger: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1fkuSINH7WF2MDEI1ylCQR",
+            "name": "Passenger",
+            "release_date": "2023-01-13",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d088217c6bd2f9d1dc94aacc",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/1fkuSINH7WF2MDEI1ylCQR",
+            "tracks": [
+              {
+                "id": "08UNjikO0vleHJZuCg25Q8",
+                "name": "Passenger",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/08UNjikO0vleHJZuCg25Q8"
+              },
+              {
+                "id": "1wnzPFcoOQqcCnC4PqLZFT",
+                "name": "Don´t Trust Me",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1wnzPFcoOQqcCnC4PqLZFT"
+              },
+              {
+                "id": "7AMPa1AJJxywxU2J3WEAE4",
+                "name": "Bon Voyage",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7AMPa1AJJxywxU2J3WEAE4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235085729
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0AjIjgyhoLCnYgwTuGApxP",
@@ -45492,9 +46561,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273453f2fda015711715d2e7ed0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0AjIjgyhoLCnYgwTuGApxP",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Don't Trust Me: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0AjIjgyhoLCnYgwTuGApxP",
+            "name": "Don't Trust Me",
+            "release_date": "2022-12-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273453f2fda015711715d2e7ed0",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/0AjIjgyhoLCnYgwTuGApxP",
+            "tracks": [
+              {
+                "id": "1nIMhwTYToydngRONem3bP",
+                "name": "Don´t Trust Me",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1nIMhwTYToydngRONem3bP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235085691
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3VvfArHIbQQqkq7DApnLK0",
@@ -45513,9 +46616,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273e56d95b247d6f930ffa82185",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3VvfArHIbQQqkq7DApnLK0",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Bon Voyage: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3VvfArHIbQQqkq7DApnLK0",
+            "name": "Bon Voyage",
+            "release_date": "2022-12-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e56d95b247d6f930ffa82185",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/3VvfArHIbQQqkq7DApnLK0",
+            "tracks": [
+              {
+                "id": "7cA1bnbGAL1Mr4Xb2FlcvG",
+                "name": "Bon Voyage",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7cA1bnbGAL1Mr4Xb2FlcvG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235086257
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7afXEjhXtDNbha38zLbHSf",
@@ -45534,9 +46671,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2735745c1ab56481ecfcef84832",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7afXEjhXtDNbha38zLbHSf",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Entourage: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7afXEjhXtDNbha38zLbHSf",
+            "name": "Entourage",
+            "release_date": "2021-12-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735745c1ab56481ecfcef84832",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/7afXEjhXtDNbha38zLbHSf",
+            "tracks": [
+              {
+                "id": "0ysR3EZR32mAygVkfKGmQ7",
+                "name": "Entourage",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ysR3EZR32mAygVkfKGmQ7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235086231
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "50W4AUFFkMd7M27LrNTqLr",
@@ -45559,9 +46730,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273e78d021bc823176a9e0297a5",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/50W4AUFFkMd7M27LrNTqLr",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Randale: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "50W4AUFFkMd7M27LrNTqLr",
+            "name": "Randale",
+            "release_date": "2021-11-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "7M2ZGRhAsmh4On0JlVEyCX",
+                "name": "Madrane"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e78d021bc823176a9e0297a5",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/50W4AUFFkMd7M27LrNTqLr",
+            "tracks": [
+              {
+                "id": "25CDutkGRlm5p57XjRCIM2",
+                "name": "Randale",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "7M2ZGRhAsmh4On0JlVEyCX",
+                    "name": "Madrane"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/25CDutkGRlm5p57XjRCIM2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235086294
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3owVX0dEtXr6i7TJcU5tMK",
@@ -45580,9 +46793,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733c45c4a1d494db84975a59a0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3owVX0dEtXr6i7TJcU5tMK",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Gangster Paradise: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3owVX0dEtXr6i7TJcU5tMK",
+            "name": "Gangster Paradise",
+            "release_date": "2021-10-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733c45c4a1d494db84975a59a0",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/3owVX0dEtXr6i7TJcU5tMK",
+            "tracks": [
+              {
+                "id": "1YnTuvULpJ4cYGmmVO4FUI",
+                "name": "Gangster Paradise",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1YnTuvULpJ4cYGmmVO4FUI"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235086872
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6Aogl3kI19WfzzaXbAkhfi",
@@ -45601,9 +46848,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2732268444a2e0744314d1f0c1c",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6Aogl3kI19WfzzaXbAkhfi",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / La Police: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6Aogl3kI19WfzzaXbAkhfi",
+            "name": "La Police",
+            "release_date": "2021-10-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732268444a2e0744314d1f0c1c",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/6Aogl3kI19WfzzaXbAkhfi",
+            "tracks": [
+              {
+                "id": "5OtkxF1OqXrz4iUrq6aLcV",
+                "name": "La Police",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5OtkxF1OqXrz4iUrq6aLcV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235087086
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6BOxcNGIkpcPg6NBQUZ54t",
@@ -45626,9 +46907,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273edd2c834a766776f2cf45b0a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6BOxcNGIkpcPg6NBQUZ54t",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Mobb Deep: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6BOxcNGIkpcPg6NBQUZ54t",
+            "name": "Mobb Deep",
+            "release_date": "2021-06-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0FnXMuXIFCntOtJiah7rLC",
+                "name": "Blacc Hippie"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273edd2c834a766776f2cf45b0a",
+            "label": "Fraktion Parkbank",
+            "spotify_url": "https://open.spotify.com/album/6BOxcNGIkpcPg6NBQUZ54t",
+            "tracks": [
+              {
+                "id": "27hmA9BV1XReXvj0RonCpf",
+                "name": "Mobb Deep",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0FnXMuXIFCntOtJiah7rLC",
+                    "name": "Blacc Hippie"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/27hmA9BV1XReXvj0RonCpf"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235086885
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0czPWFoykw2NedjZRyOvoU",
@@ -45647,9 +46970,143 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27392bceb64ac185e6cb96a6176",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0czPWFoykw2NedjZRyOvoU",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Blockparadies: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0czPWFoykw2NedjZRyOvoU",
+            "name": "Blockparadies",
+            "release_date": "2021-04-02",
+            "total_tracks": 9,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27392bceb64ac185e6cb96a6176",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/0czPWFoykw2NedjZRyOvoU",
+            "tracks": [
+              {
+                "id": "1ZyhS8WLXdKkJYIZMkrZQu",
+                "name": "Imbécile",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ZyhS8WLXdKkJYIZMkrZQu"
+              },
+              {
+                "id": "707qxGL1z4Y4m5dcZn6Bra",
+                "name": "Cash Out",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/707qxGL1z4Y4m5dcZn6Bra"
+              },
+              {
+                "id": "5AAHj42Fy1zOsrN2BjwEN5",
+                "name": "Blockparadies",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5AAHj42Fy1zOsrN2BjwEN5"
+              },
+              {
+                "id": "4DCEfG0qX3YnPw69TDzCL7",
+                "name": "Dresscode Black",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4DCEfG0qX3YnPw69TDzCL7"
+              },
+              {
+                "id": "79qVvJq8xiPIcGselu9gDX",
+                "name": "Alles Normal",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/79qVvJq8xiPIcGselu9gDX"
+              },
+              {
+                "id": "3xmoppiNWVatoMnQFlVGeA",
+                "name": "Hood",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3xmoppiNWVatoMnQFlVGeA"
+              },
+              {
+                "id": "2NHlEFHukTQ423PN8wk2xG",
+                "name": "A Nach B",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2NHlEFHukTQ423PN8wk2xG"
+              },
+              {
+                "id": "2Xw3Fg5K8v7J3FjVqNPfej",
+                "name": "OK",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Xw3Fg5K8v7J3FjVqNPfej"
+              },
+              {
+                "id": "5V1khDSv7jcuo5xPBCPsuA",
+                "name": "Mr. Ohne Respekt",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5V1khDSv7jcuo5xPBCPsuA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235087609
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2XMh148sN0QJJs1HxyQM0D",
@@ -45668,9 +47125,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273fb38b2d1521235cb498a7de0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2XMh148sN0QJJs1HxyQM0D",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Blockparadies: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2XMh148sN0QJJs1HxyQM0D",
+            "name": "Blockparadies",
+            "release_date": "2021-03-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fb38b2d1521235cb498a7de0",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/2XMh148sN0QJJs1HxyQM0D",
+            "tracks": [
+              {
+                "id": "58MbiBEB4nmyYlbMQqQU53",
+                "name": "Blockparadies",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/58MbiBEB4nmyYlbMQqQU53"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235087584
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0uKgadmfTMgvRoFpzsTHaW",
@@ -45689,9 +47180,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2730a98f9cc3f00257fc529a748",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0uKgadmfTMgvRoFpzsTHaW",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Dresscode Black: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0uKgadmfTMgvRoFpzsTHaW",
+            "name": "Dresscode Black",
+            "release_date": "2021-02-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a98f9cc3f00257fc529a748",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/0uKgadmfTMgvRoFpzsTHaW",
+            "tracks": [
+              {
+                "id": "65yxhX7ooiFefUUyI1tucC",
+                "name": "Dresscode Black",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/65yxhX7ooiFefUUyI1tucC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235088058
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2evl1ytDqoy7gIzUnF67Rz",
@@ -45714,9 +47239,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2736ad859eaf1d9cc6885b99d7d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2evl1ytDqoy7gIzUnF67Rz",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Hood: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2evl1ytDqoy7gIzUnF67Rz",
+            "name": "Hood",
+            "release_date": "2021-02-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "5TfpwNDNvEPPjWk65OrtmV",
+                "name": "Sugar MMFK"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736ad859eaf1d9cc6885b99d7d",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/2evl1ytDqoy7gIzUnF67Rz",
+            "tracks": [
+              {
+                "id": "52YhsMQDywbMFXSRAIYuPE",
+                "name": "Hood",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/52YhsMQDywbMFXSRAIYuPE"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235088648
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3XJmvOSkefYrkUi5zulSSF",
@@ -45735,9 +47302,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273d89157fb76966a74bb0088b9",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3XJmvOSkefYrkUi5zulSSF",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Paranoia: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3XJmvOSkefYrkUi5zulSSF",
+            "name": "Paranoia",
+            "release_date": "2021-01-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d89157fb76966a74bb0088b9",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/3XJmvOSkefYrkUi5zulSSF",
+            "tracks": [
+              {
+                "id": "4asf0N9P53yUybuhFoz9ut",
+                "name": "Paranoia",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4asf0N9P53yUybuhFoz9ut"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235088639
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1Ubni2SShP1Jd6BMq2bJ2e",
@@ -45756,9 +47357,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273b03856e72c957415990eeb54",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1Ubni2SShP1Jd6BMq2bJ2e",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Gangsigns: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1Ubni2SShP1Jd6BMq2bJ2e",
+            "name": "Gangsigns",
+            "release_date": "2020-12-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b03856e72c957415990eeb54",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/1Ubni2SShP1Jd6BMq2bJ2e",
+            "tracks": [
+              {
+                "id": "5DFAhaqGCK8N2DuysJn7xT",
+                "name": "Gangsigns",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DFAhaqGCK8N2DuysJn7xT"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235088592
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "25EvzD1KF2RLrbfxU5H5Om",
@@ -45781,9 +47416,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2731b078855c959a4116eeed0a0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/25EvzD1KF2RLrbfxU5H5Om",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Ein Fick auf die Bullen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "25EvzD1KF2RLrbfxU5H5Om",
+            "name": "Ein Fick auf die Bullen",
+            "release_date": "2020-12-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3lXz8nwBGa8sY893p3AnO2",
+                "name": "Mufasa069"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731b078855c959a4116eeed0a0",
+            "label": "No Limits",
+            "spotify_url": "https://open.spotify.com/album/25EvzD1KF2RLrbfxU5H5Om",
+            "tracks": [
+              {
+                "id": "0I3yTtLyQInATYhts1pGxV",
+                "name": "Ein Fick auf die Bullen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3lXz8nwBGa8sY893p3AnO2",
+                    "name": "Mufasa069"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0I3yTtLyQInATYhts1pGxV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089166
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4JdgFVevbu5BM78vVpCiGZ",
@@ -45802,9 +47479,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2736b800bfcd1c07ff39a2e5782",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4JdgFVevbu5BM78vVpCiGZ",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Siedlung: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4JdgFVevbu5BM78vVpCiGZ",
+            "name": "Siedlung",
+            "release_date": "2020-11-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736b800bfcd1c07ff39a2e5782",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/4JdgFVevbu5BM78vVpCiGZ",
+            "tracks": [
+              {
+                "id": "0W9waYJuqmzvch0CUdHzmk",
+                "name": "Siedlung",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0W9waYJuqmzvch0CUdHzmk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089169
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5NOYN8SSDkceisnlRwLi3w",
@@ -45823,9 +47534,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273d7d678ee876700d68ab6d247",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5NOYN8SSDkceisnlRwLi3w",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Øriginal: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5NOYN8SSDkceisnlRwLi3w",
+            "name": "Øriginal",
+            "release_date": "2020-06-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d7d678ee876700d68ab6d247",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/5NOYN8SSDkceisnlRwLi3w",
+            "tracks": [
+              {
+                "id": "5vxIRClFoWy5wckNOpbt8R",
+                "name": "Øriginal",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5vxIRClFoWy5wckNOpbt8R"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089117
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5jTdN05Dz4duZ6JognH4ls",
@@ -45844,9 +47589,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273f41679b674e9f4583d1500ee",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5jTdN05Dz4duZ6JognH4ls",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Brennpunkt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5jTdN05Dz4duZ6JognH4ls",
+            "name": "Brennpunkt",
+            "release_date": "2020-04-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f41679b674e9f4583d1500ee",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/5jTdN05Dz4duZ6JognH4ls",
+            "tracks": [
+              {
+                "id": "0wZCjDtAPfTSr6DYRQJlEQ",
+                "name": "Brennpunkt",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0wZCjDtAPfTSr6DYRQJlEQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089702
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "662rIzna3UyaqIz4wrM3fe",
@@ -45865,9 +47644,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27328358bf1d50ddee51ccf0911",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/662rIzna3UyaqIz4wrM3fe",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / W.I.P: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "662rIzna3UyaqIz4wrM3fe",
+            "name": "W.I.P",
+            "release_date": "2020-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27328358bf1d50ddee51ccf0911",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/662rIzna3UyaqIz4wrM3fe",
+            "tracks": [
+              {
+                "id": "7oTGI9M3TuIedcwrpQYXEt",
+                "name": "W.I.P",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7oTGI9M3TuIedcwrpQYXEt"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089662
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6Po6G8XLv11ceOBy2EPkkY",
@@ -45890,9 +47703,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273ed8589a4b98cd2b0b6bf0c4b",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6Po6G8XLv11ceOBy2EPkkY",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Malade: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6Po6G8XLv11ceOBy2EPkkY",
+            "name": "Malade",
+            "release_date": "2020-02-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5TfpwNDNvEPPjWk65OrtmV",
+                "name": "Sugar MMFK"
+              },
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ed8589a4b98cd2b0b6bf0c4b",
+            "label": "Bantu Nation",
+            "spotify_url": "https://open.spotify.com/album/6Po6G8XLv11ceOBy2EPkkY",
+            "tracks": [
+              {
+                "id": "6DRnlMOqOTgZcXQqRJAhyD",
+                "name": "Malade",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6DRnlMOqOTgZcXQqRJAhyD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089702
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2ESWf0N198L46F88a0OPKA",
@@ -45911,9 +47766,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273772618d8f2ed253def9afcc4",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2ESWf0N198L46F88a0OPKA",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Ohne Respekt: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2ESWf0N198L46F88a0OPKA",
+            "name": "Ohne Respekt",
+            "release_date": "2019-08-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273772618d8f2ed253def9afcc4",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/2ESWf0N198L46F88a0OPKA",
+            "tracks": [
+              {
+                "id": "5eqRwABhgpOO4oeCPKXE2U",
+                "name": "Ohne Respekt",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5eqRwABhgpOO4oeCPKXE2U"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235090232
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6uRbTavco05K1lG8yyHpxK",
@@ -45932,9 +47821,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273d42ab13667d911d0b2b604a6",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6uRbTavco05K1lG8yyHpxK",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Avance: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6uRbTavco05K1lG8yyHpxK",
+            "name": "Avance",
+            "release_date": "2019-04-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d42ab13667d911d0b2b604a6",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/6uRbTavco05K1lG8yyHpxK",
+            "tracks": [
+              {
+                "id": "0FFbOweePUw3pIztqwGHhC",
+                "name": "Avance",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0FFbOweePUw3pIztqwGHhC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235090234
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "73m0RQyr5QXWUfjW3XXgrK",
@@ -45953,9 +47876,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273ecdbbc515c3adb6949998cc9",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/73m0RQyr5QXWUfjW3XXgrK",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Bonjour: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "73m0RQyr5QXWUfjW3XXgrK",
+            "name": "Bonjour",
+            "release_date": "2019-01-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ecdbbc515c3adb6949998cc9",
+            "label": "MMFK Entertainment",
+            "spotify_url": "https://open.spotify.com/album/73m0RQyr5QXWUfjW3XXgrK",
+            "tracks": [
+              {
+                "id": "1Rzsc6NpYO29pWb1o1qzRN",
+                "name": "Bonjour",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Rzsc6NpYO29pWb1o1qzRN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235090296
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5MxpxJjj6U3ZRgKj9Gb1Ut",
@@ -45974,9 +47931,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273ff14a6e059a2516f6dd46a66",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5MxpxJjj6U3ZRgKj9Gb1Ut",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Lolito / Gewissen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5MxpxJjj6U3ZRgKj9Gb1Ut",
+            "name": "Gewissen",
+            "release_date": "2017",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ff14a6e059a2516f6dd46a66",
+            "label": "OR' Musik",
+            "spotify_url": "https://open.spotify.com/album/5MxpxJjj6U3ZRgKj9Gb1Ut",
+            "tracks": [
+              {
+                "id": "7qJi09wvR3RAroW5g7pNR9",
+                "name": "Gewissen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qJi09wvR3RAroW5g7pNR9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235090799
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         }
       ],
       "features": null,
@@ -46074,8 +48065,8 @@
         "Tracklist Bonjour: Lolito / Bonjour: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist Gewissen: Lolito / Gewissen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "partial",
-      "status": "partial",
+      "primaryStatus": "complete",
+      "status": "complete",
       "artist": {
         "id": "76LT1zhDz5oUDEwc8RQmBm",
         "name": "Lolito",
@@ -46088,7 +48079,9 @@
       "catalogComplete": true,
       "catalogPages": 7,
       "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T16:03:39.133Z"
+      "primaryRetrievedAt": "2026-12-27T10:58:46.624Z",
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0
     },
     {
       "name": "Sean OK",
@@ -57253,7 +59246,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T10:57:38.517Z",
+  "updatedAt": "2026-12-27T10:58:46.624Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
