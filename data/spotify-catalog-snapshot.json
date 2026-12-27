@@ -83998,19 +83998,19 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T11:10:42.370Z",
+  "updatedAt": "2026-12-27T11:10:44.073Z",
   "summary": {
     "artistsTotal": 39,
-    "primaryComplete": 8,
-    "primaryPartial": 5,
+    "primaryComplete": 20,
+    "primaryPartial": 1,
     "primaryFailed": 0,
-    "primaryPaused": 26,
+    "primaryPaused": 19,
     "featuresComplete": 0,
     "featuresPartial": 8,
     "featuresFailed": 0,
-    "ownReleases": 750,
-    "completeTracklists": 455,
-    "incompleteTracklists": 295,
+    "ownReleases": 1028,
+    "completeTracklists": 987,
+    "incompleteTracklists": 41,
     "verifiedFeatureTracks": 8
   }
 }
