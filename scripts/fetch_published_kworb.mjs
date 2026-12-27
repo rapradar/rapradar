@@ -119,16 +119,51 @@ for (const [name, id] of artists) {
   }
   const seen = new Set();
   const catalogTrackIds = new Set();
-  let matched = 0;
+  const trackOccurrences = [];
+  let matched = 0, matchedById = 0, matchedByTitle = 0;
+  const normalizeTitle = value => String(value || "")
+    .normalize("NFKC").toLocaleLowerCase("de")
+    .normalize("NFD").replace(/[\\u0300-\\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ").trim();
   for (const release of artist?.releases || []) {
     for (const track of release.tracklist?.tracks || []) {
       totalTracks++;
       catalogTrackIds.add(String(track.id));
-      const value = parsed.rows.get(track.id);
+      trackOccurrences.push(track);
+      const value = parsed.rows.get(String(track.id));
       if (!value) continue;
       track.kworb = { ...value, artist: name, status: "matched_by_spotify_track_id" };
-      matched++; seen.add(track.id);
+      matched++; matchedById++; seen.add(String(track.id));
     }
+  }
+  // Conservative fallback: map by artist + exact normalized title only when both
+  // the Kworb row and the unmatched catalogue occurrence are unique.
+  const kworbByTitle = new Map();
+  for (const [spotifyTrackId, value] of parsed.rows.entries()) {
+    const key = normalizeTitle(value.title);
+    if (!key) continue;
+    if (!kworbByTitle.has(key)) kworbByTitle.set(key, []);
+    kworbByTitle.get(key).push({ spotifyTrackId, value });
+  }
+  const catalogByTitle = new Map();
+  for (const track of trackOccurrences) {
+    if (parsed.rows.has(String(track.id))) continue;
+    const key = normalizeTitle(track.name);
+    if (!key) continue;
+    if (!catalogByTitle.has(key)) catalogByTitle.set(key, []);
+    catalogByTitle.get(key).push(track);
+  }
+  const usedKworbIds = new Set(seen);
+  for (const [key, tracks] of catalogByTitle.entries()) {
+    const candidates = kworbByTitle.get(key) || [];
+    if (tracks.length !== 1 || candidates.length !== 1) continue;
+    const candidate = candidates[0];
+    if (usedKworbIds.has(candidate.spotifyTrackId)) continue;
+    tracks[0].kworb = {
+      ...candidate.value, artist: name, matchedSpotifyTrackId: candidate.spotifyTrackId,
+      status: "matched_by_artist_and_title"
+    };
+    matched++; matchedByTitle++; usedKworbIds.add(candidate.spotifyTrackId);
   }
   const kworbCatalog = [...parsed.rows.entries()].map(([spotifyTrackId, value]) => ({
     ...value,
@@ -153,7 +188,7 @@ for (const [name, id] of artists) {
   artist.kworbStandaloneTracks = kworbCatalog.filter(row => !row.feature && !catalogTrackIds.has(String(row.spotifyTrackId)));
   artist.kworbSource = {
     status: "fetched", updated: parsed.updated, url: parsed.source, rows: parsed.rows.size,
-    matchedTrackOccurrences: matched, matchedUniqueTrackIds: seen.size,
+    matchedTrackOccurrences: matched, matchedBySpotifyTrackId: matchedById, matchedByUniqueTitle: matchedByTitle, matchedUniqueTrackIds: seen.size + matchedByTitle,
     featureRows: artist.kworbFeatureTracks.length,
     unmatchedLeadRows: artist.kworbStandaloneTracks.length
   };
@@ -166,7 +201,7 @@ for (const [name, id] of artists) {
 catalog.kworbUpdatedAt = new Date().toISOString();
 kworbSnapshot.updatedAt = catalog.kworbUpdatedAt;
 catalog.kworbMapping = {
-  method: "exact_spotify_track_id",
+  method: "exact_spotify_track_id_then_unique_artist_title",
   artists: artists.length,
   artistsWithPublishedCatalog: publishedArtists,
   trackOccurrences: totalTracks,
