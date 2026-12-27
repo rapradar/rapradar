@@ -9591,16 +9591,4327 @@
     {
       "name": "Jamin",
       "spotifyArtistId": "742hF8NzfLAfwg7pwSh1x9",
-      "releases": [],
+      "releases": [
+        {
+          "id": "1GYPudjRv6O5HAFth8Vpqx",
+          "name": "Whatever you like",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5Pmsa0FeoMFWsjhpo2bIAK",
+              "name": "JIGGO"
+            },
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739d583d7fa3a8ed45693aabd2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1GYPudjRv6O5HAFth8Vpqx",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1GYPudjRv6O5HAFth8Vpqx",
+            "name": "Whatever you like",
+            "release_date": "2026-11-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5Pmsa0FeoMFWsjhpo2bIAK",
+                "name": "JIGGO"
+              },
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739d583d7fa3a8ed45693aabd2",
+            "label": "ONE OF US",
+            "spotify_url": "https://open.spotify.com/album/1GYPudjRv6O5HAFth8Vpqx",
+            "tracks": [
+              {
+                "id": "39JDooXH9mIXSWtiUnqZ9Q",
+                "name": "Whatever you like",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5Pmsa0FeoMFWsjhpo2bIAK",
+                    "name": "JIGGO"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/39JDooXH9mIXSWtiUnqZ9Q"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "23jveucjgd1KlKMy6VErw5",
+          "name": "Blind",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "4Trj7Y56D8zluJpTB476ht",
+              "name": "OZ IKRA"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733fbb39bbc0d42115d6a83389",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/23jveucjgd1KlKMy6VErw5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "23jveucjgd1KlKMy6VErw5",
+            "name": "Blind",
+            "release_date": "2026-10-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "4Trj7Y56D8zluJpTB476ht",
+                "name": "OZ IKRA"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733fbb39bbc0d42115d6a83389",
+            "label": "Jamin",
+            "spotify_url": "https://open.spotify.com/album/23jveucjgd1KlKMy6VErw5",
+            "tracks": [
+              {
+                "id": "5n3G0vEbsbfriKTGF8dZz4",
+                "name": "Blind",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "4Trj7Y56D8zluJpTB476ht",
+                    "name": "OZ IKRA"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5n3G0vEbsbfriKTGF8dZz4"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4u9nQ9GjoEoYe1scXqEwDK",
+          "name": "Buttons",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "58ICshZ0AgBMNJiLHK3U8l",
+              "name": "Deno"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739d6731e4c45c11d7f9a9821a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4u9nQ9GjoEoYe1scXqEwDK",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4u9nQ9GjoEoYe1scXqEwDK",
+            "name": "Buttons",
+            "release_date": "2026-09-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "58ICshZ0AgBMNJiLHK3U8l",
+                "name": "Deno"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739d6731e4c45c11d7f9a9821a",
+            "label": "Mixtape Madness",
+            "spotify_url": "https://open.spotify.com/album/4u9nQ9GjoEoYe1scXqEwDK",
+            "tracks": [
+              {
+                "id": "0Q5jy7pxoz14swHQOwBacI",
+                "name": "Buttons",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "58ICshZ0AgBMNJiLHK3U8l",
+                    "name": "Deno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Q5jy7pxoz14swHQOwBacI"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1W2bbwrHGhCdHb4Vt6Ftt6",
+          "name": "Beautiful",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0LEXmZvtgBqS9MZgqpLU6f",
+              "name": "MENJU"
+            },
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273924306bbe064e06ace2cf78a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1W2bbwrHGhCdHb4Vt6Ftt6",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1W2bbwrHGhCdHb4Vt6Ftt6",
+            "name": "Beautiful",
+            "release_date": "2026-07-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0LEXmZvtgBqS9MZgqpLU6f",
+                "name": "MENJU"
+              },
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273924306bbe064e06ace2cf78a",
+            "label": "MENJU",
+            "spotify_url": "https://open.spotify.com/album/1W2bbwrHGhCdHb4Vt6Ftt6",
+            "tracks": [
+              {
+                "id": "4e6F2RECXrKsAygF8aHSXf",
+                "name": "Beautiful",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0LEXmZvtgBqS9MZgqpLU6f",
+                    "name": "MENJU"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4e6F2RECXrKsAygF8aHSXf"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3vopQd6ktjbChojU8YNnGz",
+          "name": "Forever Humble",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-05-22",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273564173573f297b71f9cc0aa5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3vopQd6ktjbChojU8YNnGz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3vopQd6ktjbChojU8YNnGz",
+            "name": "Forever Humble",
+            "release_date": "2026-05-22",
+            "total_tracks": 12,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273564173573f297b71f9cc0aa5",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/3vopQd6ktjbChojU8YNnGz",
+            "tracks": [
+              {
+                "id": "7IxcLp2aar43vcYYs8LE1s",
+                "name": "Need it",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7IxcLp2aar43vcYYs8LE1s"
+              },
+              {
+                "id": "3H09wEc2n6ih78gvre04nd",
+                "name": "Verflucht",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3H09wEc2n6ih78gvre04nd"
+              },
+              {
+                "id": "548PFwyXupexG2omYPh3ak",
+                "name": "Type",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/548PFwyXupexG2omYPh3ak"
+              },
+              {
+                "id": "6ZEDR7BQVB403E6RH37gwV",
+                "name": "Take Off",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ZEDR7BQVB403E6RH37gwV"
+              },
+              {
+                "id": "5kUVAi0ltMaYvUNjzYt9Oy",
+                "name": "Superfly",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5kUVAi0ltMaYvUNjzYt9Oy"
+              },
+              {
+                "id": "0bULdlfCA6ZSn4SnvcUBnJ",
+                "name": "Go Hard",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0bULdlfCA6ZSn4SnvcUBnJ"
+              },
+              {
+                "id": "4Yq0yyleXHgFqHsZZ0dBBw",
+                "name": "Stop that",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Yq0yyleXHgFqHsZZ0dBBw"
+              },
+              {
+                "id": "4JjPLnlKSaozGngdAYrg4E",
+                "name": "Run",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4JjPLnlKSaozGngdAYrg4E"
+              },
+              {
+                "id": "620O2r0LsYX64qlmSaklCh",
+                "name": "Bittersweet Love",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/620O2r0LsYX64qlmSaklCh"
+              },
+              {
+                "id": "4J8v4zXLuBYFCk2gKWrxFh",
+                "name": "Gefährlich",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4J8v4zXLuBYFCk2gKWrxFh"
+              },
+              {
+                "id": "40cUyo0LZ1ykRxeAb7KU1u",
+                "name": "Love Stoned",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/40cUyo0LZ1ykRxeAb7KU1u"
+              },
+              {
+                "id": "5B3yuI5plmUp2a2ppK7GE4",
+                "name": "Nie wieder",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5B3yuI5plmUp2a2ppK7GE4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097868312
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0A4zjnWfSBD2qNdpQeg8AB",
+          "name": "Need it",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6346fc44ca640b4ee9d487c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0A4zjnWfSBD2qNdpQeg8AB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0A4zjnWfSBD2qNdpQeg8AB",
+            "name": "Need it",
+            "release_date": "2026-05-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6346fc44ca640b4ee9d487c",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/0A4zjnWfSBD2qNdpQeg8AB",
+            "tracks": [
+              {
+                "id": "0mtUP661xI3ykFLYLwUipo",
+                "name": "Need it",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0mtUP661xI3ykFLYLwUipo"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0SfiXgfrsJ9GLXdsBrtVZh",
+          "name": "Run (Acoustic)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-17",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273217e7eab59e81c6371994ea0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0SfiXgfrsJ9GLXdsBrtVZh",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0SfiXgfrsJ9GLXdsBrtVZh",
+            "name": "Run (Acoustic)",
+            "release_date": "2026-04-17",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273217e7eab59e81c6371994ea0",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/0SfiXgfrsJ9GLXdsBrtVZh",
+            "tracks": [
+              {
+                "id": "4dsGeW6FWdRSmNeMHrK6sy",
+                "name": "Run - Acoustic",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4dsGeW6FWdRSmNeMHrK6sy"
+              },
+              {
+                "id": "6TWFv2OZXWdKm28zrAVpcT",
+                "name": "Run",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6TWFv2OZXWdKm28zrAVpcT"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1OannbrnMjDvOf5Len7sg9",
+          "name": "Nie wieder (Acoustic)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-03-27",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739b38661f314e93a4f21e275b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1OannbrnMjDvOf5Len7sg9",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1OannbrnMjDvOf5Len7sg9",
+            "name": "Nie wieder (Acoustic)",
+            "release_date": "2026-03-27",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739b38661f314e93a4f21e275b",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/1OannbrnMjDvOf5Len7sg9",
+            "tracks": [
+              {
+                "id": "2zDN9k6mGBlwzhv68honff",
+                "name": "Nie wieder - Acoustic",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2zDN9k6mGBlwzhv68honff"
+              },
+              {
+                "id": "32S3jKUyIeT4XMGBRINX6K",
+                "name": "Nie wieder",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/32S3jKUyIeT4XMGBRINX6K"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "07lNmeFFmY7W6hmun4i9iM",
+          "name": "Stop that (Acoustic)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-03-11",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273908055aa71a50ac929491fc4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/07lNmeFFmY7W6hmun4i9iM",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "07lNmeFFmY7W6hmun4i9iM",
+            "name": "Stop that (Acoustic)",
+            "release_date": "2026-03-11",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273908055aa71a50ac929491fc4",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/07lNmeFFmY7W6hmun4i9iM",
+            "tracks": [
+              {
+                "id": "0kVFCloMB4qMkFa4LGGT5u",
+                "name": "Stop that - Acoustic",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kVFCloMB4qMkFa4LGGT5u"
+              },
+              {
+                "id": "55TZyR952bEaQDNpuRRfrV",
+                "name": "Stop that",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/55TZyR952bEaQDNpuRRfrV"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2aLDPcl1FCFgVHC7FpWWIZ",
+          "name": "Nie wieder",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ef5838a767dc8f62551a4b83",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2aLDPcl1FCFgVHC7FpWWIZ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2aLDPcl1FCFgVHC7FpWWIZ",
+            "name": "Nie wieder",
+            "release_date": "2026-01-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ef5838a767dc8f62551a4b83",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/2aLDPcl1FCFgVHC7FpWWIZ",
+            "tracks": [
+              {
+                "id": "5oodr7kztUGxIea2pJRaIX",
+                "name": "Nie wieder",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oodr7kztUGxIea2pJRaIX"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "73jEj9yC2OKDcQq1phvwZd",
+          "name": "Run",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c09f157dd6143db09992dee1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/73jEj9yC2OKDcQq1phvwZd",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "73jEj9yC2OKDcQq1phvwZd",
+            "name": "Run",
+            "release_date": "2025-12-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c09f157dd6143db09992dee1",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/73jEj9yC2OKDcQq1phvwZd",
+            "tracks": [
+              {
+                "id": "4BS1cY1EZC8MgsmrmFwVbv",
+                "name": "Run",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4BS1cY1EZC8MgsmrmFwVbv"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4hOatrtUeHhGykutKxIENr",
+          "name": "Superfly",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a91d16a6e9b715e1e2ef7203",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4hOatrtUeHhGykutKxIENr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4hOatrtUeHhGykutKxIENr",
+            "name": "Superfly",
+            "release_date": "2025-11-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a91d16a6e9b715e1e2ef7203",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/4hOatrtUeHhGykutKxIENr",
+            "tracks": [
+              {
+                "id": "3Sjw4TOSblBJBpmqqpyY2U",
+                "name": "Superfly",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Sjw4TOSblBJBpmqqpyY2U"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3WNM1a0lCstxLLJgEP6PFz",
+          "name": "Love Stoned",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "6vRKWcwC6OphUNy3Ds5O0U",
+              "name": "Atay"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e5f19c9179fde8418178f740",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3WNM1a0lCstxLLJgEP6PFz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3WNM1a0lCstxLLJgEP6PFz",
+            "name": "Love Stoned",
+            "release_date": "2025-10-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                "name": "Atay"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e5f19c9179fde8418178f740",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/3WNM1a0lCstxLLJgEP6PFz",
+            "tracks": [
+              {
+                "id": "0qB7TGcEufVXFByQ2WllGD",
+                "name": "Love Stoned",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0qB7TGcEufVXFByQ2WllGD"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2QcBELN0SYZ3cq5XvGiOt0",
+          "name": "Type",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738a6be1559fb2928cf70aa69d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2QcBELN0SYZ3cq5XvGiOt0",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2QcBELN0SYZ3cq5XvGiOt0",
+            "name": "Type",
+            "release_date": "2025-08-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738a6be1559fb2928cf70aa69d",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/2QcBELN0SYZ3cq5XvGiOt0",
+            "tracks": [
+              {
+                "id": "4k27CJOc7Zoqru562uCGwY",
+                "name": "Type",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4k27CJOc7Zoqru562uCGwY"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "60XndUjPqFimUaGzaKmlgS",
+          "name": "Highlight",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3pjq2pDV9RR6VY55wBjVnp",
+              "name": "Dardan"
+            },
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e48e25014483ffb83c8e47f7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/60XndUjPqFimUaGzaKmlgS",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "60XndUjPqFimUaGzaKmlgS",
+            "name": "Highlight",
+            "release_date": "2025-08-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3pjq2pDV9RR6VY55wBjVnp",
+                "name": "Dardan"
+              },
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e48e25014483ffb83c8e47f7",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/60XndUjPqFimUaGzaKmlgS",
+            "tracks": [
+              {
+                "id": "1ivw4hEEh8sUHcqjmuYnZ6",
+                "name": "Highlight",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ivw4hEEh8sUHcqjmuYnZ6"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3DZPmLLYm47Ge4uKLAaxyk",
+          "name": "Stop that",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c7acd8af123a7edc3e77fb2b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3DZPmLLYm47Ge4uKLAaxyk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3DZPmLLYm47Ge4uKLAaxyk",
+            "name": "Stop that",
+            "release_date": "2025-07-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c7acd8af123a7edc3e77fb2b",
+            "label": "Hypnotize",
+            "spotify_url": "https://open.spotify.com/album/3DZPmLLYm47Ge4uKLAaxyk",
+            "tracks": [
+              {
+                "id": "4PlZPLOd38wLWTrRLn2Dy5",
+                "name": "Stop that",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4PlZPLOd38wLWTrRLn2Dy5"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4btih3238R66ELq2uwQj1Q",
+          "name": "Unchained",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-03-14",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730bb68e8f85dcc144ee2c5a0a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4btih3238R66ELq2uwQj1Q",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4btih3238R66ELq2uwQj1Q",
+            "name": "Unchained",
+            "release_date": "2025-03-14",
+            "total_tracks": 12,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730bb68e8f85dcc144ee2c5a0a",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/4btih3238R66ELq2uwQj1Q",
+            "tracks": [
+              {
+                "id": "4yzOf0K1btC3oOzfY8uHtY",
+                "name": "She a Freak",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4yzOf0K1btC3oOzfY8uHtY"
+              },
+              {
+                "id": "7tQquyqh2nJNqKcNg2FZim",
+                "name": "Bust Down",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7tQquyqh2nJNqKcNg2FZim"
+              },
+              {
+                "id": "3P2TzBcB7IYAdxUgVXobBV",
+                "name": "U7",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3P2TzBcB7IYAdxUgVXobBV"
+              },
+              {
+                "id": "2Ed84TLMUOeYlam2BI5tGU",
+                "name": "Pro Tips",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Ed84TLMUOeYlam2BI5tGU"
+              },
+              {
+                "id": "3PYpat0yAEqzhQNimb9BGd",
+                "name": "4 U",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3PYpat0yAEqzhQNimb9BGd"
+              },
+              {
+                "id": "0Nuy79pBV05YqqAKN3uxq9",
+                "name": "Sexy Back",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Nuy79pBV05YqqAKN3uxq9"
+              },
+              {
+                "id": "5X4zR5m7M0OSngE6reirYD",
+                "name": "Bad Habits",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5X4zR5m7M0OSngE6reirYD"
+              },
+              {
+                "id": "1M7WDPCAfm0VbSduN7DocD",
+                "name": "Heartbreaker",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1M7WDPCAfm0VbSduN7DocD"
+              },
+              {
+                "id": "3ZqEbs518XO1dDU3ppRWzz",
+                "name": "On The Hush",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ZqEbs518XO1dDU3ppRWzz"
+              },
+              {
+                "id": "1VNXLF6X147pvx0GLbwTPi",
+                "name": "Bad Situation",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VNXLF6X147pvx0GLbwTPi"
+              },
+              {
+                "id": "0Tvau5536KNB9t4I79TONc",
+                "name": "On And Off",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Tvau5536KNB9t4I79TONc"
+              },
+              {
+                "id": "2BW3RI14uo2ms42mwOx8uk",
+                "name": "Unchained",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2BW3RI14uo2ms42mwOx8uk"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0csPGTgHpHk8bMuxCp0ZT3",
+          "name": "U7",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-28",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27368c4f076ecc8f539efd9db8e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0csPGTgHpHk8bMuxCp0ZT3",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0csPGTgHpHk8bMuxCp0ZT3",
+            "name": "U7",
+            "release_date": "2025-02-28",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27368c4f076ecc8f539efd9db8e",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/0csPGTgHpHk8bMuxCp0ZT3",
+            "tracks": [
+              {
+                "id": "4MBS8Ue7cDHv2xuU7rxe87",
+                "name": "U7",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4MBS8Ue7cDHv2xuU7rxe87"
+              },
+              {
+                "id": "6tO2wWy4PEGqNMzf5ODn09",
+                "name": "On and Off",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6tO2wWy4PEGqNMzf5ODn09"
+              },
+              {
+                "id": "2QgDK4AhzyvvRWSx2ZrNQQ",
+                "name": "Sexy Back",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2QgDK4AhzyvvRWSx2ZrNQQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1RtnU26a6HOqkDwle6DnLv",
+          "name": "On And Off",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-07",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b5157e8e9b2d450f33fd8255",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1RtnU26a6HOqkDwle6DnLv",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1RtnU26a6HOqkDwle6DnLv",
+            "name": "On And Off",
+            "release_date": "2025-02-07",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b5157e8e9b2d450f33fd8255",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/1RtnU26a6HOqkDwle6DnLv",
+            "tracks": [
+              {
+                "id": "3wC2ev20GZoTxzSIEQ1Zt8",
+                "name": "On And Off",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3wC2ev20GZoTxzSIEQ1Zt8"
+              },
+              {
+                "id": "1QVXyGOsSSZ6rAd4rMgAM5",
+                "name": "Sexy Back",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1QVXyGOsSSZ6rAd4rMgAM5"
+              },
+              {
+                "id": "3NtkpvNfioMTCJMrzfnBDp",
+                "name": "Bad Habits",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3NtkpvNfioMTCJMrzfnBDp"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6tOKpn9NtpIr0fEaYg5YPS",
+          "name": "Sexy Back",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273af5495d24d2874cbcb515aa0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6tOKpn9NtpIr0fEaYg5YPS",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6tOKpn9NtpIr0fEaYg5YPS",
+            "name": "Sexy Back",
+            "release_date": "2024-12-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273af5495d24d2874cbcb515aa0",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/6tOKpn9NtpIr0fEaYg5YPS",
+            "tracks": [
+              {
+                "id": "4vIhFv6paPNggrXk1C6zDY",
+                "name": "Sexy Back",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4vIhFv6paPNggrXk1C6zDY"
+              },
+              {
+                "id": "62SMS0J0yQlwRd7jfxbwQ5",
+                "name": "Bad Habits",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/62SMS0J0yQlwRd7jfxbwQ5"
+              },
+              {
+                "id": "3373Hra90wz2QWaZ1ZOHMQ",
+                "name": "4 U",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3373Hra90wz2QWaZ1ZOHMQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3z1VsCzhDS5BCmQQHaqSpm",
+          "name": "Bad Habits",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-11-08",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d02dc0fdfb9b4f7434306c49",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3z1VsCzhDS5BCmQQHaqSpm",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3z1VsCzhDS5BCmQQHaqSpm",
+            "name": "Bad Habits",
+            "release_date": "2024-11-08",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d02dc0fdfb9b4f7434306c49",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/3z1VsCzhDS5BCmQQHaqSpm",
+            "tracks": [
+              {
+                "id": "2SE7N87rY7MuWDi16XBcwa",
+                "name": "Bad Habits",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2SE7N87rY7MuWDi16XBcwa"
+              },
+              {
+                "id": "7KYqX7PpyvQTpCu5odTGwa",
+                "name": "4 U",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7KYqX7PpyvQTpCu5odTGwa"
+              },
+              {
+                "id": "1cSDU6e5KUPs8byZWzkSXl",
+                "name": "Bad Situation",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1cSDU6e5KUPs8byZWzkSXl"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3jN2z1umfKZSXeSIEzNaXC",
+          "name": "4 U",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-10-11",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733b14b71b9f907bd62089a159",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3jN2z1umfKZSXeSIEzNaXC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3jN2z1umfKZSXeSIEzNaXC",
+            "name": "4 U",
+            "release_date": "2024-10-11",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733b14b71b9f907bd62089a159",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/3jN2z1umfKZSXeSIEzNaXC",
+            "tracks": [
+              {
+                "id": "4rR7U7yzSTZHPLs5lRYosN",
+                "name": "4 U",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4rR7U7yzSTZHPLs5lRYosN"
+              },
+              {
+                "id": "4LWR0p8elCqFtmM4B952DX",
+                "name": "Bad Situation",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LWR0p8elCqFtmM4B952DX"
+              },
+              {
+                "id": "48cHS58rJUMgLxenBK694P",
+                "name": "Ipanema",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/48cHS58rJUMgLxenBK694P"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "13LIWx3RBiGNkaI2x1gZyH",
+          "name": "Bad Situation",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-09-13",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27388712626e3c7c38286f03552",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/13LIWx3RBiGNkaI2x1gZyH",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "13LIWx3RBiGNkaI2x1gZyH",
+            "name": "Bad Situation",
+            "release_date": "2024-09-13",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27388712626e3c7c38286f03552",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/13LIWx3RBiGNkaI2x1gZyH",
+            "tracks": [
+              {
+                "id": "0XfkUpqlKPTgpkpR3Q3NhL",
+                "name": "Bad Situation",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XfkUpqlKPTgpkpR3Q3NhL"
+              },
+              {
+                "id": "0T15YM3DZfCzCFAQu8iuxS",
+                "name": "Ipanema",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0T15YM3DZfCzCFAQu8iuxS"
+              },
+              {
+                "id": "3dFSybFdhI4fcexqtJyDvj",
+                "name": "Heartbreaker",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3dFSybFdhI4fcexqtJyDvj"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1veqAYagbMEZTHUnNHBwFO",
+          "name": "Ipanema",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-08-16",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "6vRKWcwC6OphUNy3Ds5O0U",
+              "name": "Atay"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bea008bbaefb69d35e6d168b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1veqAYagbMEZTHUnNHBwFO",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1veqAYagbMEZTHUnNHBwFO",
+            "name": "Ipanema",
+            "release_date": "2024-08-16",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                "name": "Atay"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bea008bbaefb69d35e6d168b",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/1veqAYagbMEZTHUnNHBwFO",
+            "tracks": [
+              {
+                "id": "6DZ9WJyO58GXhnYTYzIMTe",
+                "name": "Ipanema",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6DZ9WJyO58GXhnYTYzIMTe"
+              },
+              {
+                "id": "2xwopn47UP1GhhZCDwNTDN",
+                "name": "Heartbreaker",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2xwopn47UP1GhhZCDwNTDN"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "19pBha6Sseepava8fjEHzL",
+          "name": "Heartbreaker",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-08-02",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731dfe761fc5d6a5c78cd82898",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/19pBha6Sseepava8fjEHzL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "19pBha6Sseepava8fjEHzL",
+            "name": "Heartbreaker",
+            "release_date": "2024-08-02",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731dfe761fc5d6a5c78cd82898",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/19pBha6Sseepava8fjEHzL",
+            "tracks": [
+              {
+                "id": "6Eo9WAl7JRDV7l4s1Rp94o",
+                "name": "Heartbreaker",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Eo9WAl7JRDV7l4s1Rp94o"
+              },
+              {
+                "id": "465cVHW3I7ezwDfFfx4AiY",
+                "name": "Bust Down",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/465cVHW3I7ezwDfFfx4AiY"
+              },
+              {
+                "id": "46KgLTFSwQ1EV4X8uAPGaq",
+                "name": "She A Freak",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46KgLTFSwQ1EV4X8uAPGaq"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3fcAT5Y6mkH6Gb57O46KOB",
+          "name": "Bust Down",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731792f3515b246debb6251593",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3fcAT5Y6mkH6Gb57O46KOB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3fcAT5Y6mkH6Gb57O46KOB",
+            "name": "Bust Down",
+            "release_date": "2024-07-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731792f3515b246debb6251593",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/3fcAT5Y6mkH6Gb57O46KOB",
+            "tracks": [
+              {
+                "id": "0wavsy4YU9RCzOU9mlhiNZ",
+                "name": "Bust Down",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0wavsy4YU9RCzOU9mlhiNZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3QPg7kiyvdaSADkzTCxO8K",
+          "name": "She A Freak",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27326b3aa08945717dc8c71a401",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3QPg7kiyvdaSADkzTCxO8K",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3QPg7kiyvdaSADkzTCxO8K",
+            "name": "She A Freak",
+            "release_date": "2024-06-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27326b3aa08945717dc8c71a401",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/3QPg7kiyvdaSADkzTCxO8K",
+            "tracks": [
+              {
+                "id": "2SwhDzFQVAT3kuhR6BYJCr",
+                "name": "She A Freak",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2SwhDzFQVAT3kuhR6BYJCr"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2apVnjWKsvawJB2Qr7RF2t",
+          "name": "Arc'teryx",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "04CZkKVZAlAF58yGesgE8L",
+              "name": "DFRNT"
+            },
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730421e8f8c7af7fd567b7a6bb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2apVnjWKsvawJB2Qr7RF2t",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2apVnjWKsvawJB2Qr7RF2t",
+            "name": "Arc'teryx",
+            "release_date": "2024-03-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "04CZkKVZAlAF58yGesgE8L",
+                "name": "DFRNT"
+              },
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730421e8f8c7af7fd567b7a6bb",
+            "label": "igroovemusic.com",
+            "spotify_url": "https://open.spotify.com/album/2apVnjWKsvawJB2Qr7RF2t",
+            "tracks": [
+              {
+                "id": "1Ngx4NduqmXdp7TRwIU6WR",
+                "name": "Arc'teryx",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "04CZkKVZAlAF58yGesgE8L",
+                    "name": "DFRNT"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Ngx4NduqmXdp7TRwIU6WR"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4TlUsD8Fg2lD0i1qWpRSQ5",
+          "name": "Lost",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-02-16",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d77cdabd2deb02137a5dab10",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4TlUsD8Fg2lD0i1qWpRSQ5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4TlUsD8Fg2lD0i1qWpRSQ5",
+            "name": "Lost",
+            "release_date": "2024-02-16",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d77cdabd2deb02137a5dab10",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/4TlUsD8Fg2lD0i1qWpRSQ5",
+            "tracks": [
+              {
+                "id": "38AekPWyttjhbI53p7qivw",
+                "name": "Lost",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/38AekPWyttjhbI53p7qivw"
+              },
+              {
+                "id": "5YapJq7d4Q6baNkAdHsKgd",
+                "name": "Weit weg",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5YapJq7d4Q6baNkAdHsKgd"
+              },
+              {
+                "id": "2ya6bdOd2iBhaiQPf3XA9O",
+                "name": "Break Up",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ya6bdOd2iBhaiQPf3XA9O"
+              },
+              {
+                "id": "4ZizMRcZhtYrnj0v2WBafI",
+                "name": "Hips don't lie",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ZizMRcZhtYrnj0v2WBafI"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "16GzV2r975Zfi5Rb9nHt3D",
+          "name": "Showbiz",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-12-29",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27330813e23b3cc74adbc8d87cf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/16GzV2r975Zfi5Rb9nHt3D",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "16GzV2r975Zfi5Rb9nHt3D",
+            "name": "Showbiz",
+            "release_date": "2023-12-29",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27330813e23b3cc74adbc8d87cf",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/16GzV2r975Zfi5Rb9nHt3D",
+            "tracks": [
+              {
+                "id": "3op779r2FCWozZFLOBsvpp",
+                "name": "Showbiz",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3op779r2FCWozZFLOBsvpp"
+              },
+              {
+                "id": "14chtZhznx12Jsl8GYjS9o",
+                "name": "Weit weg",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/14chtZhznx12Jsl8GYjS9o"
+              },
+              {
+                "id": "5eo5tQ8lT7YOKhc6nwVDzy",
+                "name": "Dreamworks",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5eo5tQ8lT7YOKhc6nwVDzy"
+              },
+              {
+                "id": "4vxUYSfGd7r0S1CgG2SNXQ",
+                "name": "Hips don't lie",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4vxUYSfGd7r0S1CgG2SNXQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0AyPqCqVJEi9hhqCh3l4dy",
+          "name": "Allein",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-12-01",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "1GwUwDFua0Y1O3wK9btYFY",
+              "name": "LOC 079"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ea8435f4f2938e199bdf52fc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0AyPqCqVJEi9hhqCh3l4dy",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0AyPqCqVJEi9hhqCh3l4dy",
+            "name": "Allein",
+            "release_date": "2023-12-01",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "1GwUwDFua0Y1O3wK9btYFY",
+                "name": "LOC 079"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea8435f4f2938e199bdf52fc",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/0AyPqCqVJEi9hhqCh3l4dy",
+            "tracks": [
+              {
+                "id": "76SXzpROqjC9ApAma2SGmp",
+                "name": "Allein",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1GwUwDFua0Y1O3wK9btYFY",
+                    "name": "LOC 079"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/76SXzpROqjC9ApAma2SGmp"
+              },
+              {
+                "id": "158cXjuFsZegX1bgcPl0oB",
+                "name": "Dreamworks",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/158cXjuFsZegX1bgcPl0oB"
+              },
+              {
+                "id": "0KDX41dkEFmtaogD7Qw80B",
+                "name": "Weit weg",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0KDX41dkEFmtaogD7Qw80B"
+              },
+              {
+                "id": "2ULnmj1wdFm1VmkZM2pDXD",
+                "name": "Spotlight",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ULnmj1wdFm1VmkZM2pDXD"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Z8wbxQtqy3JSfII6BPLtE",
+          "name": "Dreamworks",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-11-10",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c4e76e24e66a77853744cf3f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Z8wbxQtqy3JSfII6BPLtE",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3Z8wbxQtqy3JSfII6BPLtE",
+            "name": "Dreamworks",
+            "release_date": "2023-11-10",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c4e76e24e66a77853744cf3f",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/3Z8wbxQtqy3JSfII6BPLtE",
+            "tracks": [
+              {
+                "id": "11GjHnLErqluLUmsUTpiYG",
+                "name": "Dreamworks",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/11GjHnLErqluLUmsUTpiYG"
+              },
+              {
+                "id": "3RrXiG3vH1ZLRw2wVNtMrA",
+                "name": "Weit weg",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3RrXiG3vH1ZLRw2wVNtMrA"
+              },
+              {
+                "id": "6Oxh1XAybDFs38DJ3YOwYq",
+                "name": "Spotlight",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Oxh1XAybDFs38DJ3YOwYq"
+              },
+              {
+                "id": "1IswxEPFxWDy3q7OfuUK6q",
+                "name": "Break Up",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1IswxEPFxWDy3q7OfuUK6q"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1aLckH137kpQLM9V0Gfo6a",
+          "name": "Weit weg",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-10-13",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eebdf01d0485ceca6a7bf8c5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1aLckH137kpQLM9V0Gfo6a",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1aLckH137kpQLM9V0Gfo6a",
+            "name": "Weit weg",
+            "release_date": "2023-10-13",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273eebdf01d0485ceca6a7bf8c5",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/1aLckH137kpQLM9V0Gfo6a",
+            "tracks": [
+              {
+                "id": "2DPa1DOqhWx6VUlGTPA8BB",
+                "name": "Weit weg",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2DPa1DOqhWx6VUlGTPA8BB"
+              },
+              {
+                "id": "2x1mnrNvAEcsfwGgr20wEt",
+                "name": "Spotlight",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2x1mnrNvAEcsfwGgr20wEt"
+              },
+              {
+                "id": "4WMWmhVUuIXnm6xXUbeWKu",
+                "name": "Break Up",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4WMWmhVUuIXnm6xXUbeWKu"
+              },
+              {
+                "id": "4irw7RzKKP8VxdejoTKMyQ",
+                "name": "Du liebst es",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4irw7RzKKP8VxdejoTKMyQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "56sUZvonlrVtXO2WQhvHI3",
+          "name": "Spotlight",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-09-01",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27354b7d9c1db8fcaabda36b536",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/56sUZvonlrVtXO2WQhvHI3",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "56sUZvonlrVtXO2WQhvHI3",
+            "name": "Spotlight",
+            "release_date": "2023-09-01",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27354b7d9c1db8fcaabda36b536",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/56sUZvonlrVtXO2WQhvHI3",
+            "tracks": [
+              {
+                "id": "5KJWV4aMYVYTL3Hf3x4UuE",
+                "name": "Spotlight",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5KJWV4aMYVYTL3Hf3x4UuE"
+              },
+              {
+                "id": "4ErXEAEZV7jAFaXigMqLCd",
+                "name": "Break Up",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ErXEAEZV7jAFaXigMqLCd"
+              },
+              {
+                "id": "1YY8P1fI5WPtOOwx0nrO9R",
+                "name": "Auf Korrekt",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1YY8P1fI5WPtOOwx0nrO9R"
+              },
+              {
+                "id": "6tX5p95sCYS4ZrSyoQEBrJ",
+                "name": "Hips don't lie",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6tX5p95sCYS4ZrSyoQEBrJ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3ZCDlaKAzWTRajDoWbJm4E",
+          "name": "Break Up",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-08-11",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736050659884e6703507a4863c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3ZCDlaKAzWTRajDoWbJm4E",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3ZCDlaKAzWTRajDoWbJm4E",
+            "name": "Break Up",
+            "release_date": "2023-08-11",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736050659884e6703507a4863c",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/3ZCDlaKAzWTRajDoWbJm4E",
+            "tracks": [
+              {
+                "id": "6dVMgHVjNW9d65oWBWLqSN",
+                "name": "Break Up",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6dVMgHVjNW9d65oWBWLqSN"
+              },
+              {
+                "id": "6MzIuoKs06wUflJXCJsMsY",
+                "name": "Auf Korrekt",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6MzIuoKs06wUflJXCJsMsY"
+              },
+              {
+                "id": "58t7TtKPSxv7SHQRCqAosi",
+                "name": "Hips don't lie",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/58t7TtKPSxv7SHQRCqAosi"
+              },
+              {
+                "id": "4ePn9v4PrxoS2oQb5n5v3I",
+                "name": "Du liebst es",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ePn9v4PrxoS2oQb5n5v3I"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4WZQpN4bPXsfIMwQ32ljvo",
+          "name": "Auf Korrekt",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-07-21",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735f4eae988f4f1ef3e7814230",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4WZQpN4bPXsfIMwQ32ljvo",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4WZQpN4bPXsfIMwQ32ljvo",
+            "name": "Auf Korrekt",
+            "release_date": "2023-07-21",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735f4eae988f4f1ef3e7814230",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/4WZQpN4bPXsfIMwQ32ljvo",
+            "tracks": [
+              {
+                "id": "15WCnCP3d6t0V2ZrSMTA39",
+                "name": "Auf Korrekt",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/15WCnCP3d6t0V2ZrSMTA39"
+              },
+              {
+                "id": "4PgaShrSpCJUhOLXWPmUFh",
+                "name": "Hips don't lie",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4PgaShrSpCJUhOLXWPmUFh"
+              },
+              {
+                "id": "6e8Bh3kppiBIo0ArhVwp9Z",
+                "name": "Du liebst es",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6e8Bh3kppiBIo0ArhVwp9Z"
+              },
+              {
+                "id": "2V2zhPLNMDhfGGmTVdKuRn",
+                "name": "Hollaback",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2V2zhPLNMDhfGGmTVdKuRn"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2rnwUrWmVD3clTlFG744tv",
+          "name": "Du liebst es",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-06-23",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a1218ee626eaf6ec9a8e11a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2rnwUrWmVD3clTlFG744tv",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2rnwUrWmVD3clTlFG744tv",
+            "name": "Du liebst es",
+            "release_date": "2023-06-23",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a1218ee626eaf6ec9a8e11a",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/2rnwUrWmVD3clTlFG744tv",
+            "tracks": [
+              {
+                "id": "4UVwBH0g6uEPCU9mm4YEUM",
+                "name": "Du liebst es",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4UVwBH0g6uEPCU9mm4YEUM"
+              },
+              {
+                "id": "5VXMUvCcYopslM61pfBIrJ",
+                "name": "Hips don't lie",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5VXMUvCcYopslM61pfBIrJ"
+              },
+              {
+                "id": "52Rkn7nScWl9S7kCkjY2MC",
+                "name": "Hollaback",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/52Rkn7nScWl9S7kCkjY2MC"
+              },
+              {
+                "id": "3ZHJnkTQBxlH8OBa9hatph",
+                "name": "Mosaik",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ZHJnkTQBxlH8OBa9hatph"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6GtAYvl2bihJCsG02BHjDB",
+          "name": "Hips don't lie",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-05-26",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733c6891dba337360d80c3f3e3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6GtAYvl2bihJCsG02BHjDB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6GtAYvl2bihJCsG02BHjDB",
+            "name": "Hips don't lie",
+            "release_date": "2023-05-26",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733c6891dba337360d80c3f3e3",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/6GtAYvl2bihJCsG02BHjDB",
+            "tracks": [
+              {
+                "id": "4LvwKhKyiSrd1uEZNSKfcH",
+                "name": "Hips don't lie",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LvwKhKyiSrd1uEZNSKfcH"
+              },
+              {
+                "id": "4pKANPwGn5Xp9Y5YpDREd9",
+                "name": "Hollaback",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pKANPwGn5Xp9Y5YpDREd9"
+              },
+              {
+                "id": "0GnVIgOujWWmSGvAAhuiaJ",
+                "name": "Mosaik",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0GnVIgOujWWmSGvAAhuiaJ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6OvbCgUUd1ORR9EKO9zQLz",
+          "name": "Hollaback",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-05-05",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27353c3a8e2ed9fe2fef9c26552",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6OvbCgUUd1ORR9EKO9zQLz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6OvbCgUUd1ORR9EKO9zQLz",
+            "name": "Hollaback",
+            "release_date": "2023-05-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27353c3a8e2ed9fe2fef9c26552",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/6OvbCgUUd1ORR9EKO9zQLz",
+            "tracks": [
+              {
+                "id": "7IC9OSIvfgnckP8AVFYDT0",
+                "name": "Hollaback",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7IC9OSIvfgnckP8AVFYDT0"
+              },
+              {
+                "id": "0AeNcPd43JugQvozSp9zb8",
+                "name": "Mosaik",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0AeNcPd43JugQvozSp9zb8"
+              },
+              {
+                "id": "0vObXAADIc75PGdMXLzqlw",
+                "name": "Freeze",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0vObXAADIc75PGdMXLzqlw"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4BaqYYSzj3g5dGxuYYbcT1",
+          "name": "Close",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-04-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5AJYp0SgoORym4LHcMok99",
+              "name": "Credibil"
+            },
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27334a93c76f3d061b5a99f4dc8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4BaqYYSzj3g5dGxuYYbcT1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4BaqYYSzj3g5dGxuYYbcT1",
+            "name": "Close",
+            "release_date": "2023-04-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5AJYp0SgoORym4LHcMok99",
+                "name": "Credibil"
+              },
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27334a93c76f3d061b5a99f4dc8",
+            "label": "GOLD LEAGUE/Traumfænger",
+            "spotify_url": "https://open.spotify.com/album/4BaqYYSzj3g5dGxuYYbcT1",
+            "tracks": [
+              {
+                "id": "7aM2DJ88bYaKhKpRODSjvk",
+                "name": "Close",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5AJYp0SgoORym4LHcMok99",
+                    "name": "Credibil"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7aM2DJ88bYaKhKpRODSjvk"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7rt0VCq7Mu6H2xKLryMxC1",
+          "name": "Mosaik",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-11-25",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273226196969a45160885690832",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7rt0VCq7Mu6H2xKLryMxC1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7rt0VCq7Mu6H2xKLryMxC1",
+            "name": "Mosaik",
+            "release_date": "2022-11-25",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273226196969a45160885690832",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/7rt0VCq7Mu6H2xKLryMxC1",
+            "tracks": [
+              {
+                "id": "6rGs9JTlf5sZFUihduhV7w",
+                "name": "Mosaik",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6rGs9JTlf5sZFUihduhV7w"
+              },
+              {
+                "id": "154NwKGadsh0LwqxPNnGnT",
+                "name": "Freeze",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/154NwKGadsh0LwqxPNnGnT"
+              },
+              {
+                "id": "1iaaeUYmbxNtZMuO780gm0",
+                "name": "Hustle & Flow",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "72WC8xxy0d9pz5L1O3BmJg",
+                    "name": "OGT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1iaaeUYmbxNtZMuO780gm0"
+              },
+              {
+                "id": "1O6RNirA7PS1pXRsh6viqG",
+                "name": "Orbit",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1O6RNirA7PS1pXRsh6viqG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798097872150
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5DWCtgsFUIIQnIQ0cyTRXd",
+          "name": "Freeze",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-10-21",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ee523707b24f8bb6d844900b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5DWCtgsFUIIQnIQ0cyTRXd",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5DWCtgsFUIIQnIQ0cyTRXd",
+            "name": "Freeze",
+            "release_date": "2022-10-21",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee523707b24f8bb6d844900b",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/5DWCtgsFUIIQnIQ0cyTRXd",
+            "tracks": [
+              {
+                "id": "5MYMSU9RRQEZoAbB0HFJLI",
+                "name": "Freeze",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5MYMSU9RRQEZoAbB0HFJLI"
+              },
+              {
+                "id": "5P6RlzRJbCZ8V3QDPLxXhg",
+                "name": "Hustle & Flow",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "72WC8xxy0d9pz5L1O3BmJg",
+                    "name": "OGT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5P6RlzRJbCZ8V3QDPLxXhg"
+              },
+              {
+                "id": "6PI2J8Z6AOq1HW3wCdsiBy",
+                "name": "Orbit",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6PI2J8Z6AOq1HW3wCdsiBy"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2fE1d2ew5YFFF2YInhTuC7",
+          "name": "Hustle & Flow",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-09-09",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "72WC8xxy0d9pz5L1O3BmJg",
+              "name": "OGT"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731eaa10142b382277b094e8a8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2fE1d2ew5YFFF2YInhTuC7",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2fE1d2ew5YFFF2YInhTuC7",
+            "name": "Hustle & Flow",
+            "release_date": "2022-09-09",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "72WC8xxy0d9pz5L1O3BmJg",
+                "name": "OGT"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731eaa10142b382277b094e8a8",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/2fE1d2ew5YFFF2YInhTuC7",
+            "tracks": [
+              {
+                "id": "1gv2q1lIvH5N4GCPPHEf0D",
+                "name": "Hustle & Flow",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "72WC8xxy0d9pz5L1O3BmJg",
+                    "name": "OGT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1gv2q1lIvH5N4GCPPHEf0D"
+              },
+              {
+                "id": "6pTwwQcaOcxHxuy37CAqUi",
+                "name": "Orbit",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6pTwwQcaOcxHxuy37CAqUi"
+              },
+              {
+                "id": "4qJ2ZMY8OTJK63LCM41RHb",
+                "name": "Oyster",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4qJ2ZMY8OTJK63LCM41RHb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148637221
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2jYgnY6Gq7PcpY22K1ACha",
+          "name": "Orbit",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-07-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273add71098bfa15522857be65a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2jYgnY6Gq7PcpY22K1ACha",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2jYgnY6Gq7PcpY22K1ACha",
+            "name": "Orbit",
+            "release_date": "2022-07-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273add71098bfa15522857be65a",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/2jYgnY6Gq7PcpY22K1ACha",
+            "tracks": [
+              {
+                "id": "5kIIYeistxLrw1ZgsWmxp3",
+                "name": "Orbit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5kIIYeistxLrw1ZgsWmxp3"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "75rAnUK4zZJ0TWkft7PxY0",
+          "name": "Millis",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1GwUwDFua0Y1O3wK9btYFY",
+              "name": "LOC 079"
+            },
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "72WC8xxy0d9pz5L1O3BmJg",
+              "name": "OGT"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273af31946935d0e0e41c954a78",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/75rAnUK4zZJ0TWkft7PxY0",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "75rAnUK4zZJ0TWkft7PxY0",
+            "name": "Millis",
+            "release_date": "2022-06-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1GwUwDFua0Y1O3wK9btYFY",
+                "name": "LOC 079"
+              },
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "72WC8xxy0d9pz5L1O3BmJg",
+                "name": "OGT"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273af31946935d0e0e41c954a78",
+            "label": "ICE Elements",
+            "spotify_url": "https://open.spotify.com/album/75rAnUK4zZJ0TWkft7PxY0",
+            "tracks": [
+              {
+                "id": "5mDxpMB4UckirIP8hVjzQr",
+                "name": "Millis",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1GwUwDFua0Y1O3wK9btYFY",
+                    "name": "LOC 079"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "72WC8xxy0d9pz5L1O3BmJg",
+                    "name": "OGT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5mDxpMB4UckirIP8hVjzQr"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5j2K9uNuC2u840Bf7wD3JO",
+          "name": "Drama In My Shadow (Acoustic Session)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-04-08",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4384fe4f94178a73c6a6b4d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5j2K9uNuC2u840Bf7wD3JO",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5j2K9uNuC2u840Bf7wD3JO",
+            "name": "Drama In My Shadow (Acoustic Session)",
+            "release_date": "2022-04-08",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a4384fe4f94178a73c6a6b4d",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/5j2K9uNuC2u840Bf7wD3JO",
+            "tracks": [
+              {
+                "id": "57LawAcb48cw2ndh5sdYcE",
+                "name": "Intro - Acoustic Session",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57LawAcb48cw2ndh5sdYcE"
+              },
+              {
+                "id": "21phYRoblnMwuvB5Q41j6x",
+                "name": "Drama In My Shadow - Acoustic Session",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21phYRoblnMwuvB5Q41j6x"
+              },
+              {
+                "id": "0S6kh2GcEs0TpJXIO1U3a0",
+                "name": "Porch Blues - Acoustic Session",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0S6kh2GcEs0TpJXIO1U3a0"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4XqW3koeSiFJXS6wnGuGbg",
+          "name": "Drama In My Shadow",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-03-04",
+          "release_date_precision": "day",
+          "total_tracks": 8,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27388ff9a2e861c13792fe4e85b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4XqW3koeSiFJXS6wnGuGbg",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4XqW3koeSiFJXS6wnGuGbg",
+            "name": "Drama In My Shadow",
+            "release_date": "2022-03-04",
+            "total_tracks": 8,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27388ff9a2e861c13792fe4e85b",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/4XqW3koeSiFJXS6wnGuGbg",
+            "tracks": [
+              {
+                "id": "3TIq6VY75apcksOJmLCFzY",
+                "name": "Intro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3TIq6VY75apcksOJmLCFzY"
+              },
+              {
+                "id": "1ZQeU9XKcudGVQRNArP1SI",
+                "name": "Triple Threat",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ZQeU9XKcudGVQRNArP1SI"
+              },
+              {
+                "id": "2JsfZ4l4Ltbj0QKpnl0tLR",
+                "name": "Hometown Hero",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2JsfZ4l4Ltbj0QKpnl0tLR"
+              },
+              {
+                "id": "0eEA4ygbPomgPDQK61kVrI",
+                "name": "Drama In My Shadow",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0eEA4ygbPomgPDQK61kVrI"
+              },
+              {
+                "id": "57fUQrdBwO3aKbWqp19GLf",
+                "name": "Oyster",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57fUQrdBwO3aKbWqp19GLf"
+              },
+              {
+                "id": "4laSKoPuBt7K3E3OQroUcL",
+                "name": "Backup",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4laSKoPuBt7K3E3OQroUcL"
+              },
+              {
+                "id": "7gpSrzJ67G4jaBXAj9eL72",
+                "name": "Forbidden Fruit",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7gpSrzJ67G4jaBXAj9eL72"
+              },
+              {
+                "id": "0I3miJrEX7Bi2IZ9y5jmpv",
+                "name": "Porch Blues",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0I3miJrEX7Bi2IZ9y5jmpv"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2pidB8MEJS2jppZ2FoCqSW",
+          "name": "Triple Threat",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-02-04",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            },
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732d444bf7712c1ffab4cadaa0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2pidB8MEJS2jppZ2FoCqSW",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2pidB8MEJS2jppZ2FoCqSW",
+            "name": "Triple Threat",
+            "release_date": "2022-02-04",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              },
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732d444bf7712c1ffab4cadaa0",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/2pidB8MEJS2jppZ2FoCqSW",
+            "tracks": [
+              {
+                "id": "5tjVZlCc5KCW37KwyWaNBJ",
+                "name": "Triple Threat",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5tjVZlCc5KCW37KwyWaNBJ"
+              },
+              {
+                "id": "2B074rg2oXZjjoYbMgSikQ",
+                "name": "Drama In My Shadow",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2B074rg2oXZjjoYbMgSikQ"
+              },
+              {
+                "id": "0fTmITsbtVSrtRmS6vcyFH",
+                "name": "Hometown Hero",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fTmITsbtVSrtRmS6vcyFH"
+              },
+              {
+                "id": "2RcCDDRCnlKw1KiyXXtp64",
+                "name": "Oyster",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2RcCDDRCnlKw1KiyXXtp64"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3ovvZIeLNxHUFhAxhtMrBp",
+          "name": "Hometown Hero",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-11-26",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27366dafe798c5cd5c356eee865",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3ovvZIeLNxHUFhAxhtMrBp",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3ovvZIeLNxHUFhAxhtMrBp",
+            "name": "Hometown Hero",
+            "release_date": "2021-11-26",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27366dafe798c5cd5c356eee865",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/3ovvZIeLNxHUFhAxhtMrBp",
+            "tracks": [
+              {
+                "id": "4g9jWwJNpSKmJVKb1c8lfZ",
+                "name": "Hometown Hero",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4g9jWwJNpSKmJVKb1c8lfZ"
+              },
+              {
+                "id": "31ZKmlgTVhThretnC3yro4",
+                "name": "Oyster",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/31ZKmlgTVhThretnC3yro4"
+              },
+              {
+                "id": "6MG2NPz5mweCjWx8xJBxwo",
+                "name": "Hotline",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6MG2NPz5mweCjWx8xJBxwo"
+              },
+              {
+                "id": "7hyBZfJQMQjZJZeKRQ76Wp",
+                "name": "Daydreams",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7hyBZfJQMQjZJZeKRQ76Wp"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "14KGnJhF76A3CYKZePyfnx",
+          "name": "Oyster (Acoustic)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-09-10",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e9ab43b45d6fb3413636ceb2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/14KGnJhF76A3CYKZePyfnx",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "14KGnJhF76A3CYKZePyfnx",
+            "name": "Oyster (Acoustic)",
+            "release_date": "2021-09-10",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e9ab43b45d6fb3413636ceb2",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/14KGnJhF76A3CYKZePyfnx",
+            "tracks": [
+              {
+                "id": "0TOGEM46qLvrycDOWKLleR",
+                "name": "Oyster - Acoustic",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0TOGEM46qLvrycDOWKLleR"
+              },
+              {
+                "id": "6Lwt8yaQSRzC3EobUVvdLN",
+                "name": "Oyster",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Lwt8yaQSRzC3EobUVvdLN"
+              },
+              {
+                "id": "6puufEloxgwyEXSmaCp5b4",
+                "name": "Oséree",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6puufEloxgwyEXSmaCp5b4"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "40H8L6WrtyQ4esVnIhPEYO",
+          "name": "Oséree",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-08-13",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273068fba312077bfa00c3a805e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/40H8L6WrtyQ4esVnIhPEYO",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "40H8L6WrtyQ4esVnIhPEYO",
+            "name": "Oséree",
+            "release_date": "2021-08-13",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273068fba312077bfa00c3a805e",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/40H8L6WrtyQ4esVnIhPEYO",
+            "tracks": [
+              {
+                "id": "48gMaD4bggxV6eMihJ21jk",
+                "name": "Oséree",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/48gMaD4bggxV6eMihJ21jk"
+              },
+              {
+                "id": "2i5DdNMwVPOr0vYvYeeirr",
+                "name": "Oyster",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2i5DdNMwVPOr0vYvYeeirr"
+              },
+              {
+                "id": "6I1AL5TcyJUBOPFELFyFGK",
+                "name": "Hotline",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6I1AL5TcyJUBOPFELFyFGK"
+              },
+              {
+                "id": "0msN7OlWi29MOV6Cs4l0Zt",
+                "name": "Daydreams",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0msN7OlWi29MOV6Cs4l0Zt"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3M3iKQNGH2NYQOXejt5QDL",
+          "name": "Oyster",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-07-09",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737c65740116fbe877a25e92ea",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3M3iKQNGH2NYQOXejt5QDL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3M3iKQNGH2NYQOXejt5QDL",
+            "name": "Oyster",
+            "release_date": "2021-07-09",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737c65740116fbe877a25e92ea",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/3M3iKQNGH2NYQOXejt5QDL",
+            "tracks": [
+              {
+                "id": "4AvKrSF7iskMqUpqZ900Ld",
+                "name": "Oyster",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4AvKrSF7iskMqUpqZ900Ld"
+              },
+              {
+                "id": "4SY1DMFHQn50MbGtjs1skU",
+                "name": "Hotline",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4SY1DMFHQn50MbGtjs1skU"
+              },
+              {
+                "id": "7MplyVRgoEize6OG8jms7b",
+                "name": "Daydreams",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7MplyVRgoEize6OG8jms7b"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6gOnCQxYnvs55gjRIjOvUY",
+          "name": "Hotline",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-06-04",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6e19fb72ca8f514adbc4495",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6gOnCQxYnvs55gjRIjOvUY",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6gOnCQxYnvs55gjRIjOvUY",
+            "name": "Hotline",
+            "release_date": "2021-06-04",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6e19fb72ca8f514adbc4495",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/6gOnCQxYnvs55gjRIjOvUY",
+            "tracks": [
+              {
+                "id": "6mNeVe1EtHu8mEbYmqChRf",
+                "name": "Hotline",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6mNeVe1EtHu8mEbYmqChRf"
+              },
+              {
+                "id": "7g4CbA5AhOeyoLn8lNhBfH",
+                "name": "Was der Move",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7g4CbA5AhOeyoLn8lNhBfH"
+              },
+              {
+                "id": "2bPOjQXPGBHQPXzKcJvjQS",
+                "name": "Overdose",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bPOjQXPGBHQPXzKcJvjQS"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2DYaL4Y7EV5kOh2HxeJwKv",
+          "name": "Was der Move",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-03-12",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f4261f09ec6d388bb2bd356c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2DYaL4Y7EV5kOh2HxeJwKv",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2DYaL4Y7EV5kOh2HxeJwKv",
+            "name": "Was der Move",
+            "release_date": "2021-03-12",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f4261f09ec6d388bb2bd356c",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/2DYaL4Y7EV5kOh2HxeJwKv",
+            "tracks": [
+              {
+                "id": "2iIk7CNzKuY3pFypcPD4JZ",
+                "name": "Was der Move",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2iIk7CNzKuY3pFypcPD4JZ"
+              },
+              {
+                "id": "4jUqwhl73wKd8eQ9T0IpSu",
+                "name": "Daydreams",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4jUqwhl73wKd8eQ9T0IpSu"
+              },
+              {
+                "id": "5NIEsgWAWyPNffCOUcdoKI",
+                "name": "Overdose",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5NIEsgWAWyPNffCOUcdoKI"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "34TUa7l9ccQ23OvYDJi3n7",
+          "name": "Overdose",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2021-01-22",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27388d06b23c7873e0618f8e3f7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/34TUa7l9ccQ23OvYDJi3n7",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "34TUa7l9ccQ23OvYDJi3n7",
+            "name": "Overdose",
+            "release_date": "2021-01-22",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27388d06b23c7873e0618f8e3f7",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/34TUa7l9ccQ23OvYDJi3n7",
+            "tracks": [
+              {
+                "id": "5dGHEzQy0dokrphq0Jclcm",
+                "name": "Overdose",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dGHEzQy0dokrphq0Jclcm"
+              },
+              {
+                "id": "76vX126TJVzLqwp9LnhvcB",
+                "name": "Daydreams",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/76vX126TJVzLqwp9LnhvcB"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "12mhp0FMbJehtl9F1SncEq",
+          "name": "Daydreams",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-12-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "742hF8NzfLAfwg7pwSh1x9",
+              "name": "Jamin"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d1d2b778f92c66c0fd819ae7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/12mhp0FMbJehtl9F1SncEq",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "12mhp0FMbJehtl9F1SncEq",
+            "name": "Daydreams",
+            "release_date": "2020-12-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "742hF8NzfLAfwg7pwSh1x9",
+                "name": "Jamin"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d1d2b778f92c66c0fd819ae7",
+            "label": "Good Kid Records & Polydor x Island Records",
+            "spotify_url": "https://open.spotify.com/album/12mhp0FMbJehtl9F1SncEq",
+            "tracks": [
+              {
+                "id": "5i0bxCttQBvooQl65sE8KS",
+                "name": "Daydreams",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5i0bxCttQBvooQl65sE8KS"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Jamin releases: HTTP 429",
         "Katalog: Jamin releases: HTTP 429",
         "Katalog: Jamin releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "paused",
-      "pauseReason": "QUOTA_EXCEEDED"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "QUOTA_EXCEEDED",
+      "artist": {
+        "id": "742hF8NzfLAfwg7pwSh1x9",
+        "name": "Jamin",
+        "spotify_url": "https://open.spotify.com/artist/742hF8NzfLAfwg7pwSh1x9",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb33fa50244f9445ec80f4ff64",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 6,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T10:56:02.312Z"
     },
     {
       "name": "Jazeek",
@@ -48097,7 +52408,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-25T16:36:13.856Z",
+  "updatedAt": "2026-12-27T10:56:02.312Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
