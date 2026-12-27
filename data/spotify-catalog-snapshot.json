@@ -55175,15 +55175,2621 @@
     {
       "name": "Thizzy52",
       "spotifyArtistId": "1dVKBw8iMPpS1almxwIVI3",
-      "releases": [],
+      "releases": [
+        {
+          "id": "2B2YVw06ugz7f2xhvkLtm1",
+          "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-10",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0gue1dxQtQ28unbf9Z0x2f",
+              "name": "Bantu Nation"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            },
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d67a227d5e08bb4deb708590",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2B2YVw06ugz7f2xhvkLtm1",
+            "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+            "release_date": "2026-12-10",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0gue1dxQtQ28unbf9Z0x2f",
+                "name": "Bantu Nation"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              },
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d67a227d5e08bb4deb708590",
+            "label": "Bantu Nation x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+            "tracks": [
+              {
+                "id": "1xXpeVwibBSTzs8RpVdPEH",
+                "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "5j3YjOV8eusoDutC6yPjhS",
+                    "name": "Blumengarten"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "4Gu3HeiC8HudZsnYp52Wg0",
+                    "name": "Teven"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1NZBERHHFyWbPiwATjEukC",
+                    "name": "Seso"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "2iReGc3ItZlbaaSWymMJve",
+                    "name": "Manuellsen"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xXpeVwibBSTzs8RpVdPEH"
+              },
+              {
+                "id": "3y9SdRjmg8ateoKzUs6XPq",
+                "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3y9SdRjmg8ateoKzUs6XPq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120407065
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0znAfPvrcIevD306b2QHkr",
+          "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e30d339152db21116660507f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0znAfPvrcIevD306b2QHkr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0znAfPvrcIevD306b2QHkr",
+            "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+            "release_date": "2026-11-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e30d339152db21116660507f",
+            "label": "Bantu Nation x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/0znAfPvrcIevD306b2QHkr",
+            "tracks": [
+              {
+                "id": "4zd9RlMM0M43UE0ZoRFH6h",
+                "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4zd9RlMM0M43UE0ZoRFH6h"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120407101
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "426TLSetvXiI796ITDOhU5",
+          "name": "BLOCKKIDS",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-10-08",
+          "release_date_precision": "day",
+          "total_tracks": 11,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27388a7fc2129eb65adf391194b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/426TLSetvXiI796ITDOhU5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "426TLSetvXiI796ITDOhU5",
+            "name": "BLOCKKIDS",
+            "release_date": "2026-10-08",
+            "total_tracks": 11,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27388a7fc2129eb65adf391194b",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/426TLSetvXiI796ITDOhU5",
+            "tracks": [
+              {
+                "id": "7DtoAxKzErtmAS4KeiII6q",
+                "name": "INTRO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7DtoAxKzErtmAS4KeiII6q"
+              },
+              {
+                "id": "5gAdaRjOrlJzbgkCHIpBSw",
+                "name": "BLOCKKIDS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5gAdaRjOrlJzbgkCHIpBSw"
+              },
+              {
+                "id": "18buZltRhTFXlgUeeWuKkK",
+                "name": "BALOTELLI",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/18buZltRhTFXlgUeeWuKkK"
+              },
+              {
+                "id": "5x2gxkzw6KKgvbqX0uxfNU",
+                "name": "AC",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5x2gxkzw6KKgvbqX0uxfNU"
+              },
+              {
+                "id": "51wYDofatqyixVOC64fBjJ",
+                "name": "BADMAN",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/51wYDofatqyixVOC64fBjJ"
+              },
+              {
+                "id": "0yPa4rP1T8Q3rrcr2wwqpv",
+                "name": "BALLON D'OR",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0yPa4rP1T8Q3rrcr2wwqpv"
+              },
+              {
+                "id": "0MjhAuvAhVVRvDlMsP1WOB",
+                "name": "ENEMIES",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0MjhAuvAhVVRvDlMsP1WOB"
+              },
+              {
+                "id": "5hbaQ2MS3kj4M1fLRJQSxu",
+                "name": "JEDEN TAG",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5hbaQ2MS3kj4M1fLRJQSxu"
+              },
+              {
+                "id": "23XAMSOnd5As6wjQf6aBZO",
+                "name": "ITALIANO",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/23XAMSOnd5As6wjQf6aBZO"
+              },
+              {
+                "id": "1v6ZinRNvDOeWgt3BHEnOb",
+                "name": "TRAFFIC",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1v6ZinRNvDOeWgt3BHEnOb"
+              },
+              {
+                "id": "0eVcvUTBpI9JLnbyNLB3s9",
+                "name": "MON FRÈRE",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0eVcvUTBpI9JLnbyNLB3s9"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Enup79Eqcq6kfWVUvpW30",
+          "name": "Jeden Tag - A COLORS SHOW",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            },
+            {
+              "id": "3FvwVFWRyvxmLyVBO9nBmM",
+              "name": "COLORS"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731dc3c76c5e6ad4548a1854c6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Enup79Eqcq6kfWVUvpW30",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Enup79Eqcq6kfWVUvpW30",
+            "name": "Jeden Tag - A COLORS SHOW",
+            "release_date": "2026-09-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              },
+              {
+                "id": "3FvwVFWRyvxmLyVBO9nBmM",
+                "name": "COLORS"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731dc3c76c5e6ad4548a1854c6",
+            "label": "COLORSxSTUDIOS",
+            "spotify_url": "https://open.spotify.com/album/6Enup79Eqcq6kfWVUvpW30",
+            "tracks": [
+              {
+                "id": "1Hlo1bkcEAlHgA8WvOkqph",
+                "name": "Jeden Tag - A COLORS SHOW",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "3FvwVFWRyvxmLyVBO9nBmM",
+                    "name": "COLORS"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Hlo1bkcEAlHgA8WvOkqph"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5fVI1IRZSRlcp5Cr750Xlm",
+          "name": "AC",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735211feeb85cce2aafa84d830",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5fVI1IRZSRlcp5Cr750Xlm",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5fVI1IRZSRlcp5Cr750Xlm",
+            "name": "AC",
+            "release_date": "2026-09-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735211feeb85cce2aafa84d830",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5fVI1IRZSRlcp5Cr750Xlm",
+            "tracks": [
+              {
+                "id": "39Z7JRfI2l9I7ZiAzGFX6a",
+                "name": "AC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/39Z7JRfI2l9I7ZiAzGFX6a"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3iWDRiIF1KwDoS9iaGkuA1",
+          "name": "BALLON D'OR",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273315799127f2ec8bf411a4d1d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3iWDRiIF1KwDoS9iaGkuA1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3iWDRiIF1KwDoS9iaGkuA1",
+            "name": "BALLON D'OR",
+            "release_date": "2026-07-16",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273315799127f2ec8bf411a4d1d",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3iWDRiIF1KwDoS9iaGkuA1",
+            "tracks": [
+              {
+                "id": "0XuMQZjcWPoBGLdhoa8ehe",
+                "name": "BALLON D'OR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XuMQZjcWPoBGLdhoa8ehe"
+              },
+              {
+                "id": "1PjMV4O8ERCD35DeBtyWQR",
+                "name": "BALOTELLI",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1PjMV4O8ERCD35DeBtyWQR"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0pTThI32LGOQCk2NynT10A",
+          "name": "BALOTELLI",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-11",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cf1b99e31d22df504b0c23d4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0pTThI32LGOQCk2NynT10A",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0pTThI32LGOQCk2NynT10A",
+            "name": "BALOTELLI",
+            "release_date": "2026-06-11",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cf1b99e31d22df504b0c23d4",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0pTThI32LGOQCk2NynT10A",
+            "tracks": [
+              {
+                "id": "0KBV8ASFRhAioNS7SvEtqa",
+                "name": "BALOTELLI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0KBV8ASFRhAioNS7SvEtqa"
+              },
+              {
+                "id": "4Gsbtd8HF01YsHwpozqzhC",
+                "name": "BLOCKKIDS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Gsbtd8HF01YsHwpozqzhC"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2ChCYqCNePb3OtnYNJBIKF",
+          "name": "MON FRÈRE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e0f65406bbe42e6fd8bc7431",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2ChCYqCNePb3OtnYNJBIKF",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2ChCYqCNePb3OtnYNJBIKF",
+            "name": "MON FRÈRE",
+            "release_date": "2026-03-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0f65406bbe42e6fd8bc7431",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2ChCYqCNePb3OtnYNJBIKF",
+            "tracks": [
+              {
+                "id": "6UjrBp0tyzBG2n0ZgQ72Jv",
+                "name": "MON FRÈRE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6UjrBp0tyzBG2n0ZgQ72Jv"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "14hKqYA0CCaPrbtpcMVZBc",
+          "name": "BLOCKKIDS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cbe9dfda7729aeca67ff76cd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/14hKqYA0CCaPrbtpcMVZBc",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "14hKqYA0CCaPrbtpcMVZBc",
+            "name": "BLOCKKIDS",
+            "release_date": "2026-02-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cbe9dfda7729aeca67ff76cd",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/14hKqYA0CCaPrbtpcMVZBc",
+            "tracks": [
+              {
+                "id": "2IzZDG0nsfZD8H9AKi2aPc",
+                "name": "BLOCKKIDS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2IzZDG0nsfZD8H9AKi2aPc"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Cht1cktgK6zKWPgTaJDTu",
+          "name": "BRICKS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-01-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dbd6b0083b6cdfa6caf38230",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Cht1cktgK6zKWPgTaJDTu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Cht1cktgK6zKWPgTaJDTu",
+            "name": "BRICKS",
+            "release_date": "2026-01-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dbd6b0083b6cdfa6caf38230",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5Cht1cktgK6zKWPgTaJDTu",
+            "tracks": [
+              {
+                "id": "3pozlN91kf9wlWJCJHvWc0",
+                "name": "BRICKS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3pozlN91kf9wlWJCJHvWc0"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7hROiTy3oSmytD5616ZqZ2",
+          "name": "SANTA FREESTYLE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273beb275ab9e2212658e80460a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7hROiTy3oSmytD5616ZqZ2",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7hROiTy3oSmytD5616ZqZ2",
+            "name": "SANTA FREESTYLE",
+            "release_date": "2025-12-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273beb275ab9e2212658e80460a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7hROiTy3oSmytD5616ZqZ2",
+            "tracks": [
+              {
+                "id": "2kOxp9BK7kiD2e4odseUN2",
+                "name": "SANTA FREESTYLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2kOxp9BK7kiD2e4odseUN2"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Cf1mXPcBZf6NqKW4dfXb1",
+          "name": "SELEÇÃO",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ae773535ec8f737859110fff",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Cf1mXPcBZf6NqKW4dfXb1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Cf1mXPcBZf6NqKW4dfXb1",
+            "name": "SELEÇÃO",
+            "release_date": "2025-09-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ae773535ec8f737859110fff",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5Cf1mXPcBZf6NqKW4dfXb1",
+            "tracks": [
+              {
+                "id": "0n7DgG5fU8SFrMUqiT7D1u",
+                "name": "SELEÇÃO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0n7DgG5fU8SFrMUqiT7D1u"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "17O5lB1crIROppolN6toHG",
+          "name": "Sure Shots",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734be64f92fcd3435ff0aca6b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/17O5lB1crIROppolN6toHG",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "17O5lB1crIROppolN6toHG",
+            "name": "Sure Shots",
+            "release_date": "2025-08-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734be64f92fcd3435ff0aca6b9",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/17O5lB1crIROppolN6toHG",
+            "tracks": [
+              {
+                "id": "2Nryu9QVJp6pOBRnzbjCMd",
+                "name": "Sure Shots",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Nryu9QVJp6pOBRnzbjCMd"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0zqZbS2MfrtdZGsZu56l3s",
+          "name": "MOVIE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734983e7f0fa29fb829318131b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0zqZbS2MfrtdZGsZu56l3s",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0zqZbS2MfrtdZGsZu56l3s",
+            "name": "MOVIE",
+            "release_date": "2025-07-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734983e7f0fa29fb829318131b",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0zqZbS2MfrtdZGsZu56l3s",
+            "tracks": [
+              {
+                "id": "1CSlgSrUz9xQ5onBCay1I2",
+                "name": "MOVIE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1CSlgSrUz9xQ5onBCay1I2"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6hwolWr3ovhJaz126gwvII",
+          "name": "SELFMADE / GRIEZMANN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-05-29",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27328ec9365b9471a12cf393451",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6hwolWr3ovhJaz126gwvII",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6hwolWr3ovhJaz126gwvII",
+            "name": "SELFMADE / GRIEZMANN",
+            "release_date": "2025-05-29",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27328ec9365b9471a12cf393451",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6hwolWr3ovhJaz126gwvII",
+            "tracks": [
+              {
+                "id": "0PFZJiniN98Dvol16UJAsP",
+                "name": "SELFMADE / GRIEZMANN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0PFZJiniN98Dvol16UJAsP"
+              },
+              {
+                "id": "0DVTDKALXGd9m6Bdauichs",
+                "name": "MAYI",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0DVTDKALXGd9m6Bdauichs"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Y7doWHwCkjfD2te3grkqi",
+          "name": "C'EST RELOU (feat. THIZZY52) [Germany Remix]",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2D8Vb8JwQhndC6H6heA1kD",
+              "name": "R2"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f78498cd3aac3928e5cb64e4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Y7doWHwCkjfD2te3grkqi",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Y7doWHwCkjfD2te3grkqi",
+            "name": "C'EST RELOU (feat. THIZZY52) [Germany Remix]",
+            "release_date": "2025-05-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2D8Vb8JwQhndC6H6heA1kD",
+                "name": "R2"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f78498cd3aac3928e5cb64e4",
+            "label": "Label Blue Sky",
+            "spotify_url": "https://open.spotify.com/album/6Y7doWHwCkjfD2te3grkqi",
+            "tracks": [
+              {
+                "id": "07XL2qOUSEnqjPCtRuWmnh",
+                "name": "C'EST RELOU (feat. THIZZY52) - Germany Remix",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2D8Vb8JwQhndC6H6heA1kD",
+                    "name": "R2"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/07XL2qOUSEnqjPCtRuWmnh"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Q413nc8PNcnhfeKTvtWs4",
+          "name": "MAYI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27350d9f197d49218a1eb712079",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Q413nc8PNcnhfeKTvtWs4",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Q413nc8PNcnhfeKTvtWs4",
+            "name": "MAYI",
+            "release_date": "2025-04-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27350d9f197d49218a1eb712079",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6Q413nc8PNcnhfeKTvtWs4",
+            "tracks": [
+              {
+                "id": "7bjn1zw7NPN2ce61jmMVwZ",
+                "name": "MAYI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7bjn1zw7NPN2ce61jmMVwZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0jstnZY3JPyKMqf1Z0cRnV",
+          "name": "JUNGE MACHER",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EpUTpT8KmlB2uDzLNK9d5",
+              "name": "Mali"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            },
+            {
+              "id": "1Wic7dyEeEpQXDBbDf6HKm",
+              "name": "HoodBlaq"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736114295f721b36114a199362",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0jstnZY3JPyKMqf1Z0cRnV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0jstnZY3JPyKMqf1Z0cRnV",
+            "name": "JUNGE MACHER",
+            "release_date": "2025-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EpUTpT8KmlB2uDzLNK9d5",
+                "name": "Mali"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              },
+              {
+                "id": "1Wic7dyEeEpQXDBbDf6HKm",
+                "name": "HoodBlaq"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736114295f721b36114a199362",
+            "label": "Columbia/BE.ELA.QU GmbH",
+            "spotify_url": "https://open.spotify.com/album/0jstnZY3JPyKMqf1Z0cRnV",
+            "tracks": [
+              {
+                "id": "5R7HckEpprxT8EMrid2Q4q",
+                "name": "JUNGE MACHER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EpUTpT8KmlB2uDzLNK9d5",
+                    "name": "Mali"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1Wic7dyEeEpQXDBbDf6HKm",
+                    "name": "HoodBlaq"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5R7HckEpprxT8EMrid2Q4q"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1NP2aR5LIOlttWM4cnMMuo",
+          "name": "Pour La Famille",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-01-23",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273672cc90a10dbd50abdc23385",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1NP2aR5LIOlttWM4cnMMuo",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1NP2aR5LIOlttWM4cnMMuo",
+            "name": "Pour La Famille",
+            "release_date": "2025-01-23",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273672cc90a10dbd50abdc23385",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1NP2aR5LIOlttWM4cnMMuo",
+            "tracks": [
+              {
+                "id": "1U7nB7MdDSkg9UlARxKHrd",
+                "name": "Pour La Famille",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1U7nB7MdDSkg9UlARxKHrd"
+              },
+              {
+                "id": "4ZpqBVMweDHHlYZevc4r1K",
+                "name": "100 Push Ups",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ZpqBVMweDHHlYZevc4r1K"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7GZmX5gl1AwdWqzGbI4Q6Z",
+          "name": "100 Push Ups",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fe8efd66d88ab28b6bd93223",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7GZmX5gl1AwdWqzGbI4Q6Z",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7GZmX5gl1AwdWqzGbI4Q6Z",
+            "name": "100 Push Ups",
+            "release_date": "2024-12-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fe8efd66d88ab28b6bd93223",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7GZmX5gl1AwdWqzGbI4Q6Z",
+            "tracks": [
+              {
+                "id": "5OJYxgz6ORI1EhSZzv8aUC",
+                "name": "100 Push Ups",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5OJYxgz6ORI1EhSZzv8aUC"
+              },
+              {
+                "id": "43xuzUwDXWSAdPC8hWny68",
+                "name": "Tam Lesh",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/43xuzUwDXWSAdPC8hWny68"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5oO3bv9etVyBjFLJJFUQCX",
+          "name": "Silence",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            },
+            {
+              "id": "1GwYwQElBUddMbLvhnfEVX",
+              "name": "cj406"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ef75ce9b713371ae04515436",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5oO3bv9etVyBjFLJJFUQCX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5oO3bv9etVyBjFLJJFUQCX",
+            "name": "Silence",
+            "release_date": "2024-10-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              },
+              {
+                "id": "1GwYwQElBUddMbLvhnfEVX",
+                "name": "cj406"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ef75ce9b713371ae04515436",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/5oO3bv9etVyBjFLJJFUQCX",
+            "tracks": [
+              {
+                "id": "2V14AXXsnlNARRAwQIcwiK",
+                "name": "Silence",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1GwYwQElBUddMbLvhnfEVX",
+                    "name": "cj406"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2V14AXXsnlNARRAwQIcwiK"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4okgPtwHjKjFOurOvAX40r",
+          "name": "Tam Lesh",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739dad085e65a9508c9e484ae5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4okgPtwHjKjFOurOvAX40r",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4okgPtwHjKjFOurOvAX40r",
+            "name": "Tam Lesh",
+            "release_date": "2024-07-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739dad085e65a9508c9e484ae5",
+            "label": "too7",
+            "spotify_url": "https://open.spotify.com/album/4okgPtwHjKjFOurOvAX40r",
+            "tracks": [
+              {
+                "id": "3kIdIU5Lznnoymr8efQNCO",
+                "name": "Tam Lesh",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3kIdIU5Lznnoymr8efQNCO"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "34E6hJX6pbbA789C1lNvpy",
+          "name": "Tech Fleece",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1AgoZ8Y00qEyL9Nu0dFKkN",
+              "name": "YGT"
+            },
+            {
+              "id": "07ZP6L2wsl35xyDgxSM09y",
+              "name": "42"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            },
+            {
+              "id": "1WYSFpEEWRZa2U8XV04Nid",
+              "name": "YAYA"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731a3dc47b317d286ed5916392",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/34E6hJX6pbbA789C1lNvpy",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "34E6hJX6pbbA789C1lNvpy",
+            "name": "Tech Fleece",
+            "release_date": "2024-05-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1AgoZ8Y00qEyL9Nu0dFKkN",
+                "name": "YGT"
+              },
+              {
+                "id": "07ZP6L2wsl35xyDgxSM09y",
+                "name": "42"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              },
+              {
+                "id": "1WYSFpEEWRZa2U8XV04Nid",
+                "name": "YAYA"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731a3dc47b317d286ed5916392",
+            "label": "ZWEIUND4ZIG ENT.",
+            "spotify_url": "https://open.spotify.com/album/34E6hJX6pbbA789C1lNvpy",
+            "tracks": [
+              {
+                "id": "2XEovEvdLzRuUIoRDPNp9s",
+                "name": "Tech Fleece",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1AgoZ8Y00qEyL9Nu0dFKkN",
+                    "name": "YGT"
+                  },
+                  {
+                    "id": "07ZP6L2wsl35xyDgxSM09y",
+                    "name": "42"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1WYSFpEEWRZa2U8XV04Nid",
+                    "name": "YAYA"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2XEovEvdLzRuUIoRDPNp9s"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Wgoj7sT0QcmF2Ssq72hHC",
+          "name": "Watch me",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            },
+            {
+              "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+              "name": "Eljero Winchester"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734d548e3adc796a718a547d77",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Wgoj7sT0QcmF2Ssq72hHC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Wgoj7sT0QcmF2Ssq72hHC",
+            "name": "Watch me",
+            "release_date": "2024-04-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              },
+              {
+                "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                "name": "Eljero Winchester"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d548e3adc796a718a547d77",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/6Wgoj7sT0QcmF2Ssq72hHC",
+            "tracks": [
+              {
+                "id": "6b4RMXP5xwkTMc0XSPWMml",
+                "name": "Watch me",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                    "name": "Eljero Winchester"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6b4RMXP5xwkTMc0XSPWMml"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "73aaUZt8Aiy5aQ5x6gAfju",
+          "name": "Cest Réel",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4bv6Z0mJqJxLpic9vvWg3v",
+              "name": "Maauvaisdjoo"
+            },
+            {
+              "id": "7EoLE2mFjMKROqvIpRgi6K",
+              "name": "PRETTYFACECAPI"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732669c34ea94a2e3cd856df67",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/73aaUZt8Aiy5aQ5x6gAfju",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "73aaUZt8Aiy5aQ5x6gAfju",
+            "name": "Cest Réel",
+            "release_date": "2024-01-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4bv6Z0mJqJxLpic9vvWg3v",
+                "name": "Maauvaisdjoo"
+              },
+              {
+                "id": "7EoLE2mFjMKROqvIpRgi6K",
+                "name": "PRETTYFACECAPI"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732669c34ea94a2e3cd856df67",
+            "label": "igroovemusic.com",
+            "spotify_url": "https://open.spotify.com/album/73aaUZt8Aiy5aQ5x6gAfju",
+            "tracks": [
+              {
+                "id": "76WvF8ea3VGQqnmKE7aRcA",
+                "name": "Cest Réel",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4bv6Z0mJqJxLpic9vvWg3v",
+                    "name": "Maauvaisdjoo"
+                  },
+                  {
+                    "id": "7EoLE2mFjMKROqvIpRgi6K",
+                    "name": "PRETTYFACECAPI"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "21BXYD82sWoQPfbTnIBx3e",
+                    "name": "5051Kartell"
+                  },
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/76WvF8ea3VGQqnmKE7aRcA"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3y4PSdwI8G73qc6gdz2v7G",
+          "name": "Parajumpers",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e2050d151f00ec02d4cb4fbf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3y4PSdwI8G73qc6gdz2v7G",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3y4PSdwI8G73qc6gdz2v7G",
+            "name": "Parajumpers",
+            "release_date": "2023-10-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e2050d151f00ec02d4cb4fbf",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/3y4PSdwI8G73qc6gdz2v7G",
+            "tracks": [
+              {
+                "id": "6bE9wQa6O18GdEiAvg4OIw",
+                "name": "Parajumpers",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bE9wQa6O18GdEiAvg4OIw"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2z7uWSDG0qRGxCUnQ0qmnQ",
+          "name": "Rebell",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2023-09-22",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732dbff659c849c34e30379553",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2z7uWSDG0qRGxCUnQ0qmnQ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2z7uWSDG0qRGxCUnQ0qmnQ",
+            "name": "Rebell",
+            "release_date": "2023-09-22",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732dbff659c849c34e30379553",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/2z7uWSDG0qRGxCUnQ0qmnQ",
+            "tracks": [
+              {
+                "id": "3UIqeOTsvnKfeWDPeFB1vs",
+                "name": "La daronne",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3UIqeOTsvnKfeWDPeFB1vs"
+              },
+              {
+                "id": "6PCuymDFoy6Iph9mTs1bC8",
+                "name": "Rein raus",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6PCuymDFoy6Iph9mTs1bC8"
+              },
+              {
+                "id": "7hmWHCtuKtQxWoFtkn5Dmx",
+                "name": "Djogo",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7hmWHCtuKtQxWoFtkn5Dmx"
+              },
+              {
+                "id": "2aHzBpvIiUIwRefap2aAR0",
+                "name": "Erfahrung",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2aHzBpvIiUIwRefap2aAR0"
+              },
+              {
+                "id": "5KjEBkrrS5wAPhbKbYwMKh",
+                "name": "Cardio",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5KjEBkrrS5wAPhbKbYwMKh"
+              },
+              {
+                "id": "6jKW20N6L1MY3zekXpclyx",
+                "name": "Herz aus Gold",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jKW20N6L1MY3zekXpclyx"
+              },
+              {
+                "id": "5Ca1ewwb7Nuyl6BykXy0GW",
+                "name": "Le monde est méchant",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Ca1ewwb7Nuyl6BykXy0GW"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1mFcV2M5vuRMYBfZJ4HMvL",
+          "name": "Rein Raus",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735195f524ac10a62875b11ac3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1mFcV2M5vuRMYBfZJ4HMvL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1mFcV2M5vuRMYBfZJ4HMvL",
+            "name": "Rein Raus",
+            "release_date": "2023-09-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735195f524ac10a62875b11ac3",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/1mFcV2M5vuRMYBfZJ4HMvL",
+            "tracks": [
+              {
+                "id": "2WkCVSY2knaP7xyMXKMx9G",
+                "name": "Rein Raus",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2WkCVSY2knaP7xyMXKMx9G"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2S0uDccz01Y1TcSs8UPf9L",
+          "name": "Block",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273103a271d7c918037c8dc61cb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2S0uDccz01Y1TcSs8UPf9L",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2S0uDccz01Y1TcSs8UPf9L",
+            "name": "Block",
+            "release_date": "2023-07-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273103a271d7c918037c8dc61cb",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/2S0uDccz01Y1TcSs8UPf9L",
+            "tracks": [
+              {
+                "id": "7mSHgym1F6lWMDUytZuJyj",
+                "name": "Block",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7mSHgym1F6lWMDUytZuJyj"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2SGCvSeV2otVt5BcZ7C23f",
+          "name": "Le monde est méchant",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-06-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27314272407b95150e071efb6f1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2SGCvSeV2otVt5BcZ7C23f",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2SGCvSeV2otVt5BcZ7C23f",
+            "name": "Le monde est méchant",
+            "release_date": "2023-06-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27314272407b95150e071efb6f1",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/2SGCvSeV2otVt5BcZ7C23f",
+            "tracks": [
+              {
+                "id": "3jmfUGqMCAIqplf1qoUWoZ",
+                "name": "Le monde est méchant",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3jmfUGqMCAIqplf1qoUWoZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1CIHnC1FljkUStYfunJjsF",
+          "name": "Kieferbruch",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27347147dee5d0ff8ec937b7223",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CIHnC1FljkUStYfunJjsF",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1CIHnC1FljkUStYfunJjsF",
+            "name": "Kieferbruch",
+            "release_date": "2023-02-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27347147dee5d0ff8ec937b7223",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/1CIHnC1FljkUStYfunJjsF",
+            "tracks": [
+              {
+                "id": "5fS4X1JEUCAqUObRhYFHdm",
+                "name": "Kieferbruch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5fS4X1JEUCAqUObRhYFHdm"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ZQoRqjSJitFPzAOStUDqw",
+          "name": "Gameboy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-10-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735b36c45758eaadc1095b2c97",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ZQoRqjSJitFPzAOStUDqw",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0ZQoRqjSJitFPzAOStUDqw",
+            "name": "Gameboy",
+            "release_date": "2022-10-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735b36c45758eaadc1095b2c97",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/0ZQoRqjSJitFPzAOStUDqw",
+            "tracks": [
+              {
+                "id": "7Iz8nhNTSRVSPFSHhsAkTK",
+                "name": "Gameboy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Iz8nhNTSRVSPFSHhsAkTK"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6WUSQ97cVXY6h3ScMxWQU7",
+          "name": "Vom block #3",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-08-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27394934af2068684670c2916dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6WUSQ97cVXY6h3ScMxWQU7",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6WUSQ97cVXY6h3ScMxWQU7",
+            "name": "Vom block #3",
+            "release_date": "2022-08-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27394934af2068684670c2916dd",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/6WUSQ97cVXY6h3ScMxWQU7",
+            "tracks": [
+              {
+                "id": "42bXK5uLqA9UW7wiCgz7NM",
+                "name": "Vom block #3",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/42bXK5uLqA9UW7wiCgz7NM"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "42gZTfntmF4vShXSzudjWa",
+          "name": "Cadeau",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-05-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c0430e4cc95fc6e7acf3fd7e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/42gZTfntmF4vShXSzudjWa",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "42gZTfntmF4vShXSzudjWa",
+            "name": "Cadeau",
+            "release_date": "2022-05-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c0430e4cc95fc6e7acf3fd7e",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/42gZTfntmF4vShXSzudjWa",
+            "tracks": [
+              {
+                "id": "28CvrbTpRKAaxdWdLU8sFY",
+                "name": "Cadeau",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/28CvrbTpRKAaxdWdLU8sFY"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "54kP8RwEdoXh4FpegwZpHE",
+          "name": "Vom block #2",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-04-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fd3fa00dbe9f35abdbd0b44",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/54kP8RwEdoXh4FpegwZpHE",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "54kP8RwEdoXh4FpegwZpHE",
+            "name": "Vom block #2",
+            "release_date": "2022-04-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738fd3fa00dbe9f35abdbd0b44",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/54kP8RwEdoXh4FpegwZpHE",
+            "tracks": [
+              {
+                "id": "6Jr2iIxtqd3IYrHOrdYjbc",
+                "name": "Vom block #2",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Jr2iIxtqd3IYrHOrdYjbc"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3qZimXufTxseqjEDf7gije",
+          "name": "Thizzy Vom Block",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-12-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5S0eS0yOwm5h8mp6m62YqL",
+              "name": "STRM.Offiziell"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738adfe72563f9598c7103cc73",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3qZimXufTxseqjEDf7gije",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3qZimXufTxseqjEDf7gije",
+            "name": "Thizzy Vom Block",
+            "release_date": "2021-12-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738adfe72563f9598c7103cc73",
+            "label": "Strm.offiziell",
+            "spotify_url": "https://open.spotify.com/album/3qZimXufTxseqjEDf7gije",
+            "tracks": [
+              {
+                "id": "3WKYwo5mqy3Zp1WxKQOlUN",
+                "name": "Thizzy Vom Block",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5S0eS0yOwm5h8mp6m62YqL",
+                    "name": "STRM.Offiziell"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3WKYwo5mqy3Zp1WxKQOlUN"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Thizzy52 releases: HTTP 429",
         "Katalog: Thizzy52 releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "1dVKBw8iMPpS1almxwIVI3",
+        "name": "THIZZY52",
+        "spotify_url": "https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebeded76dc65dc9a69986b1f90",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 4,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T11:02:17.561Z"
     },
     {
       "name": "Luciano",
@@ -64867,7 +67473,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T11:01:00.730Z",
+  "updatedAt": "2026-12-27T11:02:17.561Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
