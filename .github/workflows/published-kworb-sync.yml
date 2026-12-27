@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "scripts/fetch_published_kworb.mjs"
+      - "scripts/publish_spotify_catalog.mjs"
       - ".github/workflows/published-kworb-sync.yml"
   workflow_dispatch:
 permissions:
@@ -20,5 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Fetch Kworb pages and map by exact Spotify track ID
+      - name: Publish complete Spotify catalogues for website and games
+        run: node scripts/publish_spotify_catalog.mjs
+      - name: Fetch Kworb pages and map verified Spotify track IDs and unique titles
         run: node scripts/fetch_published_kworb.mjs
