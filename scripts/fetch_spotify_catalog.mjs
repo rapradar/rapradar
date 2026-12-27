@@ -229,3 +229,5 @@ snap.phase = quotaPaused ? "paused_quota" : "finished";
 await save();
 console.log("SUMMARY", JSON.stringify(snap.summary));
 if (!quotaPaused && (snap.summary.primaryComplete !== 39 || snap.summary.featuresComplete !== 39)) process.exitCode = 1;
+
+// Manual refresh trigger: keep the resumable Spotify catalogue sync runnable after quota rollover.
