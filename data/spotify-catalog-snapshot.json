@@ -52159,15 +52159,1578 @@
     {
       "name": "Sosa La M",
       "spotifyArtistId": "6bM6rpwjhvxuKSQ2OJ2eQC",
-      "releases": [],
+      "releases": [
+        {
+          "id": "0fGWgdk9Ba8JQDE2FggJyS",
+          "name": "Blick böse",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-12-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3Fl31gc0mEUC2H0JWL1vic",
+              "name": "Paula Hartmann"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b2281e195f6a36a4ee598d67",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0fGWgdk9Ba8JQDE2FggJyS",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0fGWgdk9Ba8JQDE2FggJyS",
+            "name": "Blick böse",
+            "release_date": "2026-12-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Fl31gc0mEUC2H0JWL1vic",
+                "name": "Paula Hartmann"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b2281e195f6a36a4ee598d67",
+            "label": "Four Music/Himbeertoni",
+            "spotify_url": "https://open.spotify.com/album/0fGWgdk9Ba8JQDE2FggJyS",
+            "tracks": [
+              {
+                "id": "1ZYKXNREkJjnEVX4tQZOLy",
+                "name": "Blick böse",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Fl31gc0mEUC2H0JWL1vic",
+                    "name": "Paula Hartmann"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ZYKXNREkJjnEVX4tQZOLy"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7nonL5vw2LJOVo3m4zUazS",
+          "name": "ICONIC (feat. Sosa La M)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3DHtfeD4PsmR9YGhCP4VF7",
+              "name": "Nemzzz"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f45ec70952329548d6c40626",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7nonL5vw2LJOVo3m4zUazS",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7nonL5vw2LJOVo3m4zUazS",
+            "name": "ICONIC (feat. Sosa La M)",
+            "release_date": "2026-11-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                "name": "Nemzzz"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f45ec70952329548d6c40626",
+            "label": "Atlantic Records UK",
+            "spotify_url": "https://open.spotify.com/album/7nonL5vw2LJOVo3m4zUazS",
+            "tracks": [
+              {
+                "id": "6klDfkZNtmnb5cjOXpAbPe",
+                "name": "ICONIC (feat. Sosa La M)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                    "name": "Nemzzz"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6klDfkZNtmnb5cjOXpAbPe"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7l8a3chAnfA9ypZRO1hgIu",
+          "name": "Off",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27347d06d38b4296cdbca2600d3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7l8a3chAnfA9ypZRO1hgIu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7l8a3chAnfA9ypZRO1hgIu",
+            "name": "Off",
+            "release_date": "2026-09-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27347d06d38b4296cdbca2600d3",
+            "label": "GOLD LEAGUE/Sosa La M",
+            "spotify_url": "https://open.spotify.com/album/7l8a3chAnfA9ypZRO1hgIu",
+            "tracks": [
+              {
+                "id": "3Wj2ewc5A5Jy0nAdCwBwss",
+                "name": "Off",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Wj2ewc5A5Jy0nAdCwBwss"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6m5qtGdEimUmtcLiDNKPEe",
+          "name": "Ballon d'Or",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730b3bf3b8ab722b4a0f4ca90c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6m5qtGdEimUmtcLiDNKPEe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6m5qtGdEimUmtcLiDNKPEe",
+            "name": "Ballon d'Or",
+            "release_date": "2026-07-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730b3bf3b8ab722b4a0f4ca90c",
+            "label": "GOLD LEAGUE/Sosa La M",
+            "spotify_url": "https://open.spotify.com/album/6m5qtGdEimUmtcLiDNKPEe",
+            "tracks": [
+              {
+                "id": "27ozli2KWtDzTt86BuaRBq",
+                "name": "Ballon d'Or",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/27ozli2KWtDzTt86BuaRBq"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2yF4mFRJKTHJrWDxrUgUpG",
+          "name": "LOVESICK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3PeXrPTDFpmBfdfBR8nDAj",
+              "name": "6PM RECORDS"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273525df3d33aaf752d5616534c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2yF4mFRJKTHJrWDxrUgUpG",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2yF4mFRJKTHJrWDxrUgUpG",
+            "name": "LOVESICK",
+            "release_date": "2026-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                "name": "6PM RECORDS"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273525df3d33aaf752d5616534c",
+            "label": "Four Music/6PM RECORDS",
+            "spotify_url": "https://open.spotify.com/album/2yF4mFRJKTHJrWDxrUgUpG",
+            "tracks": [
+              {
+                "id": "7qXSKKlhTiO1pgD0JFUKhs",
+                "name": "LOVESICK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                    "name": "6PM RECORDS"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qXSKKlhTiO1pgD0JFUKhs"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "74xSrHtoKbfwUx6flF0GjA",
+          "name": "Bend Over 2",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733778183ac2a5b57150885606",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/74xSrHtoKbfwUx6flF0GjA",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "74xSrHtoKbfwUx6flF0GjA",
+            "name": "Bend Over 2",
+            "release_date": "2026-04-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733778183ac2a5b57150885606",
+            "label": "NINETYNINE MUSIC x Good Kid Records x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/74xSrHtoKbfwUx6flF0GjA",
+            "tracks": [
+              {
+                "id": "0xdCOXFgnKNBFmhVGyDJjl",
+                "name": "Bend Over 2",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0xdCOXFgnKNBFmhVGyDJjl"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120408847
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7DnUxvmq4OTTlAE88P7TAq",
+          "name": "Rookie de l'année",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-10-31",
+          "release_date_precision": "day",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27358788d51fc859d0fdf8fe2fa",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7DnUxvmq4OTTlAE88P7TAq",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7DnUxvmq4OTTlAE88P7TAq",
+            "name": "Rookie de l'année",
+            "release_date": "2025-10-31",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27358788d51fc859d0fdf8fe2fa",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/7DnUxvmq4OTTlAE88P7TAq",
+            "tracks": [
+              {
+                "id": "1L2Iw3nl7PnBW2sR8KrKVX",
+                "name": "Paparazzi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1L2Iw3nl7PnBW2sR8KrKVX"
+              },
+              {
+                "id": "0b5MsImsPDNjhjrJ3WDYSb",
+                "name": "Rookie de l'année",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0b5MsImsPDNjhjrJ3WDYSb"
+              },
+              {
+                "id": "0jhYFU2qfCWe5GGcEv02xx",
+                "name": "Doué",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0jhYFU2qfCWe5GGcEv02xx"
+              },
+              {
+                "id": "4Y6tN306RKH54S4WAWZuYO",
+                "name": "No Limit",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Y6tN306RKH54S4WAWZuYO"
+              },
+              {
+                "id": "5yI4V8CGSJSCT4Jtsn9Dmy",
+                "name": "Üblich",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5yI4V8CGSJSCT4Jtsn9Dmy"
+              },
+              {
+                "id": "5XcJc6j2yLaXlgjPoOhByK",
+                "name": "Häagen Dazs",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5XcJc6j2yLaXlgjPoOhByK"
+              },
+              {
+                "id": "5HRDc9UWkogxYuVUyvR3Oo",
+                "name": "Monkey D",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5HRDc9UWkogxYuVUyvR3Oo"
+              },
+              {
+                "id": "2MGm9qH6VyxEakTPjgVMOV",
+                "name": "Céline Dion",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2MGm9qH6VyxEakTPjgVMOV"
+              },
+              {
+                "id": "7yI5YGQAafwYdFSgqTKtok",
+                "name": "Verstappen",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7yI5YGQAafwYdFSgqTKtok"
+              },
+              {
+                "id": "39Un0tg79MUAr52bLTZEhk",
+                "name": "Back outside",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/39Un0tg79MUAr52bLTZEhk"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6mjwpYrGJJ9i9kZ7TMxIwm",
+          "name": "Paparazzi",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731c829a2741c1b2a5c5186132",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6mjwpYrGJJ9i9kZ7TMxIwm",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6mjwpYrGJJ9i9kZ7TMxIwm",
+            "name": "Paparazzi",
+            "release_date": "2025-10-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c829a2741c1b2a5c5186132",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/6mjwpYrGJJ9i9kZ7TMxIwm",
+            "tracks": [
+              {
+                "id": "2X7v9myUjL5Zy2JeunqBqu",
+                "name": "Paparazzi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2X7v9myUjL5Zy2JeunqBqu"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5248MWBiMvgZQazAJKtO8d",
+          "name": "Häagen Dazs",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735fb4bcd20208b08e97e9663e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5248MWBiMvgZQazAJKtO8d",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5248MWBiMvgZQazAJKtO8d",
+            "name": "Häagen Dazs",
+            "release_date": "2025-09-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735fb4bcd20208b08e97e9663e",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/5248MWBiMvgZQazAJKtO8d",
+            "tracks": [
+              {
+                "id": "5gBDMQlmL0DBjxTxpgTgMn",
+                "name": "Häagen Dazs",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5gBDMQlmL0DBjxTxpgTgMn"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1CyUPArRWz3Tniz8tzQmr0",
+          "name": "Sauvage",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27307c5b4e9e45da5f8f5b444fb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CyUPArRWz3Tniz8tzQmr0",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1CyUPArRWz3Tniz8tzQmr0",
+            "name": "Sauvage",
+            "release_date": "2025-08-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27307c5b4e9e45da5f8f5b444fb",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/1CyUPArRWz3Tniz8tzQmr0",
+            "tracks": [
+              {
+                "id": "7vSKgoYW4YaTZ7ZioCaow1",
+                "name": "Sauvage",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vSKgoYW4YaTZ7ZioCaow1"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3KXJ9hNm7ze8X8eLgHfgpx",
+          "name": "Kichta Walk",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b2ff5eae24dbff6fb545eadf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3KXJ9hNm7ze8X8eLgHfgpx",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3KXJ9hNm7ze8X8eLgHfgpx",
+            "name": "Kichta Walk",
+            "release_date": "2025-04-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b2ff5eae24dbff6fb545eadf",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3KXJ9hNm7ze8X8eLgHfgpx",
+            "tracks": [
+              {
+                "id": "5RXP4YWkiOfmOPAk4MofWz",
+                "name": "Kichta Walk",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5RXP4YWkiOfmOPAk4MofWz"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "38Abt0AEbZQED0oWk5eDH9",
+          "name": "1789",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-21",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737ff767fbeadf0174681a3048",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/38Abt0AEbZQED0oWk5eDH9",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "38Abt0AEbZQED0oWk5eDH9",
+            "name": "1789",
+            "release_date": "2025-02-21",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737ff767fbeadf0174681a3048",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/38Abt0AEbZQED0oWk5eDH9",
+            "tracks": [
+              {
+                "id": "4S3hrzPfW5MFtJLcSMGLo9",
+                "name": "SLD",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4S3hrzPfW5MFtJLcSMGLo9"
+              },
+              {
+                "id": "3COS5kuid5EKAfN2klE84V",
+                "name": "Northside",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3COS5kuid5EKAfN2klE84V"
+              },
+              {
+                "id": "67BCQheytWe0XdQ67LuRP0",
+                "name": "Baddies & Bares",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/67BCQheytWe0XdQ67LuRP0"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "71Xdk4hTiAbzeCMfm4oo6X",
+          "name": "Butcher",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a36e7f30665a992fa301cc45",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/71Xdk4hTiAbzeCMfm4oo6X",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "71Xdk4hTiAbzeCMfm4oo6X",
+            "name": "Butcher",
+            "release_date": "2024-12-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a36e7f30665a992fa301cc45",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/71Xdk4hTiAbzeCMfm4oo6X",
+            "tracks": [
+              {
+                "id": "0uSHA5dbsCRMmzbidwhKwl",
+                "name": "Butcher",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0uSHA5dbsCRMmzbidwhKwl"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "75219eTJN9IWP1PgW4bVWC",
+          "name": "V2BARS (64 Bars)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "4Xz5sxFWivrXWQlDlO25is",
+              "name": "Jumpa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27386e94de2fea2505b53b8e3af",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/75219eTJN9IWP1PgW4bVWC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "75219eTJN9IWP1PgW4bVWC",
+            "name": "V2BARS (64 Bars)",
+            "release_date": "2024-08-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              },
+              {
+                "id": "4Xz5sxFWivrXWQlDlO25is",
+                "name": "Jumpa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27386e94de2fea2505b53b8e3af",
+            "label": "Peak Nice",
+            "spotify_url": "https://open.spotify.com/album/75219eTJN9IWP1PgW4bVWC",
+            "tracks": [
+              {
+                "id": "54n9LJ6hcNHXxMiXlm6oko",
+                "name": "V2BARS (64 Bars)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  },
+                  {
+                    "id": "4Xz5sxFWivrXWQlDlO25is",
+                    "name": "Jumpa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/54n9LJ6hcNHXxMiXlm6oko"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Kyh09qWTkqdGyWxCQ9Szk",
+          "name": "DNA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27386da3cd71d57f6a8ec56366f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Kyh09qWTkqdGyWxCQ9Szk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4Kyh09qWTkqdGyWxCQ9Szk",
+            "name": "DNA",
+            "release_date": "2024-06-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27386da3cd71d57f6a8ec56366f",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/4Kyh09qWTkqdGyWxCQ9Szk",
+            "tracks": [
+              {
+                "id": "0GXAKI05bFfhHtZIg8ftA6",
+                "name": "DNA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0GXAKI05bFfhHtZIg8ftA6"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4X8ysiShKBV1DwoIeABe8o",
+          "name": "Pâtissier",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27338f9492c8e5839dd2cc091d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4X8ysiShKBV1DwoIeABe8o",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4X8ysiShKBV1DwoIeABe8o",
+            "name": "Pâtissier",
+            "release_date": "2024-04-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27338f9492c8e5839dd2cc091d9",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/4X8ysiShKBV1DwoIeABe8o",
+            "tracks": [
+              {
+                "id": "1JEfGq3ZWwHLHpc4wBY5u6",
+                "name": "Pâtissier",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1JEfGq3ZWwHLHpc4wBY5u6"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3vBju36y38EHm11OLhuy6n",
+          "name": "Big Shaq",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-02-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273993557296a6893006b9d44cd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3vBju36y38EHm11OLhuy6n",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3vBju36y38EHm11OLhuy6n",
+            "name": "Big Shaq",
+            "release_date": "2024-02-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273993557296a6893006b9d44cd",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3vBju36y38EHm11OLhuy6n",
+            "tracks": [
+              {
+                "id": "76Lm6KvMmxVdKxGDzVwg4K",
+                "name": "Big Shaq",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/76Lm6KvMmxVdKxGDzVwg4K"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5tKhFf4aj7z4C9rljQsZg6",
+          "name": "Bandobaby",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739c1be6c0115a63a7f0af309d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5tKhFf4aj7z4C9rljQsZg6",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5tKhFf4aj7z4C9rljQsZg6",
+            "name": "Bandobaby",
+            "release_date": "2023-12-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739c1be6c0115a63a7f0af309d",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/5tKhFf4aj7z4C9rljQsZg6",
+            "tracks": [
+              {
+                "id": "7boObDJdYuCPRUpoWWVmrY",
+                "name": "Bandobaby",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7boObDJdYuCPRUpoWWVmrY"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3b9IMdrnkRmQPf7Su3XT5L",
+          "name": "Enchanté",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273856b25e996d2d44462cbb33d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3b9IMdrnkRmQPf7Su3XT5L",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3b9IMdrnkRmQPf7Su3XT5L",
+            "name": "Enchanté",
+            "release_date": "2023-09-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273856b25e996d2d44462cbb33d",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/3b9IMdrnkRmQPf7Su3XT5L",
+            "tracks": [
+              {
+                "id": "7Mn6Tisa1wVvYusahnvjE5",
+                "name": "Enchanté",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Mn6Tisa1wVvYusahnvjE5"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0b08g36SZDHD8EDZJKXlEe",
+          "name": "Superstar",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f69002f9e2d57f044c15a94a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0b08g36SZDHD8EDZJKXlEe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0b08g36SZDHD8EDZJKXlEe",
+            "name": "Superstar",
+            "release_date": "2023-07-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f69002f9e2d57f044c15a94a",
+            "label": "GOLD LEAGUE",
+            "spotify_url": "https://open.spotify.com/album/0b08g36SZDHD8EDZJKXlEe",
+            "tracks": [
+              {
+                "id": "2mt6o1jLtGVg5os9UvJsnn",
+                "name": "Superstar",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2mt6o1jLtGVg5os9UvJsnn"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "20kkWlVIYhYDFvvOWcZTHV",
+          "name": "Paket",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1Nwb20ad6VmNlVwTl6x9QE",
+              "name": "J'35"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d7ee39ee0e0cfa118e8032c9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/20kkWlVIYhYDFvvOWcZTHV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "20kkWlVIYhYDFvvOWcZTHV",
+            "name": "Paket",
+            "release_date": "2023-07-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1Nwb20ad6VmNlVwTl6x9QE",
+                "name": "J'35"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d7ee39ee0e0cfa118e8032c9",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/20kkWlVIYhYDFvvOWcZTHV",
+            "tracks": [
+              {
+                "id": "6So52RrE07ySeCbsZUMQZ0",
+                "name": "Paket",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1Nwb20ad6VmNlVwTl6x9QE",
+                    "name": "J'35"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6So52RrE07ySeCbsZUMQZ0"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1W7kRUjJHQSmvkqYIyfxfz",
+          "name": "Menace II Society (Street Sesh)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-04-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6BK9A1WhcQr5wLdzbpC0cE",
+              "name": "Stu Sesh"
+            },
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "3qw9gLWSoKjybTLB73Hh0F",
+              "name": "Kaydo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273885845c14e61d084602777dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1W7kRUjJHQSmvkqYIyfxfz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1W7kRUjJHQSmvkqYIyfxfz",
+            "name": "Menace II Society (Street Sesh)",
+            "release_date": "2023-04-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6BK9A1WhcQr5wLdzbpC0cE",
+                "name": "Stu Sesh"
+              },
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              },
+              {
+                "id": "3qw9gLWSoKjybTLB73Hh0F",
+                "name": "Kaydo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273885845c14e61d084602777dd",
+            "label": "Miloo Pictures",
+            "spotify_url": "https://open.spotify.com/album/1W7kRUjJHQSmvkqYIyfxfz",
+            "tracks": [
+              {
+                "id": "2OXEWhyKvUML15mV0etYXP",
+                "name": "Menace II Society (Street Sesh)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6BK9A1WhcQr5wLdzbpC0cE",
+                    "name": "Stu Sesh"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  },
+                  {
+                    "id": "3qw9gLWSoKjybTLB73Hh0F",
+                    "name": "Kaydo"
+                  },
+                  {
+                    "id": "5VmEPPjt97PnpmnLfLYY4m",
+                    "name": "Calum The Engineer"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2OXEWhyKvUML15mV0etYXP"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1ZED55HplT5HXxOYyvqjyt",
+          "name": "MatanCrazy #3(Wakanda)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "0nCLfraKSHZcPVoIzYNOC9",
+              "name": "Alimzo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731a0828545ee6257c9efde7a6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1ZED55HplT5HXxOYyvqjyt",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1ZED55HplT5HXxOYyvqjyt",
+            "name": "MatanCrazy #3(Wakanda)",
+            "release_date": "2023-03-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              },
+              {
+                "id": "0nCLfraKSHZcPVoIzYNOC9",
+                "name": "Alimzo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731a0828545ee6257c9efde7a6",
+            "label": "Ypy Europe",
+            "spotify_url": "https://open.spotify.com/album/1ZED55HplT5HXxOYyvqjyt",
+            "tracks": [
+              {
+                "id": "0vePllgYJLarE3RNh7sSe3",
+                "name": "MatanCrazy #3(Wakanda)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  },
+                  {
+                    "id": "0nCLfraKSHZcPVoIzYNOC9",
+                    "name": "Alimzo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0vePllgYJLarE3RNh7sSe3"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4rTTPFir6nK0b1KWWgwGG1",
+          "name": "MatanCrazy #2(Pshht)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "0nCLfraKSHZcPVoIzYNOC9",
+              "name": "Alimzo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c09384436c12e28fe163e9fd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4rTTPFir6nK0b1KWWgwGG1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4rTTPFir6nK0b1KWWgwGG1",
+            "name": "MatanCrazy #2(Pshht)",
+            "release_date": "2023-02-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              },
+              {
+                "id": "0nCLfraKSHZcPVoIzYNOC9",
+                "name": "Alimzo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c09384436c12e28fe163e9fd",
+            "label": "Ypy Europe",
+            "spotify_url": "https://open.spotify.com/album/4rTTPFir6nK0b1KWWgwGG1",
+            "tracks": [
+              {
+                "id": "72vrCXjU0QCo1B7hY8sZBm",
+                "name": "MatanCrazy #2(Pshht)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  },
+                  {
+                    "id": "0nCLfraKSHZcPVoIzYNOC9",
+                    "name": "Alimzo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/72vrCXjU0QCo1B7hY8sZBm"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5W5d9vwdmvO1jpyfp24oqm",
+          "name": "MatanCrazy #1(Stupido)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+              "name": "Sosa La M"
+            },
+            {
+              "id": "0nCLfraKSHZcPVoIzYNOC9",
+              "name": "Alimzo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735addbf2b093896ffe0e7026b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5W5d9vwdmvO1jpyfp24oqm",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5W5d9vwdmvO1jpyfp24oqm",
+            "name": "MatanCrazy #1(Stupido)",
+            "release_date": "2022-12-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                "name": "Sosa La M"
+              },
+              {
+                "id": "0nCLfraKSHZcPVoIzYNOC9",
+                "name": "Alimzo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735addbf2b093896ffe0e7026b",
+            "label": "Ypy Europe",
+            "spotify_url": "https://open.spotify.com/album/5W5d9vwdmvO1jpyfp24oqm",
+            "tracks": [
+              {
+                "id": "6GTtCfKGFwCeIZJIO05ws8",
+                "name": "MatanCrazy #1(Stupido)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  },
+                  {
+                    "id": "0nCLfraKSHZcPVoIzYNOC9",
+                    "name": "Alimzo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6GTtCfKGFwCeIZJIO05ws8"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Sosa La M releases: HTTP 429",
         "Katalog: Sosa La M releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+        "name": "Sosa La M",
+        "spotify_url": "https://open.spotify.com/artist/6bM6rpwjhvxuKSQ2OJ2eQC",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb54d3e0a936912a2aaf6326a6",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 3,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T11:00:59.201Z"
     },
     {
       "name": "YC",
@@ -63280,7 +64843,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T11:00:04.150Z",
+  "updatedAt": "2026-12-27T11:00:59.201Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
