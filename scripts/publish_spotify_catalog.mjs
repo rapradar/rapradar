@@ -23,7 +23,7 @@ if (completeArtists.length < 1) throw new Error("Keine vollständigen Künstler 
 
 const normalizeTitle = value => String(value || "")
   .normalize("NFKC").toLocaleLowerCase("de")
-  .replace(/[’‘`´]/g, "'").replace(/[^\\p{L}\\p{N}]+/gu, " ").trim();
+  .replace(/[’‘`´]/g, "'").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 
 const artists = completeArtists.map(row => {
   const old = previousByArtist.get(row.name) || {};
