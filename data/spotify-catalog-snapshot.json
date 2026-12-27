@@ -51456,15 +51456,705 @@
     {
       "name": "Noe Jr",
       "spotifyArtistId": "0hCPrQ4xXYlfnTMfOkzgXk",
-      "releases": [],
+      "releases": [
+        {
+          "id": "7IaCbpBKbNeiBi4NnFYPuU",
+          "name": "Familientreffen",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-10",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731c7b21d864ec39770455ae32",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7IaCbpBKbNeiBi4NnFYPuU",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7IaCbpBKbNeiBi4NnFYPuU",
+            "name": "Familientreffen",
+            "release_date": "2026-12-10",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c7b21d864ec39770455ae32",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/7IaCbpBKbNeiBi4NnFYPuU",
+            "tracks": [
+              {
+                "id": "4GJ7URRaweFAJQ7qaRGMYp",
+                "name": "Familientreffen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4GJ7URRaweFAJQ7qaRGMYp"
+              },
+              {
+                "id": "7zcYMxB19okq7fRa0f9uko",
+                "name": "Mhh Mhh",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  },
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zcYMxB19okq7fRa0f9uko"
+              },
+              {
+                "id": "2EYngPg6DGoAKd5sVLYhbv",
+                "name": "Fake Love",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2EYngPg6DGoAKd5sVLYhbv"
+              },
+              {
+                "id": "1mBTQVPrVab9tNCRZXE8SM",
+                "name": "ZEHN",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1mBTQVPrVab9tNCRZXE8SM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102978
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "41eUb7Y3THLqaaClBMCROu",
+          "name": "Mhh Mhh",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-05",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            },
+            {
+              "id": "697ZbUKLJSEWWhtayAGxBY",
+              "name": "Faroon"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d208740d3a0f91548646fffd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/41eUb7Y3THLqaaClBMCROu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "41eUb7Y3THLqaaClBMCROu",
+            "name": "Mhh Mhh",
+            "release_date": "2026-11-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              },
+              {
+                "id": "697ZbUKLJSEWWhtayAGxBY",
+                "name": "Faroon"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d208740d3a0f91548646fffd",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/41eUb7Y3THLqaaClBMCROu",
+            "tracks": [
+              {
+                "id": "3xRjSkt82Dk3sgIejRLbOf",
+                "name": "Mhh Mhh",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  },
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3xRjSkt82Dk3sgIejRLbOf"
+              },
+              {
+                "id": "0m8BzOKHE1Gg6FVaZ9cDhW",
+                "name": "Fake Love",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0m8BzOKHE1Gg6FVaZ9cDhW"
+              },
+              {
+                "id": "63eczaGTw0w5YSJrSt97PQ",
+                "name": "ZEHN",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/63eczaGTw0w5YSJrSt97PQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102989
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5aLUwK0w9N9Xg8ts6RgAnG",
+          "name": "Fake Love",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-10-01",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730150bb7739334699fd726251",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5aLUwK0w9N9Xg8ts6RgAnG",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5aLUwK0w9N9Xg8ts6RgAnG",
+            "name": "Fake Love",
+            "release_date": "2026-10-01",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730150bb7739334699fd726251",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/5aLUwK0w9N9Xg8ts6RgAnG",
+            "tracks": [
+              {
+                "id": "0XFuUTucpHBE7h0BBMmC8v",
+                "name": "Fake Love",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XFuUTucpHBE7h0BBMmC8v"
+              },
+              {
+                "id": "0bv0n3yxdruUxiFTYtq0zz",
+                "name": "ZEHN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0bv0n3yxdruUxiFTYtq0zz"
+              },
+              {
+                "id": "3wizONDdFYTo7r2nOisCKq",
+                "name": "Yeah Yeah",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3wizONDdFYTo7r2nOisCKq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103068
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "03w0SDJWD9VO5nkqFa9PGH",
+          "name": "ZEHN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-08-20",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273210feb5f48fd2e8010bffe20",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "03w0SDJWD9VO5nkqFa9PGH",
+            "name": "ZEHN",
+            "release_date": "2026-08-20",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273210feb5f48fd2e8010bffe20",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/03w0SDJWD9VO5nkqFa9PGH",
+            "tracks": [
+              {
+                "id": "6IH6DmL8RmJjpFSJCtVdsp",
+                "name": "ZEHN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IH6DmL8RmJjpFSJCtVdsp"
+              },
+              {
+                "id": "5JfQadCq6pmwexkevCBwSR",
+                "name": "Yeah Yeah",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5JfQadCq6pmwexkevCBwSR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103587
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "69AWA0KVghsBEzKfT18Qwg",
+          "name": "Yeah Yeah",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734cc1fe83e882dea7fa919e28",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/69AWA0KVghsBEzKfT18Qwg",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "69AWA0KVghsBEzKfT18Qwg",
+            "name": "Yeah Yeah",
+            "release_date": "2026-07-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734cc1fe83e882dea7fa919e28",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/69AWA0KVghsBEzKfT18Qwg",
+            "tracks": [
+              {
+                "id": "1m2q7pbbUkQdSPrTM1WwB9",
+                "name": "Yeah Yeah",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1m2q7pbbUkQdSPrTM1WwB9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103595
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7HBq5RnSonaltaiuQYnoRE",
+          "name": "Say My Name",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-12",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734ef154096e1aefadb4488310",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7HBq5RnSonaltaiuQYnoRE",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7HBq5RnSonaltaiuQYnoRE",
+            "name": "Say My Name",
+            "release_date": "2026-06-12",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734ef154096e1aefadb4488310",
+            "label": "Noé jr",
+            "spotify_url": "https://open.spotify.com/album/7HBq5RnSonaltaiuQYnoRE",
+            "tracks": [
+              {
+                "id": "2aQNvMkDeqc9sjzxtqqttd",
+                "name": "Say My Name",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2aQNvMkDeqc9sjzxtqqttd"
+              },
+              {
+                "id": "2OVqjvYWROmS2MmOpTuJRb",
+                "name": "Warum",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2OVqjvYWROmS2MmOpTuJRb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103620
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "14XBvQ9kAbw8X6YiMk0s7u",
+          "name": "Warum",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739c07cd9a2a29a235a9d6a1e0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/14XBvQ9kAbw8X6YiMk0s7u",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "14XBvQ9kAbw8X6YiMk0s7u",
+            "name": "Warum",
+            "release_date": "2026-05-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739c07cd9a2a29a235a9d6a1e0",
+            "label": "Noé Jr",
+            "spotify_url": "https://open.spotify.com/album/14XBvQ9kAbw8X6YiMk0s7u",
+            "tracks": [
+              {
+                "id": "4Zi6GGsqrX5FmRjT0Oo4EN",
+                "name": "Warum",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Zi6GGsqrX5FmRjT0Oo4EN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235104236
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7zoZLwGyE5iTQNIgFkX0m3",
+          "name": "Herbst",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27387a92355d9f3b05d2a7017dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7zoZLwGyE5iTQNIgFkX0m3",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7zoZLwGyE5iTQNIgFkX0m3",
+            "name": "Herbst",
+            "release_date": "2025-12-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27387a92355d9f3b05d2a7017dd",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/7zoZLwGyE5iTQNIgFkX0m3",
+            "tracks": [
+              {
+                "id": "3L9otBfBNlVx1Y3asOH6jx",
+                "name": "Herbst",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3L9otBfBNlVx1Y3asOH6jx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235104233
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0hRDivyBOkpPWOODmm6xJe",
+          "name": "Dom P",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27391322fedf54f40e7fc6d3777",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0hRDivyBOkpPWOODmm6xJe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0hRDivyBOkpPWOODmm6xJe",
+            "name": "Dom P",
+            "release_date": "2025-11-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27391322fedf54f40e7fc6d3777",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/0hRDivyBOkpPWOODmm6xJe",
+            "tracks": [
+              {
+                "id": "44tY3A9bL64zeZyLQoaUQJ",
+                "name": "Dom P",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/44tY3A9bL64zeZyLQoaUQJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235104110
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Lnvx18Z47gAlxhvCdxEyL",
+          "name": "No Mercy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+              "name": "Noé jr"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732dbc40f3ec876184cedecabd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Lnvx18Z47gAlxhvCdxEyL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0Lnvx18Z47gAlxhvCdxEyL",
+            "name": "No Mercy",
+            "release_date": "2025-08-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                "name": "Noé jr"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732dbc40f3ec876184cedecabd",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/0Lnvx18Z47gAlxhvCdxEyL",
+            "tracks": [
+              {
+                "id": "3TrQDzIqhnmyNmKRT1ApAv",
+                "name": "No Mercy",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+                    "name": "Noé jr"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3TrQDzIqhnmyNmKRT1ApAv"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798289821257
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Noe Jr releases: HTTP 429",
         "Katalog: Noe Jr releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+        "name": "Noé jr",
+        "spotify_url": "https://open.spotify.com/artist/0hCPrQ4xXYlfnTMfOkzgXk",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb0090b190cf1cde71ed80b8e8",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 1,
+      "supplementaryTracksChecked": 7,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T11:00:04.150Z"
     },
     {
       "name": "Sosa La M",
@@ -62590,7 +63280,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T10:59:47.705Z",
+  "updatedAt": "2026-12-27T11:00:04.150Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
