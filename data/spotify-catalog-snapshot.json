@@ -48809,15 +48809,2649 @@
     {
       "name": "Pashanim",
       "spotifyArtistId": "34LetYSjEuG2fBb4Z8PwPg",
-      "releases": [],
+      "releases": [
+        {
+          "id": "1pLdJggyPTWxxbmxTQBJi8",
+          "name": "Lounge Musik",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-07-23",
+          "release_date_precision": "day",
+          "total_tracks": 17,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f3a40de140573a3d70b6eaf4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1pLdJggyPTWxxbmxTQBJi8",
+            "name": "Lounge Musik",
+            "release_date": "2026-07-23",
+            "total_tracks": 17,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f3a40de140573a3d70b6eaf4",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1pLdJggyPTWxxbmxTQBJi8",
+            "tracks": [
+              {
+                "id": "4Ma5RsRMMaqF5HMhsDGCoM",
+                "name": "Boss Green",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Ma5RsRMMaqF5HMhsDGCoM"
+              },
+              {
+                "id": "4wbxmgL7HLl2wr7LXCJDon",
+                "name": "Goldrichtig",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4wbxmgL7HLl2wr7LXCJDon"
+              },
+              {
+                "id": "4pTok5e3wChxIdOmhoVZPm",
+                "name": "RondoNumbaNine",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pTok5e3wChxIdOmhoVZPm"
+              },
+              {
+                "id": "70RXKOMIMnSPlCmenDR6Yz",
+                "name": "giorgio armani flow",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/70RXKOMIMnSPlCmenDR6Yz"
+              },
+              {
+                "id": "1qfwmUz3Zj5WkLoAHXgskK",
+                "name": "Augenblick",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1qfwmUz3Zj5WkLoAHXgskK"
+              },
+              {
+                "id": "4qAcyDcFErnKMjKt3s6uEj",
+                "name": "Maradona",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4qAcyDcFErnKMjKt3s6uEj"
+              },
+              {
+                "id": "14sy3EzvQZP79lMqjx2aQj",
+                "name": "Promi Party",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/14sy3EzvQZP79lMqjx2aQj"
+              },
+              {
+                "id": "77edDDeo7gh25s1YUEenxX",
+                "name": "Lounge City",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/77edDDeo7gh25s1YUEenxX"
+              },
+              {
+                "id": "49an7J2qycDAxHs4ZjT16Z",
+                "name": "Light Blue",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/49an7J2qycDAxHs4ZjT16Z"
+              },
+              {
+                "id": "1xuAI2eoGsXdw0jiZKbaZE",
+                "name": "Gucci Tom Ford",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xuAI2eoGsXdw0jiZKbaZE"
+              },
+              {
+                "id": "17WXmsUDHzaNZlSlB3xR6b",
+                "name": "Berlin calling",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17WXmsUDHzaNZlSlB3xR6b"
+              },
+              {
+                "id": "2qmLwxDzP1omZqi0oM13So",
+                "name": "Kalter Krieg",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2qmLwxDzP1omZqi0oM13So"
+              },
+              {
+                "id": "2Uqi7v6xVcIkAfsZYbnbym",
+                "name": "90 Minuten",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Uqi7v6xVcIkAfsZYbnbym"
+              },
+              {
+                "id": "6WlFPJ9VT2mhGsZA33WPhR",
+                "name": "2013 feat. Azer (Bonus)",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "02niOSScOot8CxrbLBoCNU",
+                    "name": "Azer"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6WlFPJ9VT2mhGsZA33WPhR"
+              },
+              {
+                "id": "1dXz9LsYZM1hXpHz6X3UYc",
+                "name": "Es wird ein heißer Sommer feat. Nizi19 (Bonus)",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1dXz9LsYZM1hXpHz6X3UYc"
+              },
+              {
+                "id": "0sDASCh42Fm5wKb33hBV3A",
+                "name": "Boss Orange feat. RB030 (Bonus)",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "0OgTLK8owUVL3LHNkWtam0",
+                    "name": "RB030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0sDASCh42Fm5wKb33hBV3A"
+              },
+              {
+                "id": "4I91LJwNgc6JDSeFfwHHDr",
+                "name": "Ohne dich feat. Selim61 (Bonus)",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4I91LJwNgc6JDSeFfwHHDr"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235099148
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0VrSTsqdT4I9BrDmqlA4lC",
+          "name": "Augenblick",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732e2cbc10d1dba529ef41bf75",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0VrSTsqdT4I9BrDmqlA4lC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0VrSTsqdT4I9BrDmqlA4lC",
+            "name": "Augenblick",
+            "release_date": "2026-07-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732e2cbc10d1dba529ef41bf75",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0VrSTsqdT4I9BrDmqlA4lC",
+            "tracks": [
+              {
+                "id": "628h6njwRhD653gUi1Hxbb",
+                "name": "Augenblick",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/628h6njwRhD653gUi1Hxbb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235099146
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4RaijoRP9vs55dNh4LVQn5",
+          "name": "Goldrichtig",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737024dd7ce9c6e4253dbf64dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4RaijoRP9vs55dNh4LVQn5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4RaijoRP9vs55dNh4LVQn5",
+            "name": "Goldrichtig",
+            "release_date": "2026-07-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737024dd7ce9c6e4253dbf64dd",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4RaijoRP9vs55dNh4LVQn5",
+            "tracks": [
+              {
+                "id": "6m30ibqUxVeV3BblhchtEG",
+                "name": "Goldrichtig",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6m30ibqUxVeV3BblhchtEG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235099118
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7mG2EsjB4abeeXXYZ1dgPV",
+          "name": "Prada Sport",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            },
+            {
+              "id": "07SFzTMeYf5P8Rd32a9Zzw",
+              "name": "AK AUSSERKONTROLLE"
+            },
+            {
+              "id": "1u2sYra3g7wawqCHEkmwP6",
+              "name": "Selim61"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f29ba723713698b5d1d78010",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7mG2EsjB4abeeXXYZ1dgPV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7mG2EsjB4abeeXXYZ1dgPV",
+            "name": "Prada Sport",
+            "release_date": "2026-05-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              },
+              {
+                "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                "name": "AK AUSSERKONTROLLE"
+              },
+              {
+                "id": "1u2sYra3g7wawqCHEkmwP6",
+                "name": "Selim61"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f29ba723713698b5d1d78010",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7mG2EsjB4abeeXXYZ1dgPV",
+            "tracks": [
+              {
+                "id": "4l3hXUZ5g2EB0R1SEPcsue",
+                "name": "Prada Sport",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                    "name": "AK AUSSERKONTROLLE"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4l3hXUZ5g2EB0R1SEPcsue"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235099639
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "40gWxXSVTVwIGHLTym7VX6",
+          "name": "gangster & efendi",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-02",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+              "name": "CANEY030"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            },
+            {
+              "id": "1u2sYra3g7wawqCHEkmwP6",
+              "name": "Selim61"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b2b16b8ad5159b838021820a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/40gWxXSVTVwIGHLTym7VX6",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "40gWxXSVTVwIGHLTym7VX6",
+            "name": "gangster & efendi",
+            "release_date": "2026-04-02",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                "name": "CANEY030"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              },
+              {
+                "id": "1u2sYra3g7wawqCHEkmwP6",
+                "name": "Selim61"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b2b16b8ad5159b838021820a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/40gWxXSVTVwIGHLTym7VX6",
+            "tracks": [
+              {
+                "id": "3fQi2IcEpdJLZqzveAYwCJ",
+                "name": "gangster & efendi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3fQi2IcEpdJLZqzveAYwCJ"
+              },
+              {
+                "id": "3MGNDCoDdxRY8y9KC3VR4e",
+                "name": "geht so",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3MGNDCoDdxRY8y9KC3VR4e"
+              },
+              {
+                "id": "09zMNpC9VNbzfPR1BoDWhK",
+                "name": "OHA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09zMNpC9VNbzfPR1BoDWhK"
+              },
+              {
+                "id": "0NwHV8K7Vxloa2yVjnVZJh",
+                "name": "Vertrau mir",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NwHV8K7Vxloa2yVjnVZJh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235099693
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2288zNrhw0kUL63KSnhnmP",
+          "name": "BLN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "07SFzTMeYf5P8Rd32a9Zzw",
+              "name": "AK AUSSERKONTROLLE"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734c03d972f7e8274998c07a6e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2288zNrhw0kUL63KSnhnmP",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2288zNrhw0kUL63KSnhnmP",
+            "name": "BLN",
+            "release_date": "2026-02-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                "name": "AK AUSSERKONTROLLE"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734c03d972f7e8274998c07a6e",
+            "label": "XY Records",
+            "spotify_url": "https://open.spotify.com/album/2288zNrhw0kUL63KSnhnmP",
+            "tracks": [
+              {
+                "id": "1KoBWUdvepu0vL98o8mSTN",
+                "name": "BLN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                    "name": "AK AUSSERKONTROLLE"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1KoBWUdvepu0vL98o8mSTN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235099691
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5TBmws55nbERqZgYuoY4uB",
+          "name": "junge ceos 1",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735d845f1b78429dee3d89dfd9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5TBmws55nbERqZgYuoY4uB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5TBmws55nbERqZgYuoY4uB",
+            "name": "junge ceos 1",
+            "release_date": "2025-11-20",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735d845f1b78429dee3d89dfd9",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5TBmws55nbERqZgYuoY4uB",
+            "tracks": [
+              {
+                "id": "1TLDbhdGX1J4ErYnkbC397",
+                "name": "Espresso flow",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1TLDbhdGX1J4ErYnkbC397"
+              },
+              {
+                "id": "0A97dSag2IWaTkYI6KvIzX",
+                "name": "Gladio",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0A97dSag2IWaTkYI6KvIzX"
+              },
+              {
+                "id": "3eW8RVVbHy8wbq0u0RrEKt",
+                "name": "Sinatra",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3eW8RVVbHy8wbq0u0RrEKt"
+              },
+              {
+                "id": "4KkZR2L1iDl2f9Oi8UyaH2",
+                "name": "step up",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4KkZR2L1iDl2f9Oi8UyaH2"
+              },
+              {
+                "id": "5aVdTF54XSd5tZrmVDxdEi",
+                "name": "Kristallklare Wasser",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5aVdTF54XSd5tZrmVDxdEi"
+              },
+              {
+                "id": "25bPSqJPJhrnR9xanHxMqO",
+                "name": "Näher",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/25bPSqJPJhrnR9xanHxMqO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235100321
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2KOoc1rqO8WYrDWI1FUFDV",
+          "name": "erstersommerohnedich",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27356592856276362df76923c0c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2KOoc1rqO8WYrDWI1FUFDV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2KOoc1rqO8WYrDWI1FUFDV",
+            "name": "erstersommerohnedich",
+            "release_date": "2025-09-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27356592856276362df76923c0c",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2KOoc1rqO8WYrDWI1FUFDV",
+            "tracks": [
+              {
+                "id": "0Bf7Lc7d6gE3xUDCePUvV7",
+                "name": "erstersommerohnedich",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Bf7Lc7d6gE3xUDCePUvV7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235100219
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3OAnkf6kdK0VM3ZdLjRbhm",
+          "name": "Top 10",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1u2sYra3g7wawqCHEkmwP6",
+              "name": "Selim61"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734fb385badbdaf03c5998094e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3OAnkf6kdK0VM3ZdLjRbhm",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3OAnkf6kdK0VM3ZdLjRbhm",
+            "name": "Top 10",
+            "release_date": "2025-05-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1u2sYra3g7wawqCHEkmwP6",
+                "name": "Selim61"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734fb385badbdaf03c5998094e",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3OAnkf6kdK0VM3ZdLjRbhm",
+            "tracks": [
+              {
+                "id": "31e8rVRG5FlIj3o8npTM4B",
+                "name": "Top 10",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/31e8rVRG5FlIj3o8npTM4B"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235100262
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4abdDHSZaiXkvPBlFD5cnv",
+          "name": "grünewürfelflow",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-04-30",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739edf8855e6b1b876281d65f1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4abdDHSZaiXkvPBlFD5cnv",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4abdDHSZaiXkvPBlFD5cnv",
+            "name": "grünewürfelflow",
+            "release_date": "2025-04-30",
+            "total_tracks": 7,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739edf8855e6b1b876281d65f1",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4abdDHSZaiXkvPBlFD5cnv",
+            "tracks": [
+              {
+                "id": "46qz3vWKQ5xmRZvx1jG4pM",
+                "name": "intro efendi",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46qz3vWKQ5xmRZvx1jG4pM"
+              },
+              {
+                "id": "7L3Pw4DFV4vsNOAj08pfCI",
+                "name": "2 Sitza",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7L3Pw4DFV4vsNOAj08pfCI"
+              },
+              {
+                "id": "2tC2p6cM599pe0JNxc4Z3c",
+                "name": "Niketown",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2tC2p6cM599pe0JNxc4Z3c"
+              },
+              {
+                "id": "5GG7qwldLGTBmSaB0GgiwK",
+                "name": "Babymilo",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5GG7qwldLGTBmSaB0GgiwK"
+              },
+              {
+                "id": "1JjHQ4lfAjbDq7wmOmH9wM",
+                "name": "Shabab(e)s im VIP",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "6sgeY4vovk7KfxVwiu2V9E",
+                    "name": "Ceren"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1JjHQ4lfAjbDq7wmOmH9wM"
+              },
+              {
+                "id": "1L3aIuPDT3rf650o9TH7Ud",
+                "name": "Minimum Prozente",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1L3aIuPDT3rf650o9TH7Ud"
+              },
+              {
+                "id": "4vyQzMYffDn6zKvuPZaZGJ",
+                "name": "who do you love",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4vyQzMYffDn6zKvuPZaZGJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235100867
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4IRdVP16cUqvMuDPGOYEHr",
+          "name": "ADS Sampler vol.1",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-12",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            },
+            {
+              "id": "1u2sYra3g7wawqCHEkmwP6",
+              "name": "Selim61"
+            },
+            {
+              "id": "0OgTLK8owUVL3LHNkWtam0",
+              "name": "RB030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f1534c7aa6560b117cc64471",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4IRdVP16cUqvMuDPGOYEHr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4IRdVP16cUqvMuDPGOYEHr",
+            "name": "ADS Sampler vol.1",
+            "release_date": "2024-12-12",
+            "total_tracks": 7,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              },
+              {
+                "id": "1u2sYra3g7wawqCHEkmwP6",
+                "name": "Selim61"
+              },
+              {
+                "id": "0OgTLK8owUVL3LHNkWtam0",
+                "name": "RB030"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f1534c7aa6560b117cc64471",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4IRdVP16cUqvMuDPGOYEHr",
+            "tracks": [
+              {
+                "id": "2dYeaNQdEZkY79WKwCyAjj",
+                "name": "aç bleiben",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "0OgTLK8owUVL3LHNkWtam0",
+                    "name": "RB030"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2dYeaNQdEZkY79WKwCyAjj"
+              },
+              {
+                "id": "71KkczVuLI5lKUNnaO0kiA",
+                "name": "Armani&Polo",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/71KkczVuLI5lKUNnaO0kiA"
+              },
+              {
+                "id": "7oTdCFgRQZ8a5iszNvcv0P",
+                "name": "Weltraum",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0OgTLK8owUVL3LHNkWtam0",
+                    "name": "RB030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7oTdCFgRQZ8a5iszNvcv0P"
+              },
+              {
+                "id": "6LcZuR4iGWzJaoH71PekIq",
+                "name": "Berliner Bär",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0OgTLK8owUVL3LHNkWtam0",
+                    "name": "RB030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6LcZuR4iGWzJaoH71PekIq"
+              },
+              {
+                "id": "0CijFYTsrtbPxNQJpMQAkw",
+                "name": "Unter den Linden",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0CijFYTsrtbPxNQJpMQAkw"
+              },
+              {
+                "id": "4OcLz7KTKPK7pVHYedr6Ek",
+                "name": "Matrix Lights",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4OcLz7KTKPK7pVHYedr6Ek"
+              },
+              {
+                "id": "60XhTKybLD1LTxM2hWxkVH",
+                "name": "Amelie (2022)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "0OgTLK8owUVL3LHNkWtam0",
+                    "name": "RB030"
+                  },
+                  {
+                    "id": "5FBA0wT0JwTHpxPHhcr0Bf",
+                    "name": "AbuGlitsch"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/60XhTKybLD1LTxM2hWxkVH"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235100896
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "67uPKr5xxA2ZwjHMTEXU1l",
+          "name": "Unter den Linden (feat. Pashanim)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1u2sYra3g7wawqCHEkmwP6",
+              "name": "Selim61"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737ae840c1bbc2e51ad5c8898a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/67uPKr5xxA2ZwjHMTEXU1l",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "67uPKr5xxA2ZwjHMTEXU1l",
+            "name": "Unter den Linden (feat. Pashanim)",
+            "release_date": "2024-10-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1u2sYra3g7wawqCHEkmwP6",
+                "name": "Selim61"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737ae840c1bbc2e51ad5c8898a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/67uPKr5xxA2ZwjHMTEXU1l",
+            "tracks": [
+              {
+                "id": "7zl0YpAOkPDayTz72HgIJf",
+                "name": "Unter den Linden (feat. Pashanim)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zl0YpAOkPDayTz72HgIJf"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235100840
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "00d7QTv2YWOSq8AVdbx2zj",
+          "name": "aç bleiben",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            },
+            {
+              "id": "0OgTLK8owUVL3LHNkWtam0",
+              "name": "RB030"
+            },
+            {
+              "id": "1u2sYra3g7wawqCHEkmwP6",
+              "name": "Selim61"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734e1e31f42389400ca8626e7a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/00d7QTv2YWOSq8AVdbx2zj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "00d7QTv2YWOSq8AVdbx2zj",
+            "name": "aç bleiben",
+            "release_date": "2024-09-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              },
+              {
+                "id": "0OgTLK8owUVL3LHNkWtam0",
+                "name": "RB030"
+              },
+              {
+                "id": "1u2sYra3g7wawqCHEkmwP6",
+                "name": "Selim61"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734e1e31f42389400ca8626e7a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/00d7QTv2YWOSq8AVdbx2zj",
+            "tracks": [
+              {
+                "id": "7xLbQTeLpeqlxxTPLSiM20",
+                "name": "aç bleiben",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "0OgTLK8owUVL3LHNkWtam0",
+                    "name": "RB030"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7xLbQTeLpeqlxxTPLSiM20"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235101476
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2uKD5g5T7oklsMHJDcPgLB",
+          "name": "2000",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-06-13",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27333ff34130a6eeecb47d24d26",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2uKD5g5T7oklsMHJDcPgLB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2uKD5g5T7oklsMHJDcPgLB",
+            "name": "2000",
+            "release_date": "2024-06-13",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27333ff34130a6eeecb47d24d26",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2uKD5g5T7oklsMHJDcPgLB",
+            "tracks": [
+              {
+                "id": "2Dajg9yYZU9hAAC5z3ydb6",
+                "name": "Intro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Dajg9yYZU9hAAC5z3ydb6"
+              },
+              {
+                "id": "3DjqvPwAFhTZEfDxtWfvY0",
+                "name": "Florenz",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3DjqvPwAFhTZEfDxtWfvY0"
+              },
+              {
+                "id": "5shgHEo8Zgm94sjr6BYTUq",
+                "name": "GTA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5shgHEo8Zgm94sjr6BYTUq"
+              },
+              {
+                "id": "6leQi7NakJQS1vHRtZsroe",
+                "name": "Mittelmeer",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6leQi7NakJQS1vHRtZsroe"
+              },
+              {
+                "id": "3MmYdDlmWb6lbuKeFqA0Gn",
+                "name": "Moltisanti",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3MmYdDlmWb6lbuKeFqA0Gn"
+              },
+              {
+                "id": "1Mk2Kks08C6zFyCCSr1QXn",
+                "name": "TXL",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Mk2Kks08C6zFyCCSr1QXn"
+              },
+              {
+                "id": "4lsNo2CCp2dUbsuOmdCj5I",
+                "name": "2000",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4lsNo2CCp2dUbsuOmdCj5I"
+              },
+              {
+                "id": "15JpxR9jqPK5NDfHKlnwEi",
+                "name": "Bis hierhin liefs noch ganz gut",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/15JpxR9jqPK5NDfHKlnwEi"
+              },
+              {
+                "id": "4I2ShDyXgeW2oKOqRmwr7P",
+                "name": "Duty Free",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4I2ShDyXgeW2oKOqRmwr7P"
+              },
+              {
+                "id": "5yklxtrWYLuxjNIvxqP1U8",
+                "name": "2007 skit (hk beatz)",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5yklxtrWYLuxjNIvxqP1U8"
+              },
+              {
+                "id": "7w6X6Aisyhxam431LWmq85",
+                "name": "Jede Saison",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7w6X6Aisyhxam431LWmq85"
+              },
+              {
+                "id": "1fGerpb11RjKfH4gqfVBHz",
+                "name": "U1 Freestyle",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1fGerpb11RjKfH4gqfVBHz"
+              },
+              {
+                "id": "1dmqWr5HDSFVX327fmq1oH",
+                "name": "1. Mai",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1dmqWr5HDSFVX327fmq1oH"
+              },
+              {
+                "id": "1MT8CFXDv7qq0bf0sUpire",
+                "name": "Nokia 3310 - Bonus Track",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1MT8CFXDv7qq0bf0sUpire"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235101495
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4QzKGQFEbtq1cSeluRu2or",
+          "name": "Florenz",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733a066983cbd2c20a1de966f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4QzKGQFEbtq1cSeluRu2or",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4QzKGQFEbtq1cSeluRu2or",
+            "name": "Florenz",
+            "release_date": "2024-06-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733a066983cbd2c20a1de966f3",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4QzKGQFEbtq1cSeluRu2or",
+            "tracks": [
+              {
+                "id": "74vE9sxMnFuxzp4uDkrwKW",
+                "name": "Florenz",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/74vE9sxMnFuxzp4uDkrwKW"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235101433
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2HOaHc9820Ds6YD76BbU9j",
+          "name": "Mittelmeer",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731357848abff6fa28ef931b24",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2HOaHc9820Ds6YD76BbU9j",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2HOaHc9820Ds6YD76BbU9j",
+            "name": "Mittelmeer",
+            "release_date": "2024-05-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731357848abff6fa28ef931b24",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2HOaHc9820Ds6YD76BbU9j",
+            "tracks": [
+              {
+                "id": "4gxAezF8MafmWSZ0KCsRGj",
+                "name": "Mittelmeer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4gxAezF8MafmWSZ0KCsRGj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235101996
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0psblIHDZ6SDsjizzAUwpI",
+          "name": "Augenmaß (feat. Pashanim)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5K8xEsO2oPspkkkdpTBQWo",
+              "name": "Stickle"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27333cff394a034e47d19b0995b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0psblIHDZ6SDsjizzAUwpI",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0psblIHDZ6SDsjizzAUwpI",
+            "name": "Augenmaß (feat. Pashanim)",
+            "release_date": "2024-04-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5K8xEsO2oPspkkkdpTBQWo",
+                "name": "Stickle"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27333cff394a034e47d19b0995b",
+            "label": "Stickle/Atlantic Records Germany",
+            "spotify_url": "https://open.spotify.com/album/0psblIHDZ6SDsjizzAUwpI",
+            "tracks": [
+              {
+                "id": "4H1N6Ej2EcgDm58aQIsuvP",
+                "name": "Augenmaß (feat. Pashanim)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5K8xEsO2oPspkkkdpTBQWo",
+                    "name": "Stickle"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4H1N6Ej2EcgDm58aQIsuvP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102082
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2sc27jZbMMb8XdwKiZj9Jk",
+          "name": "Tage vor 2000",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2023-12-21",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27371de86f0ee44f425e4ec761b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2sc27jZbMMb8XdwKiZj9Jk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2sc27jZbMMb8XdwKiZj9Jk",
+            "name": "Tage vor 2000",
+            "release_date": "2023-12-21",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27371de86f0ee44f425e4ec761b",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2sc27jZbMMb8XdwKiZj9Jk",
+            "tracks": [
+              {
+                "id": "02VNbURaEjAUZ8L5BlfiXl",
+                "name": "Erster Song",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/02VNbURaEjAUZ8L5BlfiXl"
+              },
+              {
+                "id": "5422qkk67RSNZizub4XkDX",
+                "name": "Airberlin",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5422qkk67RSNZizub4XkDX"
+              },
+              {
+                "id": "5mWE8pOupdE0ihG3UZt440",
+                "name": "Japan Trikot",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5mWE8pOupdE0ihG3UZt440"
+              },
+              {
+                "id": "5I9vAmNTBXXWBtKmjnBSGS",
+                "name": "draußen essen spät schlafen 💤",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5I9vAmNTBXXWBtKmjnBSGS"
+              },
+              {
+                "id": "0oiMjyVhxLyfh4IfaC8pOq",
+                "name": "Superjung",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0oiMjyVhxLyfh4IfaC8pOq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102085
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "54ehmIjPv8SskzrJrNBGln",
+          "name": "Ms. Jackson",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-08-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fe4ea17c9ea3215eaf017d49",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/54ehmIjPv8SskzrJrNBGln",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "54ehmIjPv8SskzrJrNBGln",
+            "name": "Ms. Jackson",
+            "release_date": "2023-08-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fe4ea17c9ea3215eaf017d49",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/54ehmIjPv8SskzrJrNBGln",
+            "tracks": [
+              {
+                "id": "3ilgxZl5g7MOQCUiky3VOG",
+                "name": "Ms. Jackson",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ilgxZl5g7MOQCUiky3VOG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102695
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4CAlffALq23RXdG1b7DnpA",
+          "name": "Bagchaser Can",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734db5fbd3b5b1f25ef3cd476a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4CAlffALq23RXdG1b7DnpA",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4CAlffALq23RXdG1b7DnpA",
+            "name": "Bagchaser Can",
+            "release_date": "2023-05-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734db5fbd3b5b1f25ef3cd476a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4CAlffALq23RXdG1b7DnpA",
+            "tracks": [
+              {
+                "id": "5QVOfXj8466NDNQRAqfWaA",
+                "name": "Bagchaser Can",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5QVOfXj8466NDNQRAqfWaA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102625
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0QPQNmN5izrSFXX3VHpF2Z",
+          "name": "6561",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-01-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "07SFzTMeYf5P8Rd32a9Zzw",
+              "name": "AK AUSSERKONTROLLE"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733883eb36369b43a7986a6a4b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0QPQNmN5izrSFXX3VHpF2Z",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0QPQNmN5izrSFXX3VHpF2Z",
+            "name": "6561",
+            "release_date": "2023-01-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                "name": "AK AUSSERKONTROLLE"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733883eb36369b43a7986a6a4b",
+            "label": "XY Records & Vertigo Berlin",
+            "spotify_url": "https://open.spotify.com/album/0QPQNmN5izrSFXX3VHpF2Z",
+            "tracks": [
+              {
+                "id": "6e180XtptMddkCejgq7o8K",
+                "name": "6561",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                    "name": "AK AUSSERKONTROLLE"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6e180XtptMddkCejgq7o8K"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235102623
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "68uZ1QirB4TtAyHzcoLGWK",
+          "name": "Himmel über Berlin",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2022-09-28",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fa2f0c9e719ca71f2686ddf3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/68uZ1QirB4TtAyHzcoLGWK",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "68uZ1QirB4TtAyHzcoLGWK",
+            "name": "Himmel über Berlin",
+            "release_date": "2022-09-28",
+            "total_tracks": 9,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fa2f0c9e719ca71f2686ddf3",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/68uZ1QirB4TtAyHzcoLGWK",
+            "tracks": [
+              {
+                "id": "1IhwTymQA1QFgQJu4ZjYtW",
+                "name": "2019 (justbars rmx)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1IhwTymQA1QFgQJu4ZjYtW"
+              },
+              {
+                "id": "2iQMBtjizpJ6d5bSXb9USL",
+                "name": "sme (sei ma ehrlich)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2iQMBtjizpJ6d5bSXb9USL"
+              },
+              {
+                "id": "4wXJldkJcvxENCYs5ghbNj",
+                "name": "Milano",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4wXJldkJcvxENCYs5ghbNj"
+              },
+              {
+                "id": "6Pk9SrYcNROzVANFESonWh",
+                "name": "Doppel G",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Pk9SrYcNROzVANFESonWh"
+              },
+              {
+                "id": "7vkq044gRCCrEhThIHvbI7",
+                "name": "Tourlife.mp3",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vkq044gRCCrEhThIHvbI7"
+              },
+              {
+                "id": "1IwYW1AOGriTuAS52gUm2i",
+                "name": "Marseille",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1IwYW1AOGriTuAS52gUm2i"
+              },
+              {
+                "id": "56MDdzieU2dTT3YLpCdpcA",
+                "name": "BMW",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56MDdzieU2dTT3YLpCdpcA"
+              },
+              {
+                "id": "43SgbfsWPm8aqBAQngA1vv",
+                "name": "21",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/43SgbfsWPm8aqBAQngA1vv"
+              },
+              {
+                "id": "01pemiis9ttYA9ZxMaZVg7",
+                "name": "Ferragamo",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01pemiis9ttYA9ZxMaZVg7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103286
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4YITfxc90E7TGp1WSgWUAf",
+          "name": "Kleiner Prinz",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-07-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731a353f5fbac895bb0249e863",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4YITfxc90E7TGp1WSgWUAf",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4YITfxc90E7TGp1WSgWUAf",
+            "name": "Kleiner Prinz",
+            "release_date": "2022-07-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731a353f5fbac895bb0249e863",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4YITfxc90E7TGp1WSgWUAf",
+            "tracks": [
+              {
+                "id": "0y8lwLPXBsenbF5WAZhlbL",
+                "name": "Kleiner Prinz",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0y8lwLPXBsenbF5WAZhlbL"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103335
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6iXjICPffE7hHceHshw4oc",
+          "name": "allein allein",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-12-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+              "name": "Ufo361"
+            },
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d492d6ee3390533d381ae553",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6iXjICPffE7hHceHshw4oc",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6iXjICPffE7hHceHshw4oc",
+            "name": "allein allein",
+            "release_date": "2021-12-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+                "name": "Ufo361"
+              },
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d492d6ee3390533d381ae553",
+            "label": "ADS THC",
+            "spotify_url": "https://open.spotify.com/album/6iXjICPffE7hHceHshw4oc",
+            "tracks": [
+              {
+                "id": "0pA0BVXTONNqSldC9FdiaU",
+                "name": "allein allein",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+                    "name": "Ufo361"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0pA0BVXTONNqSldC9FdiaU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103252
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1W3vAs6CkRhiNSRKTluUVs",
+          "name": "paris freestyle (skrilla remix)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-10-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bf11beb1626628ab4f21609a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1W3vAs6CkRhiNSRKTluUVs",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1W3vAs6CkRhiNSRKTluUVs",
+            "name": "paris freestyle (skrilla remix)",
+            "release_date": "2021-10-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bf11beb1626628ab4f21609a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1W3vAs6CkRhiNSRKTluUVs",
+            "tracks": [
+              {
+                "id": "6fuO9uk9wbjCHvQJqk2Qpx",
+                "name": "paris freestyle - skrilla remix",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "5iIl7sknJm4dw34xfsL667",
+                    "name": "skrilla"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6fuO9uk9wbjCHvQJqk2Qpx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103891
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0y1jv7eymP0ZOITC6hQHyP",
+          "name": "Sommergewitter",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-06-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f4021229806dee1ed58835d2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0y1jv7eymP0ZOITC6hQHyP",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0y1jv7eymP0ZOITC6hQHyP",
+            "name": "Sommergewitter",
+            "release_date": "2021-06-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f4021229806dee1ed58835d2",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0y1jv7eymP0ZOITC6hQHyP",
+            "tracks": [
+              {
+                "id": "2H7jZg2HliuQhZjfBblLrZ",
+                "name": "Sommergewitter",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2H7jZg2HliuQhZjfBblLrZ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103955
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0RWXVPMpk6DMozmPPx5YCk",
+          "name": "junge ceos 2",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2020-12-28",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f56b8f904a29cd2668e14d68",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0RWXVPMpk6DMozmPPx5YCk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0RWXVPMpk6DMozmPPx5YCk",
+            "name": "junge ceos 2",
+            "release_date": "2020-12-28",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f56b8f904a29cd2668e14d68",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0RWXVPMpk6DMozmPPx5YCk",
+            "tracks": [
+              {
+                "id": "7BBmK5XPK2nKfWMFtxgOJJ",
+                "name": "junge ceos",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7BBmK5XPK2nKfWMFtxgOJJ"
+              },
+              {
+                "id": "2ZiltmlAPVrh2ZSDlrxwsE",
+                "name": "istanbul freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2ZiltmlAPVrh2ZSDlrxwsE"
+              },
+              {
+                "id": "1QQSY49KKATkK00zCnn7bs",
+                "name": "sportback",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1QQSY49KKATkK00zCnn7bs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235103891
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4ZylcATH7a5JkgNNGXxwhJ",
+          "name": "Airwaves",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bef362b164cb7ebc1b1d8eb7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4ZylcATH7a5JkgNNGXxwhJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4ZylcATH7a5JkgNNGXxwhJ",
+            "name": "Airwaves",
+            "release_date": "2020-05-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bef362b164cb7ebc1b1d8eb7",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4ZylcATH7a5JkgNNGXxwhJ",
+            "tracks": [
+              {
+                "id": "5CqkgDH8QZjSqqI3HmYxDD",
+                "name": "Airwaves",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5CqkgDH8QZjSqqI3HmYxDD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235104542
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6OVfMIdsn45KH99S57jGor",
+          "name": "Hauseingang",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-12-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739d76ef8834db58d53d1765f9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6OVfMIdsn45KH99S57jGor",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6OVfMIdsn45KH99S57jGor",
+            "name": "Hauseingang",
+            "release_date": "2019-12-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739d76ef8834db58d53d1765f9",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6OVfMIdsn45KH99S57jGor",
+            "tracks": [
+              {
+                "id": "3aLZ0s5ulFLcFCtIZQblpo",
+                "name": "Hauseingang",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3aLZ0s5ulFLcFCtIZQblpo"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235104531
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3lILaCCDAtrlcCQ5wNffA8",
+          "name": "Shababs botten",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-09-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "34LetYSjEuG2fBb4Z8PwPg",
+              "name": "Pashanim"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ce8bf1cee51afcf80273d242",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3lILaCCDAtrlcCQ5wNffA8",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3lILaCCDAtrlcCQ5wNffA8",
+            "name": "Shababs botten",
+            "release_date": "2019-09-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "34LetYSjEuG2fBb4Z8PwPg",
+                "name": "Pashanim"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ce8bf1cee51afcf80273d242",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3lILaCCDAtrlcCQ5wNffA8",
+            "tracks": [
+              {
+                "id": "0H9WHopZ62JeDaGau7REMw",
+                "name": "Shababs botten",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0H9WHopZ62JeDaGau7REMw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235104479
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Pashanim releases: HTTP 429",
         "Katalog: Pashanim releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "34LetYSjEuG2fBb4Z8PwPg",
+        "name": "Pashanim",
+        "spotify_url": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebea7b3d69d7e0ff1a05ae204b",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 3,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2026-12-27T10:59:47.705Z"
     },
     {
       "name": "Noe Jr",
@@ -59956,7 +62590,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T10:59:03.389Z",
+  "updatedAt": "2026-12-27T10:59:47.705Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
