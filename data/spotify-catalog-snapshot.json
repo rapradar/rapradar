@@ -67971,6 +67971,113 @@
       "spotifyArtistId": "1ul8iLt2WnFe2UIyovjg7q",
       "releases": [
         {
+          "id": "0znAfPvrcIevD306b2QHkr",
+          "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1E8mXBWN7AXZCOPYbOky4J",
+              "name": "Jazeek"
+            },
+            {
+              "id": "3CJKkU0XuElRT1z8rEtIYg",
+              "name": "Luciano"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            },
+            {
+              "id": "1dVKBw8iMPpS1almxwIVI3",
+              "name": "THIZZY52"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e30d339152db21116660507f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0znAfPvrcIevD306b2QHkr",
+          "source": "Spotify Track-Suche",
+          "tracklist": {
+            "id": "0znAfPvrcIevD306b2QHkr",
+            "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+            "release_date": "2026-11-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1E8mXBWN7AXZCOPYbOky4J",
+                "name": "Jazeek"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e30d339152db21116660507f",
+            "label": "Bantu Nation x Ventura Records",
+            "spotify_url": "https://open.spotify.com/album/0znAfPvrcIevD306b2QHkr",
+            "tracks": [
+              {
+                "id": "4zd9RlMM0M43UE0ZoRFH6h",
+                "name": "BLACK (feat. Jazeek, Luciano, THIZZY52, reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4zd9RlMM0M43UE0ZoRFH6h"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120407101
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
           "id": "3AXsJriSInji6DhiulHDzg",
           "name": "NUR DAMIT DU WEISST 3",
           "album_type": "album",
@@ -68205,6 +68312,69 @@
               "stale": false,
               "cachedAt": 1798116476168
             }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
+        },
+        {
+          "id": "2cQCTsV31QsqGnwMi5PATh",
+          "name": "Blue Talisman",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2cbnuG01tV93pqdfr4OBqL",
+              "name": "SadiQ"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735eba2fa253d1a54014a76941",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2cQCTsV31QsqGnwMi5PATh",
+          "source": "Spotify Track-Suche",
+          "tracklist": {
+            "id": "2cQCTsV31QsqGnwMi5PATh",
+            "name": "Blue Talisman",
+            "release_date": "2026-10-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2cbnuG01tV93pqdfr4OBqL",
+                "name": "SadiQ"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735eba2fa253d1a54014a76941",
+            "label": "Seitenaufnull",
+            "spotify_url": "https://open.spotify.com/album/2cQCTsV31QsqGnwMi5PATh",
+            "tracks": [
+              {
+                "id": "1JT6JFTCc15gtFLI4ClcxZ",
+                "name": "Blue Talisman",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2cbnuG01tV93pqdfr4OBqL",
+                    "name": "SadiQ"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1JT6JFTCc15gtFLI4ClcxZ"
+              }
+            ]
           },
           "tracklistStatus": "complete"
         },
@@ -68468,7 +68638,8 @@
               "cachedAt": 1798116476159
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7GsKv3Qm0Q0TiaXwJbtxGP",
@@ -68487,9 +68658,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27389b1a8d8fe1b542408493b28",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7GsKv3Qm0Q0TiaXwJbtxGP",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / COMEBACCC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7GsKv3Qm0Q0TiaXwJbtxGP",
+            "name": "COMEBACCC",
+            "release_date": "2026-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27389b1a8d8fe1b542408493b28",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/7GsKv3Qm0Q0TiaXwJbtxGP",
+            "tracks": [
+              {
+                "id": "1n7Z2V4TgFMmNLejaDj9rm",
+                "name": "COMEBACCC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1n7Z2V4TgFMmNLejaDj9rm"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1OYcQIq1EfcKpC9prOhcH5",
@@ -68508,9 +68708,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2735c23e08b661172ecb78fe08b",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1OYcQIq1EfcKpC9prOhcH5",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / ARDA SAATÇI: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1OYcQIq1EfcKpC9prOhcH5",
+            "name": "ARDA SAATÇI",
+            "release_date": "2026-06-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c23e08b661172ecb78fe08b",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/1OYcQIq1EfcKpC9prOhcH5",
+            "tracks": [
+              {
+                "id": "1fcwLSzAYLLiGsltmT69GA",
+                "name": "ARDA SAATÇI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1fcwLSzAYLLiGsltmT69GA"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5v1rBZVxgYRk0vVSZfSxDh",
@@ -68529,9 +68758,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2732679880882c20b59b88b7d21",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5v1rBZVxgYRk0vVSZfSxDh",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / JORDAN BELFORT INTERLUDE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5v1rBZVxgYRk0vVSZfSxDh",
+            "name": "JORDAN BELFORT INTERLUDE",
+            "release_date": "2026-06-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732679880882c20b59b88b7d21",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/5v1rBZVxgYRk0vVSZfSxDh",
+            "tracks": [
+              {
+                "id": "6auAD3lNnay9eA7yVgS7ot",
+                "name": "JORDAN BELFORT INTERLUDE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6auAD3lNnay9eA7yVgS7ot"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6MPAjfI5jiGaxj4mXXDvP1",
@@ -68585,7 +68843,8 @@
               "cachedAt": 1798120419391
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4DhRuriyYCsegMVxUmy854",
@@ -68608,9 +68867,70 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27316ca65db4eaea1843a03328a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4DhRuriyYCsegMVxUmy854",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Wach: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4DhRuriyYCsegMVxUmy854",
+            "name": "Wach",
+            "release_date": "2026-05-01",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "18ISxWwWjV6rPLoVCXf1dz",
+                "name": "RIN"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27316ca65db4eaea1843a03328a",
+            "label": "GOLD LEAGUE/RIN",
+            "spotify_url": "https://open.spotify.com/album/4DhRuriyYCsegMVxUmy854",
+            "tracks": [
+              {
+                "id": "1v560KmmtY34B8GmMHg1Hv",
+                "name": "Wach",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "18ISxWwWjV6rPLoVCXf1dz",
+                    "name": "RIN"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1v560KmmtY34B8GmMHg1Hv"
+              },
+              {
+                "id": "6B0uAclq3f4aKiiZCyo2Ms",
+                "name": "EXIT THROUGH THE GIFT SHOP",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "18ISxWwWjV6rPLoVCXf1dz",
+                    "name": "RIN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6B0uAclq3f4aKiiZCyo2Ms"
+              },
+              {
+                "id": "3Ajuy9KAXdda2fTMy712uQ",
+                "name": "Bladerunner",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "18ISxWwWjV6rPLoVCXf1dz",
+                    "name": "RIN"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Ajuy9KAXdda2fTMy712uQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4DwlD841aeDpBPFZwMTN5J",
@@ -68629,9 +68949,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733b5fb3cf18e0c34012312365",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4DwlD841aeDpBPFZwMTN5J",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PIANO REEZ (SRT): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4DwlD841aeDpBPFZwMTN5J",
+            "name": "PIANO REEZ (SRT)",
+            "release_date": "2026-04-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733b5fb3cf18e0c34012312365",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/4DwlD841aeDpBPFZwMTN5J",
+            "tracks": [
+              {
+                "id": "1VQrgjJAcMg7tUwsw0N88n",
+                "name": "PIANO REEZ (SRT)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VQrgjJAcMg7tUwsw0N88n"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1Kwpn9m7a5vkTR7ctmIoIa",
@@ -68650,9 +68999,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273fd13cef8ba67b77fda8e4bc5",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1Kwpn9m7a5vkTR7ctmIoIa",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / FABRIZIO ROMANO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1Kwpn9m7a5vkTR7ctmIoIa",
+            "name": "FABRIZIO ROMANO",
+            "release_date": "2026-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fd13cef8ba67b77fda8e4bc5",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/1Kwpn9m7a5vkTR7ctmIoIa",
+            "tracks": [
+              {
+                "id": "1kTb0z5lNHCmDVhG5bBHfd",
+                "name": "FABRIZIO ROMANO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1kTb0z5lNHCmDVhG5bBHfd"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1gZnyeKKtJybOccFOrW3O2",
@@ -68718,7 +69096,8 @@
               "cachedAt": 1798120420251
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0yMtB5zHyQIllZAOBphgdE",
@@ -68784,7 +69163,8 @@
               "cachedAt": 1798120409384
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5W9bg1VCa3wHcotynbXQ6I",
@@ -69010,7 +69390,8 @@
               "cachedAt": 1798116476092
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6ppu8TdVYdKlqYysOSJi64",
@@ -69029,9 +69410,74 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273273e9d409ac08f7c6c8e322a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6ppu8TdVYdKlqYysOSJi64",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / MOODSWINGS LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6ppu8TdVYdKlqYysOSJi64",
+            "name": "MOODSWINGS LIVE - RED BULL SYMPHONIC",
+            "release_date": "2025-12-21",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273273e9d409ac08f7c6c8e322a",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/6ppu8TdVYdKlqYysOSJi64",
+            "tracks": [
+              {
+                "id": "73nkgvrbBxUBuC37TPTtIG",
+                "name": "MOODSWINGS LIVE - RED BULL SYMPHONIC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/73nkgvrbBxUBuC37TPTtIG"
+              },
+              {
+                "id": "6dgTnNM8uUQDV4LUxTWBht",
+                "name": "LOVESTORY 2002 LIVE - RED BULL SYMPHONIC",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6dgTnNM8uUQDV4LUxTWBht"
+              },
+              {
+                "id": "09ZuEkr9gt97ztHLWXukJg",
+                "name": "DOCTOR LIVE - RED BULL SYMPHONIC",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09ZuEkr9gt97ztHLWXukJg"
+              },
+              {
+                "id": "5iEUqe0v9ggn2AthwGtJht",
+                "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5iEUqe0v9ggn2AthwGtJht"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5xbVVvmGHAJwQRjf9wi6iO",
@@ -69054,9 +69500,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2732036c59c003d15478dea59f8",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5xbVVvmGHAJwQRjf9wi6iO",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / vroeg of laat: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5xbVVvmGHAJwQRjf9wi6iO",
+            "name": "vroeg of laat",
+            "release_date": "2025-12-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6OQggpm01CmAB717TKtDCr",
+                "name": "Dopebwoy"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732036c59c003d15478dea59f8",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/5xbVVvmGHAJwQRjf9wi6iO",
+            "tracks": [
+              {
+                "id": "0LAs1uPhtMAC0MnYqAIyqE",
+                "name": "vroeg of laat",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6OQggpm01CmAB717TKtDCr",
+                    "name": "Dopebwoy"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0LAs1uPhtMAC0MnYqAIyqE"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1hj4w0S4FajvsLBLBUMLQa",
@@ -69075,9 +69558,62 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2732609f8f0f6dce009915ba641",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1hj4w0S4FajvsLBLBUMLQa",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / LOVESTORY 2002 LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1hj4w0S4FajvsLBLBUMLQa",
+            "name": "LOVESTORY 2002 LIVE - RED BULL SYMPHONIC",
+            "release_date": "2025-12-14",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732609f8f0f6dce009915ba641",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/1hj4w0S4FajvsLBLBUMLQa",
+            "tracks": [
+              {
+                "id": "1ltnC0QpXnqcZ8LpT9ICNE",
+                "name": "LOVESTORY 2002 LIVE - RED BULL SYMPHONIC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ltnC0QpXnqcZ8LpT9ICNE"
+              },
+              {
+                "id": "2hiKM7ZS8WWLPkoBhvvzHx",
+                "name": "DOCTOR LIVE - RED BULL SYMPHONIC",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2hiKM7ZS8WWLPkoBhvvzHx"
+              },
+              {
+                "id": "0yYc5OtDArpB139GxjlxBe",
+                "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0yYc5OtDArpB139GxjlxBe"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4eDmkhKE7xHhe55TWAL2Xc",
@@ -69096,9 +69632,50 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2735c04a577b2a1b9631e11b2d1",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4eDmkhKE7xHhe55TWAL2Xc",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / DOCTOR LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4eDmkhKE7xHhe55TWAL2Xc",
+            "name": "DOCTOR LIVE - RED BULL SYMPHONIC",
+            "release_date": "2025-12-07",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c04a577b2a1b9631e11b2d1",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/4eDmkhKE7xHhe55TWAL2Xc",
+            "tracks": [
+              {
+                "id": "2RYFCRWmqfxMIrjLfNbg5y",
+                "name": "DOCTOR LIVE - RED BULL SYMPHONIC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2RYFCRWmqfxMIrjLfNbg5y"
+              },
+              {
+                "id": "2NNE22KSfiGWnMxVEzJDS8",
+                "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2NNE22KSfiGWnMxVEzJDS8"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2K58HeHNwX6wsHrbgumlWv",
@@ -69176,7 +69753,8 @@
               "cachedAt": 1798148659528
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6GqkjlZ4tLyye5KyZj9QIN",
@@ -69195,9 +69773,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738a11979aa15eda362932c2e2",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6GqkjlZ4tLyye5KyZj9QIN",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / AFTERSHOW LIVE - RED BULL SYMPHONIC: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6GqkjlZ4tLyye5KyZj9QIN",
+            "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+            "release_date": "2025-11-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738a11979aa15eda362932c2e2",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/6GqkjlZ4tLyye5KyZj9QIN",
+            "tracks": [
+              {
+                "id": "6vJkGu1z2eoRBIkuJdBN2J",
+                "name": "AFTERSHOW LIVE - RED BULL SYMPHONIC",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6vJkGu1z2eoRBIkuJdBN2J"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "24Oq72JnkdXeUgxZhKRxFr",
@@ -69323,7 +69930,8 @@
               "cachedAt": 1798116476735
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "04p6W318hkCTz3SNUqtsP8",
@@ -69581,7 +70189,8 @@
               "cachedAt": 1798116476705
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2F0qN01HIyAlTUJw2oYLzS",
@@ -69604,9 +70213,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273637745ab386c70b3330483b6",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2F0qN01HIyAlTUJw2oYLzS",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / BORN SPINNER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2F0qN01HIyAlTUJw2oYLzS",
+            "name": "BORN SPINNER",
+            "release_date": "2025-08-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "4Xi6LSfFqv26XgP9NKN26U",
+                "name": "AJ Tracey"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273637745ab386c70b3330483b6",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/2F0qN01HIyAlTUJw2oYLzS",
+            "tracks": [
+              {
+                "id": "5BoNupK3QFtVHB5Eru61HB",
+                "name": "BORN SPINNER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "4Xi6LSfFqv26XgP9NKN26U",
+                    "name": "AJ Tracey"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5BoNupK3QFtVHB5Eru61HB"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2sOpURo0TdgHpyoQxA67sx",
@@ -69629,9 +70275,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27313ebe9cc01e75285e185513f",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2sOpURo0TdgHpyoQxA67sx",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / 888: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2sOpURo0TdgHpyoQxA67sx",
+            "name": "888",
+            "release_date": "2025-08-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "3GBBxBdoolb0B5YizZq9bF",
+                "name": "Eno"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27313ebe9cc01e75285e185513f",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/2sOpURo0TdgHpyoQxA67sx",
+            "tracks": [
+              {
+                "id": "29tzY8rnCNsKuffqF3ceGK",
+                "name": "888",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3GBBxBdoolb0B5YizZq9bF",
+                    "name": "Eno"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/29tzY8rnCNsKuffqF3ceGK"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "65ijsTDn3s79szZs096u95",
@@ -69654,9 +70337,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27330895495e5804618dcfb2062",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/65ijsTDn3s79szZs096u95",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / REWIND: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "65ijsTDn3s79szZs096u95",
+            "name": "REWIND",
+            "release_date": "2025-08-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "13bDjug9N0pyv3ZUINjkDV",
+                "name": "Bausa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27330895495e5804618dcfb2062",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/65ijsTDn3s79szZs096u95",
+            "tracks": [
+              {
+                "id": "2YRZpVmHDc943Q3EcvpysQ",
+                "name": "REWIND",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2YRZpVmHDc943Q3EcvpysQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7KYwwV8y6KiffiOeIHaIiJ",
@@ -69675,9 +70395,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738ed74d6e8eb552e064b963c4",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7KYwwV8y6KiffiOeIHaIiJ",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / TWINS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7KYwwV8y6KiffiOeIHaIiJ",
+            "name": "TWINS",
+            "release_date": "2025-07-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738ed74d6e8eb552e064b963c4",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/7KYwwV8y6KiffiOeIHaIiJ",
+            "tracks": [
+              {
+                "id": "3ouqRo2zDJjewIao5CFFGN",
+                "name": "TWINS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ouqRo2zDJjewIao5CFFGN"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2THT4i4zVbTvwoF0sLREOH",
@@ -69696,9 +70445,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2735ffa8a8acf54b9418e2e3de4",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2THT4i4zVbTvwoF0sLREOH",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / GANGSTAAA (GLS CLASS): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2THT4i4zVbTvwoF0sLREOH",
+            "name": "GANGSTAAA (GLS CLASS)",
+            "release_date": "2025-07-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735ffa8a8acf54b9418e2e3de4",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/2THT4i4zVbTvwoF0sLREOH",
+            "tracks": [
+              {
+                "id": "1G1YAHObtrsT8CwA8GyP9n",
+                "name": "GANGSTAAA (GLS CLASS)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1G1YAHObtrsT8CwA8GyP9n"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3BELR2rzU6HU14t2cShe3Z",
@@ -69717,9 +70495,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273c84675010d03afbf1b533e02",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3BELR2rzU6HU14t2cShe3Z",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / TRAPPER'S LULLABY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3BELR2rzU6HU14t2cShe3Z",
+            "name": "TRAPPER'S LULLABY",
+            "release_date": "2025-06-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c84675010d03afbf1b533e02",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/3BELR2rzU6HU14t2cShe3Z",
+            "tracks": [
+              {
+                "id": "11zZDUazgO4zMrW03q2fWo",
+                "name": "TRAPPER'S LULLABY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/11zZDUazgO4zMrW03q2fWo"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "35sfwMX2EbFVceHagujitI",
@@ -69742,9 +70549,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273f96302b3fdb8d6f69ee84430",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/35sfwMX2EbFVceHagujitI",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / LNL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "35sfwMX2EbFVceHagujitI",
+            "name": "LNL",
+            "release_date": "2025-05-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0TYQ05lXLfIhBrlAvId3sX",
+                "name": "TRIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f96302b3fdb8d6f69ee84430",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/35sfwMX2EbFVceHagujitI",
+            "tracks": [
+              {
+                "id": "5m6KT3RM295S7bzCUnGiJv",
+                "name": "LNL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5m6KT3RM295S7bzCUnGiJv"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2g4OdxufIvT7n1QyJhosWC",
@@ -69767,9 +70611,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273eea448d4015be4f9d5683206",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2g4OdxufIvT7n1QyJhosWC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / CONNECTED: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2g4OdxufIvT7n1QyJhosWC",
+            "name": "CONNECTED",
+            "release_date": "2025-05-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+                "name": "RAF Camora"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273eea448d4015be4f9d5683206",
+            "label": "Indipendenza",
+            "spotify_url": "https://open.spotify.com/album/2g4OdxufIvT7n1QyJhosWC",
+            "tracks": [
+              {
+                "id": "4uFOYZtzKEJElfzpbqbk6N",
+                "name": "CONNECTED",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0Dvx6p8JDyzeOPGmaCIH1L",
+                    "name": "RAF Camora"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4uFOYZtzKEJElfzpbqbk6N"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3LEXlCtTNzNkfJINtmHRez",
@@ -69788,9 +70669,50 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273e2479a7656eba8ce1401ff6d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3LEXlCtTNzNkfJINtmHRez",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / DALÉ / FUNKEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3LEXlCtTNzNkfJINtmHRez",
+            "name": "DALÉ / FUNKEL",
+            "release_date": "2025-05-02",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e2479a7656eba8ce1401ff6d",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/3LEXlCtTNzNkfJINtmHRez",
+            "tracks": [
+              {
+                "id": "371E8Xx0OCWGAbOddxvo4i",
+                "name": "DALÉ",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/371E8Xx0OCWGAbOddxvo4i"
+              },
+              {
+                "id": "1xhFrd6PF8jLwP9D2yqT2r",
+                "name": "FUNKEL",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xhFrd6PF8jLwP9D2yqT2r"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0oZq7hPUvt8RU882s0Vvzt",
@@ -69813,9 +70735,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273406f4acdbee57d65427f2e81",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0oZq7hPUvt8RU882s0Vvzt",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / FULL IN LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0oZq7hPUvt8RU882s0Vvzt",
+            "name": "FULL IN LOVE",
+            "release_date": "2025-04-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273406f4acdbee57d65427f2e81",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/0oZq7hPUvt8RU882s0Vvzt",
+            "tracks": [
+              {
+                "id": "1P8sXHNdNth4EMXDNk757U",
+                "name": "FULL IN LOVE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1P8sXHNdNth4EMXDNk757U"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0E1phazz9cE7HgD4UlduN7",
@@ -69838,9 +70797,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2739ea0b6a5dc3f2777d7bb212d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0E1phazz9cE7HgD4UlduN7",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / BUSS IT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0E1phazz9cE7HgD4UlduN7",
+            "name": "BUSS IT",
+            "release_date": "2025-04-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                "name": "Pajel"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739ea0b6a5dc3f2777d7bb212d",
+            "label": "Chapter One",
+            "spotify_url": "https://open.spotify.com/album/0E1phazz9cE7HgD4UlduN7",
+            "tracks": [
+              {
+                "id": "3GQn34C86QmSpzoMbonBnu",
+                "name": "BUSS IT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3GQn34C86QmSpzoMbonBnu"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6UbxIND0V7MdF0RtoVRo5p",
@@ -69859,9 +70855,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27388c4ca362a2ff5f332b1df9c",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6UbxIND0V7MdF0RtoVRo5p",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / THOUGHTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6UbxIND0V7MdF0RtoVRo5p",
+            "name": "THOUGHTS",
+            "release_date": "2025-04-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27388c4ca362a2ff5f332b1df9c",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/6UbxIND0V7MdF0RtoVRo5p",
+            "tracks": [
+              {
+                "id": "5ZWscvrwpqPpVEdAzr9TJK",
+                "name": "THOUGHTS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ZWscvrwpqPpVEdAzr9TJK"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1ymHEMZY8GHjwlqfw3srQx",
@@ -69880,9 +70905,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27335a075edb813bdf8333ad920",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1ymHEMZY8GHjwlqfw3srQx",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / SKELLY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1ymHEMZY8GHjwlqfw3srQx",
+            "name": "SKELLY",
+            "release_date": "2025-02-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27335a075edb813bdf8333ad920",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/1ymHEMZY8GHjwlqfw3srQx",
+            "tracks": [
+              {
+                "id": "3PJV152pMXWdlQgUrBoe91",
+                "name": "SKELLY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3PJV152pMXWdlQgUrBoe91"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "71ZyKJJR0jHm0rsCB6SMsX",
@@ -69901,9 +70955,54 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273c0b601c81b3532fb4a556d2c",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/71ZyKJJR0jHm0rsCB6SMsX",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / SABÍA QUE NO - Acoustic: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "71ZyKJJR0jHm0rsCB6SMsX",
+            "name": "SABÍA QUE NO - Acoustic",
+            "release_date": "2025-01-26",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c0b601c81b3532fb4a556d2c",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/71ZyKJJR0jHm0rsCB6SMsX",
+            "tracks": [
+              {
+                "id": "02MPHUTe8rNOYxnAEGeZel",
+                "name": "SABÍA QUE NO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/02MPHUTe8rNOYxnAEGeZel"
+              },
+              {
+                "id": "79zF8Srs6cWvQhq7E5p1LP",
+                "name": "SABÍA QUE NO - Acoustic",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3ZCy1ehzbzEAcpcHnHJYXd",
+                    "name": "Suena"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/79zF8Srs6cWvQhq7E5p1LP"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4WszholwoxRZHWYkRgsXKs",
@@ -69922,9 +71021,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27340ca5a231a7770420870433a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4WszholwoxRZHWYkRgsXKs",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / SABÍA QUE NO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4WszholwoxRZHWYkRgsXKs",
+            "name": "SABÍA QUE NO",
+            "release_date": "2025-01-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27340ca5a231a7770420870433a",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/4WszholwoxRZHWYkRgsXKs",
+            "tracks": [
+              {
+                "id": "61lNxSCj38lvmZjJZuhXSt",
+                "name": "SABÍA QUE NO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/61lNxSCj38lvmZjJZuhXSt"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3DXbRemwBJTQ8cPybFBLXp",
@@ -69951,9 +71079,54 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2731ec1d2f092b522b68148e52a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3DXbRemwBJTQ8cPybFBLXp",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / money: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3DXbRemwBJTQ8cPybFBLXp",
+            "name": "money",
+            "release_date": "2024-11-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4moOyBAkXsIAbF3pplCtv8",
+                "name": "oddworld"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "4gJT0OnBISFA5CPMNYBGIE",
+                "name": "OG Keemo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731ec1d2f092b522b68148e52a",
+            "label": "oddworld",
+            "spotify_url": "https://open.spotify.com/album/3DXbRemwBJTQ8cPybFBLXp",
+            "tracks": [
+              {
+                "id": "0M02KarGlX2UACt6BJQb8S",
+                "name": "money",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4moOyBAkXsIAbF3pplCtv8",
+                    "name": "oddworld"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "4gJT0OnBISFA5CPMNYBGIE",
+                    "name": "OG Keemo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0M02KarGlX2UACt6BJQb8S"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2S3htTzucS6DSv2nVgFxSw",
@@ -69976,9 +71149,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273bacdb1ae012a4046e18290a9",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2S3htTzucS6DSv2nVgFxSw",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / aufwachen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2S3htTzucS6DSv2nVgFxSw",
+            "name": "aufwachen",
+            "release_date": "2024-09-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7qMDCTsnaGWM9h8rqTnk0q",
+                "name": "Levin Liam"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bacdb1ae012a4046e18290a9",
+            "label": "Four Music/LLL",
+            "spotify_url": "https://open.spotify.com/album/2S3htTzucS6DSv2nVgFxSw",
+            "tracks": [
+              {
+                "id": "3F66b6h1ilBPzzKgpKXKAX",
+                "name": "aufwachen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7qMDCTsnaGWM9h8rqTnk0q",
+                    "name": "Levin Liam"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3F66b6h1ilBPzzKgpKXKAX"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "28nqaMECN0LOViFTAub8jz",
@@ -69997,9 +71207,90 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27320c8487e40a8f067f57b9dd0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/28nqaMECN0LOViFTAub8jz",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / NO ALBUM: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "28nqaMECN0LOViFTAub8jz",
+            "name": "NO ALBUM",
+            "release_date": "2024-09-25",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27320c8487e40a8f067f57b9dd0",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/28nqaMECN0LOViFTAub8jz",
+            "tracks": [
+              {
+                "id": "1xJPu4gtcX1e1MGRF3mtaQ",
+                "name": "DSCHUNGEL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xJPu4gtcX1e1MGRF3mtaQ"
+              },
+              {
+                "id": "1GwHFJ0eb2hwlDf1ZofNCH",
+                "name": "MYLOOOVE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "6yfgM1rkLSenhFIW3iV9hm",
+                    "name": "OZ"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1GwHFJ0eb2hwlDf1ZofNCH"
+              },
+              {
+                "id": "0NSyzAELrrvNsLrmprwfMA",
+                "name": "SIDEQUEST",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NSyzAELrrvNsLrmprwfMA"
+              },
+              {
+                "id": "0SMiZ68Shuuvu3QOCqA2jn",
+                "name": "INVEST",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0SMiZ68Shuuvu3QOCqA2jn"
+              },
+              {
+                "id": "3baYE2ZMQzl2t91z9hiFu9",
+                "name": "OPUS",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3baYE2ZMQzl2t91z9hiFu9"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1tjUSYlDhuYFV4EUWhQWMb",
@@ -70022,9 +71313,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2734ae569df1aae34d4bed2cda2",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1tjUSYlDhuYFV4EUWhQWMb",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / MYLOOOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1tjUSYlDhuYFV4EUWhQWMb",
+            "name": "MYLOOOVE",
+            "release_date": "2024-09-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "6yfgM1rkLSenhFIW3iV9hm",
+                "name": "OZ"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734ae569df1aae34d4bed2cda2",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/1tjUSYlDhuYFV4EUWhQWMb",
+            "tracks": [
+              {
+                "id": "14OP5aVwq3aAP2200Fbj2B",
+                "name": "MYLOOOVE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "6yfgM1rkLSenhFIW3iV9hm",
+                    "name": "OZ"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/14OP5aVwq3aAP2200Fbj2B"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1HSwhh2OtINcZNFU6OG2FL",
@@ -70106,7 +71434,8 @@
               "cachedAt": 1798148637806
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7tUvIAn3qRXfmAF4zTZL9C",
@@ -70125,9 +71454,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273230a935865e3e9fbbfab3769",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7tUvIAn3qRXfmAF4zTZL9C",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / DSCHUNGEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7tUvIAn3qRXfmAF4zTZL9C",
+            "name": "DSCHUNGEL",
+            "release_date": "2024-08-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273230a935865e3e9fbbfab3769",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/7tUvIAn3qRXfmAF4zTZL9C",
+            "tracks": [
+              {
+                "id": "0jO2KvjCMifQOTrFzYtYqy",
+                "name": "DSCHUNGEL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0jO2KvjCMifQOTrFzYtYqy"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1MyWtUtvRizbV1EuodzkDV",
@@ -70150,9 +71508,54 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273c82eea581d61e7f4dda08674",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1MyWtUtvRizbV1EuodzkDV",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / WOLLTEN FREI SEIN (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1MyWtUtvRizbV1EuodzkDV",
+            "name": "WOLLTEN FREI SEIN (feat. reezy)",
+            "release_date": "2024-07-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1Wic7dyEeEpQXDBbDf6HKm",
+                "name": "HoodBlaq"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c82eea581d61e7f4dda08674",
+            "label": "Columbia/BE.ELA.QU GmbH",
+            "spotify_url": "https://open.spotify.com/album/1MyWtUtvRizbV1EuodzkDV",
+            "tracks": [
+              {
+                "id": "4VLMQ3vR1GHwStY236jzKD",
+                "name": "WOLLTEN FREI SEIN (feat. reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1Wic7dyEeEpQXDBbDf6HKm",
+                    "name": "HoodBlaq"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1xlPEhjbFqhrDjaAvyvueX",
+                    "name": "Safraoui"
+                  },
+                  {
+                    "id": "3DwUvt0kzO3j1fMQa6UfTU",
+                    "name": "Jamal"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4VLMQ3vR1GHwStY236jzKD"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6pYc76nLsHN88GAqb8dHf4",
@@ -70171,9 +71574,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2739f6ffb9b7750bfb906b5c9ba",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6pYc76nLsHN88GAqb8dHf4",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / OPUS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6pYc76nLsHN88GAqb8dHf4",
+            "name": "OPUS",
+            "release_date": "2024-07-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739f6ffb9b7750bfb906b5c9ba",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/6pYc76nLsHN88GAqb8dHf4",
+            "tracks": [
+              {
+                "id": "3btquT03ILrWCKElu233EM",
+                "name": "OPUS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3btquT03ILrWCKElu233EM"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6nGT1IJDT0I5t0OpX2Z1Pd",
@@ -70196,9 +71628,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273297f10d4ecc068fc3e7b34a4",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6nGT1IJDT0I5t0OpX2Z1Pd",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / FEUER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6nGT1IJDT0I5t0OpX2Z1Pd",
+            "name": "FEUER",
+            "release_date": "2024-06-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0TYQ05lXLfIhBrlAvId3sX",
+                "name": "TRIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273297f10d4ecc068fc3e7b34a4",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/6nGT1IJDT0I5t0OpX2Z1Pd",
+            "tracks": [
+              {
+                "id": "2XkCn50EpkegFlb3n6Sqqw",
+                "name": "FEUER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2XkCn50EpkegFlb3n6Sqqw"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5qgarwVspF0Zd43gg1BO2l",
@@ -70217,9 +71686,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738b0ac0af74840781c9af9ca0",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5qgarwVspF0Zd43gg1BO2l",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / BIG BOY MAYBACH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5qgarwVspF0Zd43gg1BO2l",
+            "name": "BIG BOY MAYBACH",
+            "release_date": "2024-05-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738b0ac0af74840781c9af9ca0",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/5qgarwVspF0Zd43gg1BO2l",
+            "tracks": [
+              {
+                "id": "4UdJXVKmKAukXTYXaZU2hp",
+                "name": "BIG BOY MAYBACH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4UdJXVKmKAukXTYXaZU2hp"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "54alTuwBmFcETv9XTvlPka",
@@ -70246,9 +71744,54 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273aa21e7f8dc3ed867c6f617d3",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/54alTuwBmFcETv9XTvlPka",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / LASS MICH: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "54alTuwBmFcETv9XTvlPka",
+            "name": "LASS MICH",
+            "release_date": "2024-05-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "721tVsXwxU1C96H1BQM5P6",
+                "name": "PaulK"
+              },
+              {
+                "id": "0TYQ05lXLfIhBrlAvId3sX",
+                "name": "TRIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aa21e7f8dc3ed867c6f617d3",
+            "label": "Four Music/TEENAGER FOREVER",
+            "spotify_url": "https://open.spotify.com/album/54alTuwBmFcETv9XTvlPka",
+            "tracks": [
+              {
+                "id": "73ZyemC3lmQqihd64IPDgt",
+                "name": "LASS MICH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "721tVsXwxU1C96H1BQM5P6",
+                    "name": "PaulK"
+                  },
+                  {
+                    "id": "0TYQ05lXLfIhBrlAvId3sX",
+                    "name": "TRIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/73ZyemC3lmQqihd64IPDgt"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3q0D6xff7bLYN4HWfqwpxi",
@@ -70271,9 +71814,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27373e3fd74566613188758ee63",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3q0D6xff7bLYN4HWfqwpxi",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Toast 🍸: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3q0D6xff7bLYN4HWfqwpxi",
+            "name": "Toast 🍸",
+            "release_date": "2024-05-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6rqlONGmPuP2wJVSfliLBI",
+                "name": "Peter Fox"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27373e3fd74566613188758ee63",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/3q0D6xff7bLYN4HWfqwpxi",
+            "tracks": [
+              {
+                "id": "3qIAER5BgecbZHfZmj7RBq",
+                "name": "Toast 🍸",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6rqlONGmPuP2wJVSfliLBI",
+                    "name": "Peter Fox"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3qIAER5BgecbZHfZmj7RBq"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2gwcLxt9EWRoFltgOeK4m5",
@@ -70292,9 +71872,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27368fbd2a84cbfa72ab8dd9d62",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2gwcLxt9EWRoFltgOeK4m5",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PRETTY LIL SHAWTY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2gwcLxt9EWRoFltgOeK4m5",
+            "name": "PRETTY LIL SHAWTY",
+            "release_date": "2024-04-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27368fbd2a84cbfa72ab8dd9d62",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/2gwcLxt9EWRoFltgOeK4m5",
+            "tracks": [
+              {
+                "id": "6Is9gynDxpWAxDwC1AokLy",
+                "name": "PRETTY LIL SHAWTY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Is9gynDxpWAxDwC1AokLy"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2dCWaZMqXEfYxhTPakyJxb",
@@ -70317,9 +71926,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2735f8b4df12e882d4a6c96e57a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2dCWaZMqXEfYxhTPakyJxb",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PENNY: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2dCWaZMqXEfYxhTPakyJxb",
+            "name": "PENNY",
+            "release_date": "2024-03-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "5gs4Sm2WQUkcGeikMcVHbh",
+                "name": "Hamza"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735f8b4df12e882d4a6c96e57a",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/2dCWaZMqXEfYxhTPakyJxb",
+            "tracks": [
+              {
+                "id": "1VKMKD8wUSJMljezV7NjsO",
+                "name": "PENNY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "5gs4Sm2WQUkcGeikMcVHbh",
+                    "name": "Hamza"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VKMKD8wUSJMljezV7NjsO"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2IcOiv7iBqo6P5nL8qtLHu",
@@ -70338,9 +71984,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273cba3ee21b94fbd56e8c2864e",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2IcOiv7iBqo6P5nL8qtLHu",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / IN & OUT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2IcOiv7iBqo6P5nL8qtLHu",
+            "name": "IN & OUT",
+            "release_date": "2024-01-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cba3ee21b94fbd56e8c2864e",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/2IcOiv7iBqo6P5nL8qtLHu",
+            "tracks": [
+              {
+                "id": "1VgoFzUT9iofLfn3rHOI3z",
+                "name": "IN & OUT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VgoFzUT9iofLfn3rHOI3z"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3gCZs2xQkWSTnNfWCdydgR",
@@ -70363,9 +72038,58 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a137e97900bec8956892e408",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3gCZs2xQkWSTnNfWCdydgR",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / SHOOT (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3gCZs2xQkWSTnNfWCdydgR",
+            "name": "SHOOT (DJ JEEZY REMIX)",
+            "release_date": "2023-11-03",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                "name": "DJ JEEZY"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a137e97900bec8956892e408",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/3gCZs2xQkWSTnNfWCdydgR",
+            "tracks": [
+              {
+                "id": "44zP9jNhUg3KlKhjlGUQV8",
+                "name": "SHOOT - DJ JEEZY REMIX",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                    "name": "DJ JEEZY"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/44zP9jNhUg3KlKhjlGUQV8"
+              },
+              {
+                "id": "51SnZuMJYJKUWpFMLEdK9N",
+                "name": "SHOOT",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/51SnZuMJYJKUWpFMLEdK9N"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7iOXBL51ctIv8T942DpCkD",
@@ -70384,9 +72108,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27398615bfe6c283d94fe9b995c",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7iOXBL51ctIv8T942DpCkD",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / WE THE HOTTEST IN HERE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7iOXBL51ctIv8T942DpCkD",
+            "name": "WE THE HOTTEST IN HERE",
+            "release_date": "2023-10-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27398615bfe6c283d94fe9b995c",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/7iOXBL51ctIv8T942DpCkD",
+            "tracks": [
+              {
+                "id": "0N9RX5PKyLlOKklH5bYtNH",
+                "name": "WE THE HOTTEST IN HERE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0N9RX5PKyLlOKklH5bYtNH"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6gdbVpfbiKncFzJY6M6EqV",
@@ -70405,9 +72158,62 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273cc9856e61da32a6aa8c5b0e4",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6gdbVpfbiKncFzJY6M6EqV",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / NUR DAMIT DU WEISST: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6gdbVpfbiKncFzJY6M6EqV",
+            "name": "NUR DAMIT DU WEISST",
+            "release_date": "2023-10-20",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cc9856e61da32a6aa8c5b0e4",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/6gdbVpfbiKncFzJY6M6EqV",
+            "tracks": [
+              {
+                "id": "0qo8YDKpPXlUQqp0vesiln",
+                "name": "14 PASSENGER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0qo8YDKpPXlUQqp0vesiln"
+              },
+              {
+                "id": "5ubmSKu7he4u4dLW9eoLSt",
+                "name": "NUR DAMIT DU WEISST",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ubmSKu7he4u4dLW9eoLSt"
+              },
+              {
+                "id": "55DX9YxVE5u4qUhdQWAwy2",
+                "name": "U CAN'T C ME",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/55DX9YxVE5u4qUhdQWAwy2"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1CtEOyob5EJTJN4HjLNFne",
@@ -70434,9 +72240,54 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2736956fb857d4c00c92fdfb48f",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1CtEOyob5EJTJN4HjLNFne",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / TRACKIES: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1CtEOyob5EJTJN4HjLNFne",
+            "name": "TRACKIES",
+            "release_date": "2023-08-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                "name": "6PM RECORDS"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "5K8xEsO2oPspkkkdpTBQWo",
+                "name": "Stickle"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736956fb857d4c00c92fdfb48f",
+            "label": "Four Music/6PM RECORDS",
+            "spotify_url": "https://open.spotify.com/album/1CtEOyob5EJTJN4HjLNFne",
+            "tracks": [
+              {
+                "id": "7H3DGTl4bKZAwxyhE5AflC",
+                "name": "TRACKIES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3PeXrPTDFpmBfdfBR8nDAj",
+                    "name": "6PM RECORDS"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "5K8xEsO2oPspkkkdpTBQWo",
+                    "name": "Stickle"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7H3DGTl4bKZAwxyhE5AflC"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7yF3OR77ruLLiikGzvKvdU",
@@ -70459,9 +72310,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273a16b2b93c99204b899d8ab0b",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7yF3OR77ruLLiikGzvKvdU",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Right now: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7yF3OR77ruLLiikGzvKvdU",
+            "name": "Right now",
+            "release_date": "2023-05-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "697ZbUKLJSEWWhtayAGxBY",
+                "name": "Faroon"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a16b2b93c99204b899d8ab0b",
+            "label": "XY Records",
+            "spotify_url": "https://open.spotify.com/album/7yF3OR77ruLLiikGzvKvdU",
+            "tracks": [
+              {
+                "id": "1rQzDPB7D3CTlqLyerPDhn",
+                "name": "Right now",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1rQzDPB7D3CTlqLyerPDhn"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5toHkr2eL5jOjJ6GuOQTET",
@@ -70751,7 +72639,8 @@
               "cachedAt": 1798116476713
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5RHvUR02b3rJ6ooIrxApLv",
@@ -70774,9 +72663,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2736db6f7fedb0fe62dbf0e8f61",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5RHvUR02b3rJ6ooIrxApLv",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / BABY DU WEISST: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5RHvUR02b3rJ6ooIrxApLv",
+            "name": "BABY DU WEISST",
+            "release_date": "2023-05-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "76dRoxKtDwYkgCQePok9cU",
+                "name": "Miksu / Macloud"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736db6f7fedb0fe62dbf0e8f61",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/5RHvUR02b3rJ6ooIrxApLv",
+            "tracks": [
+              {
+                "id": "1tUSndwRdraMR7eTXQdAll",
+                "name": "BABY DU WEISST",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1tUSndwRdraMR7eTXQdAll"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4vyLq81eCLym8QJtOrtTVP",
@@ -70799,9 +72725,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27325f60189cbc3ad7e8b8861f3",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4vyLq81eCLym8QJtOrtTVP",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / EXPENSIVE SHIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4vyLq81eCLym8QJtOrtTVP",
+            "name": "EXPENSIVE SHIT",
+            "release_date": "2023-05-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27325f60189cbc3ad7e8b8861f3",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/4vyLq81eCLym8QJtOrtTVP",
+            "tracks": [
+              {
+                "id": "3FseW47ADDF2DHwad8VvZl",
+                "name": "EXPENSIVE SHIT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3FseW47ADDF2DHwad8VvZl"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798369375252
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5a7ajqlss9mu0BMrkWOBRC",
@@ -70828,9 +72796,54 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2739753aa6f337f9fdd03fa9a39",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5a7ajqlss9mu0BMrkWOBRC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / BETTER DAYZ (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5a7ajqlss9mu0BMrkWOBRC",
+            "name": "BETTER DAYZ (feat. reezy)",
+            "release_date": "2023-04-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3drqpTL4sQOckmAfF9i1wg",
+                "name": "Summer Cem"
+              },
+              {
+                "id": "6QJo3m62pMHNWqSwgwt2qz",
+                "name": "Geenaro & Ghana Beats"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739753aa6f337f9fdd03fa9a39",
+            "label": "Banger Musik/WM Germany",
+            "spotify_url": "https://open.spotify.com/album/5a7ajqlss9mu0BMrkWOBRC",
+            "tracks": [
+              {
+                "id": "0qCa741ey8PttRgz14D5IG",
+                "name": "BETTER DAYZ (feat. reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  },
+                  {
+                    "id": "6QJo3m62pMHNWqSwgwt2qz",
+                    "name": "Geenaro & Ghana Beats"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0qCa741ey8PttRgz14D5IG"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "41yj6vtmDMGb3MBan4Kdjm",
@@ -70908,7 +72921,8 @@
               "cachedAt": 1798148635276
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4zFoohHusRIEUKY6f3OimL",
@@ -70927,9 +72941,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273293396ad644e8fd5ebea6b3a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4zFoohHusRIEUKY6f3OimL",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / SHOOT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4zFoohHusRIEUKY6f3OimL",
+            "name": "SHOOT",
+            "release_date": "2023-03-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273293396ad644e8fd5ebea6b3a",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/4zFoohHusRIEUKY6f3OimL",
+            "tracks": [
+              {
+                "id": "1rDfZwXzeotPuDtBJotaK1",
+                "name": "SHOOT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1rDfZwXzeotPuDtBJotaK1"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3Jo397Nn0C3e4jtDDyFire",
@@ -70948,9 +72991,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273baa46d52d6510e6c5b97b7c3",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3Jo397Nn0C3e4jtDDyFire",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / DOCTOR: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3Jo397Nn0C3e4jtDDyFire",
+            "name": "DOCTOR",
+            "release_date": "2023-02-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273baa46d52d6510e6c5b97b7c3",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/3Jo397Nn0C3e4jtDDyFire",
+            "tracks": [
+              {
+                "id": "3giuo1sDdkKHIPJbsvLQhS",
+                "name": "DOCTOR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3giuo1sDdkKHIPJbsvLQhS"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0rE1mS53R8ACLjHbeQKCNl",
@@ -70969,9 +73041,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273b8b602cc22f1e7f91946640a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0rE1mS53R8ACLjHbeQKCNl",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PLAYA'S CIRCLE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0rE1mS53R8ACLjHbeQKCNl",
+            "name": "PLAYA'S CIRCLE",
+            "release_date": "2023-01-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b8b602cc22f1e7f91946640a",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/0rE1mS53R8ACLjHbeQKCNl",
+            "tracks": [
+              {
+                "id": "4t2xvZq61Ww2hpdvP1JoRw",
+                "name": "PLAYA'S CIRCLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4t2xvZq61Ww2hpdvP1JoRw"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1JmOPy1AJAXUngbYeScjBS",
@@ -70990,9 +73091,55 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273c5cd13707d892d42729bf66e",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1JmOPy1AJAXUngbYeScjBS",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / MOODSWINGS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1JmOPy1AJAXUngbYeScjBS",
+            "name": "MOODSWINGS",
+            "release_date": "2022-11-07",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c5cd13707d892d42729bf66e",
+            "label": "Four Music/TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/1JmOPy1AJAXUngbYeScjBS",
+            "tracks": [
+              {
+                "id": "5YggHRpRez0Qvcd4zIhdAt",
+                "name": "MOODSWINGS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5YggHRpRez0Qvcd4zIhdAt"
+              },
+              {
+                "id": "5tEDdehvXj8JSUGMpfVQCN",
+                "name": "MOODSWINGS - Acoustic",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5tEDdehvXj8JSUGMpfVQCN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111171
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6rE5errMqargWX71B3yYwU",
@@ -71015,9 +73162,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27364e4382c223c1e88a81e2857",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6rE5errMqargWX71B3yYwU",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / UBER (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6rE5errMqargWX71B3yYwU",
+            "name": "UBER (feat. reezy)",
+            "release_date": "2022-10-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2NJWI8byqTSqDaJRnqJY2z",
+                "name": "KALIM"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27364e4382c223c1e88a81e2857",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6rE5errMqargWX71B3yYwU",
+            "tracks": [
+              {
+                "id": "1kkMqXh3utANcRM3PTgM6n",
+                "name": "UBER (feat. reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1kkMqXh3utANcRM3PTgM6n"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235089072
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7xeb7QPpnCoNiJd6wW4K6m",
@@ -71040,9 +73229,63 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738d0258d04f3075e4c48989fd",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7xeb7QPpnCoNiJd6wW4K6m",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / ITACHI FLOW (DJ JEEZY REMIX): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7xeb7QPpnCoNiJd6wW4K6m",
+            "name": "ITACHI FLOW (DJ JEEZY REMIX)",
+            "release_date": "2022-08-19",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                "name": "DJ JEEZY"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738d0258d04f3075e4c48989fd",
+            "label": "Four Music/Two Sides",
+            "spotify_url": "https://open.spotify.com/album/7xeb7QPpnCoNiJd6wW4K6m",
+            "tracks": [
+              {
+                "id": "64GmNgEn8zdHHpDMZfjjkE",
+                "name": "ITACHI FLOW - DJ JEEZY REMIX",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                    "name": "DJ JEEZY"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/64GmNgEn8zdHHpDMZfjjkE"
+              },
+              {
+                "id": "1XpbsPHSAMsHkncnrKRNkU",
+                "name": "ITACHI FLOW",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1XpbsPHSAMsHkncnrKRNkU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111137
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7LvbY0nXDKaLh67P2AXV0B",
@@ -71065,9 +73308,67 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733585812b61d6af2530267138",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7LvbY0nXDKaLh67P2AXV0B",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / 2step (feat. reezy): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7LvbY0nXDKaLh67P2AXV0B",
+            "name": "2step (feat. reezy)",
+            "release_date": "2022-05-18",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6eUKZXaKkcviH0Ku9w2n3V",
+                "name": "Ed Sheeran"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733585812b61d6af2530267138",
+            "label": "Atlantic Records UK",
+            "spotify_url": "https://open.spotify.com/album/7LvbY0nXDKaLh67P2AXV0B",
+            "tracks": [
+              {
+                "id": "0V2vGkDeByL2FU5f9jw80X",
+                "name": "2step (feat. reezy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6eUKZXaKkcviH0Ku9w2n3V",
+                    "name": "Ed Sheeran"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0V2vGkDeByL2FU5f9jw80X"
+              },
+              {
+                "id": "2bNKTCALr10Mfb2m6s6CxA",
+                "name": "2step (feat. Lil Baby)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6eUKZXaKkcviH0Ku9w2n3V",
+                    "name": "Ed Sheeran"
+                  },
+                  {
+                    "id": "5f7VJjfbwm532GiveGC0ZK",
+                    "name": "Lil Baby"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2bNKTCALr10Mfb2m6s6CxA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111216
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4eBkCsDx9j3H9qW9KvRpMP",
@@ -71090,9 +73391,55 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273897bf0ed644a170ae0dd213d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4eBkCsDx9j3H9qW9KvRpMP",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Paris (feat. Luciano): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4eBkCsDx9j3H9qW9KvRpMP",
+            "name": "Paris (feat. Luciano)",
+            "release_date": "2022-05-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273897bf0ed644a170ae0dd213d",
+            "label": "GOLD LEAGUE/OG Scrpngang GmbH",
+            "spotify_url": "https://open.spotify.com/album/4eBkCsDx9j3H9qW9KvRpMP",
+            "tracks": [
+              {
+                "id": "7Ko0FpSIcrmrRwgeWTPQId",
+                "name": "Paris (feat. Luciano)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Ko0FpSIcrmrRwgeWTPQId"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111168
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0VEuh3ku5EpMHrMYuGTSTR",
@@ -71302,7 +73649,8 @@
               "cachedAt": 1798116477382
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3Q4UvtMtBQV2vlxP7yS0Tz",
@@ -71321,9 +73669,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273826637c34877561d96fadca5",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3Q4UvtMtBQV2vlxP7yS0Tz",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / ITACHI FLOW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3Q4UvtMtBQV2vlxP7yS0Tz",
+            "name": "ITACHI FLOW",
+            "release_date": "2022-02-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273826637c34877561d96fadca5",
+            "label": "Four Music/Two Sides",
+            "spotify_url": "https://open.spotify.com/album/3Q4UvtMtBQV2vlxP7yS0Tz",
+            "tracks": [
+              {
+                "id": "3i3sRJPLEozRXHIndA5VJU",
+                "name": "ITACHI FLOW",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3i3sRJPLEozRXHIndA5VJU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111724
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7rIaWEhgDe2UgpWb5sqir0",
@@ -71342,9 +73724,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27348c00759cb861edc244ba01a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7rIaWEhgDe2UgpWb5sqir0",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / LOYALTY OVER LOVE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7rIaWEhgDe2UgpWb5sqir0",
+            "name": "LOYALTY OVER LOVE",
+            "release_date": "2022-01-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27348c00759cb861edc244ba01a",
+            "label": "Four Music/Two Sides",
+            "spotify_url": "https://open.spotify.com/album/7rIaWEhgDe2UgpWb5sqir0",
+            "tracks": [
+              {
+                "id": "0iW7kcRCbGZrgHeCENon1x",
+                "name": "LOYALTY OVER LOVE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0iW7kcRCbGZrgHeCENon1x"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111818
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4UBMo8t7J8O6W0z7OwMge3",
@@ -71371,9 +73787,63 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2739bceb491930bc9af90a97e55",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4UBMo8t7J8O6W0z7OwMge3",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / DOLLARS & ISYANS (feat. Scorpion Gang): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4UBMo8t7J8O6W0z7OwMge3",
+            "name": "DOLLARS & ISYANS (feat. Scorpion Gang)",
+            "release_date": "2021-10-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              },
+              {
+                "id": "3drqpTL4sQOckmAfF9i1wg",
+                "name": "Summer Cem"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739bceb491930bc9af90a97e55",
+            "label": "GOLD LEAGUE/OG Scrpngang GmbH",
+            "spotify_url": "https://open.spotify.com/album/4UBMo8t7J8O6W0z7OwMge3",
+            "tracks": [
+              {
+                "id": "5xAqJEcl0Vdj69ePIvVAgW",
+                "name": "DOLLARS & ISYANS (feat. Scorpion Gang)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "4CD6drviDJ8wccEAZuc9y4",
+                    "name": "Scorpion Gang"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5xAqJEcl0Vdj69ePIvVAgW"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235111735
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1O89zYUjoMc9QkMB9zSM4F",
@@ -71396,9 +73866,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273aea1c7f3cea63c2f8be1d192",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1O89zYUjoMc9QkMB9zSM4F",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / NOCH EINMAL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1O89zYUjoMc9QkMB9zSM4F",
+            "name": "NOCH EINMAL",
+            "release_date": "2021-08-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "76dRoxKtDwYkgCQePok9cU",
+                "name": "Miksu / Macloud"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aea1c7f3cea63c2f8be1d192",
+            "label": "Four Music/Two Sides",
+            "spotify_url": "https://open.spotify.com/album/1O89zYUjoMc9QkMB9zSM4F",
+            "tracks": [
+              {
+                "id": "1rYai69NxMrwxFwzAbd7Pd",
+                "name": "NOCH EINMAL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1rYai69NxMrwxFwzAbd7Pd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235112323
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4knToCIyYnC7INdbKTQyXc",
@@ -71417,9 +73929,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2730423a24e1af79342f9bbd498",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4knToCIyYnC7INdbKTQyXc",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / MANCHESTER: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4knToCIyYnC7INdbKTQyXc",
+            "name": "MANCHESTER",
+            "release_date": "2021-04-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730423a24e1af79342f9bbd498",
+            "label": "Four Music/Two Sides",
+            "spotify_url": "https://open.spotify.com/album/4knToCIyYnC7INdbKTQyXc",
+            "tracks": [
+              {
+                "id": "1e2dv35yQh0yNKyZ6Nmw4h",
+                "name": "MANCHESTER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1e2dv35yQh0yNKyZ6Nmw4h"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235112466
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2AtcHI6I8mItVHdkGxUpzC",
@@ -71442,9 +73988,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273dcb4a3d9f21f87956250bb5a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2AtcHI6I8mItVHdkGxUpzC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Trap Billie Jean: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2AtcHI6I8mItVHdkGxUpzC",
+            "name": "Trap Billie Jean",
+            "release_date": "2021-02-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "697ZbUKLJSEWWhtayAGxBY",
+                "name": "Faroon"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dcb4a3d9f21f87956250bb5a",
+            "label": "XY Records",
+            "spotify_url": "https://open.spotify.com/album/2AtcHI6I8mItVHdkGxUpzC",
+            "tracks": [
+              {
+                "id": "17wCa0JGwVkta0D4YI3n9d",
+                "name": "Trap Billie Jean",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17wCa0JGwVkta0D4YI3n9d"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235112347
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3yVqQzmYx6QoaZac1rjJgL",
@@ -71467,9 +74055,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273b5acfda6d99268fcf75a70c8",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3yVqQzmYx6QoaZac1rjJgL",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / TRANCE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3yVqQzmYx6QoaZac1rjJgL",
+            "name": "TRANCE",
+            "release_date": "2020-11-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b5acfda6d99268fcf75a70c8",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/3yVqQzmYx6QoaZac1rjJgL",
+            "tracks": [
+              {
+                "id": "4ImCq9zxImWzZijKlMyppJ",
+                "name": "TRANCE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ImCq9zxImWzZijKlMyppJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235113046
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "25Jy349Z28BwGSpASY0rwC",
@@ -71492,9 +74122,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733e8eb704412529b44ab51c86",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/25Jy349Z28BwGSpASY0rwC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Overnight: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "25Jy349Z28BwGSpASY0rwC",
+            "name": "Overnight",
+            "release_date": "2020-10-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2gtmbs0Uas9TBSMqkA4zjE",
+                "name": "Data Luv"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733e8eb704412529b44ab51c86",
+            "label": "Stay High",
+            "spotify_url": "https://open.spotify.com/album/25Jy349Z28BwGSpASY0rwC",
+            "tracks": [
+              {
+                "id": "0QllnnT7bYTYTI1lwINFM3",
+                "name": "Overnight",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2gtmbs0Uas9TBSMqkA4zjE",
+                    "name": "Data Luv"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0QllnnT7bYTYTI1lwINFM3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235112954
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3uxhPQw6gcLX2HnvvKnEDv",
@@ -71708,7 +74380,8 @@
               "cachedAt": 1798116477347
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5lFYrEJiNHgmkIXnkb9R5q",
@@ -71731,9 +74404,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2734dcb572cab2c9e54c594955f",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5lFYrEJiNHgmkIXnkb9R5q",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / BAD: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5lFYrEJiNHgmkIXnkb9R5q",
+            "name": "BAD",
+            "release_date": "2020-09-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "3CJKkU0XuElRT1z8rEtIYg",
+                "name": "Luciano"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734dcb572cab2c9e54c594955f",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/5lFYrEJiNHgmkIXnkb9R5q",
+            "tracks": [
+              {
+                "id": "56mXjNLDvA3HN2ATNLgiGk",
+                "name": "BAD",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56mXjNLDvA3HN2ATNLgiGk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235113513
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6ZsKgtfnTjMANi6fB0ceIq",
@@ -71752,9 +74467,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2736367bee4984e7503d6d4cede",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6ZsKgtfnTjMANi6fB0ceIq",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / CHROME HEARTS: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6ZsKgtfnTjMANi6fB0ceIq",
+            "name": "CHROME HEARTS",
+            "release_date": "2020-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736367bee4984e7503d6d4cede",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/6ZsKgtfnTjMANi6fB0ceIq",
+            "tracks": [
+              {
+                "id": "2HRoorQkhGZn6GSjEjubu5",
+                "name": "CHROME HEARTS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2HRoorQkhGZn6GSjEjubu5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235113562
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2kEsvad9dq9ACRlv41LhOG",
@@ -71777,9 +74526,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273cca3d402437258adcacf0437",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2kEsvad9dq9ACRlv41LhOG",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Details: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2kEsvad9dq9ACRlv41LhOG",
+            "name": "Details",
+            "release_date": "2020-08-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3pjq2pDV9RR6VY55wBjVnp",
+                "name": "Dardan"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cca3d402437258adcacf0437",
+            "label": "Hypnotize Entertainment",
+            "spotify_url": "https://open.spotify.com/album/2kEsvad9dq9ACRlv41LhOG",
+            "tracks": [
+              {
+                "id": "08yf4NUfZnOJUZ309NemMm",
+                "name": "Details",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/08yf4NUfZnOJUZ309NemMm"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235113492
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "54UuaOUWi0HLSvqbRYxxWl",
@@ -71802,9 +74593,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2737857c64c8032ed220443782c",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/54UuaOUWi0HLSvqbRYxxWl",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / M4A1: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "54UuaOUWi0HLSvqbRYxxWl",
+            "name": "M4A1",
+            "release_date": "2020-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2gSIgsQWEHbWvOiFvhvx3g",
+                "name": "OMG"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737857c64c8032ed220443782c",
+            "label": "OMG",
+            "spotify_url": "https://open.spotify.com/album/54UuaOUWi0HLSvqbRYxxWl",
+            "tracks": [
+              {
+                "id": "4Tbh3E5KvLJlIx6mAgTBKP",
+                "name": "M4A1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2gSIgsQWEHbWvOiFvhvx3g",
+                    "name": "OMG"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Tbh3E5KvLJlIx6mAgTBKP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235114124
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4lFgJJVND3DYX13YEtJNPR",
@@ -71827,9 +74660,51 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273fad9f581bc0bd003602515ca",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4lFgJJVND3DYX13YEtJNPR",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / SANDMANN: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4lFgJJVND3DYX13YEtJNPR",
+            "name": "SANDMANN",
+            "release_date": "2020-05-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "13bDjug9N0pyv3ZUINjkDV",
+                "name": "Bausa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fad9f581bc0bd003602515ca",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/4lFgJJVND3DYX13YEtJNPR",
+            "tracks": [
+              {
+                "id": "5UDK6yzqiW4kJU3YQauYR5",
+                "name": "SANDMANN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5UDK6yzqiW4kJU3YQauYR5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235114267
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3nk9siJYbwoo60Ci1H5vo3",
@@ -71848,9 +74723,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2734861205417e5f006ea23ad84",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3nk9siJYbwoo60Ci1H5vo3",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / EXCEL: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3nk9siJYbwoo60Ci1H5vo3",
+            "name": "EXCEL",
+            "release_date": "2020-05-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734861205417e5f006ea23ad84",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/3nk9siJYbwoo60Ci1H5vo3",
+            "tracks": [
+              {
+                "id": "3wDY34Vq5mOfTA9PPPvS0B",
+                "name": "EXCEL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3wDY34Vq5mOfTA9PPPvS0B"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235114062
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "5VPA3C506wVcgmUHSvzlMN",
@@ -71869,9 +74778,55 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733321c96c7dc092662dbf7f70",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5VPA3C506wVcgmUHSvzlMN",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / QUENTIN QUARANTINO: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "5VPA3C506wVcgmUHSvzlMN",
+            "name": "QUENTIN QUARANTINO",
+            "release_date": "2020-04-22",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733321c96c7dc092662dbf7f70",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/5VPA3C506wVcgmUHSvzlMN",
+            "tracks": [
+              {
+                "id": "0OcAdj3oq7t7UuhaBwWmfx",
+                "name": "CHAMPAGNE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0OcAdj3oq7t7UuhaBwWmfx"
+              },
+              {
+                "id": "56AQBG3yYtkAz7wVJs7R0I",
+                "name": "GRAPE JUICE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56AQBG3yYtkAz7wVJs7R0I"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235114841
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "01AhIY68Np21fyaam9Nei5",
@@ -71890,9 +74845,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2731ea94cabb5ea9152983c4802",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/01AhIY68Np21fyaam9Nei5",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / MY LITTLE SUNSHINE: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "01AhIY68Np21fyaam9Nei5",
+            "name": "MY LITTLE SUNSHINE",
+            "release_date": "2020-01-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731ea94cabb5ea9152983c4802",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/01AhIY68Np21fyaam9Nei5",
+            "tracks": [
+              {
+                "id": "1VGwS7LKepee1bPPom5Qan",
+                "name": "MY LITTLE SUNSHINE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1VGwS7LKepee1bPPom5Qan"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235114810
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6bnioLwx2iB2HP2wSvg4BC",
@@ -71911,9 +74900,47 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273d46fd02141f17e3e36da96ca",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6bnioLwx2iB2HP2wSvg4BC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PHANTOM (feat. Summer Cem): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6bnioLwx2iB2HP2wSvg4BC",
+            "name": "PHANTOM (feat. Summer Cem)",
+            "release_date": "2019-10-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d46fd02141f17e3e36da96ca",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/6bnioLwx2iB2HP2wSvg4BC",
+            "tracks": [
+              {
+                "id": "1s0nANz8q6gEZOms034GbU",
+                "name": "PHANTOM (feat. Summer Cem)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1s0nANz8q6gEZOms034GbU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235114835
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3vTWydH1xlZS2kXfPlO9JN",
@@ -71932,9 +74959,43 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2732072cd49220ca7341da32c7b",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3vTWydH1xlZS2kXfPlO9JN",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / 100k: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "3vTWydH1xlZS2kXfPlO9JN",
+            "name": "100k",
+            "release_date": "2019-06-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732072cd49220ca7341da32c7b",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/3vTWydH1xlZS2kXfPlO9JN",
+            "tracks": [
+              {
+                "id": "0vDrw6JqxqIaXfbZKTQy74",
+                "name": "100k",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0vDrw6JqxqIaXfbZKTQy74"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235115377
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "3hDYac5U72o7ZyFeBq490h",
@@ -72148,7 +75209,8 @@
               "cachedAt": 1798116477334
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7Ji0lp2xlTt7D9pVwBkaKu",
@@ -72167,9 +75229,47 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2733b1d86ed13a2ed74d19f194d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7Ji0lp2xlTt7D9pVwBkaKu",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PARANOIA2 (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7Ji0lp2xlTt7D9pVwBkaKu",
+            "name": "PARANOIA2 (feat. Bausa)",
+            "release_date": "2019-02-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733b1d86ed13a2ed74d19f194d",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/7Ji0lp2xlTt7D9pVwBkaKu",
+            "tracks": [
+              {
+                "id": "1UHeAx4uLuN9adiAOoxDPn",
+                "name": "PARANOIA2 (feat. Bausa)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1UHeAx4uLuN9adiAOoxDPn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798235115468
+            }
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1qzngihMunU0NxU7Qz9UZm",
@@ -72188,9 +75288,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273636dc281f5c2c8c834c55c00",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1qzngihMunU0NxU7Qz9UZm",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / GEFÜHL FÜR DIE ZEIT: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1qzngihMunU0NxU7Qz9UZm",
+            "name": "GEFÜHL FÜR DIE ZEIT",
+            "release_date": "2019-01-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273636dc281f5c2c8c834c55c00",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/1qzngihMunU0NxU7Qz9UZm",
+            "tracks": [
+              {
+                "id": "1WYsWhrZX1D3vYqp3QNGGT",
+                "name": "GEFÜHL FÜR DIE ZEIT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1WYsWhrZX1D3vYqp3QNGGT"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "03jdlJNqAqrwf8UWz4lmu7",
@@ -72209,9 +75338,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273034213f52e8be99227ceee62",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/03jdlJNqAqrwf8UWz4lmu7",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / PMW: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "03jdlJNqAqrwf8UWz4lmu7",
+            "name": "PMW",
+            "release_date": "2018-12-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273034213f52e8be99227ceee62",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/03jdlJNqAqrwf8UWz4lmu7",
+            "tracks": [
+              {
+                "id": "2fdxcuWOPz1IlzsBfkFfOW",
+                "name": "PMW",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2fdxcuWOPz1IlzsBfkFfOW"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6ApnTGvX6HrkszeyX6X7Da",
@@ -72230,9 +75388,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273ad80b97a6a5e2a4c52b90dd7",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6ApnTGvX6HrkszeyX6X7Da",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / FRANKFURT CITY BLUES: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6ApnTGvX6HrkszeyX6X7Da",
+            "name": "FRANKFURT CITY BLUES",
+            "release_date": "2018-11-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ad80b97a6a5e2a4c52b90dd7",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/6ApnTGvX6HrkszeyX6X7Da",
+            "tracks": [
+              {
+                "id": "4NqBVNdtVQAOHEGnCocQuN",
+                "name": "FRANKFURT CITY BLUES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4NqBVNdtVQAOHEGnCocQuN"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "37yQGZtPyAzPrPKQx2W2u9",
@@ -72255,9 +75442,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27349d6aef8b8ada4447da5bec2",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/37yQGZtPyAzPrPKQx2W2u9",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Chilln (Alles Gold Session): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "37yQGZtPyAzPrPKQx2W2u9",
+            "name": "Chilln (Alles Gold Session)",
+            "release_date": "2018-10-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6htMzIeVHLO2pKFENGWq5p",
+                "name": "Rola"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27349d6aef8b8ada4447da5bec2",
+            "label": "Columbia Local",
+            "spotify_url": "https://open.spotify.com/album/37yQGZtPyAzPrPKQx2W2u9",
+            "tracks": [
+              {
+                "id": "17lGQSaZKzTf5qinMpipup",
+                "name": "Chilln - Alles Gold Session",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6htMzIeVHLO2pKFENGWq5p",
+                    "name": "Rola"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17lGQSaZKzTf5qinMpipup"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0A5yIPRbIVICdo1YfZ5V00",
@@ -72284,9 +75508,50 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273cec6bff34beb9b5806490dcf",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0A5yIPRbIVICdo1YfZ5V00",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Chilln: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "0A5yIPRbIVICdo1YfZ5V00",
+            "name": "Chilln",
+            "release_date": "2018-09-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6htMzIeVHLO2pKFENGWq5p",
+                "name": "Rola"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "4Uv8NLf2mhncUI2CTkadHb",
+                "name": "Rola x reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cec6bff34beb9b5806490dcf",
+            "label": "Columbia Local",
+            "spotify_url": "https://open.spotify.com/album/0A5yIPRbIVICdo1YfZ5V00",
+            "tracks": [
+              {
+                "id": "6c3sqzNjsPu6Y5w6tV9XQi",
+                "name": "Chilln",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6htMzIeVHLO2pKFENGWq5p",
+                    "name": "Rola"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6c3sqzNjsPu6Y5w6tV9XQi"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7F9YMd2T005VpmhOTvrQx8",
@@ -72309,9 +75574,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273688d0df75d53e57c9f3fdf17",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7F9YMd2T005VpmhOTvrQx8",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / vibe: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7F9YMd2T005VpmhOTvrQx8",
+            "name": "vibe",
+            "release_date": "2018-06-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "0LO0TMeNpSpHtpddtiliRm",
+                "name": "Minhtendo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273688d0df75d53e57c9f3fdf17",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/7F9YMd2T005VpmhOTvrQx8",
+            "tracks": [
+              {
+                "id": "6Sq4x6qENtkGI92oDmJ86J",
+                "name": "vibe",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "0LO0TMeNpSpHtpddtiliRm",
+                    "name": "Minhtendo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Sq4x6qENtkGI92oDmJ86J"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6UNEBU6Oyw9UQOjjfo47yR",
@@ -72473,7 +75775,8 @@
               "cachedAt": 1798116477893
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "2vR0teavYQN0tI2dsB4e85",
@@ -72492,9 +75795,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273999f87e86b6cee49ee08e804",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2vR0teavYQN0tI2dsB4e85",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / poptarts 1982: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2vR0teavYQN0tI2dsB4e85",
+            "name": "poptarts 1982",
+            "release_date": "2018-03-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273999f87e86b6cee49ee08e804",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/2vR0teavYQN0tI2dsB4e85",
+            "tracks": [
+              {
+                "id": "2vANMWFkoD4cczHY1kBcig",
+                "name": "poptarts 1982",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2vANMWFkoD4cczHY1kBcig"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "63tc3SSkBDOPG54hiHHCzR",
@@ -72513,9 +75845,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2731f1fdadc2e477d62b590262d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/63tc3SSkBDOPG54hiHHCzR",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / testament 1995: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "63tc3SSkBDOPG54hiHHCzR",
+            "name": "testament 1995",
+            "release_date": "2018-03-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731f1fdadc2e477d62b590262d",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/63tc3SSkBDOPG54hiHHCzR",
+            "tracks": [
+              {
+                "id": "2i7vtWwkuI16cu62U668B6",
+                "name": "testament 1995",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2i7vtWwkuI16cu62U668B6"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "0huFvkNBBHgyPMKnni7UT7",
@@ -72689,7 +76050,8 @@
               "cachedAt": 1798116477921
             }
           },
-          "tracklistStatus": "complete"
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6XFMMPrgVmoVzd24C791on",
@@ -72708,9 +76070,42 @@
           "image": "https://i.scdn.co/image/ab67616d0000b2738d36207409629234e7921169",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6XFMMPrgVmoVzd24C791on",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / osaft (feat. Bausa): HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6XFMMPrgVmoVzd24C791on",
+            "name": "osaft (feat. Bausa)",
+            "release_date": "2018-02-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738d36207409629234e7921169",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/6XFMMPrgVmoVzd24C791on",
+            "tracks": [
+              {
+                "id": "2xMf0g4abBoxbCoca5z941",
+                "name": "osaft (feat. Bausa)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2xMf0g4abBoxbCoca5z941"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "6hwEvfo7RBlFvzzFLTvyVw",
@@ -72729,9 +76124,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27322c5bed8a69108b7637fe4c5",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6hwEvfo7RBlFvzzFLTvyVw",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / déjà vu 1997: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "6hwEvfo7RBlFvzzFLTvyVw",
+            "name": "déjà vu 1997",
+            "release_date": "2018-01-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27322c5bed8a69108b7637fe4c5",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/6hwEvfo7RBlFvzzFLTvyVw",
+            "tracks": [
+              {
+                "id": "4CbBW8InF1iNq0EL7Ccc3Z",
+                "name": "déjà vu 1997",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4CbBW8InF1iNq0EL7Ccc3Z"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "7mpFdFfWUVm5ym5Gj3rbil",
@@ -72750,9 +76174,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27331e47772c1d4c8e55348666d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7mpFdFfWUVm5ym5Gj3rbil",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / 4 Herzen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "7mpFdFfWUVm5ym5Gj3rbil",
+            "name": "4 Herzen",
+            "release_date": "2017-09-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27331e47772c1d4c8e55348666d",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/7mpFdFfWUVm5ym5Gj3rbil",
+            "tracks": [
+              {
+                "id": "3DAAGsEnfYkOyKjs3MKktd",
+                "name": "4 Herzen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3DAAGsEnfYkOyKjs3MKktd"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "698OzJDjDUkVG2ywlGYFGV",
@@ -72771,9 +76224,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273500348274e5e21984a0fd59d",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/698OzJDjDUkVG2ywlGYFGV",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Satellit: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "698OzJDjDUkVG2ywlGYFGV",
+            "name": "Satellit",
+            "release_date": "2017-05-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273500348274e5e21984a0fd59d",
+            "label": "TEENAGER FOREVER Ent.",
+            "spotify_url": "https://open.spotify.com/album/698OzJDjDUkVG2ywlGYFGV",
+            "tracks": [
+              {
+                "id": "0huWdWLAWzMHODBkigaj5v",
+                "name": "Satellit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0huWdWLAWzMHODBkigaj5v"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1Gd13GsUUmFjo7Ri9Ev0zC",
@@ -72792,9 +76274,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b273cf3b1cf578226d79382490ca",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1Gd13GsUUmFjo7Ri9Ev0zC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Call It a Day: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1Gd13GsUUmFjo7Ri9Ev0zC",
+            "name": "Call It a Day",
+            "release_date": "2017-04-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cf3b1cf578226d79382490ca",
+            "label": "Still Movin Music",
+            "spotify_url": "https://open.spotify.com/album/1Gd13GsUUmFjo7Ri9Ev0zC",
+            "tracks": [
+              {
+                "id": "4WUsqK5iZS9NTNr15YaSaJ",
+                "name": "Call It a Day",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4WUsqK5iZS9NTNr15YaSaJ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "1CINMV1M8UDSKrRgraj108",
@@ -72817,9 +76328,46 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27327da776ccff9342632484030",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1CINMV1M8UDSKrRgraj108",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / Hustlin Flow: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "1CINMV1M8UDSKrRgraj108",
+            "name": "Hustlin Flow",
+            "release_date": "2017-03-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              },
+              {
+                "id": "23qSMYgeDsJv22G2rNLVgy",
+                "name": "Euroz"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27327da776ccff9342632484030",
+            "label": "Still Movin Music",
+            "spotify_url": "https://open.spotify.com/album/1CINMV1M8UDSKrRgraj108",
+            "tracks": [
+              {
+                "id": "2N54Xt2Zc7ystpch5NM1OZ",
+                "name": "Hustlin Flow",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "23qSMYgeDsJv22G2rNLVgy",
+                    "name": "Euroz"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2N54Xt2Zc7ystpch5NM1OZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         },
         {
           "id": "4JCbzJRO6s5G7u4eT1hIBC",
@@ -72838,9 +76386,38 @@
           "image": "https://i.scdn.co/image/ab67616d0000b27350b247705a10feecbc694c8a",
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4JCbzJRO6s5G7u4eT1hIBC",
-          "tracklist": null,
-          "tracklistStatus": "error",
-          "tracklistError": "Reezy / maison martin margiela's: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "4JCbzJRO6s5G7u4eT1hIBC",
+            "name": "maison martin margiela's",
+            "release_date": "2016-11-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27350b247705a10feecbc694c8a",
+            "label": "Reezy",
+            "spotify_url": "https://open.spotify.com/album/4JCbzJRO6s5G7u4eT1hIBC",
+            "tracks": [
+              {
+                "id": "6bRyBjv4PZOFxiMTddXRbA",
+                "name": "maison martin margiela's",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bRyBjv4PZOFxiMTddXRbA"
+              }
+            ]
+          },
+          "tracklistStatus": "complete",
+          "source": "Spotify Artist-Release-Index"
         }
       ],
       "features": null,
@@ -72936,8 +76513,8 @@
         "Tracklist Hustlin Flow: Reezy / Hustlin Flow: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Tracklist maison martin margiela's: Reezy / maison martin margiela's: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "partial",
-      "status": "partial",
+      "primaryStatus": "complete",
+      "status": "complete",
       "artist": {
         "id": "1ul8iLt2WnFe2UIyovjg7q",
         "name": "reezy",
@@ -72947,9 +76524,12 @@
         "popularity": 0,
         "genres": []
       },
-      "catalogComplete": false,
+      "catalogComplete": true,
       "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-25T16:09:30.315Z"
+      "primaryRetrievedAt": "2026-12-27T11:08:14.488Z",
+      "catalogPages": 12,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 2
     },
     {
       "name": "PaulK",
@@ -73192,7 +76772,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T11:05:14.672Z",
+  "updatedAt": "2026-12-27T11:08:14.488Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 8,
