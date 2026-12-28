@@ -1789,51 +1789,37 @@ function hlScheduleQueueRefill(){
 }
 function hlNextRight(){
  let chosen=null;
- // In BOTH modes the previous right-hand card becomes the next left-hand card.
- // Keep the entire object intact so cover, title, artist and Kworb total stay paired.
- if(hlRight){
+ if(hlMode==="single"&&hlRight){
+  // Keep the established song-mode cooldown and queue behaviour unchanged.
   const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);
-  const recent=hlMode==="single"
-   ?new Set((state.recentSongs||[]).filter(id=>String(id)!==String(carried.id)).slice(-5))
-   :new Set();
-  let candidates=hlAllSongs.filter(item=>
-   String(item.id)!==String(carried.id)&&
-   !recent.has(String(item.id))&&
-   !played.has(hlPairKey(carried,item))
-  );
-  if(!candidates.length&&recent.size){
-   candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
-  }
+  const recent=new Set((state.recentSongs||[]).filter(id=>String(id)!==String(carried.id)).slice(-5));
+  let candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!recent.has(String(item.id))&&!played.has(hlPairKey(carried,item)));
+  if(!candidates.length)candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
   if(candidates.length){
-   // Preserve the artist-pair and opponent rotation balance for the carried card.
+   const opponent=candidates[Math.floor(Math.random()*candidates.length)],key=hlPairKey(carried,opponent);
+   const queuedIndex=hlPreparedQueue.findIndex(pair=>hlPairKey(pair[0],pair[1])===key);
+   if(queuedIndex>=0)hlPreparedQueue.splice(queuedIndex,1);
+   chosen=[carried,opponent,key];
+  }
+ }else if(hlMode==="album"&&hlRight){
+  // Album mode must carry the complete right-hand album object into the left slot.
+  const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);
+  let candidates=hlAllSongs.filter(item=>item&&String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
+  if(candidates.length){
    const pairCounts=state.artistPairCounts||{},artistCounts=state.artistCounts||{};
    const minPair=candidates.reduce((min,item)=>Math.min(min,Number(pairCounts[hlArtistPairKey(carried,item)])||0),Infinity);
    let balanced=candidates.filter(item=>(Number(pairCounts[hlArtistPairKey(carried,item)])||0)===minPair);
    const minArtist=balanced.reduce((min,item)=>Math.min(min,Number(artistCounts[item.artist])||0),Infinity);
    balanced=balanced.filter(item=>(Number(artistCounts[item.artist])||0)===minArtist);
-   const opponent=balanced[Math.floor(Math.random()*balanced.length)];
-   const key=hlPairKey(carried,opponent);
+   const opponent=balanced[Math.floor(Math.random()*balanced.length)],key=hlPairKey(carried,opponent);
    const queuedIndex=hlPreparedQueue.findIndex(pair=>hlPairKey(pair[0],pair[1])===key);
    if(queuedIndex>=0)hlPreparedQueue.splice(queuedIndex,1);
    chosen=[carried,opponent,key];
   }
  }
- // If every opponent for the carried card has already appeared, start a fresh
- // rotation rather than silently replacing the right card with an unrelated left card.
- if(!chosen){
-  const state=hlReadRotation();
-  hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:(state.recentRight||[]).slice(-4),recentSongs:(state.recentSongs||[]).slice(-6),artistCounts:{},artistPairCounts:{},lastPair:state.lastPair||""});
-  hlPlayedPairCache.delete(hlRotationKey());
-  hlPreparedQueue=[];
-  if(hlRight){
-   const carried=hlRight;
-   const candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id));
-   if(candidates.length){
-    const opponent=candidates[Math.floor(Math.random()*candidates.length)];
-    chosen=[carried,opponent,hlPairKey(carried,opponent)];
-   }
-  }
- }
+ // If the carried card has no unused opponent left, fall back to another unused
+ // duel. The animation checks identity before moving a card, so metadata never jumps.
+ if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();
  if(!chosen)return null;
  hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);
  hlScheduleQueueRefill();return hlRight;
@@ -2194,7 +2180,7 @@ async function hlGuess(guess){
  }
  // Resolve the next pair's covers while the old pair is still intact.
  if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)]);
- await hlAnimateAdvance(hlMode!=="single"||String(hlLeft.id)===previousRightId);
+ await hlAnimateAdvance(String(hlLeft.id)===previousRightId);
  await hlShowPair();
  }finally{
   hlGuessInProgress=false;
