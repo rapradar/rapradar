@@ -143,7 +143,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offs
 /* Game-over: soft red veil over the complete play panel, with Restart as the only action */
 #higherLowerPlay{position:relative}
 #higherLowerPlay.game-lost{isolation:isolate;overflow:hidden}
-#higherLowerPlay.game-lost:after{content:"";position:absolute;inset:0;z-index:8;background:rgba(218,53,62,.105);pointer-events:auto}
+#higherLowerPlay.game-lost:after{content:"";position:absolute;inset:0;z-index:8;background:rgba(218,38,48,.22);box-shadow:inset 0 0 0 2px rgba(255,255,255,.08);pointer-events:auto}
 #higherLowerPlay.game-lost .game-bottom-actions{position:absolute;inset:0;z-index:10;display:block;margin:0;pointer-events:none}
 #higherLowerPlay.game-lost #restartHigherLower{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(78%,260px);min-height:58px;border:1px solid rgba(255,255,255,.75);border-radius:14px;background:#20231f;color:#fff;font-size:17px;font-weight:900;letter-spacing:.035em;box-shadow:0 12px 35px rgba(0,0,0,.24);pointer-events:auto}
 #higherLowerPlay.game-lost #changeGameSetup{display:none}
@@ -1789,23 +1789,51 @@ function hlScheduleQueueRefill(){
 }
 function hlNextRight(){
  let chosen=null;
- // In song mode, the previous right-hand song becomes the next left-hand song.
- // Select only a new opponent; preserve the exact Spotify ID and stream value.
- if(hlMode==="single"&&hlRight){
+ // In BOTH modes the previous right-hand card becomes the next left-hand card.
+ // Keep the entire object intact so cover, title, artist and Kworb total stay paired.
+ if(hlRight){
   const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);
-  const recent=new Set((state.recentSongs||[]).filter(id=>String(id)!==String(carried.id)).slice(-5));
-  let candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!recent.has(String(item.id))&&!played.has(hlPairKey(carried,item)));
-  if(!candidates.length)candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
-  if(!candidates.length)candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
+  const recent=hlMode==="single"
+   ?new Set((state.recentSongs||[]).filter(id=>String(id)!==String(carried.id)).slice(-5))
+   :new Set();
+  let candidates=hlAllSongs.filter(item=>
+   String(item.id)!==String(carried.id)&&
+   !recent.has(String(item.id))&&
+   !played.has(hlPairKey(carried,item))
+  );
+  if(!candidates.length&&recent.size){
+   candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
+  }
   if(candidates.length){
-   const opponent=candidates[Math.floor(Math.random()*candidates.length)],key=hlPairKey(carried,opponent);
-   // A prebuilt pair may already reserve this exact duel; remove it from the queue.
+   // Preserve the artist-pair and opponent rotation balance for the carried card.
+   const pairCounts=state.artistPairCounts||{},artistCounts=state.artistCounts||{};
+   const minPair=candidates.reduce((min,item)=>Math.min(min,Number(pairCounts[hlArtistPairKey(carried,item)])||0),Infinity);
+   let balanced=candidates.filter(item=>(Number(pairCounts[hlArtistPairKey(carried,item)])||0)===minPair);
+   const minArtist=balanced.reduce((min,item)=>Math.min(min,Number(artistCounts[item.artist])||0),Infinity);
+   balanced=balanced.filter(item=>(Number(artistCounts[item.artist])||0)===minArtist);
+   const opponent=balanced[Math.floor(Math.random()*balanced.length)];
+   const key=hlPairKey(carried,opponent);
    const queuedIndex=hlPreparedQueue.findIndex(pair=>hlPairKey(pair[0],pair[1])===key);
    if(queuedIndex>=0)hlPreparedQueue.splice(queuedIndex,1);
    chosen=[carried,opponent,key];
   }
  }
- if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();
+ // If every opponent for the carried card has already appeared, start a fresh
+ // rotation rather than silently replacing the right card with an unrelated left card.
+ if(!chosen){
+  const state=hlReadRotation();
+  hlWriteRotation({day:hlLocalDay(),pairs:[],recentRight:(state.recentRight||[]).slice(-4),recentSongs:(state.recentSongs||[]).slice(-6),artistCounts:{},artistPairCounts:{},lastPair:state.lastPair||""});
+  hlPlayedPairCache.delete(hlRotationKey());
+  hlPreparedQueue=[];
+  if(hlRight){
+   const carried=hlRight;
+   const candidates=hlAllSongs.filter(item=>String(item.id)!==String(carried.id));
+   if(candidates.length){
+    const opponent=candidates[Math.floor(Math.random()*candidates.length)];
+    chosen=[carried,opponent,hlPairKey(carried,opponent)];
+   }
+  }
+ }
  if(!chosen)return null;
  hlLeft=chosen[0];hlRight=chosen[1];hlMarkPairPlayed(hlLeft,hlRight);
  hlScheduleQueueRefill();return hlRight;
@@ -2117,8 +2145,10 @@ function hlFinish(correctAnswer){
  $("gameResult").hidden=true;
  $("guessHigher").disabled=true;$("guessLower").disabled=true;
  $("gameQuestion").textContent="Runde beendet.";
- hlSaveBest();$("restartHigherLower").hidden=false;
+ const restart=$("restartHigherLower");
+ restart.textContent="NEUSTART";restart.setAttribute("aria-label","Higher or Lower neu starten");restart.hidden=false;
  $("higherLowerPlay").classList.add("game-lost");
+ hlSaveBest();
 }
 let hlGuessInProgress=false;
 async function hlAnimateAdvance(carryRightToLeft=true){
@@ -2217,13 +2247,18 @@ async function startHigherLower(){
 }
 function hlRestart(){
  if(!hlOver||hlPool.length<2)return;
- $("higherLowerPlay").classList.remove("game-lost");$("restartHigherLower").hidden=true;
+ const restart=$("restartHigherLower");
+ $("higherLowerPlay").classList.remove("game-lost");restart.hidden=true;
+ $("gameResult").hidden=true;
  hlStreak=0;hlScore=0;hlOver=false;hlBest=Number(localStorage.getItem(hlBestKey())||0)||0;
  if(!hlPrepareSongRound()){
   $("gameResult").hidden=false;
-  $("gameResult").innerHTML="<b>Keine ungespielte Kombination mit ausreichend frischen Songs/Alben verfügbar.</b> Der heutige Pool bleibt erhalten.";
-  $("restartHigherLower").hidden=false;return;
+  $("gameResult").innerHTML="<b>Keine neue Runde verfügbar.</b> Bitte starte das Spiel mit einer anderen Auswahl erneut.";
+  restart.textContent="NEUSTART";restart.hidden=false;
+  $("higherLowerPlay").classList.add("game-lost");hlOver=true;return;
  }
+ restart.textContent="NEUSTART";
+ $("changeGameSetup").hidden=true;
  hlShowPair();
 }
 $("openHigherLower").onclick=()=>{rrShowNewGame("higherLowerSetup",true);hlRenderArtistPicker();$("gameSetupStatus").textContent="";};
