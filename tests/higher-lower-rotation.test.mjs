@@ -14,14 +14,14 @@ const songs = Array.from({ length: 40 }, (_, index) => ({
   artist: index % 2 ? "Artist B" : "Artist A"
 }));
 
-function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date, gameSongs = songs) {
+function makeGame(selected = ["Artist A", "Artist B"], dateClass = Date, gameSongs = songs, mode = "single") {
   const sandbox = {
     localStorage: {
       getItem: key => storage.has(key) ? storage.get(key) : null,
       setItem: (key, value) => storage.set(key, String(value))
     },
     hlSelected: selected,
-    hlMode: "single",
+    hlMode: mode,
     hlAllSongs: gameSongs,
     hlLeft: null,
     hlRight: null,
@@ -131,6 +131,23 @@ while ((smallNext = small.next())) {
 }
 assert.equal(smallSeen.size, 6, "four tracks must produce all six unique duels despite cooldown relaxation");
 assert.equal(small.stats().played, 6, "small pool must finish only after all six duels have been played");
+
+// Album mode must carry the exact right-hand album object into the next left slot.
+storage.clear();
+const albums = Array.from({ length: 8 }, (_, index) => ({
+  id: "spotify-album-" + index,
+  artist: index % 2 ? "Album Artist B" : "Album Artist A",
+  title: "Album " + index,
+  streams: (index + 1) * 100
+}));
+const albumGame = makeGame(["Album Artist A", "Album Artist B"], Date, albums, "album");
+assert.equal(albumGame.prepare(), true, "album mode should produce an opening duel");
+const carriedAlbum = albumGame.right();
+const nextAlbum = albumGame.next();
+assert.ok(nextAlbum, "album mode should find a next opponent");
+assert.equal(albumGame.left(), carriedAlbum, "the exact right-hand album object must become the next left album");
+assert.equal(albumGame.left().title, carriedAlbum.title, "album title must stay attached to the carried album");
+assert.equal(albumGame.left().streams, carriedAlbum.streams, "album stream total must stay attached to the carried album");
 
 console.log("Higher or Lower persisted rotation: PASS");
 console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, cross-day persistence and full-pool traversal: PASS");
