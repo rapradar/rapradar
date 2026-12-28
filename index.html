@@ -1805,6 +1805,13 @@ function hlNextRight(){
   // Album mode must carry the complete right-hand album object into the left slot.
   const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);
   let candidates=hlAllSongs.filter(item=>item&&String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
+  // If every opponent has already been paired with this album, start a fresh album-pair cycle.
+  // Never replace the carried right-hand album with an unrelated queued left card.
+  if(!candidates.length){
+   hlResetRotationIfExhausted();
+   state=hlReadRotation();played=hlPlayedSet(state);
+   candidates=hlAllSongs.filter(item=>item&&String(item.id)!==String(carried.id)&&!played.has(hlPairKey(carried,item)));
+  }
   if(candidates.length){
    const pairCounts=state.artistPairCounts||{},artistCounts=state.artistCounts||{};
    const minPair=candidates.reduce((min,item)=>Math.min(min,Number(pairCounts[hlArtistPairKey(carried,item)])||0),Infinity);
