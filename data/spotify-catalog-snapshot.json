@@ -82771,9 +82771,74 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2IvWfJoEYFRNNNOdMqX7QE",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending",
-          "tracklistError": "Amo / Reggaeton: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2IvWfJoEYFRNNNOdMqX7QE",
+            "name": "Reggaeton",
+            "release_date": "2025-06-18",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273718fa053437d955538880899",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/2IvWfJoEYFRNNNOdMqX7QE",
+            "tracks": [
+              {
+                "id": "773uSnil7arBe7hEZJJf7p",
+                "name": "Reggaeton",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/773uSnil7arBe7hEZJJf7p"
+              },
+              {
+                "id": "0OYyOsuYwROvETFcg0BVAT",
+                "name": "Ideal",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0OYyOsuYwROvETFcg0BVAT"
+              },
+              {
+                "id": "3PEI8y0on38eAEt3nf1Naw",
+                "name": "Luana",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3PEI8y0on38eAEt3nf1Naw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468308848
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2TqFK2Y2WLdA1zlzGr9V7y",
@@ -82798,7 +82863,8 @@
           "spotify_url": "https://open.spotify.com/album/2TqFK2Y2WLdA1zlzGr9V7y",
           "source": "Spotify Artist-Release-Index",
           "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklistStatus": "pending",
+          "tracklistError": "Amo / Coração: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
         },
         {
           "id": "3xjvHGF6q5tJ80iVYtBvWz",
@@ -83998,7 +84064,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-27T11:10:44.073Z",
+  "updatedAt": "2026-12-28T20:21:38.166Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
