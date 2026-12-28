@@ -149,7 +149,7 @@ require("artistPairCounts" in html, "artist-pair balancing counters missing")
 require("let hlGuessInProgress=false;" in html and "if(hlGuessInProgress||hlOver" in html, "Higher or Lower guesses must be single-flight")
 require('restart.textContent="NEUSTART";restart.hidden=false;' in html and 'restart.setAttribute("aria-label","Higher or Lower neu starten")' in html, "wrong answer must show a persistent explicit restart action");
 require('background:rgba(218,38,48,.22)' in html and '#higherLowerPlay.game-lost:after' in html, "game-over screen must remain visibly red until restart");
-require('const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);' in html and 'else if(hlMode==="album"andhlRight){' in html and 'const opponent=balanced[Math.floor(Math.random()*balanced.length)];' in html, "album and song modes must carry the right card into the next left slot");
+require('const carried=hlRight,state=hlReadRotation(),played=hlPlayedSet(state);' in html and 'else if(hlMode==="album"&&hlRight){' in html and 'const opponent=balanced[Math.floor(Math.random()*balanced.length)];' in html, "album and song modes must carry the right card into the next left slot");
 
 require("rrTrackRecentWrongIds" in html and "rrTrackNextInProgress" in html and "rrTrackStartInProgress" in html, "Missing Track must prevent duplicate async actions")
 require("rrTrackRecentAlbums.slice(-3)" in html and "rrTrackRecentWrongIds.includes(String(x.id))" in html, "Tracklist tasks need album and distractor variety")
