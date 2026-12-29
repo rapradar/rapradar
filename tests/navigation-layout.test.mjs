@@ -103,8 +103,8 @@ assert.ok(worker.includes('Begrenze Künstlervergleiche auf maximal vier Künstl
 console.log('AI artist matching, multi-artist collaboration, chart validation and latency guards: PASS');
 
 assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])'), 'Higher or Lower must preload both covers before painting a round');
-assert.ok(html.includes('translate("+shiftX+"px,"+shiftY+"px)') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)])') && html.includes('hlAnimateAdvance(hlMode!=="single"||String(hlLeft.id)===previousRightId)'), 'Higher or Lower must move the complete right card left when carried and preload the next pair before transition');
-assert.ok(html.includes('if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();') && html.includes('hlAnimateAdvance(hlMode!=="single"||String(hlLeft.id)===previousRightId)'), 'Higher or Lower must use a clean paired fallback when the carried song has no unused opponent');
+assert.ok(html.includes('translate("+shiftX+"px,"+shiftY+"px)') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)])') && html.includes('hlAnimateAdvance(String(hlLeft.id)===previousRightId)'), 'Higher or Lower must move the complete right card left when carried and preload the next pair before transition');
+assert.ok(html.includes('if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();') && html.includes('hlAnimateAdvance(String(hlLeft.id)===previousRightId)'), 'Higher or Lower must use a clean paired fallback when the carried song has no unused opponent');
 console.log('Higher or Lower atomic card transition and cover preload: PASS');
 
 // Full-screen AI chat, green user messages and explicit voice stop control.
