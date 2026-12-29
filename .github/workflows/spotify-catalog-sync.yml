@@ -38,4 +38,4 @@ jobs:
               git push
             fi
           fi
-# Resume the saved catalogue checkpoint on the next push.
+# Resume the saved catalogue checkpoint after the latest quota pause.
