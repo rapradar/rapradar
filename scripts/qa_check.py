@@ -289,3 +289,8 @@ require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPl
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
 require('rap-radar-shell-v56' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+
+require('maximum-scale=1,user-scalable=no' in html, "Mobile pinch zoom must be disabled across the site")
+require('touch-action:pan-x pan-y' in html and 'text-size-adjust:100%' in html, "Mobile touch and text scaling must stay stable")
+require('.cards>.release:first-child{grid-column:1/-1;display:block;width:100%;min-width:0;align-self:stretch}' in html, "Published Spotify catalogue notice must span the full release grid and not squeeze its text")
+require('rap-radar-shell-v57' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
