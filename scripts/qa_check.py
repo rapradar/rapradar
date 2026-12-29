@@ -75,8 +75,10 @@ require("Tracklist nicht abrufbar" in worker and "tracklist_available: false" in
         "appears_on releases must remain visible when Spotify tracklists are temporarily unavailable")
 require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
+require("HL_EXTERNAL_SINGLE_FALLBACKS" in html and "streamSource:\"artist.tools\"" in html and 'title:"4k"' in html,
+        "Pepino Higher or Lower fallback catalogue must be present and source-tagged")
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v58"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v59"' in sw, "service-worker cache was not bumped")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
