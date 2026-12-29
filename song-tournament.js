@@ -454,7 +454,7 @@ function initSongTournament(core){
    else{
     const data=await api("/api/search?q="+encodeURIComponent(query));
     if(token!==stSearchSequence||query!==$("stSongSearch").value.trim())return;
-    stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name&&t.album_type==="single"&&Number(t.album_total_tracks)===1).slice(0,10):(data.albums||[]).filter(a=>a.id&&a.name&&a.album_type==="album"&&Number(a.total_tracks)>1).slice(0,10);
+    stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name).slice(0,10):(data.albums||[]).filter(a=>a.id&&a.name&&["album","ep"].includes(String(a.album_type||"").toLowerCase())&&Number(a.total_tracks)>1).slice(0,10);
    }
    if(token!==stSearchSequence||query!==$("stSongSearch").value.trim())return;
    stRenderSearchResults();stSetStatus("stCustomStatus",stSearchResults.length?"Passenden Teilnehmer auswählen.":"Keine passenden Teilnehmer gefunden.");
