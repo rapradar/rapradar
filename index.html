@@ -1945,18 +1945,46 @@ async function hlEnsureSelectedKworbSources(){
    }
   }catch(_){}
  }
+// Pepino's Kworb artist page currently returns 404. Keep his verified tracks playable
+// with Spotify track IDs and the latest public artist.tools stream snapshot (2026-12-29).
+// These fallback figures are source-tagged and are not written into the Kworb cache.
+const HL_EXTERNAL_SINGLE_FALLBACKS={
+ Pepino:[
+  {id:"5BpDpoqqDdTaXI2gigCFvr",title:"C-Lizenz",streams:1585403},
+  {id:"2gL62eN7y1bCiQ7fZQ0aQy",title:"late night fitness",streams:2400503},
+  {id:"5eAROIHjcPCWZ3dsJBeLic",title:"m paket",streams:1669954},
+  {id:"5V37x132n2xj8jHTzMrwiP",title:"optik",streams:3766417},
+  {id:"2IcI3QK9rGO9QQkzHqduuH",title:"fineshyt",streams:4117217},
+  {id:"3VQkfCcPmMtneUGtKa7bj6",title:"avanti",streams:1959619},
+  {id:"0m2ybU8xciTehKhZgzwx7Q",title:"step",streams:6962494},
+  {id:"1MT6kxEglkVqq81O6dCE9J",title:"osdorf",streams:1758737},
+  {id:"65PrxT7e9ipgwLwh1Br5sI",title:"freshfly",streams:1670400},
+  {id:"2atOpWrfE2GAbLqiBMl7NZ",title:"immer noch",streams:2202957},
+  {id:"3dUtRXqzYogYAvIiO7dyA5",title:"dele alli",streams:1972122},
+  {id:"35RnPHlZ4lJ2aH7Km6Ubj0",title:"digits",streams:916747},
+  {id:"40HnCVVkUlbTuS3GQyOXbl",title:"pep",streams:1210836},
+  {id:"5uAOWeFsCqC0NWLVFdmSPc",title:"backstage",streams:553560},
+  {id:"6FHMGTw1CMe3O8wQNcWft3",title:"spraytan",streams:279113},
+  {id:"1orwtOdj87mEuaV7JpvH7D",title:"manchmal",streams:398920},
+  {id:"3i4YiQcLGoDmJldWkXlCoQ",title:"geldsport",streams:842309},
+  {id:"25Y2PdH30yNMR1SZlYC5Pk",title:"profit",streams:446695},
+  {id:"6eQK4yRRUMVESATUiV9LLj",title:"4k",streams:107384}
+ ].map(row=>({...row,artist:"Pepino",feature:false,cover:null,kind:"single",spotifyUrl:"https://open.spotify.com/track/"+row.id,streamSource:"artist.tools",streamUpdated:"2026-12-29",url:"https://open.spotify.com/track/"+row.id}))
+};
 function hlBuildSinglePool(){
  const sources=hlKworbSources(),map=new Map();
  const audit={rows:0,unique:0,excluded:0,missingId:0,invalidStreams:0,duplicates:0};
  for(const artist of hlSelected){
   const source=sources[artist],rows=Array.isArray(source?.songs)?source.songs:[];
-  audit.rows+=rows.length;
-  for(const row of rows){
+  const supplemental=HL_EXTERNAL_SINGLE_FALLBACKS[artist]||[];
+  const combinedRows=[...rows,...supplemental];
+  audit.rows+=combinedRows.length;
+  for(const row of combinedRows){
    const id=hlTrackId(row),streams=Number(row.streams);
    if(!id){audit.missingId++;continue;}
    if(!Number.isFinite(streams)||streams<=0){audit.invalidStreams++;continue;}
    if(map.has(id)){audit.duplicates++;continue;}
-   map.set(id,{id,title:row.title||row.name||"Unbekannter Song",artist,feature:!!row.feature,streams,cover:null,kind:"single",spotifyUrl:"https://open.spotify.com/track/"+id});
+   map.set(id,{id,title:row.title||row.name||"Unbekannter Song",artist,feature:!!row.feature,streams,cover:null,kind:"single",spotifyUrl:"https://open.spotify.com/track/"+id,streamSource:row.streamSource||"Kworb",streamUpdated:row.streamUpdated||row.updated||null});
   }
  }
  audit.unique=map.size;
