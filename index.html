@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#30382f"><meta name="description" content="Dein persönlicher Deutschrap Release Radar."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>RAP RADAR</title>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#30382f"><meta name="description" content="Dein persönlicher Deutschrap Release Radar."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><title>RAP RADAR</title>
 <style>
 :root{--bg:#e9e7df;--card:#f8f7f2;--ink:#20231f;--muted:#686d64;--line:#dcdacf;--green:#59684f;--soft:#e6eadf;--dark:#30382f}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:1080px;margin:auto;padding:26px 26px 54px}
@@ -658,6 +658,13 @@ body.rr-ai-open #mainSearchBox #aiVoiceToggle[hidden],body.rr-ai-open #mainSearc
 .release-detail-close{position:absolute;right:10px;top:10px;border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--ink);font-size:22px;width:32px;height:32px}
 .release-art-placeholder{height:110px;margin:13px 0;border-radius:10px;background:radial-gradient(ellipse at 70% 30%,#42463f 0,#20231f 38%,#10110f 100%);position:relative;overflow:hidden}
 .release-art-placeholder:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 35%,rgba(255,255,255,.07) 36%,transparent 65%)}
+
+/* Mobile interaction and layout safeguards */
+html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x pan-y}
+.cards>.release:first-child{grid-column:1/-1;display:block;width:100%;min-width:0;align-self:stretch}
+.cards>.release:first-child b,.cards>.release:first-child small{display:block;width:100%;max-width:none}
+.ai-panel,.ai-answer-panel{max-width:calc(100vw - 24px);min-width:0}
+.ai-panel *,.ai-answer-panel *{min-width:0;overflow-wrap:anywhere}
 </style></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
