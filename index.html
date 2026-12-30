@@ -1528,12 +1528,12 @@ async function openAlbum(a){
   let matched=0,total=0;const hitRows=[],missingNames=[];
   $("albumStats").innerHTML='<span>'+a.total_tracks+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+esc(a.release_date||"—")+'</span>'+(a.label?'<span>Label: '+esc(a.label)+'</span>':'')+'<span><a href="'+esc(a.spotify_url||"#")+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
   $("trackRows").innerHTML=tracks.map((t,i)=>{
-   const found=findKworbTrack(t,a.artists||[]),hit=t.kworb||found?.match;
+   const found=findKworbTrack(t,a.artists||[]),hit=found?.match?{...found.match,...(t.kworb||{}),daily:t.kworb?.daily??found.match.daily}:t.kworb||null;
    if(hit){matched++;total+=Number(hit.streams)||0;hitRows.push(found||{source:{updated:hit.updated},match:hit});}else missingNames.push(t.name||"Unbekannter Song");
    const guests=(t.artists||[]).map(x=>x.name).filter(n=>!(a.artists||[]).some(z=>z.name===n));
    const link=t.spotify_url||("https://open.spotify.com/track/"+encodeURIComponent(t.id));
    const isShared=Array.isArray(a.sharedTrackIds)&&a.sharedTrackIds.includes(t.id);
-   return '<div class="track'+(isShared?' compare-shared-track':'')+'"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b><button class="track-open" data-track="'+esc(t.id)+'">'+esc(t.name)+'</button></b>'+(guests.length?'<small>feat. '+esc(guests.join(", "))+'</small>':"")+(isShared?'<small class="shared-track-tag">Gemeinsamer Song</small>':"")+'</div><div class="streams">'+(hit?Number(hit.streams).toLocaleString("de-DE"):"–")+'<small>'+(hit?(hit.daily!=null?Number(hit.daily).toLocaleString("de-DE")+" täglich":"Kworb-Wert vorhanden"):"Keine Streamingdaten verfügbar")+'</small></div></div>';
+   return '<div class="track'+(isShared?' compare-shared-track':'')+'"><span class="n">'+String(i+1).padStart(2,"0")+'</span><div><b><button class="track-open" data-track="'+esc(t.id)+'">'+esc(t.name)+'</button></b>'+(guests.length?'<small>feat. '+esc(guests.join(", "))+'</small>':"")+(isShared?'<small class="shared-track-tag">Gemeinsamer Song</small>':"")+'</div><div class="streams">'+(hit?Number(hit.streams).toLocaleString("de-DE"):"–")+'<small>'+(hit?(hit.daily!=null?Number(hit.daily).toLocaleString("de-DE")+" täglich":"Tageswert nicht verfügbar"):"Keine Streamingdaten verfügbar")+'</small></div></div>';
   }).join("")||'<div class="track">Keine Tracklist verfügbar.</div>';
   [...$("trackRows").querySelectorAll("[data-track]")].forEach(btn=>{const t=tracks.find(x=>x.id===btn.dataset.track);if(t)btn.onclick=()=>openTrack({...t,release_date:d.release_date,album:{name:d.name,image:d.image}});});
 
