@@ -82,10 +82,11 @@ require("HL_EXTERNAL_SINGLE_FALLBACKS" in html and "streamSource:\"artist.tools\
 for marker in (
     'featureCount:40', 'date:"2027-01-01"', 'title:"NRW ALLSTARS"',
     'releaseNote:"RAP-RADAR-Anzeige: Donnerstag, 31.12.2026 um 23:59 Uhr · YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: Freitag, 01.01.2027 um 00:00 Uhr."',
-    'class="release-artist"', 'class="release-title"', 'class="feature-count"', 'function calendarDisplayDate(value)', '23:59 Uhr', 'Anzeigezeit:</b>',
+    'class="release-artist"', 'class="release-title"', 'class="feature-count"', 'function calendarDisplayDate(value)', '23:59 Uhr', 'Anzeigezeit:</b>', 'Anzeigezeit:</b>',
     'norm(x.title)!=="nrw allstars"', 'norm(x.title)==="nrw allstars"', 'const weekday=calendarDisplayLabel(d)',
 ):
     require(marker in html, "missing release calendar metadata/layout invariant: " + marker)
+require('x.featureCount?\'<small class="release-count-badge"' not in html, "release tile must keep special rapper count inside details only")
 for marker in (
     ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}",
     "#artist .pills{display:flex;align-items:center;gap:5px;width:100%",
