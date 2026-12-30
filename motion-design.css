@@ -724,3 +724,57 @@ body.rr-ai-open #chatLog .bubble{animation:none!important}
 #albumCover>.rr-cover-mystery{width:100%;height:100%}
 #gameLeftCover>.rr-cover-mystery,#gameRightCover>.rr-cover-mystery{width:100%;height:100%}
 @media(max-width:420px){.release-tile-cover.rr-cover-mystery{flex-basis:50px!important}}
+
+
+/* Chat + home card correction: preserve RAP RADAR's dark card language and expose the real composer. */
+#home .intro{
+  background:linear-gradient(145deg,rgba(27,34,29,.96),rgba(15,20,17,.98))!important;
+  border:1px solid rgba(169,199,151,.14)!important;
+  border-radius:17px!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.035)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  color:var(--ink,#f2f6ef)!important;
+}
+#home .intro h1,#home .intro p,#home .intro .date{color:var(--ink,#f2f6ef)!important;-webkit-text-fill-color:var(--ink,#f2f6ef)!important}
+#home .intro p{color:var(--muted,#a9b5a4)!important;-webkit-text-fill-color:var(--muted,#a9b5a4)!important}
+#home .intro:before,#home .intro:after{display:none!important;content:none!important}
+
+/* The search launcher must stay hidden in AI mode; the chat has its own editable composer. */
+body.rr-ai-open #mainSearchBox{display:none!important;visibility:hidden!important;pointer-events:none!important}
+body.rr-ai-open #aiAnswerPanel{display:flex!important;pointer-events:auto!important}
+body.rr-ai-open #chatLog{display:flex!important;flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important}
+body.rr-ai-open .rr-chat-footer{
+  display:block!important;position:relative!important;z-index:2!important;
+  flex:0 0 auto!important;width:100%!important;min-width:0!important;
+  margin:0 auto!important;padding:10px max(12px,calc((100vw - 900px)/2)) max(12px,env(safe-area-inset-bottom))!important;
+  background:#090c0a!important;visibility:visible!important;pointer-events:auto!important;
+}
+body.rr-ai-open .rr-chat-composer{display:flex!important;visibility:visible!important;pointer-events:auto!important}
+body.rr-ai-open #chatInput{
+  display:block!important;visibility:visible!important;pointer-events:auto!important;
+  opacity:1!important;min-width:0!important;width:100%!important;max-width:none!important;
+  -webkit-user-select:text!important;user-select:text!important;touch-action:pan-y!important;
+}
+body.rr-ai-open #chatSend,body.rr-ai-open #aiVoiceToggle{display:grid!important;visibility:visible!important;pointer-events:auto!important}
+body.rr-ai-open .rr-chat-drawer{z-index:20!important}
+
+/* Saved chat rows: title opens the full conversation; ellipsis opens delete action. */
+.rr-chat-history-row{position:relative;display:flex;align-items:center;gap:4px;min-width:0}
+.rr-chat-history-row .rr-chat-history-item{flex:1;min-width:0;width:auto;padding-right:8px}
+.rr-chat-more{
+  flex:0 0 36px;width:36px;height:36px;display:grid;place-items:center;
+  border:1px solid transparent;border-radius:9px;background:transparent;
+  color:#aeb9a8;font-size:23px;line-height:1;
+}
+.rr-chat-more:hover,.rr-chat-more[aria-expanded="true"]{background:#202b22;border-color:rgba(169,199,151,.24);color:#eef5e9}
+.rr-chat-item-menu{
+  position:absolute;right:4px;top:calc(100% - 2px);z-index:30;
+  min-width:142px;padding:5px;border:1px solid rgba(190,211,180,.2);
+  border-radius:11px;background:#1a211b;box-shadow:0 12px 30px rgba(0,0,0,.42);
+}
+.rr-chat-item-menu[hidden]{display:none!important}
+.rr-chat-delete{
+  display:block;width:100%;padding:10px 11px;border:0;border-radius:7px;
+  background:transparent;color:#f0d7d1;text-align:left;font-size:12px;font-weight:700;
+}
+.rr-chat-delete:hover{background:rgba(190,85,68,.16);color:#fff}
