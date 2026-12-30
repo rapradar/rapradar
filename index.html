@@ -2645,6 +2645,10 @@ async function runCatalogSearch(raw){
 }
 let aiMode=false;
 function setAIMode(enabled){
+ // Keep the fullscreen chat outside the animated home view. A transformed ancestor
+ // changes the containing block of position:fixed and causes the top gap/footer drift.
+ const aiPanel=$("aiAnswerPanel");
+ if(enabled&&aiPanel.parentElement!==document.body)document.body.appendChild(aiPanel);
  aiMode=enabled;document.body.classList.toggle("rr-ai-open",enabled);
  $("aiModeToggle").textContent=enabled?"KI geöffnet":"KI fragen";
  $("aiModeToggle").setAttribute("aria-label",enabled?"RAP RADAR AI geöffnet":"RAP RADAR AI öffnen");
