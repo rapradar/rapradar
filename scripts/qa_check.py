@@ -98,11 +98,10 @@ for marker in (
     require(marker in motion, "missing visual polish invariant: " + marker)
 
 # Cache invalidation and static markup sanity.
-style_block = re.search(r"<style>([\\s\\S]*?)</style>", html)
+style_block = re.search(r"<style>([\s\S]*?)</style>", html)
 require((html.count('id="aiVoiceToggle"') == 1) and 'id="chatInput"' in html and 'id="chatSend"' in html, "AI chat must have one voice control and one message composer")
 require('#aiAnswerPanel[hidden]{display:none!important}' in motion, "AI overlay must respect hidden state")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
-style_block = re.search(r"<style>([\\s\\S]*?)</style>", html)
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
 require('CACHE_NAME = "rap-radar-shell-v61"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
