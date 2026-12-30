@@ -516,3 +516,26 @@ button:focus-visible,.tile:focus-visible,.game-choice:focus-visible,.game-item:f
 #higherLowerPlay .game-question{padding:10px 12px;border:1px solid rgba(169,199,151,.1);border-radius:12px;background:rgba(255,255,255,.025);line-height:1.5}
 @media(max-width:420px){#home .intro{padding:15px 14px}#home .intro:before,#home .intro:after{right:-85px;opacity:.55}#home .tile{min-height:138px;padding:12px!important}.game-versus-grid{gap:6px!important}.game-card-kicker{height:25px;font-size:7px}.hl-radar-orb{width:29px;height:29px}}
 @media(prefers-reduced-motion:reduce){#home .intro:after,.hl-radar-orb:before,.hl-radar-orb:after,.hl-radar-orb i,.game-item.hl-card-in-left,.game-item.hl-card-in-right{animation:none!important}}
+
+/* High-contrast Missing Track intro; no muted forest-green text on green cards. */
+#tracklistSetup .game-instructions,#tracklistSetup .game-instructions *{color:#f2f6ef!important}
+#tracklistSetup .game-instructions{background:linear-gradient(145deg,#17211a,#101712)!important;border:1px solid rgba(185,214,166,.2)!important;border-radius:14px;padding:13px 15px!important}
+#tracklistSetup .game-instructions small{color:#c3d0be!important}
+#tracklistSetup .game-footnote{color:#c3d0be!important}
+/* Artist navigation: a smooth active pill and a clean horizontal content glide. */
+#artist .pills{position:relative;scroll-behavior:smooth;overscroll-behavior-x:contain}
+#artist .pills .pillbtn{position:relative;z-index:1;transition:color .28s ease,background .28s ease,transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease}
+#artist .pills .pillbtn.active{transform:translateY(-1px);box-shadow:0 5px 16px rgba(134,166,113,.25),inset 0 1px 0 rgba(255,255,255,.32)}
+#artistUpcoming,#artistAlbums,#artistStreams,#artistFeatures{will-change:transform,opacity}
+.artist-panel-enter-right{opacity:0;transform:translateX(22px)}
+.artist-panel-enter-left{opacity:0;transform:translateX(-22px)}
+.artist-panel-enter-active{opacity:1;transform:translateX(0);transition:opacity .32s ease,transform .42s cubic-bezier(.2,.8,.2,1)}
+.release-detail-art{width:min(100%,260px);aspect-ratio:1;margin:14px auto;border-radius:16px;overflow:hidden;background:#171d18;box-shadow:0 16px 38px rgba(0,0,0,.32),0 0 0 1px rgba(169,199,151,.15)}
+.release-detail-art img{width:100%;height:100%;object-fit:cover;display:block}
+#releaseDetail .release-detail-panel{max-width:760px;margin:12px auto;padding:clamp(16px,4vw,26px);background:linear-gradient(155deg,#171e19,#0e130f);border-color:rgba(169,199,151,.2);color:#f2f6ef}
+#releaseDetail .release-detail-panel h2{color:#f2f6ef;font-size:clamp(22px,5vw,32px)}
+#releaseDetail .release-detail-panel p{color:#d2dccd;font-size:14px;line-height:1.55}
+#releaseDetail .release-detail-panel .sub{color:#a9c797}
+#releaseDetail .release-detail-panel h3{color:#a9c797}
+#releaseDetail .release-detail-close{color:#eff5e9;border-color:rgba(169,199,151,.3)}
+@media(prefers-reduced-motion:reduce){.artist-panel-enter-right,.artist-panel-enter-left,.artist-panel-enter-active{opacity:1;transform:none;transition:none}}
