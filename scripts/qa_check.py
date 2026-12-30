@@ -368,8 +368,8 @@ require("body.rr-ai-open #mainSearchBox,body.rr-ai-open #searchResults{display:n
 require("body.rr-ai-open #aiAnswerPanel{padding-bottom:0!important}" in motion, "fullscreen AI must use the full screen down to the composer")
 require("body.rr-ai-open .rr-chat-brand small" in motion, "AI header tagline must be hidden")
 require("2–5 kurzen Stichpunkten" in worker and "max_tokens: 1300" in worker, "AI answers must be concise and bullet-first")
-require("requestAnimationFrame(()=>activePanel.classList.add(\"artist-panel-enter-active\"))" in html, "artist tab slide must start without a double-frame delay")
-require("transition:transform .26s cubic-bezier(.4,0,.2,1)!important" in motion, "artist tab slide must move horizontally without trailing opacity")
+require("requestAnimationFrame(()=>activePanel.classList.add(\"artist-panel-enter-active\"))" not in html, "artist tab switching must not use a delayed animation frame")
+require("#artist .pills::before{display:none!important;content:none!important}" in motion and "#artist .artist-panel-enter-right,#artist .artist-panel-enter-left,#artist .artist-panel-enter-active{opacity:1!important;transform:none!important;transition:none!important}" in motion, "artist tabs must have one stable active pill and no delayed panel movement")
 require("release-tile-cover" in html and "release-tile-cover" in motion, "release calendar must show available album artwork thumbnails")
 require("Give Him Flowers" in html and "Waisenhaus" in html and "MR. PICASSO Vol.1" in html, "upcoming album artwork entries must remain present")
 
