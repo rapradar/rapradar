@@ -82,16 +82,16 @@ require("HL_EXTERNAL_SINGLE_FALLBACKS" in html and "streamSource:\"artist.tools\
 for marker in (
     'featureCount:40', 'date:"2027-01-01"', 'title:"NRW ALLSTARS"',
     'releaseNote:"RAP-RADAR-Anzeige: Donnerstag, 31.12.2026 um 23:59 Uhr · YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: Freitag, 01.01.2027 um 00:00 Uhr."',
-    'class="release-artist"', 'class="release-title"', 'class="feature-count"', 'function calendarDisplayDate(value)', '23:59 Uhr', 'Anzeigezeit:</b>', 'Anzeigezeit:</b>',
+    'class="release-artist"', 'class="release-title"', 'class="feature-count"', 'function calendarDisplayDate(value)', '23:59 Uhr', 'Anzeigezeit:</b>',
     'norm(x.title)!=="nrw allstars"', 'norm(x.title)==="nrw allstars"', 'const weekday=calendarDisplayLabel(d)',
 ):
     require(marker in html, "missing release calendar metadata/layout invariant: " + marker)
 require("x.featureCount?'<small class=\"release-count-badge\"" not in html, "release tile must keep special rapper count inside details only")
+require("calendarDisplayDate(x.date)" in html, "release calendar must map Friday releases to the Thursday display date")
 for marker in (
     ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}",
     "#artist .pills{display:flex;align-items:center;gap:5px;width:100%",
     "#artist .pills .pillbtn{flex:1 0 auto;min-width:0",
-    "calendarDisplayDate(x.date)",
     ".release-title{grid-area:title",
     ".compare-vbar.a{background:linear-gradient(180deg,#9bd5ff,#347fb6)",
     ".compare-vbar.b{background:linear-gradient(180deg,#b7efc4,#3c9960)",
