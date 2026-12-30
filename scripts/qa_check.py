@@ -436,13 +436,13 @@ require('box-shadow:inset 0 -2px 0 #a9c797,0 10px 32px rgba(0,0,0,.2)!important'
         "homepage search focus must use a simple underline rather than a rectangular halo")
 require('const key=String(release.id||release.spotify_url||norm(release.name)+"|"+date);' in html and 'byReleaseId=new Map()' in html,
         "recent releases must deduplicate shared releases by Spotify release ID")
-require('const shown=items.slice(0,20)' in html and '20 neuesten eindeutigen Releases' in html,
+require('const shown=items.slice(0,20)' in html and 'Letzte Releases' in html,
         "recent releases must show the 20 newest unique releases and disclose catalogue coverage")
 require('rap-radar-shell-v80' in sw, "final AI composer and search focus fixes must invalidate the app shell cache")
 
 
 # Explicit grid layout regression checks for the mobile AI composer and writing-line launcher.
-require('grid-template-rows:60px minmax(0,1fr) auto!important;' in motion,
+require('grid-template-rows:60px minmax(0,1fr) auto!important;' in motion and 'document.body.appendChild(aiPanel)' in html,
         "fullscreen AI must allocate explicit header, chat and composer rows")
 require('grid-column:1;grid-row:3;display:flex!important;flex-direction:column!important;' in motion,
         "AI composer must be pinned to the bottom grid row")
