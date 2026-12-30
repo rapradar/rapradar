@@ -78,6 +78,25 @@ require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
 require("HL_EXTERNAL_SINGLE_FALLBACKS" in html and "streamSource:\"artist.tools\"" in html and 'title:"4k"' in html,
         "Pepino Higher or Lower fallback catalogue must be present and source-tagged")
+# Calendar presentation and special multi-artist release metadata.
+for marker in (
+    'featureCount:40', 'date:"2027-01-01"', 'title:"NRW ALLSTARS"',
+    'releaseNote:"YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: 01.01.2027 um 00:00 Uhr."',
+    'class="release-artist"', 'class="release-title"', 'class="release-count-badge"',
+    'norm(x.title)!=="nrw allstars"', 'norm(x.title)==="nrw allstars"',
+):
+    require(marker in html, "missing release calendar metadata/layout invariant: " + marker)
+for marker in (
+    ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important}",
+    ".release-title{grid-area:title",
+    ".compare-vbar.a{background:linear-gradient(180deg,#9bd5ff,#347fb6)",
+    ".compare-vbar.b{background:linear-gradient(180deg,#b7efc4,#3c9960)",
+    ".compare-slot.filled#compareSlot1",
+    ".compare-slot.filled#compareSlot2",
+    ".game-home{display:grid!important;gap:15px!important",
+):
+    require(marker in motion, "missing visual polish invariant: " + marker)
+
 # Cache invalidation and static markup sanity.
 require('CACHE_NAME = "rap-radar-shell-v60"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
