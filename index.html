@@ -2805,12 +2805,6 @@ function rrShowTyping(){
  $("chatLog").appendChild(node);$("chatLog").scrollTop=$("chatLog").scrollHeight;rrTypingNode=node;
 }
 function rrHideTyping(){if(rrTypingNode){rrTypingNode.remove();rrTypingNode=null;}}
-async function sendChat(){");
- const remainder=original.replace(new RegExp(escaped,"ig")," ").trim().toLowerCase();
- if(/\b(wurzeln|herkunft|roots|background)\b/.test(remainder))
-  return "Welche Herkunft und kulturellen Wurzeln hat der Künstler "+artist+"? Bitte nenne nur gut belegte biografische Informationen, unterscheide Fakten von unbestätigten Angaben und erfinde keine Details.";
- return original;
-}
 async function sendChat(){
  const input=$("chatInput");const q=input.value.trim();if(!q||$("chatSend").disabled)return;
  input.value="";input.style.height="auto";$("aiAnswerPanel").hidden=false;$("chatSend").disabled=true;
