@@ -1053,7 +1053,7 @@ function renderReleaseCalendar(){
   {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"2027-01-01",type:"Single",status:"Bestätigt",featureCount:40,source:"hiphop.de",sourceUrl:"https://hiphop.de/magazin/news/nrw-alltstars-bojan-avie-song-ankuendigung-40-rapper-418448",sourceExtra:"Raptastisch",sourceExtraUrl:"https://raptastisch.net/2026/12/27/nrw-ist-saw-pa-sports-und-kc-rebell-rappen-nach-10-jahren-wieder-gemeinsam/",sourceExtraPublishedAt:"27.12.2026",sourcePublishedAt:"Release-Ankündigung",releaseNote:"YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: 01.01.2027 um 00:00 Uhr.",info:"40 Rapper aus Nordrhein-Westfalen angekündigt. Bis zum 27.12. waren 31 Teilnehmer öffentlich benannt; die vollständige Liste wird zum Release erwartet."}
  ];
  const localItems=[
-  ...SPECIAL.filter(x=>x.date&&/^\\d{2}\\.\\d{2}\\.\\d{4}$/.test(x.date)&&norm(x.title)!=="nrw allstars").map(x=>{const [d,m,y]=x.date.split(".");return {...x,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),
+  ...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)&&norm(x.title)!=="nrw allstars").map(x=>{const [d,m,y]=x.date.split(".");return {...x,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),
   ...sourceSeeds,...liveCalendarReleases
  ];
  const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc")||norm(x.title)==="nrw allstars");
