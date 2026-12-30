@@ -387,7 +387,7 @@ body.rr-ai-open #aiAnswerPanel{
  flex-direction:column!important;overflow:hidden!important;animation:rrChatEnter .28s var(--rr-ease) both
 }
 @keyframes rrChatEnter{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
-.rr-chat-header{height:68px;min-height:68px;display:flex;align-items:center;gap:12px;padding:0 max(16px,calc((100vw - 900px)/2));border-bottom:1px solid rgba(190,211,180,.14);background:rgba(12,16,13,.96);backdrop-filter:blur(18px)}
+.rr-chat-header{height:68px;min-height:68px;padding-bottom:0!important;display:flex;align-items:center;gap:12px;padding:0 max(16px,calc((100vw - 900px)/2));border-bottom:1px solid rgba(190,211,180,.14);background:rgba(12,16,13,.96);backdrop-filter:blur(18px)}
 .rr-chat-brand{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
 .rr-chat-brand b{font-size:15px;letter-spacing:.08em}
 .rr-chat-brand small{font-size:11px;color:#99a694}
@@ -429,7 +429,7 @@ body.rr-ai-open #aiAnswerPanel{
 .rr-drawer-footer{display:flex;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid rgba(190,211,180,.12)}
 .rr-drawer-footer button{flex:1;padding:9px 8px;border:1px solid rgba(190,211,180,.16);border-radius:9px;background:#1a211b;color:#b9c5b3;font-size:11px}
 @media(max-width:600px){
- .rr-chat-header{height:60px;min-height:60px;padding:0 12px;gap:9px}
+ .rr-chat-header{height:60px;min-height:60px;padding-bottom:0!important;padding:0 12px;gap:9px}
  .rr-chat-brand b{font-size:13px}.rr-chat-brand small{font-size:10px}
  .rr-chat-icon,.rr-chat-new{width:38px;height:38px}
  #chatLog{padding:18px 12px 24px!important;gap:14px!important}
