@@ -408,3 +408,18 @@ require('function rrRestoreChat(id)' in html and 'chatHistory.forEach(item=>addB
         "selecting a saved chat must restore its complete visible conversation")
 require('linear-gradient(145deg,rgba(27,34,29,.96),rgba(15,20,17,.98))!important' in motion,
         "homepage hero card must match the dark RAP RADAR tile design")
+
+
+# Regression guards: no duplicated artist-tab slider, dark hero, recent-release replacement, Marlo album preview.
+require(".pills::before{display:none!important;content:none!important}" in html,
+        "artist tabs must not render a second sliding capsule behind the active tab")
+require("tabTrack.style.setProperty(\"--tab-index\"" not in html,
+        "artist tab switching must not move a delayed pseudo-element indicator")
+require("main#home.view.on > .intro" in motion and "linear-gradient(145deg,#202a22 0%,#151d17 58%,#101611 100%)" in motion,
+        "homepage hero must use the dark RAP RADAR card treatment")
+require('data-open="recent"' in html and 'id="recent"' in html and "async function renderRecentReleases()" in html,
+        "home tile must open the latest published Spotify releases")
+require('trackPreview:[{position:2,title:"Switch"},{position:3,title:"Clipchaser feat. Mali"},{position:4,title:"FTCU"}]' in html,
+        "Marlo Give Him Flowers must list its three already released album tracks at verified positions")
+require("extraSources" in html and "Apple Music – Vorab-Tracklist" in html,
+        "Marlo preview must include independent pre-release tracklist sources")
