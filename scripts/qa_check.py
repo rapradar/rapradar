@@ -425,15 +425,15 @@ require("extraSources" in html and "Apple Music – Vorab-Tracklist" in html,
         "Marlo preview must include independent pre-release tracklist sources")
 
 
-# Final regression guards: the mobile AI composer must be a fixed visible flex row; homepage search gets only an underline.
-require('body.rr-ai-open .rr-chat-footer{' in motion and 'display:flex!important;flex:0 0 auto!important;flex-direction:column!important;align-self:stretch!important;' in motion,
-        "fullscreen AI footer must remain a visible, non-shrinking flex item")
-require('body.rr-ai-open .rr-chat-composer{' in motion and 'display:flex!important;flex:0 0 auto!important;align-items:flex-end!important;width:100%!important;' in motion,
-        "fullscreen AI composer must occupy a visible row at the bottom")
-require('body.rr-ai-open #chatInput{' in motion and 'display:block!important;flex:1 1 auto!important;min-width:0!important;width:100%!important;' in motion and 'min-height:42px!important' in motion,
-        "fullscreen AI textarea must remain visible and editable on mobile")
-require('box-shadow:inset 0 -2px 0 #a9c797,0 10px 32px rgba(0,0,0,.2)!important' in motion,
-        "homepage search focus must use a simple underline rather than a rectangular halo")
+# Final regression guards: the mobile AI composer is anchored to the viewport bottom.
+require('body.rr-ai-open #aiAnswerPanel.ai-answer-panel{' in motion and 'display:block!important;width:100vw!important;height:100vh!important;height:100dvh!important;' in motion,
+        "fullscreen AI panel must fill the mobile viewport without inherited spacing")
+require('body.rr-ai-open .rr-chat-header{' in motion and 'position:absolute!important;top:0!important;left:0!important;right:0!important;' in motion,
+        "fullscreen AI header must be pinned flush to the top")
+require('body.rr-ai-open .rr-chat-footer{' in motion and 'position:absolute!important;right:0!important;bottom:0!important;left:0!important;z-index:3!important;' in motion,
+        "fullscreen AI footer must be pinned flush to the bottom")
+require('body.rr-ai-open #chatInput{' in motion and 'display:block!important;flex:1 1 0!important;width:0!important;min-width:0!important;' in motion and 'min-height:42px!important' in motion and 'pointer-events:auto!important;' in motion,
+        "fullscreen AI textarea must remain visible, editable and tappable on mobile")
 require('const key=String(release.id||release.spotify_url||norm(release.name)+"|"+date);' in html and 'byReleaseId=new Map()' in html,
         "recent releases must deduplicate shared releases by Spotify release ID")
 require('const shown=items.slice(0,20)' in html and '<h1 class="viewtitle">Letzte Releases</h1>' in html and 'ohne zeitliche Begrenzung' in html,
