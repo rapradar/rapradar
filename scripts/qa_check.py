@@ -371,4 +371,4 @@ require("2–5 kurzen Stichpunkten" in worker and "max_tokens: 1300" in worker, 
 require("requestAnimationFrame(()=>activePanel.classList.add(\"artist-panel-enter-active\"))" in html, "artist tab slide must start without a double-frame delay")
 require("transition:transform .26s cubic-bezier(.4,0,.2,1)!important" in motion, "artist tab slide must move horizontally without trailing opacity")
 require("release-tile-cover" in html and "release-tile-cover" in motion, "release calendar must show available album artwork thumbnails")
-require("GIVE HIM FLOWERS" in html and "WAISENHAUS" in html and "MR. PICASSO Vol.1" in html, "upcoming album artwork entries must remain present")
+require("Give Him Flowers" in html and "Waisenhaus" in html and "MR. PICASSO Vol.1" in html, "upcoming album artwork entries must remain present")
