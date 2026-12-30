@@ -1557,7 +1557,7 @@ document.querySelector("[data-backartists]").onclick=()=>rrGoBack("artists");
 let artistTabCurrent="upcoming";
 function switchArtistTab(tab,animate=true){
  const panels={upcoming:$("artistUpcoming"),albums:$("artistAlbums"),streams:$("artistStreams"),features:$("artistFeatures")};
- const tabs=[...document.querySelectorAll("[data-tab]")],order=tabs.map(x=>x.dataset.tab),previous=order.indexOf(artistTabCurrent),next=order.indexOf(tab),direction=next>=previous?1:-1;
+ const tabs=[...document.querySelectorAll("[data-tab]")],order=tabs.map(x=>x.dataset.tab),previous=order.indexOf(artistTabCurrent),next=order.indexOf(tab),direction=next>=previous?1:-1;const tabTrack=tabs[0]?.parentElement;if(tabTrack)tabTrack.style.setProperty("--tab-index",String(Math.max(0,next)));
  tabs.forEach(x=>{const active=x.dataset.tab===tab;x.classList.toggle("active",active);x.setAttribute("aria-selected",active?"true":"false");});
  Object.entries(panels).forEach(([key,panel])=>{if(!panel)return;panel.style.display=key===tab?(key==="albums"?"grid":"block"):"none";panel.classList.remove("artist-panel-enter-left","artist-panel-enter-right","artist-panel-enter-active");});
  const activePanel=panels[tab];if(animate&&activePanel){activePanel.classList.add(direction>0?"artist-panel-enter-right":"artist-panel-enter-left");requestAnimationFrame(()=>requestAnimationFrame(()=>activePanel.classList.add("artist-panel-enter-active")));}
