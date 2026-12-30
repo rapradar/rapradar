@@ -2821,7 +2821,6 @@ async function sendChat(){
   addBubble("bot",msg);chatHistory.push({role:"assistant",text:msg});rrPersistChat();$("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Anfrage fehlgeschlagen";
  }
 }
-$("clearChat").onclick=()=>{chatHistory.length=0;rrActiveChatId=null;$("chatLog").innerHTML="";addBubble("bot","Chat geleert. Was möchtest du wissen?");rrRefreshChatPicker();$("savedChatSelect").value="";};
 $("refresh").onclick=()=>{window.location.reload();};
 $("sourceStatus").textContent="Prüfe RAP-RADAR-Verbindungen …";
 api("/api/health").then(status=>{
