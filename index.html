@@ -671,6 +671,30 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
 .cards>.release:first-child b,.cards>.release:first-child small{display:block;width:100%;max-width:none}
 .ai-panel,.ai-answer-panel{max-width:calc(100vw - 24px);min-width:0}
 .ai-panel *,.ai-answer-panel *{min-width:0;overflow-wrap:anywhere}
+
+/* RAP RADAR polish: Missing Track contrast and smooth artist navigation. */
+#tracklistSetup .game-instructions,#tracklistSetup .game-instructions *,
+#tracklistSetup .game-footnote,#tracklistSetup .game-footnote *,
+#tracklistPlay .game-instructions,#tracklistPlay .game-instructions *{color:#20231f!important;-webkit-text-fill-color:#20231f!important}
+#tracklistSetup .game-instructions,#tracklistSetup .game-footnote{background:#f7f6f0!important;border:1px solid #d8d9cf!important;border-radius:12px!important;padding:13px 15px!important;line-height:1.55!important}
+.artist .pills,.pills{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding:4px;border:0;border-radius:999px;background:#e1e4da;overflow:hidden}
+.pills::before{content:"";position:absolute;z-index:0;left:4px;top:4px;bottom:4px;width:calc((100% - 17px)/4);border-radius:999px;background:#fffefa;box-shadow:0 2px 8px #1d281a20;transform:translateX(calc(var(--tab-index,0)*(100% + 3px)));transition:transform .38s cubic-bezier(.22,.8,.25,1)}
+.pillbtn[data-tab]{position:relative;z-index:1;min-width:0;padding:10px 4px;border:0;border-radius:999px;background:transparent;color:#62695d;white-space:nowrap;transition:color .25s ease}
+.pillbtn[data-tab].active{border:0;color:#1d281a;font-weight:800}
+.artist-panel-enter-right{opacity:0;transform:translateX(20px)}
+.artist-panel-enter-left{opacity:0;transform:translateX(-20px)}
+.artist-panel-enter-active{opacity:1;transform:translateX(0);transition:opacity .32s ease,transform .38s cubic-bezier(.22,.8,.25,1)}
+#releaseDetail .release-detail-panel{margin:0;padding:clamp(16px,3vw,26px);border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 16px 42px #1d281a12}
+#releaseDetail .release-detail-panel h2{font-size:clamp(22px,4vw,32px);line-height:1.12;letter-spacing:-.045em;margin:8px 0 14px}
+#releaseDetail .release-detail-badges{display:flex;flex-wrap:wrap;gap:6px}
+#releaseDetail .release-detail-badges>span{display:inline-flex;align-items:center;padding:6px 9px;border-radius:99px;background:var(--soft);font-size:10px;font-weight:750}
+#releaseDetail .release-detail-artwork{display:block;width:min(100%,300px);aspect-ratio:1;object-fit:cover;border-radius:15px;margin:18px 0}
+#releaseDetail .release-art-placeholder{width:min(100%,300px);aspect-ratio:1;display:grid;place-items:center;margin:18px 0;border-radius:15px;background:linear-gradient(145deg,#e1e4da,#f8f7f2);color:#59684f;font-size:12px;font-weight:900;letter-spacing:.18em}
+#releaseDetail .release-detail-panel p{font-size:13px;line-height:1.6}
+#releaseDetail .release-detail-panel h3{margin:22px 0 8px;font-size:11px;letter-spacing:.12em}
+@media(max-width:420px){.pillbtn[data-tab]{font-size:10px;padding:10px 2px}.pills{gap:2px}}
+@media(prefers-reduced-motion:reduce){.pills::before,.pillbtn[data-tab],.artist-panel-enter-active{transition:none!important}}
+
 </style><link rel="stylesheet" href="./motion-design.css"></head><body><div class="wrap">
 <header><div class="logo"><div class="symbol">R</div><div><div class="word">RAP RADAR</div><div class="sub">Music release tracker</div></div></div><div class="right"><button class="iconbtn" id="refresh" type="button" title="Gesamte Website neu laden"><span class="refresh-icon">↻</span><span data-i18n="Aktualisieren">Aktualisieren</span></button><button class="iconbtn" id="languageToggle" type="button" aria-label="Sprache wechseln" title="Switch language">DE</button></div></header>
 <main id="home" class="view on">
@@ -1041,16 +1065,15 @@ function calendarSourceLink(item){return item.sourceUrl||item.source_url||"";}
 function isCalendarConfirmed(item){return /^(bestätigt|confirmed)$/i.test(String(item.status||"").trim())||item.confirmed===true;}
 function openCalendarRelease(item){
  const host=$("releaseDetailContent");if(!host||!item)return;
- const existing=$("releaseDetailPanel");if(existing)existing.remove();
  const date=calendarDate(item.date),displayDate=calendarDisplayDate(item.date);
  const dateLabel=displayDate?displayDate.toLocaleDateString("de-DE",{weekday:"long",day:"2-digit",month:"long",year:"numeric"})+" · 23:59 Uhr":item.date||"Unbekannt";
  const actualDateLabel=date?date.toLocaleDateString("de-DE",{weekday:"long",day:"2-digit",month:"long",year:"numeric"})+" · 00:00 Uhr":"";
  const sourceRows=[{name:item.source||"Quelle öffnen",url:calendarSourceLink(item),published:item.sourcePublishedAt||item.sourceDate||""}];
  if(item.sourceExtraUrl)sourceRows.push({name:item.sourceExtra||"Weitere Quelle",url:item.sourceExtraUrl,published:item.sourceExtraPublishedAt||""});
  const sourcesHtml=sourceRows.filter(x=>x.url).map(x=>'<p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+' ↗</a>'+(x.published?' <small>· '+esc(x.published)+'</small>':'')+'</p>').join("");
- const panel=document.createElement("section");panel.id="releaseDetailPanel";panel.className="release-detail-panel";
- panel.innerHTML='<button type="button" class="release-detail-close" aria-label="Schließen">×</button><div class="sub">RELEASE-DETAILS</div><h2>'+esc(item.artist||"Artist")+' – '+esc(item.title||"Unbekannter Titel")+'</h2><div class="release-detail-badges"><span>'+esc(item.type||"Release")+'</span><span class="'+(isCalendarConfirmed(item)?"confirmed":"unconfirmed")+'">'+(isCalendarConfirmed(item)?"Bestätigt":"Nicht bestätigt")+'</span>'+(item.featureCount?'<span class="feature-count">'+Number(item.featureCount)+' Rapper</span>':"")+'</div><p><b>Anzeigezeit:</b> '+esc(dateLabel)+'</p>'+(date&&date.getDay()===5?'<p><b>Offizieller Release-Zeitpunkt:</b> '+esc(actualDateLabel)+'</p>':'')+(item.releaseNote?'<p class="release-detail-note">'+esc(item.releaseNote)+'</p>':"")+(item.info?'<p>'+esc(item.info)+'</p>':"")+(item.albumPromo?'<p><b>Album-Zusammenhang:</b> '+esc(item.albumPromo)+'</p>':"")+(item.features?'<p><b>Features:</b> '+esc(Array.isArray(item.features)?item.features.join(", "):item.features)+'</p>':"")+(item.image||item.cover?'<div class="release-detail-art"><img src="'+esc(item.image||item.cover)+'" alt="'+esc(item.title||"Release-Cover")+'"></div>':'<div class="release-art-placeholder" aria-label="Artwork noch nicht hinterlegt"><span>RAP RADAR</span></div>')+(Array.isArray(item.trackPreview)&&item.trackPreview.length?'<h3>VERÖFFENTLICHTE ALBUMTRACKS</h3>'+item.trackPreview.map(track=>'<p><b>Track '+Number(track.position)+':</b> '+esc(track.title)+'</p>').join(""):"")+'<h3>QUELLEN</h3>'+(sourcesHtml||'<p>Für diesen Eintrag ist noch kein direkter Quellenlink hinterlegt.</p>');
- host.replaceChildren(panel);panel.querySelector(".release-detail-close").addEventListener("click",()=>show("current"));show("releaseDetail");
+ const artwork=item.image||item.cover||item.coverUrl||item.artwork||"";
+ host.innerHTML='<div class="release-detail-panel"><div class="sub">RELEASE-DETAILS</div><h2>'+esc(item.artist||"Artist")+' – '+esc(item.title||"Unbekannter Titel")+'</h2><div class="release-detail-badges"><span>'+esc(item.type||"Release")+'</span><span class="'+(isCalendarConfirmed(item)?"confirmed":"unconfirmed")+'">'+(isCalendarConfirmed(item)?"Bestätigt":"Nicht bestätigt")+'</span>'+(item.featureCount?'<span class="feature-count">'+Number(item.featureCount)+' Rapper</span>':"")+'</div>'+(artwork?'<img class="release-detail-artwork" src="'+esc(artwork)+'" alt="Cover von '+esc(item.title||"Release")+'">':'<div class="release-art-placeholder" aria-label="Artwork noch nicht hinterlegt"><span>RAP RADAR</span></div>')+'<p><b>Anzeigezeit:</b> '+esc(dateLabel)+'</p>'+(date&&date.getDay()===5?'<p><b>Offizieller Release-Zeitpunkt:</b> '+esc(actualDateLabel)+'</p>':'')+(item.releaseNote?'<p class="release-detail-note">'+esc(item.releaseNote)+'</p>':"")+(item.info?'<p>'+esc(item.info)+'</p>':"")+(item.albumPromo?'<p><b>Album-Zusammenhang:</b> '+esc(item.albumPromo)+'</p>':"")+(item.features?'<p><b>Features:</b> '+esc(Array.isArray(item.features)?item.features.join(", "):item.features)+'</p>':"")+(Array.isArray(item.trackPreview)&&item.trackPreview.length?'<h3>VERÖFFENTLICHTE ALBUMTRACKS</h3>'+item.trackPreview.map(track=>'<p><b>Track '+Number(track.position)+':</b> '+esc(track.title)+'</p>').join(""):"")+'<h3>QUELLEN</h3>'+(sourcesHtml||'<p>Für diesen Eintrag ist noch kein direkter Quellenlink hinterlegt.</p>')+'</div>';
+ show("releaseDetail");
 }
 function renderReleaseCalendar(){
  const host=$("releaseCalendar");if(!host)return;
@@ -1063,7 +1086,7 @@ function renderReleaseCalendar(){
  ];
  const localItems=[
   ...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)&&norm(x.title)!=="nrw allstars").map(x=>{const [d,m,y]=x.date.split(".");return {...x,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),
-  ...sourceSeeds,...liveCalendarReleases
+  ...liveCalendarReleases,...sourceSeeds
  ];
  const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc")||norm(x.title)==="nrw allstars"||(norm(x.artist)==="bojanavie"&&norm(x.title)==="nrwallstars"));
  const unique=[...new Map(filtered.map(x=>[norm(x.artist)+"|"+norm(x.title)+"|"+x.date,x])).values()];
@@ -1501,11 +1524,11 @@ async function openAlbum(a){
   $("albumMeta").textContent=(a.artists||[]).map(x=>x.name).join(", ")+" · "+(a.release_date||"Datum nicht verfügbar");
   $("albumCover").innerHTML=a.image?'<img src="'+esc(a.image)+'" alt="">':"";
   const tracks=d.tracks||[],kworbEntries=Object.entries(KWORB_STREAMS);
-  const findKworbTrack=id=>{for(const [artist,source] of kworbEntries){const match=(source.songs||[]).find(row=>String(row.spotifyTrackId||row.spotify_track_id||row.url||row.spotify_url||"").match(/(?:track\/)?([A-Za-z0-9]{22})$/)?.[1]===id);if(match)return {artist,source,match};}return null;};
+  const findKworbTrack=(track,albumArtists=[])=>{const id=track?.id;for(const [artist,source] of kworbEntries){const match=(source.songs||[]).find(row=>String(row.spotifyTrackId||row.spotify_track_id||row.url||row.spotify_url||"").match(/(?:track\\/)?([A-Za-z0-9]{22})$/)?.[1]===id);if(match)return {artist,source,match,matchType:"Spotify-ID"};}const primaryNames=(albumArtists||[]).map(x=>norm(x.name));const wanted=norm(track?.name);if(!wanted||!primaryNames.length)return null;const candidates=[];for(const [artist,source] of kworbEntries){if(!primaryNames.includes(norm(artist)))continue;for(const row of source.songs||[]){if(norm(row.title)===wanted&&!row.feature)candidates.push({artist,source,match:row,matchType:"eindeutiger Titel + Artist"});}}return candidates.length===1?candidates[0]:null;}
   let matched=0,total=0;const hitRows=[],missingNames=[];
   $("albumStats").innerHTML='<span>'+a.total_tracks+' Tracks</span><span>'+esc(a.rr_type||"Release")+'</span><span>Release: '+esc(a.release_date||"—")+'</span>'+(a.label?'<span>Label: '+esc(a.label)+'</span>':'')+'<span><a href="'+esc(a.spotify_url||"#")+'" target="_blank" rel="noopener" style="color:inherit">Auf Spotify öffnen ↗</a></span>';
   $("trackRows").innerHTML=tracks.map((t,i)=>{
-   const found=findKworbTrack(t.id),hit=t.kworb||found?.match;
+   const found=findKworbTrack(t,a.artists||[]),hit=t.kworb||found?.match;
    if(hit){matched++;total+=Number(hit.streams)||0;hitRows.push(found||{source:{updated:hit.updated},match:hit});}else missingNames.push(t.name||"Unbekannter Song");
    const guests=(t.artists||[]).map(x=>x.name).filter(n=>!(a.artists||[]).some(z=>z.name===n));
    const link=t.spotify_url||("https://open.spotify.com/track/"+encodeURIComponent(t.id));
