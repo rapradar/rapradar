@@ -5,7 +5,7 @@ html = Path("index.html").read_text(encoding="utf-8")
 tournament = Path("song-tournament.js").read_text(encoding="utf-8")
 worker = Path("worker/src/index.js").read_text(encoding="utf-8")
 sw = Path("sw.js").read_text(encoding="utf-8")
-motion = Path("motion-design.css").read_text(encoding="utf-8")
+motion = Path("motion-design.motion").read_text(encoding="utf-8")
 kworb_script = Path("scripts/fetch_published_kworb.mjs").read_text(encoding="utf-8")
 wrangler = Path("worker/wrangler.toml").read_text(encoding="utf-8")
 
@@ -111,7 +111,7 @@ require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
 require('CACHE_NAME = "rap-radar-shell-v74"' in sw, "service-worker cache was not bumped")
-require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
+require('href="./motion-design.motion"' in html and 'new URL("motion-design.motion", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
@@ -354,21 +354,21 @@ require("release-detail-art" in html and "item.image||item.cover" in html, "rele
 
 
 # UI regression guards: Missing Track contrast, glassy AI/tabs and daily stream fallback.
-require("Final contrast and translucent surface pass" in css, "final contrast and translucent surface pass missing")
-require("#tracklistSetup .game-instructions *" in css and "color:#18251a!important" in css, "Missing Track description must use high-contrast dark text on a light surface")
-require("#aiAnswerPanel.ai-answer-panel" in css and "backdrop-filter:blur(18px)" in css, "AI panel must use translucent glass styling")
-require("#artist .pills::before" in css and "rgba(169,199,151,.28)" in css, "artist tab indicator must be translucent green, not white")
+require("Final contrast and translucent surface pass" in motion, "final contrast and translucent surface pass missing")
+require("#tracklistSetup .game-instructions *" in motion and "color:#18251a!important" in motion, "Missing Track description must use high-contrast dark text on a light surface")
+require("#aiAnswerPanel.ai-answer-panel" in motion and "backdrop-filter:blur(18px)" in motion, "AI panel must use translucent glass styling")
+require("#artist .pills::before" in motion and "rgba(169,199,151,.28)" in motion, "artist tab indicator must be translucent green, not white")
 require("daily:t.kworb?.daily??found.match.daily" in html, "album track must retain available daily Kworb value when enriching metadata")
 require("Tageswert nicht verfügbar" in html, "missing daily data must not be described as a generic Kworb value")
 
 
 # RAP RADAR UX: milky radar artwork, compact fullscreen AI, crisp horizontal artist slides and calendar covers.
-require("rgba(222,239,211,.34)" in css and "rgba(226,241,216,.48)" in css, "homepage radar symbol must have a milky translucent glass finish")
+require("rgba(222,239,211,.34)" in motion and "rgba(226,241,216,.48)" in motion, "homepage radar symbol must have a milky translucent glass finish")
 require("body.rr-ai-open #mainSearchBox,body.rr-ai-open #searchResults{display:none!important}" in html, "fullscreen AI must not show a duplicate search bar")
-require("body.rr-ai-open #aiAnswerPanel{padding-bottom:0!important}" in css, "fullscreen AI must use the full screen down to the composer")
-require("body.rr-ai-open .rr-chat-brand small" in css, "AI header tagline must be hidden")
+require("body.rr-ai-open #aiAnswerPanel{padding-bottom:0!important}" in motion, "fullscreen AI must use the full screen down to the composer")
+require("body.rr-ai-open .rr-chat-brand small" in motion, "AI header tagline must be hidden")
 require("2–5 kurzen Stichpunkten" in worker and "max_tokens: 1300" in worker, "AI answers must be concise and bullet-first")
 require("requestAnimationFrame(()=>activePanel.classList.add(\"artist-panel-enter-active\"))" in html, "artist tab slide must start without a double-frame delay")
-require("transition:transform .26s cubic-bezier(.4,0,.2,1)!important" in css, "artist tab slide must move horizontally without trailing opacity")
-require("release-tile-cover" in html and "release-tile-cover" in css, "release calendar must show available album artwork thumbnails")
+require("transition:transform .26s cubic-bezier(.4,0,.2,1)!important" in motion, "artist tab slide must move horizontally without trailing opacity")
+require("release-tile-cover" in html and "release-tile-cover" in motion, "release calendar must show available album artwork thumbnails")
 require("GIVE HIM FLOWERS" in html and "WAISENHAUS" in html and "MR. PICASSO Vol.1" in html, "upcoming album artwork entries must remain present")
