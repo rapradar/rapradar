@@ -841,7 +841,6 @@ const ARTIST_BIOS={
 "PARTYNEXTDOOR":{text:"PARTYNEXTDOOR ist ein kanadischer Sänger, Songwriter und Produzent aus Mississauga. Sein dunkler, atmosphärischer Alternative-R&B verbindet reduzierte Hip-Hop-Beats mit Dancehall- und karibischen Einflüssen; sein zurückhaltender Gesang und die Produktion prägen den OVO-Sound.",source:"https://www.allmusic.com/artist/partynextdoor-mn0003173557"}
 };
 const SPECIAL=[
-{artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"31.12.2026",status:"Angekündigt",info:"Posse-Track mit angekündigten 40 Rappern aus NRW · vollständige Featureliste noch nicht offiziell bestätigt."},
 {artist:"Boondawg",title:"GODSPEED",date:"Kein bestätigtes Datum",status:"Angekündigt",info:"Albumprojekt angekündigt · Datum noch offen"},
 {artist:"Idolinjo",title:"MR. PICASSO Vol.1",date:"22.01.2027",type:"EP",status:"Angekündigt",source:"PURE.HONEST.MUSIC",sourceUrl:"https://purehonestmusic.com/concerts/idolinjo-2027-01-22",info:"EP mit sieben Tracks; Vorstellung am 22. Januar 2027."},
 {artist:"YC (Yc (DEU) / V2BGang)",title:"JUNG, SCHWARZ UND AGGRESSIV (JSA) VOL. 1",date:"12.02.2027",type:"Album / Tape",status:"Angekündigt",source:"Vorhandene RAP-RADAR-Ankündigung",info:"Tape/Album nach der EP See Why¿ (2025). Tracklist und weitere Updates laut deiner Angabe bei Genius und BallerBars; Release-Datum kann sich noch verschieben."}
@@ -1035,13 +1034,16 @@ async function loadArtistDirectory(force=false){
 }
 let liveCalendarReleases=[];
 function calendarDate(value){const m=String(value||"").match(/^(\d{4})-(\d{2})-(\d{2})$/);return m?new Date(Number(m[1]),Number(m[2])-1,Number(m[3])):null;}
+function calendarDisplayDate(value){const d=calendarDate(value);if(!d)return null;if(d.getDay()===5)d.setDate(d.getDate()-1);return d;}
+function calendarDisplayLabel(date){return date.toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit"})+" · 23:59";}
 function calendarSourceLink(item){return item.sourceUrl||item.source_url||"";}
 function isCalendarConfirmed(item){return /^(bestätigt|confirmed)$/i.test(String(item.status||"").trim())||item.confirmed===true;}
 function openCalendarRelease(item){
  const host=$("releaseCalendar");if(!host||!item)return;
  const existing=$("releaseDetailPanel");if(existing)existing.remove();
- const date=calendarDate(item.date);
- const dateLabel=date?date.toLocaleDateString("de-DE",{day:"2-digit",month:"long",year:"numeric"}):item.date||"Unbekannt";
+ const date=calendarDate(item.date),displayDate=calendarDisplayDate(item.date);
+ const dateLabel=displayDate?displayDate.toLocaleDateString("de-DE",{weekday:"long",day:"2-digit",month:"long",year:"numeric"})+" · 23:59 Uhr":item.date||"Unbekannt";
+ const actualDateLabel=date?date.toLocaleDateString("de-DE",{weekday:"long",day:"2-digit",month:"long",year:"numeric"})+" · 00:00 Uhr":"";
  const sourceRows=[{name:item.source||"Quelle öffnen",url:calendarSourceLink(item),published:item.sourcePublishedAt||item.sourceDate||""}];
  if(item.sourceExtraUrl)sourceRows.push({name:item.sourceExtra||"Weitere Quelle",url:item.sourceExtraUrl,published:item.sourceExtraPublishedAt||""});
  const sourcesHtml=sourceRows.filter(x=>x.url).map(x=>'<p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+' ↗</a>'+(x.published?' <small>· '+esc(x.published)+'</small>':'')+'</p>').join("");
@@ -1056,7 +1058,7 @@ function renderReleaseCalendar(){
   {artist:"Marlo",title:"Give Him Flowers",date:"2027-01-28",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},
   {artist:"Kalim",title:"Waisenhaus",date:"2027-02-05",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},
   {artist:"idolinjo",title:"MR. PICASSO Vol.1",date:"2027-01-22",type:"Album",status:"Bestätigt",source:"Spotify",sourceUrl:"https://open.spotify.com/artist/7slJ8mgbVwvyPEzQMJ5qYO",sourcePublishedAt:"26.12.2026 · Spotify-Vorschau laut Nutzer-Screenshot",trackPreview:[{position:2,title:"DER ALTE GITARRIST"},{position:5,title:"VIOLON"},{position:6,title:"DON QUIJOTE"}]},
-  {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"2027-01-01",type:"Single",status:"Bestätigt",featureCount:40,source:"hiphop.de",sourceUrl:"https://hiphop.de/magazin/news/nrw-alltstars-bojan-avie-song-ankuendigung-40-rapper-418448",sourceExtra:"Raptastisch",sourceExtraUrl:"https://raptastisch.net/2026/12/27/nrw-ist-saw-pa-sports-und-kc-rebell-rappen-nach-10-jahren-wieder-gemeinsam/",sourceExtraPublishedAt:"27.12.2026",sourcePublishedAt:"Release-Ankündigung",releaseNote:"YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: 01.01.2027 um 00:00 Uhr.",info:"40 Rapper aus Nordrhein-Westfalen angekündigt. Bis zum 27.12. waren 31 Teilnehmer öffentlich benannt; die vollständige Liste wird zum Release erwartet."}
+  {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"2027-01-01",type:"Single",status:"Bestätigt",featureCount:40,source:"hiphop.de",sourceUrl:"https://hiphop.de/magazin/news/nrw-alltstars-bojan-avie-song-ankuendigung-40-rapper-418448",sourceExtra:"Raptastisch",sourceExtraUrl:"https://raptastisch.net/2026/12/27/nrw-ist-saw-pa-sports-und-kc-rebell-rappen-nach-10-jahren-wieder-gemeinsam/",sourceExtraPublishedAt:"27.12.2026",sourcePublishedAt:"Release-Ankündigung",releaseNote:"RAP-RADAR-Anzeige: Donnerstag, 31.12.2026 um 23:59 Uhr · YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: Freitag, 01.01.2027 um 00:00 Uhr.",info:"40 Rapper aus Nordrhein-Westfalen. 31 Namen wurden vorab öffentlich benannt; die übrigen werden zum Release enthüllt."}
  ];
  const localItems=[
   ...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)&&norm(x.title)!=="nrw allstars").map(x=>{const [d,m,y]=x.date.split(".");return {...x,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),
@@ -1071,18 +1073,18 @@ function renderReleaseCalendar(){
   for(let month=0;month<12;month++){
    if(year===startYear&&month<now.getMonth())continue;
    const first=new Date(year,month,1),last=new Date(year,month+1,0);
-   const monthItems=unique.filter(x=>{const d=calendarDate(x.date);return d&&d.getFullYear()===year&&d.getMonth()===month;});
+   const monthItems=unique.filter(x=>{const d=calendarDisplayDate(x.date);return d&&d.getFullYear()===year&&d.getMonth()===month;});
    const dates=new Set();
-   for(let day=1;day<=last.getDate();day++){const d=new Date(year,month,day);if(d.getDay()===5)dates.add(year+"-"+String(month+1).padStart(2,"0")+"-"+String(day).padStart(2,"0"));}
-   monthItems.forEach(x=>dates.add(x.date));
+   for(let day=1;day<=last.getDate();day++){const d=new Date(year,month,day);if(d.getDay()===4)dates.add(year+"-"+String(month+1).padStart(2,"0")+"-"+String(day).padStart(2,"0"));}
+   monthItems.forEach(x=>{const d=calendarDisplayDate(x.date);if(d)dates.add(d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"));});
    const sorted=[...dates].sort();
    html+='<details class="calendar-month"><summary><span class="calendar-month-name">'+first.toLocaleDateString("de-DE",{month:"long"})+'</span><span class="calendar-month-count">'+(monthItems.length?monthItems.length+" "+(monthItems.length===1?"Release":"Releases"):"Noch nichts angekündigt")+'</span></summary><div class="calendar-month-content">';
    for(const date of sorted){
-    const d=calendarDate(date),items=monthItems.filter(x=>x.date===date);
-    const weekday=d.toLocaleDateString("de-DE",{weekday:"short"});
-    html+='<div class="calendar-date-row '+(items.length?"has-releases":"no-releases")+'"><div class="calendar-date '+(d.getDay()===5?"friday":"")+'">'+weekday+' · '+d.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})+'</div>';
+    const d=calendarDate(date),items=monthItems.filter(x=>{const shown=calendarDisplayDate(x.date);return shown&&shown.getFullYear()===d.getFullYear()&&shown.getMonth()===d.getMonth()&&shown.getDate()===d.getDate();});
+    const weekday=calendarDisplayLabel(d);
+    html+='<div class="calendar-date-row '+(items.length?"has-releases":"no-releases")+'"><div class="calendar-date '+(d.getDay()===5?"friday":"")+'">'+weekday+'</div>';
     if(items.length){
-     html+='<div class="calendar-tiles">'+items.map(x=>'<button type="button" class="release-tile release-detail-trigger" data-release-date="'+esc(x.date)+'" data-release-artist="'+esc(x.artist)+'" data-release-title="'+esc(x.title)+'"><span class="release-artist">'+esc(x.artist)+'</span><strong class="release-title">'+esc(x.title)+'</strong><span class="release-tile-footer"><small>'+esc(x.type||"Release")+'</small><small class="release-status '+(isCalendarConfirmed(x)?"confirmed":"unconfirmed")+'">'+(isCalendarConfirmed(x)?"Bestätigt":"Nicht bestätigt")+'</small>'+(x.featureCount?'<small class="release-count-badge">'+Number(x.featureCount)+' Rapper</small>':"")+'</span></button>').join("")+'</div>';
+     html+='<div class="calendar-tiles">'+items.map(x=>'<button type="button" class="release-tile release-detail-trigger" data-release-date="'+esc(x.date)+'" data-release-artist="'+esc(x.artist)+'" data-release-title="'+esc(x.title)+'"><span class="release-artist">'+esc(x.artist)+'</span><strong class="release-title">'+esc(x.title)+'</strong><span class="release-tile-footer"><small>'+esc(x.type||"Release")+'</small><small class="release-status '+(isCalendarConfirmed(x)?"confirmed":"unconfirmed")+'">'+(isCalendarConfirmed(x)?"Bestätigt":"Nicht bestätigt")+'</small>'+'</span></button>').join("")+'</div>';
     }else html+='<div class="calendar-empty">Keine Releases bestätigt</div>';
     html+='</div>';
    }
