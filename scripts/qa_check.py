@@ -153,6 +153,12 @@ require('@media(min-width:1100px)' in html and '.wrap{max-width:1320px' in html,
 require('if (Date.now()-last >= 48*60*60*1000)' in worker and 'Date.now()-lastChecked < 48*60*60*1000' in worker,
         "Kworb snapshot refresh is not configured for daily eligibility")
 
+# Release detail page, source-backed art and conservative Kworb fallback.
+require('id="releaseDetailContent"' in html and 'show("releaseDetail")' in html, "release details must open as a separate page");
+require("...liveCalendarReleases,...sourceSeeds" in html, "curated calendar entries must override incomplete live duplicates");
+require("matchType:\"eindeutiger Titel + Artist\"" in html and "candidates.length===1?candidates[0]:null" in html, "album stream fallback must require a unique primary-artist title match");
+require("RAP RADAR polish: Missing Track contrast" in html, "Missing Track instructions and artist tabs need contrast/motion polish");
+
 # Missing Track must validate primary album ownership and avoid stale feature catalogs.
 require('const RR_GAME_CACHE_KEY="rr-game-catalog-v6"' in html, "tracklist catalog cache must be invalidated")
 require('type==="album"&&primary&&!credit.startsWith("feature")' in html, "Missing Track must exclude feature-only releases")
