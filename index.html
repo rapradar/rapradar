@@ -1034,18 +1034,29 @@ function isCalendarConfirmed(item){return /^(bestätigt|confirmed)$/i.test(Strin
 function openCalendarRelease(item){
  const host=$("releaseCalendar");if(!host||!item)return;
  const existing=$("releaseDetailPanel");if(existing)existing.remove();
- const source=calendarSourceLink(item),date=calendarDate(item.date);
+ const date=calendarDate(item.date);
  const dateLabel=date?date.toLocaleDateString("de-DE",{day:"2-digit",month:"long",year:"numeric"}):item.date||"Unbekannt";
+ const sourceRows=[{name:item.source||"Quelle öffnen",url:calendarSourceLink(item),published:item.sourcePublishedAt||item.sourceDate||""}];
+ if(item.sourceExtraUrl)sourceRows.push({name:item.sourceExtra||"Weitere Quelle",url:item.sourceExtraUrl,published:item.sourceExtraPublishedAt||""});
+ const sourcesHtml=sourceRows.filter(x=>x.url).map(x=>'<p><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+' ↗</a>'+(x.published?' <small>· '+esc(x.published)+'</small>':'')+'</p>').join("");
  const panel=document.createElement("section");panel.id="releaseDetailPanel";panel.className="release-detail-panel";
- panel.innerHTML='<button type="button" class="release-detail-close" aria-label="Schließen">×</button><div class="sub">RELEASE-DETAILS</div><h2>'+esc(item.artist||"Artist")+' – '+esc(item.title||"Unbekannter Titel")+'</h2><p><b>Typ:</b> '+esc(item.type||"Release")+'</p><p><b>Veröffentlichung:</b> '+esc(dateLabel)+'</p><p><b>Status:</b> '+(isCalendarConfirmed(item)?"Bestätigt":"Nicht bestätigt")+'</p>'+(item.albumPromo?'<p><b>Album-Zusammenhang:</b> '+esc(item.albumPromo)+'</p>':"")+(item.features?'<p><b>Features:</b> '+esc(Array.isArray(item.features)?item.features.join(", "):item.features)+'</p>':"")+'<div class="release-art-placeholder" aria-label="Artwork noch nicht hinterlegt"></div>'+(Array.isArray(item.trackPreview)&&item.trackPreview.length?'<h3>VERÖFFENTLICHTE ALBUMTRACKS</h3>'+item.trackPreview.map(track=>'<p><b>Track '+Number(track.position)+':</b> '+esc(track.title)+'</p>').join(""):"")+'<h3>QUELLEN</h3>'+(source?'<p><a href="'+esc(source)+'" target="_blank" rel="noopener">'+esc(item.source||"Quelle öffnen")+' ↗</a></p>':'<p>Für diesen Eintrag ist noch kein direkter Quellenlink hinterlegt.</p>')+'<small>Quellen-Veröffentlichungsdatum: '+esc(item.sourcePublishedAt||item.sourceDate||"Nicht hinterlegt")+'</small>';
+ panel.innerHTML='<button type="button" class="release-detail-close" aria-label="Schließen">×</button><div class="sub">RELEASE-DETAILS</div><h2>'+esc(item.artist||"Artist")+' – '+esc(item.title||"Unbekannter Titel")+'</h2><div class="release-detail-badges"><span>'+esc(item.type||"Release")+'</span><span class="'+(isCalendarConfirmed(item)?"confirmed":"unconfirmed")+'">'+(isCalendarConfirmed(item)?"Bestätigt":"Nicht bestätigt")+'</span>'+(item.featureCount?'<span class="feature-count">'+Number(item.featureCount)+' Rapper</span>':"")+'</div><p><b>Veröffentlichung:</b> '+esc(dateLabel)+'</p>'+(item.releaseNote?'<p class="release-detail-note">'+esc(item.releaseNote)+'</p>':"")+(item.info?'<p>'+esc(item.info)+'</p>':"")+(item.albumPromo?'<p><b>Album-Zusammenhang:</b> '+esc(item.albumPromo)+'</p>':"")+(item.features?'<p><b>Features:</b> '+esc(Array.isArray(item.features)?item.features.join(", "):item.features)+'</p>':"")+'<div class="release-art-placeholder" aria-label="Artwork noch nicht hinterlegt"><span>RAP RADAR</span></div>'+(Array.isArray(item.trackPreview)&&item.trackPreview.length?'<h3>VERÖFFENTLICHTE ALBUMTRACKS</h3>'+item.trackPreview.map(track=>'<p><b>Track '+Number(track.position)+':</b> '+esc(track.title)+'</p>').join(""):"")+'<h3>QUELLEN</h3>'+(sourcesHtml||'<p>Für diesen Eintrag ist noch kein direkter Quellenlink hinterlegt.</p>');
  host.prepend(panel);panel.querySelector(".release-detail-close").addEventListener("click",()=>panel.remove());panel.scrollIntoView({behavior:"smooth",block:"start"});
 }
 function renderReleaseCalendar(){
  const host=$("releaseCalendar");if(!host)return;
  const now=new Date(),startYear=now.getFullYear(),endYear=startYear+1;
- const sourceSeeds=[{artist:"Marlo",title:"Give Him Flowers",date:"2027-01-28",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},{artist:"Kalim",title:"Waisenhaus",date:"2027-02-05",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},{artist:"idolinjo",title:"MR. PICASSO Vol.1",date:"2027-01-22",type:"Album",status:"Bestätigt",source:"Spotify",sourceUrl:"https://open.spotify.com/artist/7slJ8mgbVwvyPEzQMJ5qYO",sourcePublishedAt:"26.12.2026 · Spotify-Vorschau laut Nutzer-Screenshot",trackPreview:[{position:2,title:"DER ALTE GITARRIST"},{position:5,title:"VIOLON"},{position:6,title:"DON QUIJOTE"}]}];
- const localItems=[...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)).map(x=>{const [d,m,y]=x.date.split(".");return {artist:x.artist,title:x.title,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),...sourceSeeds,...liveCalendarReleases];
- const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc"));
+ const sourceSeeds=[
+  {artist:"Marlo",title:"Give Him Flowers",date:"2027-01-28",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},
+  {artist:"Kalim",title:"Waisenhaus",date:"2027-02-05",type:"Album",status:"Angekündigt",source:"Deutscherapper.net",sourceUrl:"https://deutscherapper.net/deutschrap-releases-2027"},
+  {artist:"idolinjo",title:"MR. PICASSO Vol.1",date:"2027-01-22",type:"Album",status:"Bestätigt",source:"Spotify",sourceUrl:"https://open.spotify.com/artist/7slJ8mgbVwvyPEzQMJ5qYO",sourcePublishedAt:"26.12.2026 · Spotify-Vorschau laut Nutzer-Screenshot",trackPreview:[{position:2,title:"DER ALTE GITARRIST"},{position:5,title:"VIOLON"},{position:6,title:"DON QUIJOTE"}]},
+  {artist:"Bojan & Avie",title:"NRW ALLSTARS",date:"2027-01-01",type:"Single",status:"Bestätigt",featureCount:40,source:"hiphop.de",sourceUrl:"https://hiphop.de/magazin/news/nrw-alltstars-bojan-avie-song-ankuendigung-40-rapper-418448",sourceExtra:"Raptastisch",sourceExtraUrl:"https://raptastisch.net/2026/12/27/nrw-ist-saw-pa-sports-und-kc-rebell-rappen-nach-10-jahren-wieder-gemeinsam/",sourceExtraPublishedAt:"27.12.2026",sourcePublishedAt:"Release-Ankündigung",releaseNote:"YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: 01.01.2027 um 00:00 Uhr.",info:"40 Rapper aus Nordrhein-Westfalen angekündigt. Bis zum 27.12. waren 31 Teilnehmer öffentlich benannt; die vollständige Liste wird zum Release erwartet."}
+ ];
+ const localItems=[
+  ...SPECIAL.filter(x=>x.date&&/^\d{2}\.\d{2}\.\d{4}$/.test(x.date)&&norm(x.title)!=="nrw allstars").map(x=>{const [d,m,y]=x.date.split(".");return {...x,date:y+"-"+m+"-"+d,type:x.type||(/single/i.test(x.type||"")?"Single":"Album"),status:x.status||"Angekündigt",source:x.source||"Vorhandene RAP-RADAR-Ankündigung",sourceUrl:x.sourceUrl||""};}),
+  ...sourceSeeds,...liveCalendarReleases
+ ];
+ const filtered=localItems.filter(x=>ARTISTS.some(a=>norm(a)===norm(x.artist))||norm(x.artist).includes("yc")||norm(x.title)==="nrw allstars");
  const unique=[...new Map(filtered.map(x=>[norm(x.artist)+"|"+norm(x.title)+"|"+x.date,x])).values()];
  $("currentCount").textContent=unique.length+" Releases";
  let html="";
@@ -1063,9 +1074,10 @@ function renderReleaseCalendar(){
    for(const date of sorted){
     const d=calendarDate(date),items=monthItems.filter(x=>x.date===date);
     const weekday=d.toLocaleDateString("de-DE",{weekday:"short"});
-    html+='<div class="calendar-date-row"><div class="calendar-date '+(d.getDay()===5?"friday":"")+'">'+weekday+' · '+d.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})+'</div>';
-    if(items.length){html+='<div class="calendar-tiles">'+items.map((x,index)=>'<button type="button" class="release-tile release-detail-trigger" data-release-date="'+esc(x.date)+'" data-release-index="'+index+'" data-release-artist="'+esc(x.artist)+'" data-release-title="'+esc(x.title)+'"><span class="release-kind">'+esc(x.artist)+' · '+esc(x.title)+'</span><small>'+esc(x.type||"Release")+' · '+(isCalendarConfirmed(x)?"Bestätigt":"Nicht bestätigt")+'</small></button>').join("")+'</div>';}
-    else html+='<div class="calendar-empty">Noch nichts angekündigt</div>';
+    html+='<div class="calendar-date-row '+(items.length?"has-releases":"no-releases")+'"><div class="calendar-date '+(d.getDay()===5?"friday":"")+'">'+weekday+' · '+d.toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})+'</div>';
+    if(items.length){
+     html+='<div class="calendar-tiles">'+items.map(x=>'<button type="button" class="release-tile release-detail-trigger" data-release-date="'+esc(x.date)+'" data-release-artist="'+esc(x.artist)+'" data-release-title="'+esc(x.title)+'"><span class="release-artist">'+esc(x.artist)+'</span><strong class="release-title">'+esc(x.title)+'</strong><span class="release-tile-footer"><small>'+esc(x.type||"Release")+'</small><small class="release-status '+(isCalendarConfirmed(x)?"confirmed":"unconfirmed")+'">'+(isCalendarConfirmed(x)?"Bestätigt":"Nicht bestätigt")+'</small>'+(x.featureCount?'<small class="release-count-badge">'+Number(x.featureCount)+' Rapper</small>':"")+'</span></button>').join("")+'</div>';
+    }else html+='<div class="calendar-empty">Keine Releases bestätigt</div>';
     html+='</div>';
    }
    html+='</div></details>';

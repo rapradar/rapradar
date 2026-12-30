@@ -78,8 +78,27 @@ require("Feature-Tracks" in html,
         "feature release cards must show verified feature track counts or an unavailable status")
 require("HL_EXTERNAL_SINGLE_FALLBACKS" in html and "streamSource:\"artist.tools\"" in html and 'title:"4k"' in html,
         "Pepino Higher or Lower fallback catalogue must be present and source-tagged")
+# Calendar presentation and special multi-artist release metadata.
+for marker in (
+    'featureCount:40', 'date:"2027-01-01"', 'title:"NRW ALLSTARS"',
+    'releaseNote:"YouTube-Premiere: 31.12.2026 um 18:00 Uhr · Spotify-Release: 01.01.2027 um 00:00 Uhr."',
+    'class="release-artist"', 'class="release-title"', 'class="release-count-badge"',
+    'norm(x.title)!=="nrw allstars"', 'norm(x.title)==="nrw allstars"',
+):
+    require(marker in html, "missing release calendar metadata/layout invariant: " + marker)
+for marker in (
+    ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}",
+    ".release-title{grid-area:title",
+    ".compare-vbar.a{background:linear-gradient(180deg,#9bd5ff,#347fb6)",
+    ".compare-vbar.b{background:linear-gradient(180deg,#b7efc4,#3c9960)",
+    ".compare-slot.filled#compareSlot1",
+    ".compare-slot.filled#compareSlot2",
+    ".game-home{display:grid!important;gap:15px!important",
+):
+    require(marker in motion, "missing visual polish invariant: " + marker)
+
 # Cache invalidation and static markup sanity.
-require('CACHE_NAME = "rap-radar-shell-v60"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v61"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
@@ -280,7 +299,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v60' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v61' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
@@ -293,12 +312,12 @@ require('button.disabled=pending||unavailable' in song_tournament, "Song Battle 
 require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
-require('rap-radar-shell-v60' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+require('rap-radar-shell-v61' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
 
 require('maximum-scale=1,user-scalable=no' in html, "Mobile pinch zoom must be disabled across the site")
 require('touch-action:pan-x pan-y' in html and 'text-size-adjust:100%' in html, "Mobile touch and text scaling must stay stable")
 require('.cards>.release:first-child{grid-column:1/-1;display:block;width:100%;min-width:0;align-self:stretch}' in html, "Published Spotify catalogue notice must span the full release grid and not squeeze its text")
-require('rap-radar-shell-v60' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
+require('rap-radar-shell-v61' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
 
 require('stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name).slice(0,10)' in song_tournament, "Custom Song Battle search must include album and EP tracks, not only one-track Spotify singles")
 require('["album","ep"].includes(String(a.album_type||"").toLowerCase())' in song_tournament, "Custom Song Battle album search must include EPs")
