@@ -2784,6 +2784,19 @@ function rrHandleLocalAssistantCommand(question){
  }
  return null;
 }
+function rrExpandShortQuestion(question){
+ const original=String(question||"").trim();
+ const words=original.split(/\s+/);
+ if(words.length>5)return original;
+ const normalized=normalizeArtistForSearch(original);
+ const artist=ARTISTS.slice().sort((a,b)=>b.length-a.length).find(name=>normalized.includes(normalizeArtistForSearch(name)));
+ if(!artist)return original;
+ const escaped=artist.replace(/[.*+?^$\{\}()|[\]\\]/g,"\\async function sendChat(){");
+ const remainder=original.replace(new RegExp(escaped,"ig")," ").trim().toLowerCase();
+ if(/\b(wurzeln|herkunft|roots|background)\b/.test(remainder))
+  return "Welche Herkunft und kulturellen Wurzeln hat der Künstler "+artist+"? Bitte nenne nur gut belegte biografische Informationen, unterscheide Fakten von unbestätigten Angaben und erfinde keine Details.";
+ return original;
+}
 async function sendChat(){
  const input=$("chatInput");const q=input.value.trim();if(!q||$("chatSend").disabled)return;
  input.value="";input.style.height="auto";$("aiAnswerPanel").hidden=false;$("chatSend").disabled=true;
@@ -2812,7 +2825,7 @@ async function sendChat(){
    chatHistory.push({role:"assistant",text:collaborationAnswer});addBubble("bot",collaborationAnswer);rrPersistChat();
    $("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Spotify-Suche abgeschlossen";return;
   }
-  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:q,history:chatHistory.slice(-12,-1).filter(item=>!(item.role==="assistant"&&String(item.text||"").includes("rapradar-track:"))),context})});
+  const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:rrExpandShortQuestion(q),history:chatHistory.slice(-12,-1).filter(item=>!(item.role==="assistant"&&String(item.text||"").includes("rapradar-track:"))),context})});
   const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
   chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);rrPersistChat();
   $("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · verbunden";
