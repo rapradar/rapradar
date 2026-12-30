@@ -443,3 +443,12 @@ body.rr-ai-open #aiAnswerPanel{
  #aiAnswerPanel,#chatLog .bubble,.rr-chat-drawer{animation:none!important}
  .rr-chat-icon,.rr-chat-new,.rr-chat-composer,.rr-chat-mic,.rr-chat-send{transition:none!important}
 }
+
+/* Visibility and tactile feedback safeguards */
+#aiAnswerPanel[hidden]{display:none!important}
+button,.tile,.game-choice,.game-item,.compare-slot,.release-tile,.artist,.album,.tracklist-row,.order-row{transition:transform .18s var(--rr-ease),box-shadow .2s var(--rr-ease),border-color .18s ease,background-color .18s ease,filter .18s ease}
+button:active,.tile:active,.game-choice:active,.game-item:active,.compare-slot:active,.release-tile:active,.artist:active,.album:active,.tracklist-row:active,.order-row:active{transform:scale(.985);filter:brightness(1.12)}
+button:focus-visible,.tile:focus-visible,.game-choice:focus-visible,.game-item:focus-visible{outline:2px solid #a9c797!important;outline-offset:3px}
+.view.on{animation:rrViewReveal .24s var(--rr-ease) both}
+@keyframes rrViewReveal{from{opacity:.72;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.view.on{animation:none!important}button,.tile,.game-choice,.game-item,.compare-slot,.release-tile,.artist,.album,.tracklist-row,.order-row{transition:none!important}}
