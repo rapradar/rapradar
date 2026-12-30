@@ -606,3 +606,54 @@ body.rr-ai-open .rr-chat-footer{flex:0 0 auto;width:100%;padding:8px 12px max(8p
 .release-tile-copy .release-title{overflow-wrap:anywhere}
 @media(max-width:420px){.release-tile-cover{width:46px;height:46px;flex-basis:46px}}
 @media(prefers-reduced-motion:reduce){#artist .artist-panel-enter-active{transition:none!important}}
+
+
+/* RAP RADAR fix · stable fullscreen AI, no page wobble, clean translucent hero and visible release covers */
+html,body{max-width:100%;overflow-x:clip!important;overscroll-behavior-x:none!important}
+body.rr-ai-open{position:relative!important;width:100%!important;height:100vh!important;height:100dvh!important;overflow:hidden!important;overscroll-behavior:none!important}
+body.rr-ai-open #aiAnswerPanel.ai-answer-panel{
+ position:fixed!important;inset:0!important;z-index:10000!important;
+ display:flex!important;flex-direction:column!important;
+ width:100vw!important;max-width:none!important;min-width:0!important;
+ height:100vh!important;height:100dvh!important;max-height:none!important;
+ margin:0!important;padding:0!important;box-sizing:border-box!important;
+ border:0!important;border-radius:0!important;overflow:hidden!important;
+ background:#090c0a!important;color:#f4f6f1!important;
+ transform:none!important;animation:none!important;
+}
+body.rr-ai-open #aiAnswerPanel[hidden]{display:none!important}
+body.rr-ai-open .rr-chat-header{flex:0 0 60px!important;width:100%!important;min-width:0!important}
+body.rr-ai-open #chatLog{
+ flex:1 1 0!important;min-height:0!important;height:auto!important;max-height:none!important;
+ width:min(900px,100%)!important;max-width:100%!important;min-width:0!important;
+ margin:0 auto!important;overflow-x:hidden!important;overflow-y:auto!important;
+ overscroll-behavior:contain!important;scroll-behavior:auto!important;
+}
+body.rr-ai-open .rr-chat-footer{
+ flex:0 0 auto!important;flex-shrink:0!important;width:100%!important;max-width:900px!important;
+ min-width:0!important;margin:0 auto!important;
+ padding:8px 12px max(10px,env(safe-area-inset-bottom))!important;
+}
+body.rr-ai-open .rr-chat-composer{width:100%!important;min-width:0!important}
+body.rr-ai-open .rr-chat-composer textarea{min-width:0!important;max-height:112px!important}
+body.rr-ai-open .rr-chat-hint{display:none!important}
+body.rr-ai-open #chatLog .bubble{animation:none!important}
+#home .intro{
+ background:rgba(207,222,198,.085)!important;
+ border:1px solid rgba(220,235,211,.16)!important;
+ box-shadow:0 14px 36px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.07)!important;
+ backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+}
+#home .intro:before,#home .intro:after{display:none!important;content:none!important;animation:none!important}
+#releaseCalendar .release-tile.release-detail-trigger{
+ display:flex!important;flex-direction:row!important;align-items:center!important;
+ justify-content:flex-start!important;gap:11px!important;min-width:0!important;
+}
+#releaseCalendar .release-tile-cover{
+ display:block!important;visibility:visible!important;opacity:1!important;
+ width:58px!important;height:58px!important;min-width:58px!important;
+ flex:0 0 58px!important;object-fit:cover!important;border-radius:9px!important;
+}
+#releaseCalendar .release-tile-copy{display:flex!important;flex:1 1 auto!important;min-width:0!important;flex-direction:column!important}
+#releaseDetail .release-detail-artwork{display:block;width:min(100%,280px);aspect-ratio:1;object-fit:cover;margin:14px auto;border-radius:14px}
+@media(max-width:420px){#releaseCalendar .release-tile-cover{width:50px!important;height:50px!important;min-width:50px!important;flex-basis:50px!important}}
