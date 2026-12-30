@@ -348,7 +348,7 @@ require("#tracklistSetup .game-instructions *" in style_block.group(1) and "colo
 require("function switchArtistTab(tab,animate=true)" in html and "artist-panel-enter-active" in html, "artist tabs must slide cleanly between sections")
 require("function openCalendarRelease(item)" in html and "show(\"releaseDetail\")" in html and "releaseDetailContent" in html, "release details must open as a separate view")
 require('$("backReleaseDetail").onclick=()=>rrGoBack("current")' in html, "release detail must return to the calendar view, not home")
-require("Bojan & Avie" in html and "title:\"NRW ALLSTARS\"" in html and "norm(x.title)==\"nrw allstars\"" in html, "NRW ALLSTARS must remain visible in the release calendar")
+require("Bojan & Avie" in html and "title:\"NRW ALLSTARS\"" in html and "norm(x.title)===\"nrw allstars\"" in html, "NRW ALLSTARS must remain visible in the release calendar")
 require("spotifyTrackId||row.spotify_track_id||row.url||row.spotify_url" in html, "Kworb matching must accept exact Spotify track IDs and canonical URLs")
 require("release-detail-art" in html and "item.image||item.cover" in html, "release detail must show supplied artwork when available")
 
