@@ -337,3 +337,10 @@ require('rap-radar-shell-v69' in sw, "Mobile zoom and release layout fixes must 
 
 require('stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name).slice(0,10)' in song_tournament, "Custom Song Battle search must include album and EP tracks, not only one-track Spotify singles")
 require('["album","ep"].includes(String(a.album_type||"").toLowerCase())' in song_tournament, "Custom Song Battle album search must include EPs")
+
+require("#tracklistSetup .game-instructions *{color:#f2f6ef!important}" in css, "Missing Track instructions must use readable high contrast")
+require("function switchArtistTab(tab,animate=true)" in html and "artist-panel-enter-active" in html, "artist tabs must slide cleanly between sections")
+require("function openCalendarRelease(item)" in html and "show(\"releaseDetail\")" in html and "releaseDetailContent" in html, "release details must open as a separate view")
+require("Bojan & Avie" in html and "title:\"NRW ALLSTARS\"" in html and "norm(x.title)==\"nrw allstars\"" in html, "NRW ALLSTARS must remain visible in the release calendar")
+require("spotifyTrackId||row.spotify_track_id||row.url||row.spotify_url" in html, "Kworb matching must accept exact Spotify track IDs and canonical URLs")
+require("release-detail-art" in html and "item.image||item.cover" in html, "release detail must show supplied artwork when available")
