@@ -110,7 +110,7 @@ require("const artistBios=Object.fromEntries(Object.entries(ARTIST_BIOS" in html
 require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr-typing" in motion, "AI response loading state is missing")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
-require('CACHE_NAME = "rap-radar-shell-v73"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v74"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
@@ -321,7 +321,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v73' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v74' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
@@ -334,12 +334,12 @@ require('button.disabled=pending||unavailable' in song_tournament, "Song Battle 
 require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
-require('rap-radar-shell-v73' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+require('rap-radar-shell-v74' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
 
 require('maximum-scale=1,user-scalable=no' in html, "Mobile pinch zoom must be disabled across the site")
 require('touch-action:pan-x pan-y' in html and 'text-size-adjust:100%' in html, "Mobile touch and text scaling must stay stable")
 require('.cards>.release:first-child{grid-column:1/-1;display:block;width:100%;min-width:0;align-self:stretch}' in html, "Published Spotify catalogue notice must span the full release grid and not squeeze its text")
-require('rap-radar-shell-v73' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
+require('rap-radar-shell-v74' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
 
 require('stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name).slice(0,10)' in song_tournament, "Custom Song Battle search must include album and EP tracks, not only one-track Spotify singles")
 require('["album","ep"].includes(String(a.album_type||"").toLowerCase())' in song_tournament, "Custom Song Battle album search must include EPs")
@@ -360,3 +360,15 @@ require("#aiAnswerPanel.ai-answer-panel" in css and "backdrop-filter:blur(18px)"
 require("#artist .pills::before" in css and "rgba(169,199,151,.28)" in css, "artist tab indicator must be translucent green, not white")
 require("daily:t.kworb?.daily??found.match.daily" in html, "album track must retain available daily Kworb value when enriching metadata")
 require("Tageswert nicht verfügbar" in html, "missing daily data must not be described as a generic Kworb value")
+
+
+# RAP RADAR UX: milky radar artwork, compact fullscreen AI, crisp horizontal artist slides and calendar covers.
+require("rgba(222,239,211,.34)" in css and "rgba(226,241,216,.48)" in css, "homepage radar symbol must have a milky translucent glass finish")
+require("body.rr-ai-open #mainSearchBox,body.rr-ai-open #searchResults{display:none!important}" in html, "fullscreen AI must not show a duplicate search bar")
+require("body.rr-ai-open #aiAnswerPanel{padding-bottom:0!important}" in css, "fullscreen AI must use the full screen down to the composer")
+require("body.rr-ai-open .rr-chat-brand small" in css, "AI header tagline must be hidden")
+require("2–5 kurzen Stichpunkten" in worker and "max_tokens: 1300" in worker, "AI answers must be concise and bullet-first")
+require("requestAnimationFrame(()=>activePanel.classList.add(\"artist-panel-enter-active\"))" in html, "artist tab slide must start without a double-frame delay")
+require("transition:transform .26s cubic-bezier(.4,0,.2,1)!important" in css, "artist tab slide must move horizontally without trailing opacity")
+require("release-tile-cover" in html and "release-tile-cover" in css, "release calendar must show available album artwork thumbnails")
+require("GIVE HIM FLOWERS" in html and "WAISENHAUS" in html and "MR. PICASSO Vol.1" in html, "upcoming album artwork entries must remain present")
