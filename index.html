@@ -680,7 +680,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
 .artist .pills,.pills{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding:4px;border:0;border-radius:999px;background:#e1e4da;overflow:hidden}
 .pills::before{content:"";position:absolute;z-index:0;left:4px;top:4px;bottom:4px;width:calc((100% - 17px)/4);border-radius:999px;background:#fffefa;box-shadow:0 2px 8px #1d281a20;transform:translateX(calc(var(--tab-index,0)*(100% + 3px)));transition:transform .38s cubic-bezier(.22,.8,.25,1)}
 .pillbtn[data-tab]{position:relative;z-index:1;min-width:0;padding:10px 4px;border:0;border-radius:999px;background:transparent;color:#62695d;white-space:nowrap;transition:color .25s ease}
-.pillbtn[data-tab].active{border:0;color:#1d281a;font-weight:800}
+.pillbtn[data-tab].active{border:0;color:#1d281a;font-weight:800;transform:translateY(-.5px)}
 .artist-panel-enter-right{opacity:0;transform:translateX(20px)}
 .artist-panel-enter-left{opacity:0;transform:translateX(-20px)}
 .artist-panel-enter-active{opacity:1;transform:translateX(0);transition:opacity .32s ease,transform .38s cubic-bezier(.22,.8,.25,1)}
