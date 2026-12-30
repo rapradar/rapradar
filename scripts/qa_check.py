@@ -86,7 +86,7 @@ for marker in (
     'norm(x.title)!=="nrw allstars"', 'norm(x.title)==="nrw allstars"', 'const weekday=calendarDisplayLabel(d)',
 ):
     require(marker in html, "missing release calendar metadata/layout invariant: " + marker)
-require('x.featureCount?\'<small class="release-count-badge"' not in html, "release tile must keep special rapper count inside details only")
+require("x.featureCount?'<small class=\"release-count-badge\"" not in html, "release tile must keep special rapper count inside details only")
 for marker in (
     ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}",
     "#artist .pills{display:flex;align-items:center;gap:5px;width:100%",
