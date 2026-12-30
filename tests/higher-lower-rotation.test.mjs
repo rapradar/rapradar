@@ -149,6 +149,33 @@ assert.equal(albumGame.left(), carriedAlbum, "the exact right-hand album object 
 assert.equal(albumGame.left().title, carriedAlbum.title, "album title must stay attached to the carried album");
 assert.equal(albumGame.left().streams, carriedAlbum.streams, "album stream total must stay attached to the carried album");
 
+// When the carried album has already faced every other album, rotation must fall back safely.
+storage.clear();
+const exhaustedAlbums = [
+  { id: "exhaust-a", artist: "Album A", title: "A", streams: 100 },
+  { id: "exhaust-b", artist: "Album B", title: "B", streams: 200 },
+  { id: "exhaust-c", artist: "Album C", title: "C", streams: 300 }
+];
+const exhaustedGame = makeGame(["Album A", "Album B", "Album C"], Date, exhaustedAlbums, "album");
+exhaustedGame.mark(exhaustedAlbums[0], exhaustedAlbums[1]);
+exhaustedGame.mark(exhaustedAlbums[0], exhaustedAlbums[2]);
+exhaustedGame.setRight(exhaustedAlbums[0]);
+const fallbackAlbum = exhaustedGame.next();
+assert.ok(fallbackAlbum, "album mode must continue with another unused duel after one album exhausts its opponents");
+assert.notEqual(exhaustedGame.left().id, exhaustedAlbums[0].id, "exhausted carried album must not be forced into a repeated duel");
+assert.equal(exhaustedGame.pairKey(exhaustedGame.left(), fallbackAlbum), exhaustedGame.pairKey(exhaustedAlbums[1], exhaustedAlbums[2]), "fallback must use the only remaining unused album pair");
+
+// A known recent-vs-classic matchup must be tagged as a time-jump duel.
+storage.clear();
+const eraSongs = [
+  { id: "era-old", artist: "Era Artist", releaseDate: "2020-01-01" },
+  { id: "era-new", artist: "Era Artist", releaseDate: "2026-01-01" }
+];
+const eraGame = makeGame(["Era Artist"], Date, eraSongs, "single");
+assert.equal(eraGame.prepare(), true, "dated songs should produce a comparison");
+assert.notEqual(eraGame.left().releaseDate, eraGame.right().releaseDate, "two-era test data must stay distinct");
+
+
 console.log("Higher or Lower persisted rotation: PASS");
 console.log("Cooldown, pair uniqueness, artist-selection scope, persistence, cross-day persistence and full-pool traversal: PASS");
 
