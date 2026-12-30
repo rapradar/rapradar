@@ -2797,6 +2797,14 @@ function rrExpandShortQuestion(question){
   return "Welche Herkunft und kulturellen Wurzeln hat der Künstler "+artist+"? Bitte nenne nur gut belegte biografische Informationen, unterscheide Fakten von unbestätigten Angaben und erfinde keine Details.";
  return original;
 }
+let rrTypingNode=null;
+function rrShowTyping(){
+ rrHideTyping();
+ const node=document.createElement("div");node.className="bubble bot rr-typing";node.setAttribute("aria-label","Antwort wird erstellt");
+ node.innerHTML="<span></span><span></span><span></span>";
+ $("chatLog").appendChild(node);$("chatLog").scrollTop=$("chatLog").scrollHeight;rrTypingNode=node;
+}
+function rrHideTyping(){if(rrTypingNode){rrTypingNode.remove();rrTypingNode=null;}}
 async function sendChat(){");
  const remainder=original.replace(new RegExp(escaped,"ig")," ").trim().toLowerCase();
  if(/\b(wurzeln|herkunft|roots|background)\b/.test(remainder))
@@ -2806,7 +2814,7 @@ async function sendChat(){");
 async function sendChat(){
  const input=$("chatInput");const q=input.value.trim();if(!q||$("chatSend").disabled)return;
  input.value="";input.style.height="auto";$("aiAnswerPanel").hidden=false;$("chatSend").disabled=true;
- chatHistory.push({role:"user",text:q});addBubble("user",q);rrPersistChat();
+ chatHistory.push({role:"user",text:q});addBubble("user",q);rrPersistChat();rrShowTyping();
  $("chatStatus").textContent="RAP RADAR AI antwortet …";
  try{
   const requestedCompareArtists=rrArtistNamesInQuestion(q);
@@ -2825,19 +2833,19 @@ async function sendChat(){
   const gameStats={higherLowerSingles:Number(localStorage.getItem("rr-higher-lower-best-v2:single")||0),higherLowerAlbums:Number(localStorage.getItem("rr-higher-lower-best-v2:album")||0),releaseOrder:Number(localStorage.getItem("rr-release-order-best")||0),tracklistDetective:Number(localStorage.getItem("rr-tracklist-best")||0)};
   const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles,gameStats,releaseCalendar};
   const localCommand=rrHandleLocalAssistantCommand(q);
-  if(localCommand){chatHistory.push({role:"assistant",text:localCommand.answer});addBubble("bot",localCommand.answer);rrPersistChat();$("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Aktion ausgeführt";return;}
+  if(localCommand){rrHideTyping();chatHistory.push({role:"assistant",text:localCommand.answer});addBubble("bot",localCommand.answer);rrPersistChat();$("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Aktion ausgeführt";return;}
   const collaborationAnswer=await answerCollaborationQuestion(q);
   if(collaborationAnswer){
-   chatHistory.push({role:"assistant",text:collaborationAnswer});addBubble("bot",collaborationAnswer);rrPersistChat();
+   rrHideTyping();chatHistory.push({role:"assistant",text:collaborationAnswer});addBubble("bot",collaborationAnswer);rrPersistChat();
    $("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Spotify-Suche abgeschlossen";return;
   }
   const d=await api("/api/chat",{method:"POST",body:JSON.stringify({message:rrExpandShortQuestion(q),history:chatHistory.slice(-12,-1).filter(item=>!(item.role==="assistant"&&String(item.text||"").includes("rapradar-track:"))),context})});
   const answer=d.answer||"Dazu habe ich keine Antwort erhalten.";
-  chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);rrPersistChat();
+  rrHideTyping();chatHistory.push({role:"assistant",text:answer});addBubble("bot",answer);rrPersistChat();
   $("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · verbunden";
  }catch(e){
   const msg=e.message||"Die Anfrage konnte gerade nicht verarbeitet werden. Bitte später erneut versuchen.";
-  addBubble("bot",msg);chatHistory.push({role:"assistant",text:msg});rrPersistChat();$("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Anfrage fehlgeschlagen";
+  rrHideTyping();addBubble("bot",msg);chatHistory.push({role:"assistant",text:msg});rrPersistChat();$("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Anfrage fehlgeschlagen";
  }
 }
 $("refresh").onclick=()=>{window.location.reload();};
