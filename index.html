@@ -2825,7 +2825,8 @@ async function sendChat(){
   const spotifyProfiles={};ARTISTS.forEach(a=>{const id=localStorage.getItem("rr-spotify-artist:"+a.toLowerCase());if(id)spotifyProfiles[a]=id;});
   let releaseCalendar=null;if(/release|erschein|drop|kommt|neu|kalender|veröffentlich|release date/i.test(q)){try{releaseCalendar=await api("/api/releases");}catch(_){}}
   const gameStats={higherLowerSingles:Number(localStorage.getItem("rr-higher-lower-best-v2:single")||0),higherLowerAlbums:Number(localStorage.getItem("rr-higher-lower-best-v2:album")||0),releaseOrder:Number(localStorage.getItem("rr-release-order-best")||0),tracklistDetective:Number(localStorage.getItem("rr-tracklist-best")||0)};
-  const context={artists:ARTISTS,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles,gameStats,releaseCalendar};
+  const artistBios=Object.fromEntries(Object.entries(ARTIST_BIOS||{}).map(([name,bio])=>[name,{text:String(bio?.text||"").slice(0,1400),source:String(bio?.source||"").slice(0,500)}]));
+  const context={artists:ARTISTS,artistBios,kworb:KWORB_STREAMS,special:SPECIAL,spotifyProfiles,gameStats,releaseCalendar};
   const localCommand=rrHandleLocalAssistantCommand(q);
   if(localCommand){rrHideTyping();chatHistory.push({role:"assistant",text:localCommand.answer});addBubble("bot",localCommand.answer);rrPersistChat();$("chatSend").disabled=false;$("chatStatus").textContent="RAP RADAR AI · Aktion ausgeführt";return;}
   const collaborationAnswer=await answerCollaborationQuestion(q);
