@@ -98,6 +98,8 @@ for marker in (
     require(marker in motion, "missing visual polish invariant: " + marker)
 
 # Cache invalidation and static markup sanity.
+style_block = re.search(r"<style>([\\s\\S]*?)</style>", html)
+require(style_block is not None and r"\\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
 require('CACHE_NAME = "rap-radar-shell-v61"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
