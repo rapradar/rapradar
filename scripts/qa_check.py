@@ -101,6 +101,7 @@ for marker in (
 style_block = re.search(r"<style>([\s\S]*?)</style>", html)
 require((html.count('id="aiVoiceToggle"') == 1) and 'id="chatInput"' in html and 'id="chatSend"' in html, "AI chat must have one voice control and one message composer")
 require('#aiAnswerPanel[hidden]{display:none!important}' in motion, "AI overlay must respect hidden state")
+require("function rrExpandShortQuestion(question)" in html and "message:rrExpandShortQuestion(q)" in html, "short artist questions must be normalized before AI dispatch")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
 require('CACHE_NAME = "rap-radar-shell-v61"' in sw, "service-worker cache was not bumped")
