@@ -580,3 +580,29 @@ button:focus-visible,.tile:focus-visible,.game-choice:focus-visible,.game-item:f
 @media(prefers-reduced-motion:reduce){
  #artist .pills::before,#artist .pillbtn[data-tab],#artist .artist-panel-enter-active{transition:none!important}
 }
+
+
+/* RAP RADAR polish · milky radar glass, compact AI layout, straight artist slides, calendar art */
+#home .intro:before{
+  opacity:1!important;
+  border-color:rgba(222,239,211,.34)!important;
+  background:radial-gradient(circle,rgba(224,239,215,.10) 0 17%,transparent 18% 100%),repeating-radial-gradient(circle,transparent 0 23px,rgba(222,239,211,.22) 24px 25px,transparent 26px 47px)!important;
+  box-shadow:0 0 34px rgba(205,230,190,.12),inset 0 0 28px rgba(221,238,211,.07);
+  backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);
+}
+#home .intro:after{opacity:.9!important;background:conic-gradient(from 0deg,transparent 0 292deg,rgba(226,241,216,.48) 330deg,transparent 360deg)!important}
+body.rr-ai-open #aiAnswerPanel{padding-bottom:0!important}
+body.rr-ai-open #mainSearchBox,body.rr-ai-open #searchResults{display:none!important}
+body.rr-ai-open .rr-chat-brand small,body.rr-ai-open .rr-chat-hint{display:none!important}
+body.rr-ai-open #chatLog{padding-bottom:12px!important}
+body.rr-ai-open .rr-chat-footer{flex:0 0 auto;width:100%;padding:8px 12px max(8px,env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(0,0,0,0),#000 18%)}
+#artist .artist-panel-enter-right{opacity:1!important;transform:translate3d(28px,0,0)}
+#artist .artist-panel-enter-left{opacity:1!important;transform:translate3d(-28px,0,0)}
+#artist .artist-panel-enter-active{opacity:1!important;transform:translate3d(0,0,0)!important;transition:transform .26s cubic-bezier(.4,0,.2,1)!important}
+#artistUpcoming,#artistAlbums,#artistStreams,#artistFeatures{backface-visibility:hidden;transform-style:preserve-3d}
+.release-tile{display:flex;align-items:center;gap:10px}
+.release-tile-cover{width:54px;height:54px;flex:0 0 54px;object-fit:cover;border-radius:9px;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+.release-tile-copy{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.release-tile-copy .release-title{overflow-wrap:anywhere}
+@media(max-width:420px){.release-tile-cover{width:46px;height:46px;flex-basis:46px}}
+@media(prefers-reduced-motion:reduce){#artist .artist-panel-enter-active{transition:none!important}}
