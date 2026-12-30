@@ -1,0 +1,266 @@
+/* RAP RADAR — motion, atmosphere and interaction system
+   Lightweight CSS only: no extra libraries, no large background assets. */
+:root{
+  --rr-bg:#090c0a;
+  --rr-surface:#151a17;
+  --rr-surface-raised:#1b211d;
+  --rr-surface-soft:#202820;
+  --rr-ink:#f4f6f1;
+  --rr-muted:#a4ada2;
+  --rr-border:rgba(190,211,180,.15);
+  --rr-border-strong:rgba(178,211,157,.42);
+  --rr-green:#a9c797;
+  --rr-green-bright:#c3dfae;
+  --rr-green-deep:#304b36;
+  --rr-glow:rgba(124,174,107,.18);
+  --rr-ease:cubic-bezier(.2,.75,.25,1);
+}
+html{background:var(--rr-bg);scroll-behavior:smooth}
+body{
+  position:relative;isolation:isolate;overflow-x:hidden;
+  background:
+    radial-gradient(ellipse at 50% -18%,rgba(75,111,72,.19),transparent 48%),
+    linear-gradient(180deg,#0d110e 0%,#090c0a 58%,#0b0f0c 100%);
+  color:var(--rr-ink);
+}
+body::before,body::after{content:"";position:fixed;pointer-events:none;z-index:-1}
+body::before{
+  inset:-22%;
+  background:
+    radial-gradient(ellipse at 76% 18%,rgba(106,153,91,.18),transparent 27%),
+    radial-gradient(ellipse at 18% 72%,rgba(49,91,57,.13),transparent 30%),
+    repeating-radial-gradient(circle at 78% 22%,transparent 0 78px,rgba(170,202,154,.055) 79px 80px,transparent 81px 132px);
+  opacity:.78;transform:translate3d(0,0,0);
+}
+body::after{
+  width:min(88vw,900px);aspect-ratio:1;right:-27vw;top:-28vw;border-radius:50%;
+  background:conic-gradient(from 215deg,transparent 0deg 286deg,rgba(119,173,104,.14) 318deg,transparent 350deg);
+  -webkit-mask:radial-gradient(circle,transparent 0 48%,#000 49% 100%);
+  mask:radial-gradient(circle,transparent 0 48%,#000 49% 100%);
+  opacity:.58;transform-origin:center;
+}
+.wrap{position:relative;z-index:1}
+header{padding-bottom:17px;border-bottom:1px solid rgba(185,205,174,.09)}
+.symbol{
+  background:linear-gradient(145deg,#d9e8cf,#9fba8c)!important;color:#111710!important;
+  border:1px solid rgba(235,247,226,.7);box-shadow:0 5px 24px rgba(139,181,119,.18);
+}
+.word{color:#f5f7f2}
+.sub{color:#9eaa9b}
+.intro h1{
+  background:linear-gradient(105deg,#f6f8f3 4%,#dce9d3 52%,#a9c797 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.intro p,.date{color:var(--rr-muted)}
+.searchbox,.ai-panel,.ai-answer-panel,.search-results,
+.tile,.artist,.album,.release,.mini,.game-choice,.game-panel,.game-item,
+.tracktable,.stream-stat,.stream-row,.compare-card,.compare-chart,
+.compare-slot,.artist-bio,.artist-tools,.chart-current,.chart-link-card,
+.calendar-month,.release-tile,.order-row,.tracklist-row,.tracklist-suggestion,
+.st-album-choice,.st-search-result,.st-custom-song,.st-progress-card,
+.st-song-card-shell,.game-instructions,.game-result,.game-score-strip,
+.game-scoreline{
+  border-color:var(--rr-border)!important;
+  background:linear-gradient(145deg,rgba(28,34,29,.97),rgba(17,21,19,.98))!important;
+  color:var(--rr-ink)!important;
+}
+.searchbox{box-shadow:0 10px 32px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.025)}
+.searchbox:focus-within{
+  border-color:var(--rr-border-strong)!important;
+  box-shadow:0 0 0 3px rgba(145,190,124,.12),0 14px 36px rgba(0,0,0,.24);
+}
+.searchbox textarea,.searchbox input{color:var(--rr-ink)!important}
+.searchbox textarea::placeholder,.searchbox input::placeholder{color:#879187}
+.tile,.artist,.album,.release,.mini,.game-choice,.game-panel,.game-item,
+.tracktable,.stream-stat,.stream-row,.compare-card,.compare-chart,
+.compare-slot,.artist-bio,.artist-tools,.chart-current,.chart-link-card,
+.calendar-month,.release-tile,.order-row,.tracklist-row,.tracklist-suggestion,
+.st-album-choice,.st-search-result,.st-custom-song,.st-progress-card,
+.st-song-card-shell,.game-instructions,.game-result,.game-score-strip,
+.game-scoreline{
+  box-shadow:0 10px 28px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.025);
+}
+.tile,.artist,.album,.release,.mini,.game-choice,.artist-card,.chart-link-card,
+.release-tile,.calendar-month,.compare-suggestion,.st-album-choice,
+.st-search-result,.st-song-card,.track-open,.compare-shared-album{
+  transition:transform .22s var(--rr-ease),border-color .22s var(--rr-ease),
+    background-color .22s var(--rr-ease),box-shadow .24s var(--rr-ease),color .18s ease;
+}
+.tile,.artist,.album,.release,.mini,.game-choice,.artist-card,.chart-link-card,
+.release-tile,.compare-suggestion,.st-album-choice,.st-search-result,
+.st-song-card,.compare-shared-album{ -webkit-tap-highlight-color:transparent }
+button,a,[role="button"],summary{ -webkit-tap-highlight-color:transparent }
+button:focus-visible,a:focus-visible,[role="button"]:focus-visible,summary:focus-visible,
+input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:2px solid var(--rr-green-bright)!important;outline-offset:3px;
+  box-shadow:0 0 0 5px rgba(169,199,151,.14)!important;
+}
+@media(hover:hover) and (pointer:fine){
+  .tile:hover,.artist:hover,.album:hover,.release:hover,.mini:hover,
+  .game-choice:hover,.artist-card:hover,.chart-link-card:hover,
+  .release-tile:hover,.compare-suggestion:hover,.st-album-choice:hover,
+  .st-search-result:hover,.compare-shared-album:hover{
+    transform:translateY(-3px);
+    border-color:var(--rr-border-strong)!important;
+    background:linear-gradient(145deg,#222b24,#171d19)!important;
+    box-shadow:0 16px 38px rgba(0,0,0,.3),0 0 0 1px rgba(144,185,123,.09),0 0 28px rgba(102,151,87,.08);
+  }
+  .tile:hover .glyph,.tile:hover .num,.chart-link-card:hover .chart-link-icon{color:var(--rr-green-bright)}
+}
+button:active,.tile:active,.artist:active,.album:active,.release:active,
+.mini:active,.game-choice:active,.artist-card:active,.chart-link-card:active,
+.release-tile:active,.compare-suggestion:active,.st-album-choice:active,
+.st-search-result:active,.st-song-card:active{
+  transform:scale(.985);transition-duration:.08s;
+}
+.iconbtn,.game-text-btn,.game-primary,.compare-run,.compare-reset,
+.game-answer,.pillbtn,.game-mode,.game-artist-chip,.tracklist-artist-chip,
+.st-scope-switch button,.st-size-picker button,.st-artist-chip,
+.st-artist-expand,.st-remove-song,.calendar-sources a,.favorite-toggle,
+.compare-slot,.compare-actions button,.airow button,.chattools button{
+  transition:transform .18s var(--rr-ease),background-color .2s ease,
+    border-color .2s ease,color .18s ease,box-shadow .22s ease;
+}
+.iconbtn:hover,.game-text-btn:hover,.compare-reset:hover,.favorite-toggle:hover{
+  border-color:var(--rr-border-strong)!important;color:var(--rr-green-bright)!important;
+}
+.iconbtn:active,.game-text-btn:active,.game-primary:active,.compare-run:active,
+.compare-reset:active,.game-answer:active,.pillbtn:active,.game-mode:active,
+.game-artist-chip:active,.tracklist-artist-chip:active,.st-scope-switch button:active,
+.st-size-picker button:active,.st-artist-chip:active,.airow button:active{
+  transform:scale(.975);
+}
+.pillbtn.active,.game-mode.active,.game-artist-chip.selected,
+.tracklist-artist-chip.selected,.st-scope-switch button.active,
+.st-size-picker button.active,.st-artist-chip.selected{
+  border-color:var(--rr-green)!important;
+  box-shadow:inset 0 0 0 1px rgba(177,211,153,.3),0 0 18px rgba(118,166,99,.1)!important;
+}
+.pillbtn.active{color:var(--rr-green-bright)!important}
+.game-mode-switch{background:#101612!important;border:1px solid var(--rr-border)}
+.game-mode.active{background:#29392b!important;color:#eff8e9!important}
+.game-artist-chip,.tracklist-artist-chip,.st-artist-chip,
+.st-scope-switch button,.st-size-picker button{
+  background:#171e19!important;color:#e8eee5!important;border-color:#3a493b!important;
+}
+.game-artist-chip.selected,.tracklist-artist-chip.selected,.st-artist-chip.selected,
+.st-scope-switch button.active,.st-size-picker button.active{
+  background:#344b36!important;color:#f5faef!important;border-color:#9bb889!important;
+}
+.game-instructions,.game-instructions *{color:#e8eee5!important}
+.game-instructions small{color:#aab8a7!important}
+.game-result,.game-result *{color:#e8eee5!important}
+.game-result b{color:#f6faef!important}
+.game-scoreline,.game-score-strip{
+  background:#111713!important;color:#b9c5b7!important;
+  border-color:#3a493b!important;
+}
+.game-scoreline b,.game-score-strip b{color:#f3f7ef!important}
+.game-item{background:linear-gradient(145deg,#1d241f,#111613)!important}
+.game-item-meta b,.game-item-meta strong{color:#f4f6f1!important}
+.game-item-meta small{color:#a7b2a5!important}
+.game-cover,.cover,.albumcover,.song-cover,.st-song-cover,
+.st-album-art,.st-result-cover,.st-custom-cover{
+  background:linear-gradient(145deg,#27332a,#151b17)!important;
+}
+.trackhead,.total{background:#202820!important;color:#c5d0c1!important}
+.track,.trackhead{border-color:#303b32!important}
+.track b,.track-open{color:#f1f5ee!important}
+.track small,.streams{color:#aab5a8!important}
+.game-native-select,.game-native-select option,
+#tracklistSetup select#tracklistArtist{color-scheme:dark}
+#tracklistPlay .tracklist-row,#tracklistPlay .tracklist-suggestion{
+  background:#171f19!important;color:#eef4eb!important;border-color:#3a4b3b!important;
+}
+#tracklistPlay .tracklist-row.selected{background:#2b4230!important;color:#f5faef!important;border-color:#a1c18e!important}
+#tracklistPlay .tracklist-row.correct{background:#1b3824!important;color:#e8f7e9!important;border-color:#64a977!important}
+#tracklistPlay .tracklist-row.incorrect{background:#3a2221!important;color:#ffeceb!important;border-color:#d87570!important}
+#tracklistPlay .tracklist-suggestion small{color:#aab7a8!important}
+#tracklistPlay .game-score-strip,#tracklistPlay .game-score-strip span,
+#tracklistPlay .game-score-strip b{color:#edf4e9!important}
+.compare-slot,.compare-suggestion{background:#171e19!important;color:#edf4e9!important;border-color:#3c4a3d!important}
+.compare-slot.active,.compare-suggestion.selected{background:#2b4230!important;border-color:#a1c18e!important;color:#f5faef!important}
+.compare-slot.filled#compareSlot1,.compare-slot.filled#compareSlot2{
+  background:#223329!important;border-color:#668c67!important;color:#eaf4e7!important;
+}
+.compare-slot.filled#compareSlot1 b,.compare-slot.filled#compareSlot2 b{color:#f2f7ee!important}
+.compare-card.compare-a,.compare-card.compare-b{
+  background:linear-gradient(145deg,#1c2820,#131815)!important;
+  border-color:#526b50!important;box-shadow:inset 0 0 0 1px rgba(160,194,139,.12),0 12px 30px rgba(0,0,0,.18)!important;
+}
+.compare-vbar.a{background:linear-gradient(180deg,#b2d49d,#557e50)!important;box-shadow:0 0 12px rgba(135,184,113,.2)!important}
+.compare-vbar.b{background:linear-gradient(180deg,#d0e7b5,#78965f)!important;box-shadow:0 0 12px rgba(165,198,135,.18)!important}
+.compare-bar.a,.compare-bar.b{background:linear-gradient(90deg,#8fb783,#496b4a)!important;box-shadow:0 0 10px rgba(133,180,111,.18)!important}
+.status,.tag,.stream-tag,.release-kind{
+  background:#27372a!important;color:#cce0bd!important;border:1px solid rgba(159,194,139,.18);
+}
+.release-tile{background:linear-gradient(145deg,#1c241e,#141916)!important;border-color:#374438!important}
+.release-tile b{color:#eff5ec!important}
+.release-tile small,.calendar-date,.calendar-month-count{color:#a5b1a3!important}
+.calendar-month summary{color:#edf3e9!important}
+.calendar-month-content{background:transparent}
+.calendar-month summary:after{color:var(--rr-green-bright)}
+.calendar-date.friday{color:#e8f2e3!important}
+.search-results{background:#111613!important;border-color:#3b463c!important}
+.search-result{background:transparent!important;color:#f0f4ed!important;border-color:#303a31!important}
+.search-result:hover{background:#202a22!important}
+.search-result small{color:#a9b5a7!important}
+.ai-panel,.ai-answer-panel{
+  background:linear-gradient(145deg,#1a211c,#101512)!important;
+  border-color:#52664f!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.32),0 0 30px rgba(103,153,89,.07)!important;
+}
+.ai-panel h3,.ai-answer-head{color:#f1f6ed}
+.ai-panel p{color:#aeb9aa}
+.airow textarea,.airow input{
+  background:#0d120f!important;color:#f3f6f0!important;border-color:#465546!important;
+}
+.airow textarea:focus,.airow input:focus{
+  border-color:#a9c797!important;box-shadow:0 0 0 3px rgba(169,199,151,.13)!important;
+}
+.airow button{background:linear-gradient(135deg,#d3e6c4,#9fbd8b)!important;color:#172016!important}
+.bubble.bot{background:#252f27!important;color:#edf4e9!important}
+.bubble.user{background:#3a523b!important;color:#f5f8f2!important}
+.chatlog{border-color:#344036!important}
+.stream-stat b,.stream-count,.song-stream{color:#f1f6ed}
+.stream-stat small,.stream-row small{color:#a8b4a6}
+.stream-row{border-color:#303a31!important}
+.artist-avatar{border-color:#6a8164!important;box-shadow:0 0 0 4px rgba(141,177,121,.08)}
+.artist-card{background:linear-gradient(145deg,#1b221d,#121714)!important;border-color:#364337!important}
+.artist-card:hover{border-color:#8ba77a!important}
+.artist-card-art{background:linear-gradient(145deg,#2c3a2e,#151b17)!important}
+.artist-card-info small{color:#a9b5a6!important}
+.chart-current a,.chart-link-icon,.chart-link-open{color:var(--rr-green-bright)!important}
+.chart-link-card{background:linear-gradient(145deg,#1c241e,#141916)!important}
+footer{border-color:rgba(180,204,169,.13)!important;color:#899589!important}
+.site-credit{color:#8e9b8b!important}
+.view{will-change:opacity,transform}
+.view.on{animation:rr-view-enter .34s var(--rr-ease) both}
+@keyframes rr-view-enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes rr-atmosphere-drift{0%{transform:translate3d(-1.5%,0,0)}100%{transform:translate3d(1.5%,1.2%,0)}}
+@keyframes rr-radar-turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:no-preference){
+  body::before{animation:rr-atmosphere-drift 34s ease-in-out infinite alternate}
+  body::after{animation:rr-radar-turn 110s linear infinite}
+  .tile:nth-child(1){animation:rr-view-enter .38s .02s var(--rr-ease) both}
+  .tile:nth-child(2){animation:rr-view-enter .38s .05s var(--rr-ease) both}
+  .tile:nth-child(3){animation:rr-view-enter .38s .08s var(--rr-ease) both}
+  .tile:nth-child(4){animation:rr-view-enter .38s .11s var(--rr-ease) both}
+}
+@media(max-width:680px){
+  body::before{inset:-12%;opacity:.48}
+  body::after{width:120vw;right:-62vw;top:-38vw;opacity:.34}
+  header{border-bottom-color:rgba(185,205,174,.07)}
+  .view.on{animation-duration:.26s}
+}
+@media(prefers-reduced-motion:reduce){
+  body::before,body::after{animation:none!important}
+  .view,.view.on,.tile:nth-child(n){animation:none!important;will-change:auto}
+  .tile,.artist,.album,.release,.mini,.game-choice,.artist-card,
+  .chart-link-card,.release-tile,.compare-suggestion,.st-album-choice,
+  .st-search-result,.st-song-card,.compare-shared-album{
+    transition-property:color,background-color,border-color,box-shadow,opacity!important;
+    transition-duration:.14s!important;transform:none!important;
+  }
+  html{scroll-behavior:auto}
+}
