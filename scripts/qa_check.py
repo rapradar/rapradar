@@ -87,7 +87,7 @@ for marker in (
 ):
     require(marker in html, "missing release calendar metadata/layout invariant: " + marker)
 for marker in (
-    ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important}",
+    ".calendar-tiles{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}",
     ".release-title{grid-area:title",
     ".compare-vbar.a{background:linear-gradient(180deg,#9bd5ff,#347fb6)",
     ".compare-vbar.b{background:linear-gradient(180deg,#b7efc4,#3c9960)",
