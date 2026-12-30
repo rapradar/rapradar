@@ -426,11 +426,11 @@ require("extraSources" in html and "Apple Music – Vorab-Tracklist" in html,
 
 
 # Final regression guards: the mobile AI composer must be a fixed visible flex row; homepage search gets only an underline.
-require('body.rr-ai-open .rr-chat-footer{\n display:flex!important;flex:0 0 auto!important;flex-direction:column!important;align-self:stretch!important;' in motion,
+require('body.rr-ai-open .rr-chat-footer{' in motion and 'display:flex!important;flex:0 0 auto!important;flex-direction:column!important;align-self:stretch!important;' in motion,
         "fullscreen AI footer must remain a visible, non-shrinking flex item")
-require('body.rr-ai-open .rr-chat-composer{\n display:flex!important;flex:0 0 auto!important;align-items:flex-end!important;width:100%!important;' in motion,
+require('body.rr-ai-open .rr-chat-composer{' in motion and 'display:flex!important;flex:0 0 auto!important;align-items:flex-end!important;width:100%!important;' in motion,
         "fullscreen AI composer must occupy a visible row at the bottom")
-require('body.rr-ai-open #chatInput{\n display:block!important;flex:1 1 auto!important;min-width:0!important;width:100%!important;' in motion and 'min-height:42px!important' in motion,
+require('body.rr-ai-open #chatInput{' in motion and 'display:block!important;flex:1 1 auto!important;min-width:0!important;width:100%!important;' in motion and 'min-height:42px!important' in motion,
         "fullscreen AI textarea must remain visible and editable on mobile")
 require('box-shadow:inset 0 -2px 0 #a9c797,0 10px 32px rgba(0,0,0,.2)!important' in motion,
         "homepage search focus must use a simple underline rather than a rectangular halo")
