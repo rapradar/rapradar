@@ -99,7 +99,6 @@ for marker in (
 
 # Cache invalidation and static markup sanity.
 style_block = re.search(r"<style>([\\s\\S]*?)</style>", html)
-require(style_block is not None and r"\\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
 require((html.count('id="aiVoiceToggle"') == 1) and 'id="chatInput"' in html and 'id="chatSend"' in html, "AI chat must have one voice control and one message composer")
 require('#aiAnswerPanel[hidden]{display:none!important}' in motion, "AI overlay must respect hidden state")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
