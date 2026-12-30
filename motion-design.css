@@ -657,3 +657,70 @@ body.rr-ai-open #chatLog .bubble{animation:none!important}
 #releaseCalendar .release-tile-copy{display:flex!important;flex:1 1 auto!important;min-width:0!important;flex-direction:column!important}
 #releaseDetail .release-detail-artwork{display:block;width:min(100%,280px);aspect-ratio:1;object-fit:cover;margin:14px auto;border-radius:14px}
 @media(max-width:420px){#releaseCalendar .release-tile-cover{width:50px!important;height:50px!important;min-width:50px!important;flex-basis:50px!important}}
+
+
+/* FINAL USER PASS · unmistakably milky home hero, clean slide-only artist tabs, pixelated mystery covers. */
+#home .intro{
+  background:linear-gradient(125deg,rgba(239,244,233,.92),rgba(213,226,204,.84))!important;
+  border:1px solid rgba(246,250,241,.82)!important;
+  box-shadow:0 14px 34px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.92)!important;
+  backdrop-filter:blur(24px) saturate(115%)!important;
+  -webkit-backdrop-filter:blur(24px) saturate(115%)!important;
+  color:#182219!important;
+}
+#home .intro h1{color:#172118!important;-webkit-text-fill-color:#172118!important}
+#home .intro p{color:#4b5849!important;-webkit-text-fill-color:#4b5849!important}
+#home .intro .date{color:#52604f!important;-webkit-text-fill-color:#52604f!important}
+#home .intro:before,#home .intro:after{display:none!important;content:none!important;animation:none!important}
+
+/* Artist sections move horizontally only: no fade, no zoom, no late easing tail. */
+#artist .artist-panel-enter-right,#artist .artist-panel-enter-left{
+  opacity:1!important;will-change:transform!important;transition:none!important;
+}
+#artist .artist-panel-enter-right{transform:translate3d(30px,0,0)!important}
+#artist .artist-panel-enter-left{transform:translate3d(-30px,0,0)!important}
+#artist .artist-panel-enter-active{
+  opacity:1!important;transform:translate3d(0,0,0)!important;
+  transition:transform .34s cubic-bezier(.22,.75,.2,1)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  #artist .artist-panel-enter-right,#artist .artist-panel-enter-left,#artist .artist-panel-enter-active{transform:none!important;transition:none!important}
+}
+
+/* Unknown artwork: a full-cover pixel mosaic with a blurred pixel-style question mark. */
+.rr-cover-mystery{
+  position:relative!important;display:grid!important;place-items:center!important;
+  width:100%;height:100%;min-width:0;min-height:0;aspect-ratio:1;
+  overflow:hidden!important;isolation:isolate;
+  background-color:#8f998b!important;
+  background-image:
+    linear-gradient(45deg,rgba(37,49,39,.48) 25%,transparent 25%,transparent 75%,rgba(37,49,39,.48) 75%),
+    linear-gradient(45deg,rgba(225,232,216,.45) 25%,transparent 25%,transparent 75%,rgba(225,232,216,.45) 75%),
+    linear-gradient(90deg,rgba(19,31,22,.12) 1px,transparent 1px),
+    linear-gradient(rgba(19,31,22,.12) 1px,transparent 1px)!important;
+  background-position:0 0,8px 8px,0 0,0 0!important;
+  background-size:16px 16px,16px 16px,8px 8px,8px 8px!important;
+  border:1px solid rgba(232,240,224,.22);
+}
+.rr-cover-mystery:before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(90deg,transparent 0 12%,rgba(25,39,28,.26) 12% 25%,transparent 25% 44%,rgba(240,244,234,.24) 44% 57%,transparent 57% 76%,rgba(25,39,28,.2) 76% 88%,transparent 88%),
+    linear-gradient(0deg,rgba(24,38,27,.22) 0 18%,transparent 18% 38%,rgba(240,244,234,.2) 38% 55%,transparent 55% 78%,rgba(24,38,27,.18) 78% 92%,transparent 92%);
+  opacity:.9;
+}
+.rr-cover-mystery>span{
+  display:block;color:rgba(247,250,242,.88)!important;
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace!important;
+  font-size:clamp(34px,8vw,72px)!important;font-weight:1000!important;
+  line-height:1!important;letter-spacing:-.12em;
+  text-shadow:3px 0 rgba(25,39,28,.5),-3px 0 rgba(25,39,28,.35),0 3px rgba(25,39,28,.45);
+  filter:blur(1.15px);image-rendering:pixelated;
+  transform:scale(1.08);
+}
+.cover.rr-cover-mystery{padding:0!important}
+.release-tile-cover.rr-cover-mystery{flex:0 0 58px!important}
+#releaseDetail .release-detail-artwork.rr-cover-mystery{display:grid!important}
+#albumCover>.rr-cover-mystery{width:100%;height:100%}
+#gameLeftCover>.rr-cover-mystery,#gameRightCover>.rr-cover-mystery{width:100%;height:100%}
+@media(max-width:420px){.release-tile-cover.rr-cover-mystery{flex-basis:50px!important}}
