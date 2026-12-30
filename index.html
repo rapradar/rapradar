@@ -2791,7 +2791,13 @@ function rrExpandShortQuestion(question){
  const normalized=normalizeArtistForSearch(original);
  const artist=ARTISTS.slice().sort((a,b)=>b.length-a.length).find(name=>normalized.includes(normalizeArtistForSearch(name)));
  if(!artist)return original;
- const escaped=artist.replace(/[.*+?^$\{\}()|[\]\\]/g,"\\async function sendChat(){");
+ const lower=original.toLowerCase(),target=artist.toLowerCase(),at=lower.indexOf(target);
+ const remainder=(original.slice(0,at)+" "+original.slice(at+artist.length)).trim().toLowerCase();
+ if(["wurzeln","herkunft","roots","background"].some(word=>remainder.includes(word)))
+  return "Welche Herkunft und kulturellen Wurzeln hat der Künstler "+artist+"? Bitte nenne nur gut belegte biografische Informationen, unterscheide Fakten von unbestätigten Angaben und erfinde keine Details.";
+ return original;
+}
+async function sendChat(){");
  const remainder=original.replace(new RegExp(escaped,"ig")," ").trim().toLowerCase();
  if(/\b(wurzeln|herkunft|roots|background)\b/.test(remainder))
   return "Welche Herkunft und kulturellen Wurzeln hat der Künstler "+artist+"? Bitte nenne nur gut belegte biografische Informationen, unterscheide Fakten von unbestätigten Angaben und erfinde keine Details.";
