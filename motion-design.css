@@ -539,3 +539,44 @@ button:focus-visible,.tile:focus-visible,.game-choice:focus-visible,.game-item:f
 #releaseDetail .release-detail-panel h3{color:#a9c797}
 #releaseDetail .release-detail-close{color:#eff5e9;border-color:rgba(169,199,151,.3)}
 @media(prefers-reduced-motion:reduce){.artist-panel-enter-right,.artist-panel-enter-left,.artist-panel-enter-active{opacity:1;transform:none;transition:none}}
+
+
+/* Final contrast and translucent surface pass — overrides earlier theme defaults. */
+#tracklistSetup .game-instructions,
+#tracklistSetup .game-instructions *,
+#tracklistPlay #tracklistInstruction,
+#tracklistSetup .game-instructions small{
+  color:#18251a!important;
+  -webkit-text-fill-color:#18251a!important;
+}
+#tracklistSetup .game-instructions{
+  background:rgba(237,242,231,.96)!important;
+  border:1px solid rgba(169,199,151,.42)!important;
+  box-shadow:0 8px 24px rgba(0,0,0,.13),inset 0 1px rgba(255,255,255,.7)!important;
+}
+#tracklistSetup .game-instructions small{color:#465344!important;-webkit-text-fill-color:#465344!important}
+#tracklistSetup .game-footnote,#tracklistPlay .game-footnote{
+  color:#dce7d7!important;-webkit-text-fill-color:#dce7d7!important;
+}
+/* The tab selector is a translucent green glass surface, not a white capsule. */
+#artist .pills{background:rgba(125,158,111,.17)!important;border:1px solid rgba(169,199,151,.14)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#artist .pills::before{
+  background:rgba(169,199,151,.28)!important;
+  border:1px solid rgba(199,222,184,.2)!important;
+  box-shadow:0 3px 14px rgba(0,0,0,.12),inset 0 1px rgba(255,255,255,.16)!important;
+  transition:transform .58s cubic-bezier(.2,.72,.18,1)!important;
+}
+#artist .pillbtn[data-tab]{color:#aab8a4!important;transition:color .45s ease!important}
+#artist .pillbtn[data-tab].active{color:#f0f5eb!important}
+#artist .artist-panel-enter-right,#artist .artist-panel-enter-left{opacity:0}
+#artist .artist-panel-enter-active{opacity:1;transform:translateX(0);transition:opacity .48s ease,transform .58s cubic-bezier(.2,.72,.18,1)!important}
+/* Homepage AI surface: match the same milky glass finish as the other cards. */
+#aiAnswerPanel.ai-answer-panel{
+  background:linear-gradient(145deg,rgba(36,48,38,.78),rgba(21,30,24,.76))!important;
+  border:1px solid rgba(190,211,180,.2)!important;
+  box-shadow:0 14px 36px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.055)!important;
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+}
+@media(prefers-reduced-motion:reduce){
+ #artist .pills::before,#artist .pillbtn[data-tab],#artist .artist-panel-enter-active{transition:none!important}
+}
