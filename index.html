@@ -3152,11 +3152,17 @@ async function rrMpRenewCode(){const old=rrMp.code;rrMpStopPoll();try{await rrMp
 function rrMpScoreFlash(points){const area=$("rrMpGameArea");if(!area)return;const flash=document.createElement("div");flash.className="rr-mp-score-flash "+(points>=0?"positive":"negative");flash.textContent=(points>=0?"+":"")+Number(points).toLocaleString("de-DE",{maximumFractionDigits:3})+" P.";area.appendChild(flash);setTimeout(()=>flash.remove(),1550);}
 async function rrMpCatalog(){
  if(rrMp.catalog)return rrMp.catalog;
- const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});if(!response.ok)throw Error("Der Rap-RADAR-Spielekatalog konnte nicht geladen werden.");
- const data=await response.json();const songs=[];
+ const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});
+ if(!response.ok)throw Error("Der Rap-RADAR-Spielekatalog konnte nicht geladen werden.");
+ const data=await response.json(),songs=[],seen=new Set();
  (data.artists||[]).forEach(artist=>(artist.releases||[]).forEach(release=>{
   const tracks=release.tracklist?.tracks||[];
-  tracks.forEach(track=>{const streams=Number(track.kworb?.streams);if(Number.isFinite(streams)&&streams>0)songs.push({title:track.name,artist:artist.name,image:release.image||"",spotifyUrl:track.spotify_url||"",streams,release:release.name,releaseDate:release.release_date});});
+  tracks.forEach(track=>{
+   const streams=Number(track.kworb?.streams),updated=String(track.kworb?.updated||"");
+   if(Number.isFinite(streams)&&streams>0&&/^\\d{4}\\/\\d{2}\\/\\d{2}$/.test(updated)&&track.id&&!seen.has(track.id)){
+    seen.add(track.id);songs.push({trackId:track.id,title:track.name,artist:artist.name,image:release.image||"",spotifyUrl:track.spotify_url||"",streams,kworbUpdated:updated,release:release.name,releaseDate:release.release_date});
+   }
+  });
  }));
  rrMp.catalog=songs;return songs;
 }
@@ -3251,21 +3257,37 @@ async function rrMpResetTtt(){
 }
 async function rrMpEnsureRound(){
  const room=rrMp.room;if(!room||room.game!=="duel"||room.currentRound||room.roundResult||room.status!=="playing")return;
- try{const songs=await rrMpCatalog();if(!songs.length)throw Error("Noch keine Songs mit verlässlichen Kworb-Streams im Spielekatalog.");const song=songs[Math.floor(Math.random()*songs.length)];await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-round",playerId:rrMp.playerId,round:song});await rrMpPoll();}
- catch(e){rrMpStatus("rrMpRoomStatus",e.message||"Song konnte nicht geladen werden.");}
+ try{
+  const songs=await rrMpCatalog(),used=new Set(room.usedTrackIds||[]),available=songs.filter(x=>!used.has(x.trackId));
+  if(!available.length)throw Error("Für zehn weitere Runden sind keine neuen Songs mehr vorhanden.");
+  const song=available[Math.floor(Math.random()*available.length)];
+  await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-round",playerId:rrMp.playerId,round:song});
+  await rrMpPoll();
+ }catch(e){if(!/nicht bereit|schon gespielt/i.test(e.message||""))rrMpStatus("rrMpRoomStatus",e.message||"Song konnte nicht geladen werden.");await rrMpPoll();}
 }
 function rrMpRenderDuel(room,area){
- const round=room.currentRound,me=room.players.find(p=>p.id===rrMp.playerId),myGuess=room.guesses?.[rrMp.playerId];
- rrMpStatus("rrMpRoomStatus",room.status==="finished"?"Das Schätzduell ist beendet.": "Beide tippen unabhängig voneinander. Wer näher dran ist, bekommt den Punkt.");
- const scores=room.players.map(p=>'<span><b>'+esc(p.name)+'</b> '+p.score+' P.</span>').join("");
+ const round=room.currentRound,myGuess=room.guesses?.[rrMp.playerId];
+ rrMpStatus("rrMpRoomStatus",room.status==="finished"?"Das Schätzduell ist beendet.":"Jeder tippt unabhängig. Bis zu vier Spieler können gleichzeitig mitspielen.");
+ const fmt=n=>Number(n).toLocaleString("de-DE",{minimumFractionDigits:0,maximumFractionDigits:3});
+ const scores=room.players.map(p=>'<span><b>'+esc(p.name)+'</b><strong>'+fmt(p.score)+' P.</strong></span>').join("");
  let body="";
- if(room.status==="finished"){const winner=room.players.find(p=>p.id===room.winner);body='<div class="rr-mp-finish"><b>'+(room.winner==="draw"?"Unentschieden":winner?.name+" gewinnt das Duell!")+'</b><small>Endstand: '+room.players.map(p=>esc(p.name)+" "+p.score).join(" · ")+'</small></div>';}
- else if(room.roundResult){body='<div class="rr-mp-reveal"><span class="rr-mp-kicker">AUFLÖSUNG · RUNDE '+room.round+'</span><b>'+Number(room.roundResult.actual).toLocaleString("de-DE")+' Streams</b><small>'+room.players.map(p=>esc(p.name)+": "+Number(room.guesses[p.id]).toLocaleString("de-DE")).join(" · ")+'</small><strong>'+(room.roundResult.winners.length===2?"Gleichstand – beide bekommen einen Punkt.":esc(room.players.find(p=>p.id===room.roundResult.winners[0])?.name)+" liegt näher dran!")+'</strong><button type="button" class="game-primary" id="rrMpNextRound">'+(room.round>=10?"Ergebnis anzeigen":"Nächste Runde")+'</button></div>';}
- else if(round){body='<div class="rr-mp-song">'+(round.image?'<img src="'+esc(round.image)+'" alt="" loading="lazy">':'<div class="rr-mp-song-placeholder">♪</div>')+'<span><b>'+esc(round.title)+'</b><small>'+esc(round.artist)+'</small></span></div>'+(Number.isSafeInteger(myGuess)?'<div class="rr-mp-wait"><b>Dein Tipp ist gespeichert.</b><small>Warte auf '+esc(room.players.find(p=>p.id!==rrMp.playerId)?.name||"Mitspieler")+' …</small></div>':'<div class="rr-mp-guess"><label class="rr-mp-label" for="rrMpGuess">Wie viele Spotify-Streams hat der Song?</label><input id="rrMpGuess" class="rr-mp-input" type="number" min="0" max="5000000000" inputmode="numeric" placeholder="z. B. 12500000"><button type="button" class="game-primary" id="rrMpSubmitGuess">Tipp abgeben</button></div>');}
- else body='<div class="rr-mp-wait"><b>Song wird ausgewählt …</b></div>';
- area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL · RUNDE '+room.round+' / 10</span><span>NAH DRAN GEWINNT</span></div><div class="rr-mp-scoreline">'+scores+'</div>'+body;
- const submit=$("rrMpSubmitGuess");if(submit)submit.onclick=async()=>{const value=Number($("rrMpGuess").value);if(!Number.isSafeInteger(value)||value<0){rrMpStatus("rrMpRoomStatus","Bitte gib eine gültige Zahl ein.");return;}submit.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"guess",playerId:rrMp.playerId,guess:value});await rrMpPoll();}catch(e){submit.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
- const next=$("rrMpNextRound");if(next)next.onclick=async()=>{next.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"next-round",playerId:rrMp.playerId});await rrMpPoll();}catch(e){next.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
+ if(room.status==="finished"){
+  const winner=room.players.find(p=>p.id===room.winner);
+  body='<div class="rr-mp-finish"><b>'+(room.winner==="draw"?"Unentschieden":winner?.name+" gewinnt das Duell!")+'</b><small>Endstand: '+room.players.map(p=>esc(p.name)+" "+fmt(p.score)+" P.").join(" · ")+'</small><button type="button" class="game-primary" id="rrMpBackToLobby">Raum verlassen</button></div>';
+ }else if(room.roundResult){
+  const deltas=room.roundResult.distances.map(d=>{const p=room.players.find(x=>x.id===d.id);const sign=d.points>=0?"+":"";return '<span><b>'+esc(p?.name||"Spieler")+'</b><strong class="'+(d.points>=0?"rr-mp-positive":"rr-mp-negative")+'">'+sign+fmt(d.points)+' P.</strong><small>'+fmt(d.distance)+' Streams daneben</small></span>';}).join("");
+  body='<div class="rr-mp-reveal"><span class="rr-mp-kicker">AUFLÖSUNG · RUNDE '+room.round+'</span><b>'+fmt(room.roundResult.actual)+' Streams</b><small>Kworb-Datenstand: '+rrMpFormatDate(room.roundResult.kworbUpdated)+'</small><div class="rr-mp-round-points">'+deltas+'</div><strong>'+(room.roundResult.winners.length>1?"Gleichstand beim Abstand.":esc(room.players.find(p=>p.id===room.roundResult.winners[0])?.name)+" lag am nächsten dran!")+'</strong><button type="button" class="game-primary" id="rrMpNextRound">'+(room.round>=10?"Endergebnis":"Nächste Runde")+'</button></div>';
+ }else if(round){
+  body='<div class="rr-mp-song">'+(round.image?'<img src="'+esc(round.image)+'" alt="" loading="lazy">':'<div class="rr-mp-song-placeholder">♪</div>')+'<span><b>'+esc(round.title)+'</b><small>'+esc(round.artist)+'</small></span></div><p class="rr-mp-kworb-date">Kworb-Datenstand: '+rrMpFormatDate(round.kworbUpdated)+'</p>'+(Number.isSafeInteger(myGuess)?'<div class="rr-mp-wait"><b>Dein Tipp ist gespeichert.</b><small>Warte auf die anderen Spieler ('+Object.keys(room.guesses||{}).length+'/'+room.players.length+') …</small></div>':'<div class="rr-mp-guess"><label class="rr-mp-label" for="rrMpGuess">Wie viele Streams hatte der Song laut Kworb?</label><input id="rrMpGuess" class="rr-mp-input" type="number" min="0" max="5000000000" inputmode="numeric" placeholder="z. B. 12500000"><button type="button" class="game-primary" id="rrMpSubmitGuess">Tipp abgeben</button></div>');
+ }else body='<div class="rr-mp-wait"><b>Song wird ausgewählt …</b></div>';
+ area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL · RUNDE '+room.round+' / 10</span><span>MAX. +100 PUNKTE</span></div><div class="rr-mp-scoreline">'+scores+'</div>'+body;
+ const submit=$("rrMpSubmitGuess");
+ if(submit)submit.onclick=async()=>{const value=Number($("rrMpGuess").value);if(!Number.isSafeInteger(value)||value<0){rrMpStatus("rrMpRoomStatus","Bitte gib eine gültige Zahl ein.");return;}submit.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"guess",playerId:rrMp.playerId,guess:value});await rrMpPoll();}catch(e){submit.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
+ const back=$("rrMpBackToLobby");if(back)back.onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;};
+ const resultKey=room.roundResult?rrMp.code+":"+room.round:"";
+ if(resultKey&&resultKey!==rrMp.lastResultKey){rrMp.lastResultKey=resultKey;const mine=room.roundResult.distances.find(d=>d.id===rrMp.playerId);if(mine)rrMpScoreFlash(mine.points);}
+ const next=$("rrMpNextRound");
+ if(next)next.onclick=async()=>{next.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"next-round",playerId:rrMp.playerId});await rrMpPoll();}catch(e){next.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
 }
 
 </script><script src="./song-tournament.js"></script></body></html>
