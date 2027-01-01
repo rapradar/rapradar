@@ -41,8 +41,8 @@ export class GameRoom {
       let room=advance(await tx.get("room")||null);
       if(room&&Date.now()-Number(room.createdAt||0)>ROOM_TTL_SECONDS*1000){await tx.delete("room");room=null;}
       const result=await fn(room,tx);
-      const next=result?.room||room;
-      if(next)await tx.put("room",next);
+      const next=Object.prototype.hasOwnProperty.call(result||{},"room")?result.room:room;
+      if(next)await tx.put("room",next);else await tx.delete("room");
       return {...result,room:next};
     });
   }
