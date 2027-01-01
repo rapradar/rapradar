@@ -34,6 +34,8 @@ jobs:
           node --check /tmp/rap-radar-inline.js
       - name: Check RAP RADAR regression invariants
         run: python scripts/qa_check.py
+      - name: Smoke test live multiplayer rooms and games
+        run: node tests/multiplayer-live-smoke.mjs
       - name: Check discography audit ledger
         run: node tests/discography-audit.test.mjs
       - name: Exercise persisted song-pair rotation
