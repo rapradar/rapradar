@@ -1083,3 +1083,29 @@ body.rr-mp-open{overflow:hidden!important}
 .rr-mp-panel #rrMpRoom>#rrMpGameArea{order:3!important;flex:1 1 auto!important;min-height:0!important;overflow:auto!important;overscroll-behavior:contain!important}
 .rr-mp-panel #rrMpRoom>#rrMpAbort,.rr-mp-panel #rrMpRoom>#rrMpLeave{order:4!important;flex:0 0 auto!important}
 @media(max-height:760px){.rr-mp-panel{padding:8px 12px!important}.rr-mp-panel>.game-panel-head{margin-bottom:5px!important}.rr-mp-panel #rrMpIntro{gap:5px!important}.rr-mp-avatar-option{min-height:30px!important;max-height:34px!important}.rr-mp-avatar-mark{width:24px;height:24px;flex-basis:24px}.rr-mp-step{padding:7px 10px!important}}
+
+
+/* Critical visibility fix: explicit display rules must never override the HTML hidden state. */
+.rr-mp-panel #rrMpIntro[hidden],
+.rr-mp-panel #rrMpRoom[hidden]{display:none!important}
+.rr-mp-panel #rrMpIntro:not([hidden]){display:grid!important;grid-template-rows:auto auto auto auto minmax(0,1fr) auto auto auto!important;gap:6px!important}
+.rr-mp-panel #rrMpRoom:not([hidden]){display:flex!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-step{min-height:42px!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-input{min-height:40px!important;padding:8px 12px!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-label{line-height:1.15!important}
+.rr-mp-avatar-picker{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:repeat(10,minmax(30px,1fr))!important;grid-auto-flow:row!important;grid-auto-rows:minmax(30px,1fr)!important;align-content:stretch!important;gap:4px!important;overflow:visible!important}
+.rr-mp-avatar-option{min-height:30px!important;height:100%!important;max-height:38px!important;aspect-ratio:auto!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-lobby-actions{min-height:0!important;align-self:stretch!important}
+@media(max-height:760px){
+ .rr-mp-panel{padding:7px 12px!important}
+ .rr-mp-panel>.game-panel-head{margin-bottom:3px!important}
+ .rr-mp-panel #rrMpIntro:not([hidden]){gap:4px!important}
+ .rr-mp-panel #rrMpIntro>.rr-mp-step{min-height:36px!important;padding:6px 9px!important}
+ .rr-mp-panel #rrMpIntro>.rr-mp-input{min-height:36px!important;padding:6px 10px!important}
+ .rr-mp-avatar-picker{grid-template-rows:repeat(10,minmax(27px,1fr))!important;grid-auto-rows:minmax(27px,1fr)!important;gap:3px!important}
+ .rr-mp-avatar-option{min-height:27px!important;max-height:31px!important;padding:2px 8px!important}
+ .rr-mp-avatar-mark{width:22px!important;height:22px!important;flex-basis:22px!important}
+ .rr-mp-create-choice{min-height:42px!important;padding:6px 10px!important}
+ .rr-mp-join{padding:5px 8px!important;gap:4px!important}
+ .rr-mp-join .rr-mp-input,.rr-mp-join .rr-mp-primary{min-height:34px!important}
+}
