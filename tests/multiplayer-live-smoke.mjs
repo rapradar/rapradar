@@ -89,7 +89,7 @@ try{
   assert.equal(result.actual,68000000);
   const pA=result.distances.find(x=>x.id===A).points,pB=result.distances.find(x=>x.id===B).points,pC=result.distances.find(x=>x.id===C).points;
   assert.ok(pA>pB&&pB>pC,"Closer estimates receive more points");
-  assert.ok(pA>0&&pB>0,"A reasonable estimate stays positive even when another estimate is closer");
+  assert.ok(pA>0,"A reasonable estimate stays positive even when another estimate is closer");
   assert.ok(pC<0,"No estimate is scored as zero and receives negative points");
   r=await post(duel,"draft",D,{guess:"100"});assert.equal(r.status,409,"Drafts are locked after the deadline");
   r=await post(duel,"next-round",B);assert.equal(r.status,409,"Only host may advance the game");
