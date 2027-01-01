@@ -133,7 +133,7 @@ export class GameRoom {
         }
         if(action==="reset-ttt"){
           if(room.game!=="ttt"||room.hostPlayerId!==playerId||room.players.length!==2||room.status!=="finished")return {response:json({error:"Nur der Spielleiter kann diese Partie neu starten."},409)};
-          const next={...room,status:"playing",board:Array(9).fill(null),turnPlayerId:room.players[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,lastMove:null};
+          const next={...room,status:"playing",board:Array(9).fill(null),turnPlayerId:room.players[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }
         if(action==="set-question"){
