@@ -109708,14 +109708,1856 @@
     {
       "name": "Benno!",
       "spotifyArtistId": "1EZIni3W4CmC2bTy75Q053",
-      "releases": [],
+      "releases": [
+        {
+          "id": "0B9SPMHI4EuenFj2U6ZDA9",
+          "name": "GPS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-27",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            },
+            {
+              "id": "7oWrEQO1d3klp0Qrfh7a5h",
+              "name": "badmómzjay"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27305414ab6f3b54eefc1517ae2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0B9SPMHI4EuenFj2U6ZDA9",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0B9SPMHI4EuenFj2U6ZDA9",
+            "name": "GPS",
+            "release_date": "2026-11-27",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              },
+              {
+                "id": "7oWrEQO1d3klp0Qrfh7a5h",
+                "name": "badmómzjay"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27305414ab6f3b54eefc1517ae2",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/0B9SPMHI4EuenFj2U6ZDA9",
+            "tracks": [
+              {
+                "id": "5eYChxZMYjv9DXkVCbIzo9",
+                "name": "GPS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  },
+                  {
+                    "id": "7oWrEQO1d3klp0Qrfh7a5h",
+                    "name": "badmómzjay"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5eYChxZMYjv9DXkVCbIzo9"
+              },
+              {
+                "id": "4Zz8OrcqeUMgAlobCfagCr",
+                "name": "LOVE U ANYWAY",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Zz8OrcqeUMgAlobCfagCr"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468327795
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "40NqybhrXHBwmVtFUZtNIq",
+          "name": "Don't blame me",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4Xz5sxFWivrXWQlDlO25is",
+              "name": "Jumpa"
+            },
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273392eb0dd3f29d5210e7941b6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/40NqybhrXHBwmVtFUZtNIq",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "40NqybhrXHBwmVtFUZtNIq",
+            "name": "Don't blame me",
+            "release_date": "2026-10-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4Xz5sxFWivrXWQlDlO25is",
+                "name": "Jumpa"
+              },
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273392eb0dd3f29d5210e7941b6",
+            "label": "Four Music/Peak Nice",
+            "spotify_url": "https://open.spotify.com/album/40NqybhrXHBwmVtFUZtNIq",
+            "tracks": [
+              {
+                "id": "7h8s5MwkLlr6cSVWrwGUME",
+                "name": "Don't blame me",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4Xz5sxFWivrXWQlDlO25is",
+                    "name": "Jumpa"
+                  },
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7h8s5MwkLlr6cSVWrwGUME"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468327690
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Ah1ook54IOctJQ4PsIaZC",
+          "name": "BESTIES",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-09-11",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27334805dc0c8a8787709b3ab70",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Ah1ook54IOctJQ4PsIaZC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0Ah1ook54IOctJQ4PsIaZC",
+            "name": "BESTIES",
+            "release_date": "2026-09-11",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27334805dc0c8a8787709b3ab70",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/0Ah1ook54IOctJQ4PsIaZC",
+            "tracks": [
+              {
+                "id": "2tw8i4MA3fbpocLS97RBTZ",
+                "name": "BESTIES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2tw8i4MA3fbpocLS97RBTZ"
+              },
+              {
+                "id": "0tUAbh2YpamTOi3ythU7fq",
+                "name": "TANLINES",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0tUAbh2YpamTOi3ythU7fq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468327806
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2kMiyOjJEta8Tx7XcFnb1q",
+          "name": "Glaubst du nicht auch",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5ZY4M2aGiTaZQEP6HfqeJc",
+              "name": "Montez"
+            },
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273485b2f3e434d36d013d50e0c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2kMiyOjJEta8Tx7XcFnb1q",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2kMiyOjJEta8Tx7XcFnb1q",
+            "name": "Glaubst du nicht auch",
+            "release_date": "2026-08-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5ZY4M2aGiTaZQEP6HfqeJc",
+                "name": "Montez"
+              },
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273485b2f3e434d36d013d50e0c",
+            "label": "Herzinfucked Records",
+            "spotify_url": "https://open.spotify.com/album/2kMiyOjJEta8Tx7XcFnb1q",
+            "tracks": [
+              {
+                "id": "4HLNKnTQ6WQUxzFkjAvvQF",
+                "name": "Glaubst du nicht auch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5ZY4M2aGiTaZQEP6HfqeJc",
+                    "name": "Montez"
+                  },
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4HLNKnTQ6WQUxzFkjAvvQF"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561343343
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3OCLc6dXkGbSuX8CYrRhrl",
+          "name": "ME VS ME FREESTYLE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c9ad923fd824ce47fbbf2982",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3OCLc6dXkGbSuX8CYrRhrl",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3OCLc6dXkGbSuX8CYrRhrl",
+            "name": "ME VS ME FREESTYLE",
+            "release_date": "2026-07-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c9ad923fd824ce47fbbf2982",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/3OCLc6dXkGbSuX8CYrRhrl",
+            "tracks": [
+              {
+                "id": "19NfUYsvx6AwSZf6VYJIku",
+                "name": "ME VS ME FREESTYLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/19NfUYsvx6AwSZf6VYJIku"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468328427
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3CYKQb92655YKkZA17ecbg",
+          "name": "CRUSH DER STADT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27376e652b8c8ff10b843ea0c44",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3CYKQb92655YKkZA17ecbg",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3CYKQb92655YKkZA17ecbg",
+            "name": "CRUSH DER STADT",
+            "release_date": "2026-07-17",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27376e652b8c8ff10b843ea0c44",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/3CYKQb92655YKkZA17ecbg",
+            "tracks": [
+              {
+                "id": "38tAiO2CratMgaclM2Y31K",
+                "name": "CRUSH DER STADT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/38tAiO2CratMgaclM2Y31K"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468328665
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2JXK6ElDFAsWBm9g9yZZC5",
+          "name": "SOMMER 218",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e97ffae03209ef7dd95ead04",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2JXK6ElDFAsWBm9g9yZZC5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2JXK6ElDFAsWBm9g9yZZC5",
+            "name": "SOMMER 218",
+            "release_date": "2026-06-05",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e97ffae03209ef7dd95ead04",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/2JXK6ElDFAsWBm9g9yZZC5",
+            "tracks": [
+              {
+                "id": "070F9GBGdKgJx49yCKdMsA",
+                "name": "SOMMER 218",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/070F9GBGdKgJx49yCKdMsA"
+              },
+              {
+                "id": "1Pjo8iD7tpT1EmHBucu14X",
+                "name": "LOVE U ANYWAY",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Pjo8iD7tpT1EmHBucu14X"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561343904
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6YnNHta9DutIqDRiaixSlc",
+          "name": "HEARTBROKE EYES",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735f7d536f1fa020db113c835b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6YnNHta9DutIqDRiaixSlc",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6YnNHta9DutIqDRiaixSlc",
+            "name": "HEARTBROKE EYES",
+            "release_date": "2026-04-24",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735f7d536f1fa020db113c835b",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/6YnNHta9DutIqDRiaixSlc",
+            "tracks": [
+              {
+                "id": "1hZc3X0BG1U4sKONViTxbr",
+                "name": "HEARTBROKE EYES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1hZc3X0BG1U4sKONViTxbr"
+              },
+              {
+                "id": "3EaxkC1wOADPLUzqb7zeyJ",
+                "name": "LOVE U ANYWAY",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3EaxkC1wOADPLUzqb7zeyJ"
+              },
+              {
+                "id": "19DLycYgt9uRrrawe1opaD",
+                "name": "LOST YOUR MIND",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/19DLycYgt9uRrrawe1opaD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561343905
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Vo7uItIkYLfiAdCAyKWW9",
+          "name": "LOST YOUR MIND",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-03-06",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d926329cf3a4ec3bd850b8b4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Vo7uItIkYLfiAdCAyKWW9",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Vo7uItIkYLfiAdCAyKWW9",
+            "name": "LOST YOUR MIND",
+            "release_date": "2026-03-06",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d926329cf3a4ec3bd850b8b4",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/5Vo7uItIkYLfiAdCAyKWW9",
+            "tracks": [
+              {
+                "id": "4bCPAPUyjOy5gq25CS2tcm",
+                "name": "LOST YOUR MIND",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4bCPAPUyjOy5gq25CS2tcm"
+              },
+              {
+                "id": "2d76Y6EPMcNbEEikN4puwK",
+                "name": "LOVE U ANYWAY",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2d76Y6EPMcNbEEikN4puwK"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561343867
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Uw07d96DTHv2p5oW5ZCGL",
+          "name": "LOVE U ANYWAY",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-01-23",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e4a906ce3f58a38a63032ebd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Uw07d96DTHv2p5oW5ZCGL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Uw07d96DTHv2p5oW5ZCGL",
+            "name": "LOVE U ANYWAY",
+            "release_date": "2026-01-23",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e4a906ce3f58a38a63032ebd",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/5Uw07d96DTHv2p5oW5ZCGL",
+            "tracks": [
+              {
+                "id": "7zirvOKv5Yi0WsXuq8f7xi",
+                "name": "LOVE U ANYWAY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zirvOKv5Yi0WsXuq8f7xi"
+              },
+              {
+                "id": "30JBfl1BNnyxx9PIfqx5x2",
+                "name": "Dein Mann Freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/30JBfl1BNnyxx9PIfqx5x2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561344486
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ZvRH8xgs5FSi1flRJ1niZ",
+          "name": "EKESEB",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+              "name": "Nimo"
+            },
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736f4f3ed7d1ee67bd529ee053",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ZvRH8xgs5FSi1flRJ1niZ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0ZvRH8xgs5FSi1flRJ1niZ",
+            "name": "EKESEB",
+            "release_date": "2025-12-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              },
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736f4f3ed7d1ee67bd529ee053",
+            "label": "MOONBOYS ENTERTAINMENT/Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0ZvRH8xgs5FSi1flRJ1niZ",
+            "tracks": [
+              {
+                "id": "1xzeiFRhWID8WXb3IIZKnx",
+                "name": "EKESEB",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1xzeiFRhWID8WXb3IIZKnx"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468306229
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1HoueopEdCizCdy1VSe4BU",
+          "name": "REDE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3efIR8hdrilpdBfWxVrxRd",
+              "name": "ZAH1DE"
+            },
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d1fd48ebf4df9559ea9587d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1HoueopEdCizCdy1VSe4BU",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1HoueopEdCizCdy1VSe4BU",
+            "name": "REDE",
+            "release_date": "2025-11-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3efIR8hdrilpdBfWxVrxRd",
+                "name": "ZAH1DE"
+              },
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736d1fd48ebf4df9559ea9587d",
+            "label": "ZAH1DE + benno!",
+            "spotify_url": "https://open.spotify.com/album/1HoueopEdCizCdy1VSe4BU",
+            "tracks": [
+              {
+                "id": "3zR8rYW1CHE72cdGarr6t2",
+                "name": "REDE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3efIR8hdrilpdBfWxVrxRd",
+                    "name": "ZAH1DE"
+                  },
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3zR8rYW1CHE72cdGarr6t2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561344631
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7JtmksHlj8pgVmwTOHKxGX",
+          "name": "ITALY",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-24",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27384d71d769e2c44599a19f535",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7JtmksHlj8pgVmwTOHKxGX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7JtmksHlj8pgVmwTOHKxGX",
+            "name": "ITALY",
+            "release_date": "2025-10-24",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27384d71d769e2c44599a19f535",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/7JtmksHlj8pgVmwTOHKxGX",
+            "tracks": [
+              {
+                "id": "2tBUptnEOUrAUgvNAqzRiY",
+                "name": "ITALY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2tBUptnEOUrAUgvNAqzRiY"
+              },
+              {
+                "id": "21f3KFMIrzotgu6WuuR1kr",
+                "name": "TANLINES",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21f3KFMIrzotgu6WuuR1kr"
+              },
+              {
+                "id": "5oqUaOpa4Oat4WVLkL6KWb",
+                "name": "Dein Mann Freestyle",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5oqUaOpa4Oat4WVLkL6KWb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561345301
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2keaAxSU6laHXRGAB4MFAH",
+          "name": "WOCK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-09-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            },
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ebe377baace98c65449ef760",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2keaAxSU6laHXRGAB4MFAH",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2keaAxSU6laHXRGAB4MFAH",
+            "name": "WOCK",
+            "release_date": "2025-09-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                "name": "Pajel"
+              },
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ebe377baace98c65449ef760",
+            "label": "Chapter One",
+            "spotify_url": "https://open.spotify.com/album/2keaAxSU6laHXRGAB4MFAH",
+            "tracks": [
+              {
+                "id": "7mE17NJXfrn0EwgGYZ2O1X",
+                "name": "WOCK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  },
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7mE17NJXfrn0EwgGYZ2O1X"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561345378
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2t6jOeoZ2DjOQ57PK0sdoR",
+          "name": "TANLINES",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-15",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734f63eacd295823dc6da3d943",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2t6jOeoZ2DjOQ57PK0sdoR",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2t6jOeoZ2DjOQ57PK0sdoR",
+            "name": "TANLINES",
+            "release_date": "2025-08-15",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734f63eacd295823dc6da3d943",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/2t6jOeoZ2DjOQ57PK0sdoR",
+            "tracks": [
+              {
+                "id": "0WjgqfgjsdwZnwUBCqdOxq",
+                "name": "TANLINES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0WjgqfgjsdwZnwUBCqdOxq"
+              },
+              {
+                "id": "1Ux4r1zEaNgXKQRLgzGbC7",
+                "name": "Dein Mann Freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Ux4r1zEaNgXKQRLgzGbC7"
+              },
+              {
+                "id": "4x7Z9JhMDXtyAwwwLkPx9p",
+                "name": "GINA LAITSCHEK",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4x7Z9JhMDXtyAwwwLkPx9p"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561345176
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3B3vl7BDkkB3LYH7gm4t3q",
+          "name": "VACATION",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-07-11",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273381c584eb01d9c9268785eba",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3B3vl7BDkkB3LYH7gm4t3q",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3B3vl7BDkkB3LYH7gm4t3q",
+            "name": "VACATION",
+            "release_date": "2025-07-11",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273381c584eb01d9c9268785eba",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/3B3vl7BDkkB3LYH7gm4t3q",
+            "tracks": [
+              {
+                "id": "2FKg2BMI5d7nuCcVBs6Bib",
+                "name": "VACATION",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2FKg2BMI5d7nuCcVBs6Bib"
+              },
+              {
+                "id": "6JrMPA8FLkuToZu0bBJE5c",
+                "name": "GINA LAITSCHEK",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6JrMPA8FLkuToZu0bBJE5c"
+              },
+              {
+                "id": "56D1NaBsaLE2SYgpuz27Ad",
+                "name": "Dein Mann Freestyle",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56D1NaBsaLE2SYgpuz27Ad"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561345955
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "33DNayGRbknLmXgSlJaoqP",
+          "name": "NICHT VON DA (RED BULL 64 BARS)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            },
+            {
+              "id": "4Xz5sxFWivrXWQlDlO25is",
+              "name": "Jumpa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d4d26ce98705357d7e8093ac",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/33DNayGRbknLmXgSlJaoqP",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "33DNayGRbknLmXgSlJaoqP",
+            "name": "NICHT VON DA (RED BULL 64 BARS)",
+            "release_date": "2025-06-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              },
+              {
+                "id": "4Xz5sxFWivrXWQlDlO25is",
+                "name": "Jumpa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d4d26ce98705357d7e8093ac",
+            "label": "Peak Nice",
+            "spotify_url": "https://open.spotify.com/album/33DNayGRbknLmXgSlJaoqP",
+            "tracks": [
+              {
+                "id": "16wiIxZJ1bfFy72JZu0glV",
+                "name": "NICHT VON DA (RED BULL 64 BARS)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  },
+                  {
+                    "id": "4Xz5sxFWivrXWQlDlO25is",
+                    "name": "Jumpa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/16wiIxZJ1bfFy72JZu0glV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561346018
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "50MkQnuTYnaKRoVsUYupPu",
+          "name": "GINA LAITSCHEK",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-06-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731d0932bb4cd414aeb3d3da88",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/50MkQnuTYnaKRoVsUYupPu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "50MkQnuTYnaKRoVsUYupPu",
+            "name": "GINA LAITSCHEK",
+            "release_date": "2025-06-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731d0932bb4cd414aeb3d3da88",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/50MkQnuTYnaKRoVsUYupPu",
+            "tracks": [
+              {
+                "id": "34l1I6PpoPTN85GAuxZpQk",
+                "name": "GINA LAITSCHEK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/34l1I6PpoPTN85GAuxZpQk"
+              },
+              {
+                "id": "6MA5jIv4cqvRsbMHq4aDpU",
+                "name": "Dein Mann Freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6MA5jIv4cqvRsbMHq4aDpU"
+              },
+              {
+                "id": "60fztVg7dJ3fH8wYuc4tWB",
+                "name": "LOCKEN & ASICS",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/60fztVg7dJ3fH8wYuc4tWB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561345953
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5xgIat5LzFFcmblzMJXdnE",
+          "name": "LOCKEN & ASICS",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-05-02",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273789f11ea1817ea956f09ded5",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5xgIat5LzFFcmblzMJXdnE",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5xgIat5LzFFcmblzMJXdnE",
+            "name": "LOCKEN & ASICS",
+            "release_date": "2025-05-02",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273789f11ea1817ea956f09ded5",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/5xgIat5LzFFcmblzMJXdnE",
+            "tracks": [
+              {
+                "id": "6p27ZnDVGANv0TN7gF7LUh",
+                "name": "LOCKEN & ASICS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6p27ZnDVGANv0TN7gF7LUh"
+              },
+              {
+                "id": "4LNZrM3nYO1drr0nu3ah7V",
+                "name": "Dein Mann Freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LNZrM3nYO1drr0nu3ah7V"
+              },
+              {
+                "id": "0J7moQtgdksOpcPhxThDHj",
+                "name": "QUÉ TAL?",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0J7moQtgdksOpcPhxThDHj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561346591
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2Xdh6PHtAED1QUOzqlfvKt",
+          "name": "QUÉ TAL?",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-03-28",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b1d83d4ec1b0fe46726c1837",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Xdh6PHtAED1QUOzqlfvKt",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2Xdh6PHtAED1QUOzqlfvKt",
+            "name": "QUÉ TAL?",
+            "release_date": "2025-03-28",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1d83d4ec1b0fe46726c1837",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/2Xdh6PHtAED1QUOzqlfvKt",
+            "tracks": [
+              {
+                "id": "1oXGy8Jxkc7Zi2VAIxRH8m",
+                "name": "QUÉ TAL?",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1oXGy8Jxkc7Zi2VAIxRH8m"
+              },
+              {
+                "id": "5YXXBruUPDVi1M5Btj62tV",
+                "name": "Dein Mann Freestyle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5YXXBruUPDVi1M5Btj62tV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561346602
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ayWaNEoJHQHWvGI6i11Vu",
+          "name": "Dein Mann Freestyle",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-02-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739712bcb4fd0818cf2ccdda64",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ayWaNEoJHQHWvGI6i11Vu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0ayWaNEoJHQHWvGI6i11Vu",
+            "name": "Dein Mann Freestyle",
+            "release_date": "2025-02-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739712bcb4fd0818cf2ccdda64",
+            "label": "Epic/do them proud",
+            "spotify_url": "https://open.spotify.com/album/0ayWaNEoJHQHWvGI6i11Vu",
+            "tracks": [
+              {
+                "id": "3B32IYD2zmDza2Pp17xqgV",
+                "name": "Dein Mann Freestyle",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3B32IYD2zmDza2Pp17xqgV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561346826
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "05C45DZElLG7dBwTsW1hxi",
+          "name": "CA VA?",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-01-02",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c97d0a4a46598bc721a955d7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/05C45DZElLG7dBwTsW1hxi",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "05C45DZElLG7dBwTsW1hxi",
+            "name": "CA VA?",
+            "release_date": "2025-01-02",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c97d0a4a46598bc721a955d7",
+            "label": "benno!",
+            "spotify_url": "https://open.spotify.com/album/05C45DZElLG7dBwTsW1hxi",
+            "tracks": [
+              {
+                "id": "4KINl8mC49e0VCp90mUwAq",
+                "name": "CA VA?",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4KINl8mC49e0VCp90mUwAq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561347397
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4jZ86CgQfU2a0o9VWKNITn",
+          "name": "WAG1",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-12-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27348f8d88cbfbedb10b5badd39",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4jZ86CgQfU2a0o9VWKNITn",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4jZ86CgQfU2a0o9VWKNITn",
+            "name": "WAG1",
+            "release_date": "2024-12-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27348f8d88cbfbedb10b5badd39",
+            "label": "benno!",
+            "spotify_url": "https://open.spotify.com/album/4jZ86CgQfU2a0o9VWKNITn",
+            "tracks": [
+              {
+                "id": "06ReMF50zcxY4DhHw5LoGB",
+                "name": "WAG1",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/06ReMF50zcxY4DhHw5LoGB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561347433
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0wxpjBqaUjN7jh5CiGeSVj",
+          "name": "1of1",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-03-21",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27306ef12ca89980449a93e63d7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0wxpjBqaUjN7jh5CiGeSVj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0wxpjBqaUjN7jh5CiGeSVj",
+            "name": "1of1",
+            "release_date": "2024-03-21",
+            "total_tracks": 9,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27306ef12ca89980449a93e63d7",
+            "label": "1of1",
+            "spotify_url": "https://open.spotify.com/album/0wxpjBqaUjN7jh5CiGeSVj",
+            "tracks": [
+              {
+                "id": "7yw5OSKG93ycKqH90GSbC1",
+                "name": "INTRO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7yw5OSKG93ycKqH90GSbC1"
+              },
+              {
+                "id": "5ibwjitaLZusCQtkMM9HgG",
+                "name": "RIDEORDIE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ibwjitaLZusCQtkMM9HgG"
+              },
+              {
+                "id": "2QP3dT4y3Ptz4hVLdBFWrN",
+                "name": "BIELE NACH BALI",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2QP3dT4y3Ptz4hVLdBFWrN"
+              },
+              {
+                "id": "49OcfU4zqHRPyb8EbAtKAN",
+                "name": "WEISSWEIN",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/49OcfU4zqHRPyb8EbAtKAN"
+              },
+              {
+                "id": "52nXtoSviPRCZ9gmq6I9Wy",
+                "name": "LAGOS",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/52nXtoSviPRCZ9gmq6I9Wy"
+              },
+              {
+                "id": "7uAsVbSYtxWi2Y2Keb0E5D",
+                "name": "HOBBY HORSING",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7uAsVbSYtxWi2Y2Keb0E5D"
+              },
+              {
+                "id": "2V2tOv4LjeyNk5VJbzaTIi",
+                "name": "REAL",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2V2tOv4LjeyNk5VJbzaTIi"
+              },
+              {
+                "id": "1qCBfzaiwCqgdT0jPPMYC5",
+                "name": "CC",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1qCBfzaiwCqgdT0jPPMYC5"
+              },
+              {
+                "id": "2YwJijfOudejkzmYEQJKQW",
+                "name": "ASSASSINE",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2YwJijfOudejkzmYEQJKQW"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561347354
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0U7qFkx3QKRmBelcWubEVo",
+          "name": "SKEE SKEE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-09-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27368f92a726516276dcc4ef4c7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0U7qFkx3QKRmBelcWubEVo",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0U7qFkx3QKRmBelcWubEVo",
+            "name": "SKEE SKEE",
+            "release_date": "2023-09-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27368f92a726516276dcc4ef4c7",
+            "label": "benno! 2023",
+            "spotify_url": "https://open.spotify.com/album/0U7qFkx3QKRmBelcWubEVo",
+            "tracks": [
+              {
+                "id": "54uEwYhdm9Ne4nXB7c6DUT",
+                "name": "SKEE SKEE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/54uEwYhdm9Ne4nXB7c6DUT"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561347898
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "72NXfS1pkjTEkK042d3Jqp",
+          "name": "TOKYO",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-14",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1EZIni3W4CmC2bTy75Q053",
+              "name": "benno!"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a4e2cff8b5b215ee05df0c31",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/72NXfS1pkjTEkK042d3Jqp",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "72NXfS1pkjTEkK042d3Jqp",
+            "name": "TOKYO",
+            "release_date": "2023-02-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1EZIni3W4CmC2bTy75Q053",
+                "name": "benno!"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a4e2cff8b5b215ee05df0c31",
+            "label": "4976820 Records DK",
+            "spotify_url": "https://open.spotify.com/album/72NXfS1pkjTEkK042d3Jqp",
+            "tracks": [
+              {
+                "id": "5Y76rL8LlGbJvmOEDvLyW9",
+                "name": "TOKYO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Y76rL8LlGbJvmOEDvLyW9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561348062
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Benno! releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "1EZIni3W4CmC2bTy75Q053",
+        "name": "benno!",
+        "spotify_url": "https://open.spotify.com/artist/1EZIni3W4CmC2bTy75Q053",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb00b526a006b7d616bc0c5fbb",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 3,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-01T19:09:00.012Z"
     },
     {
       "name": "Pajel",
@@ -109886,7 +111728,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T19:08:19.342Z",
+  "updatedAt": "2027-01-01T19:09:00.012Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
