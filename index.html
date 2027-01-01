@@ -3161,29 +3161,69 @@ async function rrMpCatalog(){
  rrMp.catalog=songs;return songs;
 }
 function rrMpShuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-async function rrMpMakeQuestion(){
- const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});if(!response.ok)throw Error("Der Rap-Katalog ist gerade nicht erreichbar.");
- const data=await response.json(),candidates=[];
- (data.artists||[]).forEach(artist=>{
-  const occurrences=new Map();
-  (artist.releases||[]).forEach(release=>(release.tracklist?.tracks||[]).forEach(track=>{
-   const key=String(track.name||"").trim().toLowerCase();if(!key||!release.name)return;
-   if(!occurrences.has(key))occurrences.set(key,{track:track.name,releases:new Set()});
-   occurrences.get(key).releases.add(release.name);
-  }));
-  occurrences.forEach(entry=>{
-   if(entry.releases.size!==1)return;
-   const release=[...entry.releases][0],others=(artist.releases||[]).map(x=>x.name).filter(x=>x&&x!==release);
-   if(others.length>=3)candidates.push({artist:artist.name,track:entry.track,release,releases:others});
-  });
- });
- if(!candidates.length)throw Error("Noch nicht genug eindeutige Albumdaten für eine Frage vorhanden.");
- const item=candidates[Math.floor(Math.random()*candidates.length)],options=rrMpShuffle([item.release,...rrMpShuffle(item.releases).slice(0,3)]);
- return {prompt:"Zu welchem Release von "+item.artist+" gehört der Song „"+item.track+"“?",options,correctIndex:options.indexOf(item.release)};
+async function rrMpMakeQuestion(avoidCategory){
+ const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});
+ if(!response.ok)throw Error("Der Rap-Katalog ist gerade nicht erreichbar.");
+ const data=await response.json(),artists=data.artists||[],trackRows=[],projects=[];
+ artists.forEach(artist=>(artist.releases||[]).forEach(release=>{
+  const tracks=release.tracklist?.tracks||[];
+  const isProject=Number(release.total_tracks||tracks.length)>=4&&(release.rr_type==="Album"||release.rr_type==="EP / Single"||release.album_type==="album");
+  if(isProject&&release.release_date)projects.push({artist:artist.name,...release});
+  tracks.forEach(track=>trackRows.push({artist:artist.name,release,track}));
+ }));
+ const questions=[];
+ // 1. Song erkennen: identify a real track credited to one artist.
+ const songRows=trackRows.filter(x=>x.track.name&&x.artist&&x.track.id);
+ if(songRows.length>4){
+  const row=songRows[Math.floor(Math.random()*songRows.length)];
+  const distractors=rrMpShuffle([...new Set(songRows.filter(x=>x.artist!==row.artist&&x.track.name.toLowerCase()!==row.track.name.toLowerCase()).map(x=>x.track.name))]).slice(0,3);
+  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher dieser Songs stammt von "+row.artist+"?",options,correctIndex:options.indexOf(row.track.name)});}
+ }
+ // 2. Albumwissen: use only unambiguous track-to-album/EP assignments.
+ const projectRows=trackRows.filter(x=>Number(x.release.total_tracks||0)>=4&&(x.release.rr_type==="Album"||x.release.rr_type==="EP / Single"||x.release.album_type==="album"));
+ const associations=new Map();
+ projectRows.forEach(x=>{const key=x.artist+"|"+String(x.track.name||"").toLowerCase();if(!associations.has(key))associations.set(key,[]);associations.get(key).push(x);});
+ const albumCandidates=[...associations.values()].filter(rows=>rows.length===1&&rows[0].track.name&&rows[0].release.name);
+ if(albumCandidates.length){
+  const row=albumCandidates[Math.floor(Math.random()*albumCandidates.length)][0];
+  const distractors=rrMpShuffle([...new Set(projectRows.filter(x=>x.artist===row.artist&&x.release.name!==row.release.name).map(x=>x.release.name))]).slice(0,3);
+  if(distractors.length===3){const options=rrMpShuffle([row.release.name,...distractors]);questions.push({category:"Albumwissen",prompt:"Auf welchem Album oder welcher EP von "+row.artist+" ist „"+row.track.name+"“?",options,correctIndex:options.indexOf(row.release.name)});}
+ }
+ // 3. Features: read the actual Spotify track credits.
+ const featureRows=trackRows.filter(x=>Array.isArray(x.track.artists)&&x.track.artists.some(a=>a.name&&a.name.toLowerCase()!==x.artist.toLowerCase()));
+ if(featureRows.length){
+  const row=featureRows[Math.floor(Math.random()*featureRows.length)];
+  const feature=row.track.artists.find(a=>a.name&&a.name.toLowerCase()!==row.artist.toLowerCase())?.name;
+  const pool=[...new Set(trackRows.flatMap(x=>(x.track.artists||[]).map(a=>a.name)).filter(n=>n&&n!==feature&&n.toLowerCase()!==row.artist.toLowerCase()))];
+  const distractors=rrMpShuffle(pool).slice(0,3);
+  if(feature&&distractors.length===3){const options=rrMpShuffle([feature,...distractors]);questions.push({category:"Features",prompt:"Mit wem hat "+row.artist+" den Song „"+row.track.name+"“ aufgenommen?",options,correctIndex:options.indexOf(feature)});}
+ }
+ // 4. Release order: compare four projects with distinct Spotify release dates.
+ const releaseGroups=new Map();
+ projects.forEach(r=>{if(!releaseGroups.has(r.artist))releaseGroups.set(r.artist,[]);releaseGroups.get(r.artist).push(r);});
+ const orderGroups=[...releaseGroups.entries()].filter(([artist,rows])=>new Set(rows.map(r=>r.release_date)).size>=4);
+ if(orderGroups.length){
+  const group=orderGroups[Math.floor(Math.random()*orderGroups.length)];
+  const chosen=rrMpShuffle(group[1]).slice(0,4);
+  if(chosen.length===4&&new Set(chosen.map(r=>r.release_date)).size===4){
+   const earliest=chosen.slice().sort((x,y)=>x.release_date.localeCompare(y.release_date))[0];
+   const options=rrMpShuffle(chosen.map(r=>r.name));
+   questions.push({category:"Release-Reihenfolge",prompt:"Welcher dieser Releases von "+group[0]+" erschien zuerst?",options,correctIndex:options.indexOf(earliest.name)});
+  }
+ }
+ // 5. Release year: ask only for the year, never the month.
+ if(projects.length){
+  const row=projects[Math.floor(Math.random()*projects.length)],year=String(row.release_date).slice(0,4);
+  const years=rrMpShuffle([...new Set(projects.map(r=>String(r.release_date).slice(0,4)).filter(y=>/^20\d\d$/.test(y)&&y!==year))]).slice(0,3);
+  if(/^20\d\d$/.test(year)&&years.length===3){const options=rrMpShuffle([year,...years]);questions.push({category:"Release-Jahr",prompt:"In welchem Jahr erschien „"+row.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(year)});}
+ }
+ const available=questions.filter(q=>q.category!==avoidCategory);
+ if(!available.length)throw Error("Für diesen Datenstand gibt es gerade nicht genug unterschiedliche Rap-Fragen.");
+ return available[Math.floor(Math.random()*available.length)];
 }
 async function rrMpEnsureQuestion(){
  const room=rrMp.room;if(!room||room.game!=="ttt"||room.currentQuestion||room.turnPlayerId!==rrMp.playerId||room.status!=="playing")return;
- try{const question=await rrMpMakeQuestion();await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-question",playerId:rrMp.playerId,question});await rrMpPoll();}
+ try{const question=await rrMpMakeQuestion(room.lastQuestionCategory);await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-question",playerId:rrMp.playerId,question});await rrMpPoll();}
  catch(e){rrMpStatus("rrMpRoomStatus",e.message||"Frage konnte nicht geladen werden.");}
 }
 function rrMpRenderTtt(room,area){
