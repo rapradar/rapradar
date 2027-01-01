@@ -117655,14 +117655,1086 @@
     {
       "name": "Pepino",
       "spotifyArtistId": "0lE1by0S3JE5W2BrEopkUh",
-      "releases": [],
+      "releases": [
+        {
+          "id": "4YpH0nB8t5bsLAqBinG7jz",
+          "name": "4k",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f5ed3ea6086c7c3dd56b9dbb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4YpH0nB8t5bsLAqBinG7jz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4YpH0nB8t5bsLAqBinG7jz",
+            "name": "4k",
+            "release_date": "2026-12-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f5ed3ea6086c7c3dd56b9dbb",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4YpH0nB8t5bsLAqBinG7jz",
+            "tracks": [
+              {
+                "id": "6eQK4yRRUMVESATUiV9LLj",
+                "name": "4k",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6eQK4yRRUMVESATUiV9LLj"
+              },
+              {
+                "id": "3BhynPoco7EwDwwlAZFJJY",
+                "name": "profit",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3BhynPoco7EwDwwlAZFJJY"
+              },
+              {
+                "id": "2e1KLdC6nUt5xtlJZQvFRp",
+                "name": "geldsport",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2e1KLdC6nUt5xtlJZQvFRp"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4ddr2nR21dXLmeba53tg2t",
+          "name": "profit",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-19",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273550d4d36d5bc54fce8723ac9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4ddr2nR21dXLmeba53tg2t",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4ddr2nR21dXLmeba53tg2t",
+            "name": "profit",
+            "release_date": "2026-11-19",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273550d4d36d5bc54fce8723ac9",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4ddr2nR21dXLmeba53tg2t",
+            "tracks": [
+              {
+                "id": "25Y2PdH30yNMR1SZlYC5Pk",
+                "name": "profit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/25Y2PdH30yNMR1SZlYC5Pk"
+              },
+              {
+                "id": "0OhSVVXINqEeulte1uqTyv",
+                "name": "geldsport",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0OhSVVXINqEeulte1uqTyv"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4bJD7rJKtoLhgGHlY9q8p5",
+          "name": "geldsport",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731745def2891af095d7450f44",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4bJD7rJKtoLhgGHlY9q8p5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4bJD7rJKtoLhgGHlY9q8p5",
+            "name": "geldsport",
+            "release_date": "2026-10-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731745def2891af095d7450f44",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4bJD7rJKtoLhgGHlY9q8p5",
+            "tracks": [
+              {
+                "id": "3i4YiQcLGoDmJldWkXlCoQ",
+                "name": "geldsport",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3i4YiQcLGoDmJldWkXlCoQ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3oEY8YDPb2EpQXoCQ1E87B",
+          "name": "digits",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-07-30",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ed2ca44b3c6d25052deba8b7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3oEY8YDPb2EpQXoCQ1E87B",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3oEY8YDPb2EpQXoCQ1E87B",
+            "name": "digits",
+            "release_date": "2026-07-30",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ed2ca44b3c6d25052deba8b7",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3oEY8YDPb2EpQXoCQ1E87B",
+            "tracks": [
+              {
+                "id": "40HnCVVkUlbTuS3GQyOXbl",
+                "name": "pep",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  },
+                  {
+                    "id": "4qMPc7lyf44akP8e1FMZ4a",
+                    "name": "Brasco"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/40HnCVVkUlbTuS3GQyOXbl"
+              },
+              {
+                "id": "4to158sL4iOITmRgPMonTt",
+                "name": "digits",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4to158sL4iOITmRgPMonTt"
+              },
+              {
+                "id": "5KWCtMw5hRg7DLp37B3Bx5",
+                "name": "dele alli",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5KWCtMw5hRg7DLp37B3Bx5"
+              },
+              {
+                "id": "5uAOWeFsCqC0NWLVFdmSPc",
+                "name": "backstage",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5uAOWeFsCqC0NWLVFdmSPc"
+              },
+              {
+                "id": "6FHMGTw1CMe3O8wQNcWft3",
+                "name": "spraytan",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6FHMGTw1CMe3O8wQNcWft3"
+              },
+              {
+                "id": "1orwtOdj87mEuaV7JpvH7D",
+                "name": "manchmal",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1orwtOdj87mEuaV7JpvH7D"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7HcWh7kvJA7cS6IcT5aR0S",
+          "name": "digits",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-07-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737606a5d67feb62ffa9c3537b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7HcWh7kvJA7cS6IcT5aR0S",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7HcWh7kvJA7cS6IcT5aR0S",
+            "name": "digits",
+            "release_date": "2026-07-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737606a5d67feb62ffa9c3537b",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7HcWh7kvJA7cS6IcT5aR0S",
+            "tracks": [
+              {
+                "id": "35RnPHlZ4lJ2aH7Km6Ubj0",
+                "name": "digits",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/35RnPHlZ4lJ2aH7Km6Ubj0"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ty4NUqL25IkCvdqdn5Es6",
+          "name": "dele alli",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ddf6cf3e85a8a9498e0be870",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ty4NUqL25IkCvdqdn5Es6",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0ty4NUqL25IkCvdqdn5Es6",
+            "name": "dele alli",
+            "release_date": "2026-06-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ddf6cf3e85a8a9498e0be870",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0ty4NUqL25IkCvdqdn5Es6",
+            "tracks": [
+              {
+                "id": "3dUtRXqzYogYAvIiO7dyA5",
+                "name": "dele alli",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3dUtRXqzYogYAvIiO7dyA5"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6oXbBOkpN3dzceu9jFl2yx",
+          "name": "immer noch",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-05-07",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736460c6c826d9e784e28ba500",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6oXbBOkpN3dzceu9jFl2yx",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6oXbBOkpN3dzceu9jFl2yx",
+            "name": "immer noch",
+            "release_date": "2026-05-07",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736460c6c826d9e784e28ba500",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6oXbBOkpN3dzceu9jFl2yx",
+            "tracks": [
+              {
+                "id": "2atOpWrfE2GAbLqiBMl7NZ",
+                "name": "immer noch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2atOpWrfE2GAbLqiBMl7NZ"
+              },
+              {
+                "id": "5BqLEVgVRPUkgsIC1lU8TP",
+                "name": "freshfly",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5BqLEVgVRPUkgsIC1lU8TP"
+              },
+              {
+                "id": "7kZxpSjuHUQcVZCJmidVvY",
+                "name": "osdorf",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kZxpSjuHUQcVZCJmidVvY"
+              },
+              {
+                "id": "3v7tEvKDkZb5z7PEcK9ngA",
+                "name": "step",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3v7tEvKDkZb5z7PEcK9ngA"
+              },
+              {
+                "id": "4neCeDlcBzlMWiCVGeX9cd",
+                "name": "fineshyt",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4neCeDlcBzlMWiCVGeX9cd"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6YEIzOhPMKnrGtJ8fWwfEU",
+          "name": "freshfly",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-03-12",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731c60583e957f8c6a7f4131ed",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6YEIzOhPMKnrGtJ8fWwfEU",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6YEIzOhPMKnrGtJ8fWwfEU",
+            "name": "freshfly",
+            "release_date": "2026-03-12",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c60583e957f8c6a7f4131ed",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6YEIzOhPMKnrGtJ8fWwfEU",
+            "tracks": [
+              {
+                "id": "65PrxT7e9ipgwLwh1Br5sI",
+                "name": "freshfly",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/65PrxT7e9ipgwLwh1Br5sI"
+              },
+              {
+                "id": "4PbM0Qp4uLgG8qak7nIgNu",
+                "name": "osdorf",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4PbM0Qp4uLgG8qak7nIgNu"
+              },
+              {
+                "id": "4nUtqEYxrV0h9aSW1JqTp0",
+                "name": "step",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4nUtqEYxrV0h9aSW1JqTp0"
+              },
+              {
+                "id": "3rKSkSq0PAD2rxYb1ktZoH",
+                "name": "fineshyt",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3rKSkSq0PAD2rxYb1ktZoH"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6DuCE4fJSdpWn4NrIoqL8H",
+          "name": "osdorf",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-02-05",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b18511d493382efa7ef079fc",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6DuCE4fJSdpWn4NrIoqL8H",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6DuCE4fJSdpWn4NrIoqL8H",
+            "name": "osdorf",
+            "release_date": "2026-02-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b18511d493382efa7ef079fc",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6DuCE4fJSdpWn4NrIoqL8H",
+            "tracks": [
+              {
+                "id": "1MT6kxEglkVqq81O6dCE9J",
+                "name": "osdorf",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1MT6kxEglkVqq81O6dCE9J"
+              },
+              {
+                "id": "4YyrWKdfOUGsIV1px5I1u5",
+                "name": "step",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4YyrWKdfOUGsIV1px5I1u5"
+              },
+              {
+                "id": "2YQTLgbPFVXiHp1KPytWsw",
+                "name": "fineshyt",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2YQTLgbPFVXiHp1KPytWsw"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "77iPZY0Zb9qnOHb1A1b62U",
+          "name": "step",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-12-04",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d9e4b0596951e1379b28c9d6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/77iPZY0Zb9qnOHb1A1b62U",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "77iPZY0Zb9qnOHb1A1b62U",
+            "name": "step",
+            "release_date": "2025-12-04",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d9e4b0596951e1379b28c9d6",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/77iPZY0Zb9qnOHb1A1b62U",
+            "tracks": [
+              {
+                "id": "0m2ybU8xciTehKhZgzwx7Q",
+                "name": "step",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0m2ybU8xciTehKhZgzwx7Q"
+              },
+              {
+                "id": "66OHy1WzQ98Ao4bCkGIA94",
+                "name": "fineshyt",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/66OHy1WzQ98Ao4bCkGIA94"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3RUTskhwnHm5jFciE7QG2N",
+          "name": "avanti",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            },
+            {
+              "id": "1JUUlDqWjQpaLnVOgVHUY7",
+              "name": "kt"
+            },
+            {
+              "id": "6mHhMVbk3WGsU3wKKlU0sS",
+              "name": "emran"
+            },
+            {
+              "id": "6aCnsDwUUiBSNDdsmtuSRb",
+              "name": "danielslump"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27389c85a751fd588111130bd7e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3RUTskhwnHm5jFciE7QG2N",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3RUTskhwnHm5jFciE7QG2N",
+            "name": "avanti",
+            "release_date": "2025-11-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              },
+              {
+                "id": "1JUUlDqWjQpaLnVOgVHUY7",
+                "name": "kt"
+              },
+              {
+                "id": "6mHhMVbk3WGsU3wKKlU0sS",
+                "name": "emran"
+              },
+              {
+                "id": "6aCnsDwUUiBSNDdsmtuSRb",
+                "name": "danielslump"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27389c85a751fd588111130bd7e",
+            "label": "Slumps Up",
+            "spotify_url": "https://open.spotify.com/album/3RUTskhwnHm5jFciE7QG2N",
+            "tracks": [
+              {
+                "id": "3VQkfCcPmMtneUGtKa7bj6",
+                "name": "avanti",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  },
+                  {
+                    "id": "1JUUlDqWjQpaLnVOgVHUY7",
+                    "name": "kt"
+                  },
+                  {
+                    "id": "6mHhMVbk3WGsU3wKKlU0sS",
+                    "name": "emran"
+                  },
+                  {
+                    "id": "6aCnsDwUUiBSNDdsmtuSRb",
+                    "name": "danielslump"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3VQkfCcPmMtneUGtKa7bj6"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Jwk3fTq1Nj5RsDKY8XhEn",
+          "name": "fineshyt",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d4b482493e36c9c335abdf52",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Jwk3fTq1Nj5RsDKY8XhEn",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3Jwk3fTq1Nj5RsDKY8XhEn",
+            "name": "fineshyt",
+            "release_date": "2025-10-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d4b482493e36c9c335abdf52",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3Jwk3fTq1Nj5RsDKY8XhEn",
+            "tracks": [
+              {
+                "id": "2IcI3QK9rGO9QQkzHqduuH",
+                "name": "fineshyt",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2IcI3QK9rGO9QQkzHqduuH"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5ndPkE9Jsofd9nHfqUQTKV",
+          "name": "optik",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-08-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b19e9b74edc711dd79898570",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5ndPkE9Jsofd9nHfqUQTKV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5ndPkE9Jsofd9nHfqUQTKV",
+            "name": "optik",
+            "release_date": "2025-08-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b19e9b74edc711dd79898570",
+            "label": "jungesterne",
+            "spotify_url": "https://open.spotify.com/album/5ndPkE9Jsofd9nHfqUQTKV",
+            "tracks": [
+              {
+                "id": "5V37x132n2xj8jHTzMrwiP",
+                "name": "optik",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5V37x132n2xj8jHTzMrwiP"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6TQAaH4iz818wUNzrFdw9C",
+          "name": "m paket",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b56d236544a918947194853",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6TQAaH4iz818wUNzrFdw9C",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6TQAaH4iz818wUNzrFdw9C",
+            "name": "m paket",
+            "release_date": "2025-07-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736b56d236544a918947194853",
+            "label": "jungesterne",
+            "spotify_url": "https://open.spotify.com/album/6TQAaH4iz818wUNzrFdw9C",
+            "tracks": [
+              {
+                "id": "5eAROIHjcPCWZ3dsJBeLic",
+                "name": "m paket",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5eAROIHjcPCWZ3dsJBeLic"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3phF12mKjXItGGW07y0SR3",
+          "name": "late night fitness",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e8b31e72f5414248b73a5c23",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3phF12mKjXItGGW07y0SR3",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3phF12mKjXItGGW07y0SR3",
+            "name": "late night fitness",
+            "release_date": "2025-05-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e8b31e72f5414248b73a5c23",
+            "label": "jungesterne",
+            "spotify_url": "https://open.spotify.com/album/3phF12mKjXItGGW07y0SR3",
+            "tracks": [
+              {
+                "id": "2gL62eN7y1bCiQ7fZQ0aQy",
+                "name": "late night fitness",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gL62eN7y1bCiQ7fZQ0aQy"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6SuodGk01Ew1otvk5cfmOL",
+          "name": "c-lizenz",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0lE1by0S3JE5W2BrEopkUh",
+              "name": "pepino"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273809c3aff5a077f98748a80aa",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6SuodGk01Ew1otvk5cfmOL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6SuodGk01Ew1otvk5cfmOL",
+            "name": "c-lizenz",
+            "release_date": "2025-04-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0lE1by0S3JE5W2BrEopkUh",
+                "name": "pepino"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273809c3aff5a077f98748a80aa",
+            "label": "jungesterne",
+            "spotify_url": "https://open.spotify.com/album/6SuodGk01Ew1otvk5cfmOL",
+            "tracks": [
+              {
+                "id": "5BpDpoqqDdTaXI2gigCFvr",
+                "name": "c-lizenz",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0lE1by0S3JE5W2BrEopkUh",
+                    "name": "pepino"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5BpDpoqqDdTaXI2gigCFvr"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Pepino releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "0lE1by0S3JE5W2BrEopkUh",
+        "name": "pepino",
+        "spotify_url": "https://open.spotify.com/artist/0lE1by0S3JE5W2BrEopkUh",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebf8f7f43293c1f7444c30f617",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 2,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-01T19:11:35.286Z"
     },
     {
       "name": "Marlo",
@@ -117809,7 +118881,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T19:10:50.320Z",
+  "updatedAt": "2027-01-01T19:11:35.286Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
