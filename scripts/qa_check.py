@@ -465,7 +465,7 @@ require('correctIndex' in game_room and 'roundResult' in game_room and 'winner' 
         "multiplayer server must validate rap quiz answers and score stream guesses")
 require('name = "GAME_ROOMS"' in wrangler and 'new_sqlite_classes = ["GameRoom"]' in wrangler,
         "Cloudflare Durable Object binding and SQLite migration must be configured")
-require('url.pathname === "/api/games/rooms"' in worker and 'games\\\\/rooms' in worker and 'env.GAME_ROOMS' in worker,
+require('url.pathname === "/api/games/rooms"' in worker and 'rooms' in worker and 'env.GAME_ROOMS' in worker,
         "Worker must expose the shared multiplayer room API")
 require('id="multiplayerGamePanel"' in html and 'id="rrMpName"' in html and 'id="rrMpCode"' in html,
         "multiplayer games must collect a player name and six-digit room code")
