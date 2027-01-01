@@ -50,6 +50,7 @@ export class GameRoom {
         if(!name||!validPlayerId(playerId)) return json({error:"Bitte gib einen Namen ein."},400);
         return await this.mutate(async room=>{
           if(!room) return {response:json({error:"Raum nicht gefunden. Prüfe den sechsstelligen Code."},404)};
+          if(body.game&&body.game!==room.game) return {response:json({error:"Dieser Code gehört zum anderen Multiplayer-Spiel."},409)};
           if(room.players.some(p=>p.id===playerId)) return {response:json({room:this.publicRoom(room)})};
           if(room.players.length>=2) return {response:json({error:"Dieser Raum ist bereits voll."},409)};
           if(room.status!=="waiting") return {response:json({error:"Diese Runde läuft bereits."},409)};
