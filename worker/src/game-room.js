@@ -1,19 +1,20 @@
 const ROOM_TTL_SECONDS = 60 * 60 * 6;
 const JOIN_WINDOW_MS = 10 * 60 * 1000;
-const TURN_MS = 12 * 1000;
+const TURN_MS = 20 * 1000;
 const cleanName = value => String(value || "").trim().replace(/[<>]/g, "").slice(0, 18);
 const cleanAvatar = value => Math.max(0, Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0));
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
 const json = (data, status=200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
-const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - 100 * Math.log10(1 + 9 * (distance / Math.max(1, actual)))) * 1000) / 1000));
+const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - 120 * Math.log10(1 + 9 * (distance / Math.max(1, actual)))) * 1000) / 1000));
 function scoreDuel(room) {
   const actual=Number(room.currentRound.streams);
   const distances=room.players.map(p=>{
     const guess=room.drafts?.[p.id];
-    const valid=Number.isSafeInteger(guess);
-    const distance=valid?Math.abs(guess-actual):null;
-    return {id:p.id,guess:valid?guess:null,distance,points:valid?scoreForDistance(distance,actual):0,submitted:valid};
+    const submitted=Number.isSafeInteger(guess);
+    const effectiveGuess=submitted?guess:0;
+    const distance=Math.abs(effectiveGuess-actual);
+    return {id:p.id,guess:effectiveGuess,distance,points:scoreForDistance(distance,actual),submitted};
   });
   const eligible=distances.filter(x=>x.submitted);
   const best=eligible.length?Math.min(...eligible.map(x=>x.distance)):null;
