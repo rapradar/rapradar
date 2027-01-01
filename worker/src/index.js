@@ -1,3 +1,4 @@
+import { GameRoom } from "./game-room.js";
 // RAP-RADAR Spotify API Worker – Cloudflare deployment entry point.
 // Cloudflare rebuild trigger: latest syntax fix is on main.
 let tokenCache = { value: null, expiresAt: 0 };
@@ -1201,6 +1202,40 @@ async function aiChat(request, env) {
   return json({ answer: finalText, model: env.WORKERS_AI_MODEL || "@cf/google/gemma-4-26b-a4b-it", provider: "Cloudflare Workers AI", tools_used: usedTools }, 200, env);
 }
 
+async function gameRoomsRoute(request, url, env) {
+  if (!env.GAME_ROOMS) return json({error:"Multiplayer-Räume sind auf dem Server noch nicht aktiviert."},503,env);
+  if (url.pathname === "/api/games/rooms" && request.method === "POST") {
+    const body=await request.json();
+    if(body.action!=="create") return json({error:"Unbekannte Raumaktion."},400,env);
+    const game=body.game==="ttt"?"ttt":body.game==="duel"?"duel":null;
+    if(!game) return json({error:"Unbekanntes Spiel."},400,env);
+    for(let attempt=0;attempt<8;attempt++){
+      const bytes=new Uint32Array(1);crypto.getRandomValues(bytes);
+      const code=String(bytes[0]%1000000).padStart(6,"0");
+      const id=env.GAME_ROOMS.idFromName(code),stub=env.GAME_ROOMS.get(id);
+      const response=await stub.fetch("https://room/create",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...body,action:"create",game,code})});
+      if(response.status!==409)return new Response(response.body,{status:response.status,headers:cors(env)});
+    }
+    return json({error:"Es konnte gerade kein freier Raumcode erstellt werden. Bitte erneut versuchen."},503,env);
+  }
+  const match=url.pathname.match(/^\/api\/games\/rooms\/(\d{6})$/);
+  if(!match)return json({error:"Raumroute nicht gefunden."},404,env);
+  const code=match[1],stub=env.GAME_ROOMS.get(env.GAME_ROOMS.idFromName(code));
+  if(request.method==="GET"){
+    const target=new URL("https://room/state");target.searchParams.set("playerId",url.searchParams.get("playerId")||"");
+    const response=await stub.fetch(target.toString());
+    return new Response(response.body,{status:response.status,headers:cors(env)});
+  }
+  if(request.method==="POST"){
+    const body=await request.json();
+    const response=await stub.fetch("https://room/action",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...body,action:body.action==="join"?"join":body.action})});
+    return new Response(response.body,{status:response.status,headers:cors(env)});
+  }
+  return json({error:"Methode nicht erlaubt."},405,env);
+}
+
+export { GameRoom };
+
 export default {
   async scheduled(controller, env, ctx) {
     ctx.waitUntil(scheduledJobs(controller, env));
@@ -1209,6 +1244,7 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(env) });
     const url = new URL(request.url);
     try {
+      if (url.pathname === "/api/games/rooms" || /^\/api\/games\/rooms\/\d{6}$/.test(url.pathname)) return await gameRoomsRoute(request,url,env);
       if (url.pathname === "/api/health") {
         const ids = env.KWORB_KV ? (await env.KWORB_KV.get("registry:artist_ids","json") || []) : [];
         const resolution = env.KWORB_KV ? (await env.KWORB_KV.get("registry:artist_resolution","json") || {}) : {};
