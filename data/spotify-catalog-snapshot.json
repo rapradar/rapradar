@@ -106603,14 +106603,3107 @@
     {
       "name": "Boondawg",
       "spotifyArtistId": "46RrxZVxLkgEbraenPAmbz",
-      "releases": [],
+      "releases": [
+        {
+          "id": "2DR1A6xf0FIe9wxKeafmrJ",
+          "name": "gotham",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-12-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "6JqtADDgBVPjLBRFwqjuFm",
+              "name": "Apsilon"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736fd4ffa05bdacce1dbc53ca2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2DR1A6xf0FIe9wxKeafmrJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2DR1A6xf0FIe9wxKeafmrJ",
+            "name": "gotham",
+            "release_date": "2026-12-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "6JqtADDgBVPjLBRFwqjuFm",
+                "name": "Apsilon"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736fd4ffa05bdacce1dbc53ca2",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/2DR1A6xf0FIe9wxKeafmrJ",
+            "tracks": [
+              {
+                "id": "4HLvky0LxceFTM5FYmrwAd",
+                "name": "gotham",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "6JqtADDgBVPjLBRFwqjuFm",
+                    "name": "Apsilon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4HLvky0LxceFTM5FYmrwAd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561331009
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2E9G6LTul1R8tLNrRjql31",
+          "name": "grabstein",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "1ul8iLt2WnFe2UIyovjg7q",
+              "name": "reezy"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c27b488aa41c3d7c6582cb78",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2E9G6LTul1R8tLNrRjql31",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2E9G6LTul1R8tLNrRjql31",
+            "name": "grabstein",
+            "release_date": "2026-11-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "1ul8iLt2WnFe2UIyovjg7q",
+                "name": "reezy"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c27b488aa41c3d7c6582cb78",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/2E9G6LTul1R8tLNrRjql31",
+            "tracks": [
+              {
+                "id": "1OQqkQLV6RCq2FMJdbMkqk",
+                "name": "grabstein",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1OQqkQLV6RCq2FMJdbMkqk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468318018
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "20NecpMT468TQi84dtSMYM",
+          "name": "work life balance",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9c199a6f65eda63bf2150c3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/20NecpMT468TQi84dtSMYM",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "20NecpMT468TQi84dtSMYM",
+            "name": "work life balance",
+            "release_date": "2026-08-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f9c199a6f65eda63bf2150c3",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/20NecpMT468TQi84dtSMYM",
+            "tracks": [
+              {
+                "id": "0wjnOT3bQwMD752qIAn2W5",
+                "name": "work life balance",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0wjnOT3bQwMD752qIAn2W5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561330968
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5c8ZviKZol2R0Ce2h5uO33",
+          "name": "birds",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e86a8652a385488b494572bf",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5c8ZviKZol2R0Ce2h5uO33",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5c8ZviKZol2R0Ce2h5uO33",
+            "name": "birds",
+            "release_date": "2026-06-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e86a8652a385488b494572bf",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/5c8ZviKZol2R0Ce2h5uO33",
+            "tracks": [
+              {
+                "id": "3aTBITPIwTfsqI8y1dbwOj",
+                "name": "birds",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3aTBITPIwTfsqI8y1dbwOj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561331558
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0sKfshmEc0fCclilWuHlnl",
+          "name": "cliché",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-05-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731f045ed1515988a3ab39a8b6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0sKfshmEc0fCclilWuHlnl",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0sKfshmEc0fCclilWuHlnl",
+            "name": "cliché",
+            "release_date": "2026-05-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731f045ed1515988a3ab39a8b6",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/0sKfshmEc0fCclilWuHlnl",
+            "tracks": [
+              {
+                "id": "1ExfAhKQemQ3cu3zUODzvk",
+                "name": "cliché",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ExfAhKQemQ3cu3zUODzvk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561331596
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "71DPt5dB8famA0nrxRMIXu",
+          "name": "Loch",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-03-06",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+              "name": "Eljero Winchester"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273781a9e789d803cf6e1db64f0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/71DPt5dB8famA0nrxRMIXu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "71DPt5dB8famA0nrxRMIXu",
+            "name": "Loch",
+            "release_date": "2026-03-06",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                "name": "Eljero Winchester"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273781a9e789d803cf6e1db64f0",
+            "label": "520 Gang",
+            "spotify_url": "https://open.spotify.com/album/71DPt5dB8famA0nrxRMIXu",
+            "tracks": [
+              {
+                "id": "5He0LbVtjKcvmsvcQ5lqhc",
+                "name": "Loch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                    "name": "Eljero Winchester"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5He0LbVtjKcvmsvcQ5lqhc"
+              },
+              {
+                "id": "17XN1DGRRBg2YzeiQQYs6M",
+                "name": "Verletzt",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                    "name": "Eljero Winchester"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/17XN1DGRRBg2YzeiQQYs6M"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561331646
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0YNxJJkjcndkKVWXLnzA9K",
+          "name": "BLOCKMELODIEN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-02-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "4gD3cDmdHujf5tlgsihlsW",
+              "name": "Kairo.LB"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273216ddab857437dc8f724cb34",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0YNxJJkjcndkKVWXLnzA9K",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0YNxJJkjcndkKVWXLnzA9K",
+            "name": "BLOCKMELODIEN",
+            "release_date": "2026-02-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "4gD3cDmdHujf5tlgsihlsW",
+                "name": "Kairo.LB"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273216ddab857437dc8f724cb34",
+            "label": "BPM",
+            "spotify_url": "https://open.spotify.com/album/0YNxJJkjcndkKVWXLnzA9K",
+            "tracks": [
+              {
+                "id": "1d8WswaXadD7hrYw8tEIBI",
+                "name": "BLOCKMELODIEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4gD3cDmdHujf5tlgsihlsW",
+                    "name": "Kairo.LB"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1d8WswaXadD7hrYw8tEIBI"
+              },
+              {
+                "id": "1swjiidBibv8AgdqMe4zV2",
+                "name": "NACHTS IN KÖLN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "4gD3cDmdHujf5tlgsihlsW",
+                    "name": "Kairo.LB"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1swjiidBibv8AgdqMe4zV2"
+              },
+              {
+                "id": "4pEHAbcLea1QuHHcO7iywN",
+                "name": "KINSHASA",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "4gD3cDmdHujf5tlgsihlsW",
+                    "name": "Kairo.LB"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pEHAbcLea1QuHHcO7iywN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561332316
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5rtjiwTezMkrXEPV702Xrk",
+          "name": "Igotthisfeeling",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-12-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "1fImPZoBVjmYrBFzCHh0N3",
+              "name": "Souly"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aba1816f9a6e6d01ba95fb44",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5rtjiwTezMkrXEPV702Xrk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5rtjiwTezMkrXEPV702Xrk",
+            "name": "Igotthisfeeling",
+            "release_date": "2025-12-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1fImPZoBVjmYrBFzCHh0N3",
+                "name": "Souly"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aba1816f9a6e6d01ba95fb44",
+            "label": "Souly",
+            "spotify_url": "https://open.spotify.com/album/5rtjiwTezMkrXEPV702Xrk",
+            "tracks": [
+              {
+                "id": "4NsxdiQTYkcWdBb7N8A5m2",
+                "name": "Igotthisfeeling",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1fImPZoBVjmYrBFzCHh0N3",
+                    "name": "Souly"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4NsxdiQTYkcWdBb7N8A5m2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561332216
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "76WnrWrsQPxCxKu5ZLG4UJ",
+          "name": "EXCUSEZ MOI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "76LT1zhDz5oUDEwc8RQmBm",
+              "name": "Lolito"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27345d5c5daeb352211514db8fb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/76WnrWrsQPxCxKu5ZLG4UJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "76WnrWrsQPxCxKu5ZLG4UJ",
+            "name": "EXCUSEZ MOI",
+            "release_date": "2025-10-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "76LT1zhDz5oUDEwc8RQmBm",
+                "name": "Lolito"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27345d5c5daeb352211514db8fb",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/76WnrWrsQPxCxKu5ZLG4UJ",
+            "tracks": [
+              {
+                "id": "4LlRkBeeKwnnlZOtYzQyjn",
+                "name": "EXCUSEZ MOI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LlRkBeeKwnnlZOtYzQyjn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148661174
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "34Px3Z7ut9gBJhCsDsasJE",
+          "name": "DONT TRY THIS AT HOME",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-08-29",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273acae005da8aac13155196696",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "34Px3Z7ut9gBJhCsDsasJE",
+            "name": "DONT TRY THIS AT HOME",
+            "release_date": "2025-08-29",
+            "total_tracks": 9,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273acae005da8aac13155196696",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE",
+            "tracks": [
+              {
+                "id": "1eUhtQgwyWRZZeTSWogny5",
+                "name": "HASS ODER LIEB ES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1eUhtQgwyWRZZeTSWogny5"
+              },
+              {
+                "id": "10wN7VGTQH6EyFTtc6Jquk",
+                "name": "STOP",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/10wN7VGTQH6EyFTtc6Jquk"
+              },
+              {
+                "id": "57BT3KQYw0kS68QFkSuQ9k",
+                "name": "JUST DO IT",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57BT3KQYw0kS68QFkSuQ9k"
+              },
+              {
+                "id": "7fb3D6aVEIU6P5L6J8oUxQ",
+                "name": "FRONTPAGE",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fb3D6aVEIU6P5L6J8oUxQ"
+              },
+              {
+                "id": "0b5pVfha6s9naqBeZUJnjB",
+                "name": "INTERLUDE",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0b5pVfha6s9naqBeZUJnjB"
+              },
+              {
+                "id": "3Yhkz4n2VyWHijaZSJMC88",
+                "name": "RIC FLAIR",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Yhkz4n2VyWHijaZSJMC88"
+              },
+              {
+                "id": "0kR0gl8L3TxGWWRagBKYog",
+                "name": "STERBEN UM ZU LEBEN",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0kR0gl8L3TxGWWRagBKYog"
+              },
+              {
+                "id": "4SnqrWUQ6Ii2Bwe9ArKxoh",
+                "name": "BOOK BAG",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4SnqrWUQ6Ii2Bwe9ArKxoh"
+              },
+              {
+                "id": "5WeQpEPnN3OrwYbiThat0k",
+                "name": "SIR",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5WeQpEPnN3OrwYbiThat0k"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561332972
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4Yg5WwaWK7oT3AQhUd0yVi",
+          "name": "STERBEN UM ZU LEBEN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-07-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f7ad4a2d143b47df90d860ba",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4Yg5WwaWK7oT3AQhUd0yVi",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4Yg5WwaWK7oT3AQhUd0yVi",
+            "name": "STERBEN UM ZU LEBEN",
+            "release_date": "2025-07-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f7ad4a2d143b47df90d860ba",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/4Yg5WwaWK7oT3AQhUd0yVi",
+            "tracks": [
+              {
+                "id": "6NA0Y3gzx4qOAKNW3UPdLS",
+                "name": "STERBEN UM ZU LEBEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6NA0Y3gzx4qOAKNW3UPdLS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561332927
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "18aoMcfmHIbkQ3H6WlKYbq",
+          "name": "JUST DO IT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+              "name": "Yc"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ccd8122701cfb0da35fc95d9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/18aoMcfmHIbkQ3H6WlKYbq",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "18aoMcfmHIbkQ3H6WlKYbq",
+            "name": "JUST DO IT",
+            "release_date": "2025-06-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                "name": "Yc"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ccd8122701cfb0da35fc95d9",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/18aoMcfmHIbkQ3H6WlKYbq",
+            "tracks": [
+              {
+                "id": "5UdQHoG6NMd53lZqGpug9j",
+                "name": "JUST DO IT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5UdQHoG6NMd53lZqGpug9j"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798120412877
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5zGk8gJSUo7p7c4YKYS0wx",
+          "name": "SIR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-06-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b313fbad0e4f66ae1d6586f3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5zGk8gJSUo7p7c4YKYS0wx",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5zGk8gJSUo7p7c4YKYS0wx",
+            "name": "SIR",
+            "release_date": "2025-06-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b313fbad0e4f66ae1d6586f3",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/5zGk8gJSUo7p7c4YKYS0wx",
+            "tracks": [
+              {
+                "id": "43MjaLU12sk8PVjd7kNJ39",
+                "name": "SIR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/43MjaLU12sk8PVjd7kNJ39"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561333668
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1NUI4Yev8fUSkeawzGhR18",
+          "name": "CRASHOUT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-16",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737100101109677ca99cd671de",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1NUI4Yev8fUSkeawzGhR18",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1NUI4Yev8fUSkeawzGhR18",
+            "name": "CRASHOUT",
+            "release_date": "2025-05-16",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737100101109677ca99cd671de",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/1NUI4Yev8fUSkeawzGhR18",
+            "tracks": [
+              {
+                "id": "02JgsBSIZMYLTOL9hdcdwc",
+                "name": "CRASHOUT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/02JgsBSIZMYLTOL9hdcdwc"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561333488
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7eZC0goIN14bM1PKZeFzrt",
+          "name": "Tor",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4LiSTXiV4QgUW5ZmJMaAm5",
+              "name": "Ramzey"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273321fd50217f7d4e286dab631",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7eZC0goIN14bM1PKZeFzrt",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7eZC0goIN14bM1PKZeFzrt",
+            "name": "Tor",
+            "release_date": "2024-11-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4LiSTXiV4QgUW5ZmJMaAm5",
+                "name": "Ramzey"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273321fd50217f7d4e286dab631",
+            "label": "Chimperator Productions",
+            "spotify_url": "https://open.spotify.com/album/7eZC0goIN14bM1PKZeFzrt",
+            "tracks": [
+              {
+                "id": "7mRxH1cHS8tVr2Cm3wNXZk",
+                "name": "Tor",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4LiSTXiV4QgUW5ZmJMaAm5",
+                    "name": "Ramzey"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7mRxH1cHS8tVr2Cm3wNXZk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561333561
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7CIFDR37hKi31m5jfratbz",
+          "name": "KULT",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-10-18",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732cb293c67ed05c8b12530122",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7CIFDR37hKi31m5jfratbz",
+            "name": "KULT",
+            "release_date": "2024-10-18",
+            "total_tracks": 12,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732cb293c67ed05c8b12530122",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz",
+            "tracks": [
+              {
+                "id": "6BfSY43QAwbizqZXcUnerg",
+                "name": "KULT INTRO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6BfSY43QAwbizqZXcUnerg"
+              },
+              {
+                "id": "4iIHvqwjvL4MW2KDmatV0H",
+                "name": "ZAHLTAG",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4iIHvqwjvL4MW2KDmatV0H"
+              },
+              {
+                "id": "1EuMOnjaKu5mK9sGmTuMIV",
+                "name": "HOMERUN",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1EuMOnjaKu5mK9sGmTuMIV"
+              },
+              {
+                "id": "3gke8lkcCbMv5D8ab3PMjx",
+                "name": "TONY STARK",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3gke8lkcCbMv5D8ab3PMjx"
+              },
+              {
+                "id": "4WcUdGXHHtKfZj9ysZka2D",
+                "name": "NRW",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4WcUdGXHHtKfZj9ysZka2D"
+              },
+              {
+                "id": "2J2tlbDEMw0k0j2aikKXIo",
+                "name": "WARTE MAL",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2J2tlbDEMw0k0j2aikKXIo"
+              },
+              {
+                "id": "75jIs0vO8I6O77joRVg86N",
+                "name": "HOLY",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/75jIs0vO8I6O77joRVg86N"
+              },
+              {
+                "id": "5AP18jFPVYivF6m24upp8L",
+                "name": "TAGTRAUM",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5AP18jFPVYivF6m24upp8L"
+              },
+              {
+                "id": "3LgtrhmcpmC8XbxSelsQir",
+                "name": "DU SAGST",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3LgtrhmcpmC8XbxSelsQir"
+              },
+              {
+                "id": "5nMDsxrWNZsJ61qdTzm7OG",
+                "name": "GHETTO GOSPEL",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5nMDsxrWNZsJ61qdTzm7OG"
+              },
+              {
+                "id": "2rw6YY3hCKv0pGRoVWcghT",
+                "name": "WAHRHEIT BESTE",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2rw6YY3hCKv0pGRoVWcghT"
+              },
+              {
+                "id": "3eI25pZPGVisbHUcGc8zqq",
+                "name": "BLU RAY",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3eI25pZPGVisbHUcGc8zqq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561334243
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5LNVr4yQdCMcCMsvJbWJD9",
+          "name": "HOMERUN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-10-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c21ff18c830a7d5764822780",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5LNVr4yQdCMcCMsvJbWJD9",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5LNVr4yQdCMcCMsvJbWJD9",
+            "name": "HOMERUN",
+            "release_date": "2024-10-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c21ff18c830a7d5764822780",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/5LNVr4yQdCMcCMsvJbWJD9",
+            "tracks": [
+              {
+                "id": "0eltiCzU78O4362CMQ7EHX",
+                "name": "HOMERUN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0eltiCzU78O4362CMQ7EHX"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561334473
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7eNRxAiXrCXp8SPZU3ODqV",
+          "name": "DU SAGST",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27328cb2b92161b0b4a45427469",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7eNRxAiXrCXp8SPZU3ODqV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7eNRxAiXrCXp8SPZU3ODqV",
+            "name": "DU SAGST",
+            "release_date": "2024-09-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27328cb2b92161b0b4a45427469",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/7eNRxAiXrCXp8SPZU3ODqV",
+            "tracks": [
+              {
+                "id": "77crYTsOuvlycMfk4lEk6C",
+                "name": "DU SAGST",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/77crYTsOuvlycMfk4lEk6C"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561334349
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "75iLWdnRwaUWASQJrUszGk",
+          "name": "NRW",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c409319981c6dd74af034cac",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/75iLWdnRwaUWASQJrUszGk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "75iLWdnRwaUWASQJrUszGk",
+            "name": "NRW",
+            "release_date": "2024-08-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c409319981c6dd74af034cac",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/75iLWdnRwaUWASQJrUszGk",
+            "tracks": [
+              {
+                "id": "2q9C9FtYAahZLoXFEWEU2b",
+                "name": "NRW",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2q9C9FtYAahZLoXFEWEU2b"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561335055
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "64LpSd1Bba6Hi2yrulKDDj",
+          "name": "Reiche Freunde",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-07-04",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6JqtADDgBVPjLBRFwqjuFm",
+              "name": "Apsilon"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730fba7aef8c5b1ef9381f2f82",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/64LpSd1Bba6Hi2yrulKDDj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "64LpSd1Bba6Hi2yrulKDDj",
+            "name": "Reiche Freunde",
+            "release_date": "2024-07-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6JqtADDgBVPjLBRFwqjuFm",
+                "name": "Apsilon"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730fba7aef8c5b1ef9381f2f82",
+            "label": "Four Music Local",
+            "spotify_url": "https://open.spotify.com/album/64LpSd1Bba6Hi2yrulKDDj",
+            "tracks": [
+              {
+                "id": "5ENHNKeDD3fin6Zg3p0FWn",
+                "name": "Reiche Freunde",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6JqtADDgBVPjLBRFwqjuFm",
+                    "name": "Apsilon"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ENHNKeDD3fin6Zg3p0FWn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561335317
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3hYzftzzaINi005lS6mpG6",
+          "name": "ROLLING LOUD",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-06-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "0RHTQm9f0cO7uay999YTiW",
+              "name": "Lelosa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735d662c2528349abb8e693aee",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3hYzftzzaINi005lS6mpG6",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3hYzftzzaINi005lS6mpG6",
+            "name": "ROLLING LOUD",
+            "release_date": "2024-06-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "0RHTQm9f0cO7uay999YTiW",
+                "name": "Lelosa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735d662c2528349abb8e693aee",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/3hYzftzzaINi005lS6mpG6",
+            "tracks": [
+              {
+                "id": "459vC3MIlA0fxybzgnsmxO",
+                "name": "ROLLING LOUD",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "0RHTQm9f0cO7uay999YTiW",
+                    "name": "Lelosa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/459vC3MIlA0fxybzgnsmxO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561335077
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0GGAeS2BWmJYhAodeAn0jd",
+          "name": "ZAHLTAG",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ec1ae927f3543f62b8de90db",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0GGAeS2BWmJYhAodeAn0jd",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0GGAeS2BWmJYhAodeAn0jd",
+            "name": "ZAHLTAG",
+            "release_date": "2024-05-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ec1ae927f3543f62b8de90db",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/0GGAeS2BWmJYhAodeAn0jd",
+            "tracks": [
+              {
+                "id": "4rYgv6LTpMkw1xETt0BcWr",
+                "name": "ZAHLTAG",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4rYgv6LTpMkw1xETt0BcWr"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561336066
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0DAxE9iMBE8hFO4USX7iIA",
+          "name": "GANGSIGNS RMX",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-04-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "0RHTQm9f0cO7uay999YTiW",
+              "name": "Lelosa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273760d83f621579445c957b9b8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0DAxE9iMBE8hFO4USX7iIA",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0DAxE9iMBE8hFO4USX7iIA",
+            "name": "GANGSIGNS RMX",
+            "release_date": "2024-04-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "0RHTQm9f0cO7uay999YTiW",
+                "name": "Lelosa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273760d83f621579445c957b9b8",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/0DAxE9iMBE8hFO4USX7iIA",
+            "tracks": [
+              {
+                "id": "4cN8tKCE7AvzuTbTmioUim",
+                "name": "GANGSIGNS RMX",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "0RHTQm9f0cO7uay999YTiW",
+                    "name": "Lelosa"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "3TOydtHug7dBEddnhGvsJt",
+                    "name": "Yungpalo"
+                  },
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4cN8tKCE7AvzuTbTmioUim"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561335991
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1nOnATUcB6S7E6AHqQzFH8",
+          "name": "GANGSIGNS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736f9c8744e600b6914ad4d530",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1nOnATUcB6S7E6AHqQzFH8",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1nOnATUcB6S7E6AHqQzFH8",
+            "name": "GANGSIGNS",
+            "release_date": "2024-03-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736f9c8744e600b6914ad4d530",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/1nOnATUcB6S7E6AHqQzFH8",
+            "tracks": [
+              {
+                "id": "56RnsXj3ZH5VAElAo9H1ot",
+                "name": "GANGSIGNS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56RnsXj3ZH5VAElAo9H1ot"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561335922
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "14S5zqF3K8R0XX15aKEXoV",
+          "name": "Say Less (Bonus)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-01-12",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f98b51beeaeb4ea184e497b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "14S5zqF3K8R0XX15aKEXoV",
+            "name": "Say Less (Bonus)",
+            "release_date": "2024-01-12",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f98b51beeaeb4ea184e497b",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/14S5zqF3K8R0XX15aKEXoV",
+            "tracks": [
+              {
+                "id": "5dEyNcW0ZpuczLSsge7KDo",
+                "name": "Neugeboren",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dEyNcW0ZpuczLSsge7KDo"
+              },
+              {
+                "id": "5GoKy20smO9t3GQnnMONWR",
+                "name": "Say Less",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5GoKy20smO9t3GQnnMONWR"
+              },
+              {
+                "id": "6y4pf0z8OlK5ziBM1i4E9W",
+                "name": "Sourire Soldiers",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6y4pf0z8OlK5ziBM1i4E9W"
+              },
+              {
+                "id": "75CfQ5KmvgV3WsJ8dFOHwJ",
+                "name": "Water Freestyle",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1fImPZoBVjmYrBFzCHh0N3",
+                    "name": "Souly"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/75CfQ5KmvgV3WsJ8dFOHwJ"
+              },
+              {
+                "id": "09WxdzGNCRwnIwNRj2SxUZ",
+                "name": "Camouflage",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/09WxdzGNCRwnIwNRj2SxUZ"
+              },
+              {
+                "id": "5QUYv8Tr6EwFPuwgA4nk2R",
+                "name": "Gone",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5QUYv8Tr6EwFPuwgA4nk2R"
+              },
+              {
+                "id": "1TdHX8xpvmrC02oqquCiLJ",
+                "name": "Prada Me",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1TdHX8xpvmrC02oqquCiLJ"
+              },
+              {
+                "id": "7lU5Ai0Zqrq9Kone1nfKVq",
+                "name": "Too Many",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1GdFniPzxbAmIGIn89RwoI",
+                    "name": "LUIS"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7lU5Ai0Zqrq9Kone1nfKVq"
+              },
+              {
+                "id": "31D2BUcAucjVT4MTVAQjnp",
+                "name": "Zu Viel",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/31D2BUcAucjVT4MTVAQjnp"
+              },
+              {
+                "id": "2Yi1gYFGpU7cDX1lVlbqju",
+                "name": "Close",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Yi1gYFGpU7cDX1lVlbqju"
+              },
+              {
+                "id": "0mBrwNjNvI5nEveYwpOITn",
+                "name": "Say More",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0mBrwNjNvI5nEveYwpOITn"
+              },
+              {
+                "id": "4LvZVkLsZTHWBwc0pOACDi",
+                "name": "Shox Freestyle - Bonus",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LvZVkLsZTHWBwc0pOACDi"
+              },
+              {
+                "id": "6DCrqICHAIQP32DMnKd2GC",
+                "name": "Money Mitch - Bonus",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6DCrqICHAIQP32DMnKd2GC"
+              },
+              {
+                "id": "4d9lc7Tpskg2i7rNVHhWSh",
+                "name": "Mr. Olympia - Bonus",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                    "name": "Eljero Winchester"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4d9lc7Tpskg2i7rNVHhWSh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561336627
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4yzugVhilcYUxTOUXI2txZ",
+          "name": "Mr. Olympia (Bonus)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-01-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+              "name": "Eljero Winchester"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27362a891e9caca5c9093c67a6f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4yzugVhilcYUxTOUXI2txZ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4yzugVhilcYUxTOUXI2txZ",
+            "name": "Mr. Olympia (Bonus)",
+            "release_date": "2024-01-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                "name": "Eljero Winchester"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27362a891e9caca5c9093c67a6f",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/4yzugVhilcYUxTOUXI2txZ",
+            "tracks": [
+              {
+                "id": "55z2FexDa5zs5qVRAUGcRP",
+                "name": "Mr. Olympia - Bonus",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "4QdW2CcWnjVdq3deGqX1ZJ",
+                    "name": "Eljero Winchester"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/55z2FexDa5zs5qVRAUGcRP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561336622
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1b3dICrI5AJBDncrNkJ6fi",
+          "name": "Too Many",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-11-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "1GdFniPzxbAmIGIn89RwoI",
+              "name": "LUIS"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bb37ce52264fd3fae72d44f0",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1b3dICrI5AJBDncrNkJ6fi",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1b3dICrI5AJBDncrNkJ6fi",
+            "name": "Too Many",
+            "release_date": "2023-11-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "1GdFniPzxbAmIGIn89RwoI",
+                "name": "LUIS"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bb37ce52264fd3fae72d44f0",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/1b3dICrI5AJBDncrNkJ6fi",
+            "tracks": [
+              {
+                "id": "7vaLo1bu2w81T8XFk1aIuh",
+                "name": "Too Many",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1GdFniPzxbAmIGIn89RwoI",
+                    "name": "LUIS"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7vaLo1bu2w81T8XFk1aIuh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561336717
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2g4PtouWEUPGnMWmsqH4GD",
+          "name": "Nicht viel zu verlieren",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "74pYbw2hCJjXyYitTfyT9F",
+              "name": "NARU"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d2534079bbbb345cbdb2814f",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2g4PtouWEUPGnMWmsqH4GD",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2g4PtouWEUPGnMWmsqH4GD",
+            "name": "Nicht viel zu verlieren",
+            "release_date": "2023-07-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "74pYbw2hCJjXyYitTfyT9F",
+                "name": "NARU"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d2534079bbbb345cbdb2814f",
+            "label": "NARU",
+            "spotify_url": "https://open.spotify.com/album/2g4PtouWEUPGnMWmsqH4GD",
+            "tracks": [
+              {
+                "id": "1RZfWfZBDQgbwe4ClmByi3",
+                "name": "Nicht viel zu verlieren",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "74pYbw2hCJjXyYitTfyT9F",
+                    "name": "NARU"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1RZfWfZBDQgbwe4ClmByi3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561337584
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2h0BSzn8CrAUCYENsGpbFI",
+          "name": "Moneyfeen",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-07-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c894babbbbf18c71e7c44d27",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2h0BSzn8CrAUCYENsGpbFI",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2h0BSzn8CrAUCYENsGpbFI",
+            "name": "Moneyfeen",
+            "release_date": "2023-07-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c894babbbbf18c71e7c44d27",
+            "label": "2023 Boondawg",
+            "spotify_url": "https://open.spotify.com/album/2h0BSzn8CrAUCYENsGpbFI",
+            "tracks": [
+              {
+                "id": "0AuQf2tbJaP5gNw6xVUtc0",
+                "name": "Moneyfeen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1fImPZoBVjmYrBFzCHh0N3",
+                    "name": "Souly"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0AuQf2tbJaP5gNw6xVUtc0"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561337345
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6s7U1U0xtmyZCc7jci2oL4",
+          "name": "Spooky",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-06-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "4LiSTXiV4QgUW5ZmJMaAm5",
+              "name": "Ramzey"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273223930189e0a045cf7f4b0f8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6s7U1U0xtmyZCc7jci2oL4",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6s7U1U0xtmyZCc7jci2oL4",
+            "name": "Spooky",
+            "release_date": "2023-06-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "4LiSTXiV4QgUW5ZmJMaAm5",
+                "name": "Ramzey"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273223930189e0a045cf7f4b0f8",
+            "label": "2023 Boondawg",
+            "spotify_url": "https://open.spotify.com/album/6s7U1U0xtmyZCc7jci2oL4",
+            "tracks": [
+              {
+                "id": "654l5ZWSEcen1TOmITktYe",
+                "name": "Spooky",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "4LiSTXiV4QgUW5ZmJMaAm5",
+                    "name": "Ramzey"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/654l5ZWSEcen1TOmITktYe"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561337239
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3udsWYCj56gYWhA7AjfQRi",
+          "name": "Wave",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "7uK2QScoOUkqq8tvtvBIL7",
+              "name": "Endzone"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273526ee0deca89d73f9a83191b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3udsWYCj56gYWhA7AjfQRi",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3udsWYCj56gYWhA7AjfQRi",
+            "name": "Wave",
+            "release_date": "2023-05-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "7uK2QScoOUkqq8tvtvBIL7",
+                "name": "Endzone"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273526ee0deca89d73f9a83191b",
+            "label": "2023 Boondawg",
+            "spotify_url": "https://open.spotify.com/album/3udsWYCj56gYWhA7AjfQRi",
+            "tracks": [
+              {
+                "id": "4SWR8objEIORnimZaTsMJX",
+                "name": "Wave",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "7uK2QScoOUkqq8tvtvBIL7",
+                    "name": "Endzone"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4SWR8objEIORnimZaTsMJX"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561338371
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2jk26RKWKrzYuEUOMpucYB",
+          "name": "Mute",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-04-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27381b6407dc31a4c5ae4349e41",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2jk26RKWKrzYuEUOMpucYB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2jk26RKWKrzYuEUOMpucYB",
+            "name": "Mute",
+            "release_date": "2023-04-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27381b6407dc31a4c5ae4349e41",
+            "label": "2023 Boondawg",
+            "spotify_url": "https://open.spotify.com/album/2jk26RKWKrzYuEUOMpucYB",
+            "tracks": [
+              {
+                "id": "4sYVb9JYnzJdFSPp1Cxy7w",
+                "name": "Mute",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4sYVb9JYnzJdFSPp1Cxy7w"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561338376
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4hQKOLh3IGlYEQbLovcINH",
+          "name": "Jubings",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-03-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f0d2168a2113afaa3013d350",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4hQKOLh3IGlYEQbLovcINH",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4hQKOLh3IGlYEQbLovcINH",
+            "name": "Jubings",
+            "release_date": "2023-03-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f0d2168a2113afaa3013d350",
+            "label": "2023 Boondawg",
+            "spotify_url": "https://open.spotify.com/album/4hQKOLh3IGlYEQbLovcINH",
+            "tracks": [
+              {
+                "id": "3IAwm0PSdj2tEDhzPN1bPl",
+                "name": "Jubings",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3IAwm0PSdj2tEDhzPN1bPl"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561338462
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Ka7Jo7WkFshYldbbK0OPl",
+          "name": "Super Smash Bros",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-02-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27323e3858d7f8eba08be75428e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Ka7Jo7WkFshYldbbK0OPl",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Ka7Jo7WkFshYldbbK0OPl",
+            "name": "Super Smash Bros",
+            "release_date": "2023-02-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27323e3858d7f8eba08be75428e",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/5Ka7Jo7WkFshYldbbK0OPl",
+            "tracks": [
+              {
+                "id": "2MMneJRt831dXu4Ak0Asbw",
+                "name": "Super Smash Bros",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2MMneJRt831dXu4Ak0Asbw"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561339125
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3kQzmUgiiOlXf8tobr8M22",
+          "name": "Rock X Roll",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-12-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            },
+            {
+              "id": "5oMrt4GcmMltpWztj9fx8p",
+              "name": "YUN MUFASA"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730283356fea65607b3ae23d39",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3kQzmUgiiOlXf8tobr8M22",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3kQzmUgiiOlXf8tobr8M22",
+            "name": "Rock X Roll",
+            "release_date": "2022-12-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              },
+              {
+                "id": "5oMrt4GcmMltpWztj9fx8p",
+                "name": "YUN MUFASA"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730283356fea65607b3ae23d39",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/3kQzmUgiiOlXf8tobr8M22",
+            "tracks": [
+              {
+                "id": "5Zzh7SPtl1Blib0YuHpAtU",
+                "name": "Rock X Roll",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "5oMrt4GcmMltpWztj9fx8p",
+                    "name": "YUN MUFASA"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Zzh7SPtl1Blib0YuHpAtU"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561338987
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3C2mx4RRDfPGtELV3kwkjz",
+          "name": "404L",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-07-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27365a8033ce3d298ecf2b07114",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3C2mx4RRDfPGtELV3kwkjz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3C2mx4RRDfPGtELV3kwkjz",
+            "name": "404L",
+            "release_date": "2022-07-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27365a8033ce3d298ecf2b07114",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/3C2mx4RRDfPGtELV3kwkjz",
+            "tracks": [
+              {
+                "id": "6jQEJjkzZ0gC0mxjpjXIWH",
+                "name": "404L",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jQEJjkzZ0gC0mxjpjXIWH"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561339063
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2OH8o4h7tvbZRcekwWbSA5",
+          "name": "Holy Ghost",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27362a46ee50292316fa8bf2fdb",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2OH8o4h7tvbZRcekwWbSA5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2OH8o4h7tvbZRcekwWbSA5",
+            "name": "Holy Ghost",
+            "release_date": "2022-06-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27362a46ee50292316fa8bf2fdb",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/2OH8o4h7tvbZRcekwWbSA5",
+            "tracks": [
+              {
+                "id": "71fjEdYlJShEcXhZ7gz3ZP",
+                "name": "Holy Ghost",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/71fjEdYlJShEcXhZ7gz3ZP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561399524
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5LiwPCqaeixbMwxjAnUZFC",
+          "name": "RIP Frank",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-06-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6yGWFeQnzd4husIekn4Qa0",
+              "name": "prodbytwelve"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2738dac47105d5fc4268ddb7f21",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5LiwPCqaeixbMwxjAnUZFC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5LiwPCqaeixbMwxjAnUZFC",
+            "name": "RIP Frank",
+            "release_date": "2022-06-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6yGWFeQnzd4husIekn4Qa0",
+                "name": "prodbytwelve"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738dac47105d5fc4268ddb7f21",
+            "label": "Husla Music",
+            "spotify_url": "https://open.spotify.com/album/5LiwPCqaeixbMwxjAnUZFC",
+            "tracks": [
+              {
+                "id": "58nKMQlXc5ymRUg4Dh1bJz",
+                "name": "RIP Frank",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6yGWFeQnzd4husIekn4Qa0",
+                    "name": "prodbytwelve"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/58nKMQlXc5ymRUg4Dh1bJz"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561399622
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Dp1MZWPtELlSPknGcsW4x",
+          "name": "Betty Boop",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-03-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273afac4bd12e468a55aa98b31a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Dp1MZWPtELlSPknGcsW4x",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3Dp1MZWPtELlSPknGcsW4x",
+            "name": "Betty Boop",
+            "release_date": "2022-03-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273afac4bd12e468a55aa98b31a",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/3Dp1MZWPtELlSPknGcsW4x",
+            "tracks": [
+              {
+                "id": "3MWV43rGs5Ktnx8DBTZvmn",
+                "name": "Betty Boop",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3MWV43rGs5Ktnx8DBTZvmn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561399660
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "78AVWTzTIHkZriRKJKwakr",
+          "name": "10",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2022-02-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dd3d682b8d662f1eb89cdd93",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/78AVWTzTIHkZriRKJKwakr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "78AVWTzTIHkZriRKJKwakr",
+            "name": "10",
+            "release_date": "2022-02-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dd3d682b8d662f1eb89cdd93",
+            "label": "Boondawg",
+            "spotify_url": "https://open.spotify.com/album/78AVWTzTIHkZriRKJKwakr",
+            "tracks": [
+              {
+                "id": "7s9c6WEfYXnxhgxUL4ERk6",
+                "name": "10",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7s9c6WEfYXnxhgxUL4ERk6"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561400151
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5WlxsYq8zq9YjNp3bPOQsW",
+          "name": "Top Me",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2uC611B7NFr5fhrtAUseg7",
+              "name": "Glymm"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e69d3a906f8f6c3d2c4a16dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5WlxsYq8zq9YjNp3bPOQsW",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5WlxsYq8zq9YjNp3bPOQsW",
+            "name": "Top Me",
+            "release_date": "2020-08-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2uC611B7NFr5fhrtAUseg7",
+                "name": "Glymm"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e69d3a906f8f6c3d2c4a16dd",
+            "label": "recordJet",
+            "spotify_url": "https://open.spotify.com/album/5WlxsYq8zq9YjNp3bPOQsW",
+            "tracks": [
+              {
+                "id": "7ibxPLBujwH13ssEiIAlZ1",
+                "name": "Top Me",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2uC611B7NFr5fhrtAUseg7",
+                    "name": "Glymm"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7ibxPLBujwH13ssEiIAlZ1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468321314
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2M0N7nT238I52OdvovRnow",
+          "name": "No Phone Calls (feat. Boondawg)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-10-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "44gg6tVRVzjoLVJlF4G3x0",
+              "name": "Frizzo"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ea74f568f60035176532b621",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2M0N7nT238I52OdvovRnow",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2M0N7nT238I52OdvovRnow",
+            "name": "No Phone Calls (feat. Boondawg)",
+            "release_date": "2019-10-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "44gg6tVRVzjoLVJlF4G3x0",
+                "name": "Frizzo"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea74f568f60035176532b621",
+            "label": "WM Germany",
+            "spotify_url": "https://open.spotify.com/album/2M0N7nT238I52OdvovRnow",
+            "tracks": [
+              {
+                "id": "6LKCbYMZs0Q5IJuL9ba8qa",
+                "name": "No Phone Calls (feat. Boondawg)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "44gg6tVRVzjoLVJlF4G3x0",
+                    "name": "Frizzo"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6LKCbYMZs0Q5IJuL9ba8qa"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468321202
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6jph2GyvkRvamvMs4YJKiA",
+          "name": "4088",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-08-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5oMrt4GcmMltpWztj9fx8p",
+              "name": "YUN MUFASA"
+            },
+            {
+              "id": "46RrxZVxLkgEbraenPAmbz",
+              "name": "Boondawg"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273268142798748ad1b8a62f012",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6jph2GyvkRvamvMs4YJKiA",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6jph2GyvkRvamvMs4YJKiA",
+            "name": "4088",
+            "release_date": "2019-08-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5oMrt4GcmMltpWztj9fx8p",
+                "name": "YUN MUFASA"
+              },
+              {
+                "id": "46RrxZVxLkgEbraenPAmbz",
+                "name": "Boondawg"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273268142798748ad1b8a62f012",
+            "label": "Yun Mufasa & Boondawg",
+            "spotify_url": "https://open.spotify.com/album/6jph2GyvkRvamvMs4YJKiA",
+            "tracks": [
+              {
+                "id": "1N3QL47KYEevLFlY9XPdK3",
+                "name": "4088",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5oMrt4GcmMltpWztj9fx8p",
+                    "name": "YUN MUFASA"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1N3QL47KYEevLFlY9XPdK3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468321935
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Boondawg releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "46RrxZVxLkgEbraenPAmbz",
+        "name": "Boondawg",
+        "spotify_url": "https://open.spotify.com/artist/46RrxZVxLkgEbraenPAmbz",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebb5c4e892224a259558f6959e",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 5,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-01T19:08:19.342Z"
     },
     {
       "name": "Benno!",
@@ -106793,7 +109886,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T18:08:20.104Z",
+  "updatedAt": "2027-01-01T19:08:19.342Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
