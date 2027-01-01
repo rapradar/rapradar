@@ -986,3 +986,66 @@ body.rr-ai-open .rr-chat-brand small{display:none!important}
 .rr-mp-player-mark.mark-x{color:#c6e8ad;border-color:#a9c797}
 .rr-mp-player-mark.mark-o{color:#f0f3eb;border-color:#d6dfd0}
 @media(max-width:430px){.rr-mp-player-mark{flex-basis:25px;width:25px;height:25px;font-size:18px}}
+
+/* Multiplayer as a dedicated, non-scrolling game surface. */
+body.rr-mp-open{overflow:hidden!important}
+.rr-mp-panel{position:fixed!important;inset:0!important;z-index:10050!important;width:100vw!important;height:100dvh!important;max-height:100dvh!important;margin:0!important;padding:clamp(12px,3vw,26px)!important;border:0!important;border-radius:0!important;overflow:hidden!important;display:flex;flex-direction:column;background:#090e0b!important}
+.rr-mp-panel[hidden]{display:none!important}
+.rr-mp-panel>.game-panel-head{flex:0 0 auto;max-width:1100px;width:100%;margin:0 auto 12px}
+.rr-mp-panel>.rr-mp-section{flex:1;min-height:0;width:100%;max-width:1100px;margin:0 auto;overflow:hidden;align-content:center}
+.rr-mp-panel #rrMpIntro{grid-template-rows:auto auto auto auto auto;max-width:560px}
+.rr-mp-panel #rrMpLobby{max-width:650px}
+.rr-mp-panel #rrMpRoom{align-content:start;grid-template-rows:auto auto auto minmax(0,1fr) auto;overflow:hidden}
+.rr-mp-avatar-picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.rr-mp-avatar-option{min-height:62px;border:1px solid rgba(190,211,180,.2);border-radius:15px;background:#151c17;color:#e8eee5;font-size:17px;font-weight:900;letter-spacing:-.04em}
+.rr-mp-avatar-option.selected{border-color:#dce8d3;background:#dce8d3;color:#172017;box-shadow:0 0 0 2px #dce8d355}
+.rr-mp-duel-top{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:14px;align-items:stretch}
+.rr-mp-duel-song{display:grid;grid-template-columns:minmax(130px,38%) 1fr;gap:18px;align-items:center;min-height:0;padding:16px;border:1px solid rgba(190,211,180,.2);border-radius:20px;background:#151c17}
+.rr-mp-duel-cover{aspect-ratio:1;max-height:min(42vh,360px);overflow:hidden;border-radius:14px;background:#222b24;display:grid;place-items:center;color:#dce8d3;font-size:42px}
+.rr-mp-duel-cover img{width:100%;height:100%;object-fit:cover}
+.rr-mp-duel-meta{display:grid;gap:10px;align-content:center;min-width:0}
+.rr-mp-duel-meta>b{font-size:clamp(22px,4vw,36px);line-height:1.08;color:#f5f7f2;overflow-wrap:anywhere}
+.rr-mp-duel-meta>span{font-size:clamp(14px,2vw,18px);color:#c3cec0}
+.rr-mp-duel-meta>small:first-child{color:#a9c797;font-size:10px;font-weight:900;letter-spacing:.13em}
+.rr-mp-duel-meta .rr-mp-kworb-date{color:#aab5a8;font-size:11px}
+.rr-mp-duel-clock{display:grid;place-items:center;border:1px solid rgba(190,211,180,.2);border-radius:18px;background:#151c17}
+.rr-mp-timer{position:relative;width:76px;height:76px;display:grid;place-items:center}
+.rr-mp-timer svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.rr-mp-timer circle{fill:none;stroke-width:3}
+.rr-mp-timer-track{stroke:#3b453d}
+.rr-mp-timer-ring{stroke:#b9d6a7;stroke-linecap:round;stroke-dasharray:113.1;stroke-dashoffset:0;transition:stroke-dashoffset .08s linear}
+.rr-mp-timer b{font-size:25px;font-variant-numeric:tabular-nums;color:#f4f6f1}
+.rr-mp-guess-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.rr-mp-guess-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px;align-items:center;padding:11px;border:1px solid rgba(190,211,180,.2);border-radius:14px;background:#121914;min-width:0}
+.rr-mp-guess-card>b{font-size:12px;color:#f4f6f1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rr-mp-guess-card .rr-mp-input{min-height:43px;padding:8px 10px;font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+.rr-mp-guess-card>small{grid-column:1/-1;color:#aab5a8;font-size:9px}
+.rr-mp-hidden-guess{padding:9px 10px;border:1px dashed #536052;border-radius:10px;color:#aab5a8;text-align:center;letter-spacing:.15em}
+.rr-mp-reveal-guesses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rr-mp-start-screen{height:100%;min-height:280px;display:grid;align-content:center;justify-items:center;gap:13px;text-align:center;color:#f4f6f1}
+.rr-mp-start-screen>b{font-size:clamp(25px,5vw,40px);letter-spacing:-.05em}
+.rr-mp-start-screen>small{font-size:12px;color:#aab5a8}
+.rr-mp-start-radar{width:110px;height:110px;position:relative;border:1px solid #536052;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:repeating-radial-gradient(circle,#172119 0 14px,#354334 15px 16px)}
+.rr-mp-start-radar:after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:#b9d6a7;transform-origin:left;animation:rr-mp-sweep 1.5s linear infinite}
+.rr-mp-start-radar i{position:absolute;width:7px;height:7px;border-radius:50%;background:#dce8d3;box-shadow:0 0 12px #dce8d3}
+@keyframes rr-mp-sweep{to{transform:rotate(360deg)}}
+@media(max-width:620px){
+ .rr-mp-panel{padding:10px!important}
+ .rr-mp-panel>.game-panel-head{margin-bottom:7px}
+ .rr-mp-duel-top{grid-template-columns:minmax(0,1fr) 68px;gap:8px}
+ .rr-mp-duel-song{grid-template-columns:minmax(100px,42%) 1fr;gap:10px;padding:10px}
+ .rr-mp-duel-cover{max-height:32vh}
+ .rr-mp-duel-meta{gap:6px}
+ .rr-mp-duel-meta>b{font-size:clamp(17px,5vw,24px)}
+ .rr-mp-duel-meta>span{font-size:13px}
+ .rr-mp-duel-clock{border-radius:13px}
+ .rr-mp-timer{width:58px;height:58px}
+ .rr-mp-timer b{font-size:19px}
+ .rr-mp-guess-grid{gap:7px;margin-top:8px}
+ .rr-mp-guess-card{grid-template-columns:1fr;gap:6px;padding:9px}
+ .rr-mp-guess-card>b{font-size:11px}
+ .rr-mp-guess-card>small{font-size:8px}
+ .rr-mp-guess-card .rr-mp-input{min-height:40px;font-size:15px}
+ .rr-mp-avatar-option{min-height:54px}
+}
+@media(max-height:700px){.rr-mp-panel{padding:8px!important}.rr-mp-duel-cover{max-height:30vh}.rr-mp-panel>.game-panel-head{margin-bottom:5px}}
