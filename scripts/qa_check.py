@@ -535,7 +535,7 @@ require('id="rrMpContinue"' not in html and 'id="rrMpLobby"' not in html,
         "multiplayer setup must not require a separate intermediate swipe/continue screen")
 require('grid-template-columns:1fr!important;grid-auto-rows:minmax(34px,1fr)!important' in motion,
         "all avatar choices must be visible in a fixed vertical, non-carousel list")
-require('rr-mp-avatar-art' in html and 'Profilbild auswählen' in html and 'repeat(2,56px)' in motion,
+require('rr-mp-avatar-art' in html and 'Profilbild auswählen' in html and 'grid-template-columns:repeat(2,minmax(0,56px))' in motion,
         "avatar choices must use the clean RAP RADAR monogram set, not childish music glyphs")
 require('rr-mp-code-card' in html and 'z-index:30!important' in motion and 'visibility:visible!important' in motion,
         "room code card must remain on top and unobscured at the bottom of the room screen")
@@ -558,5 +558,5 @@ require('action==="set-artists"' in game_room and 'selectedArtists:[]' in game_r
 require('room.selectedArtists.includes(x.artist)' in html and 'selected.includes(a.name)' in html, "Both multiplayer games must be filtered to the selected artist pool")
 require('rr-mp-duel-actual' in html and 'rr-mp-next-round' in html and 'DER ADMIN STARTET DIE NÄCHSTE RUNDE' in html, "Duel resolution must keep the stable board and make the host next-round action explicit")
 require('Math.round(100 - 120 * Math.log10' in game_room and 'Math.round(p.score+' in game_room, "Duel points and totals must be whole integers")
-require('repeat(2,56px)' in motion and 'rr-mp-avatar-art' in html and 'grid-template-rows:repeat(5,56px)' in motion, "Avatar picker must be a compact two-column five-row illustrated grid")
+require('grid-template-columns:repeat(2,minmax(0,56px))' in motion and 'rr-mp-avatar-art' in html and 'grid-template-rows:repeat(5,56px)' in motion, "Avatar picker must be a compact two-column five-row illustrated grid")
 require('rap-radar-shell-v89' in sw, "Multiplayer v89 interface must invalidate the app shell cache")
