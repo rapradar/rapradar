@@ -6,7 +6,7 @@ const cleanAvatar = value => Math.max(0, Math.min(9, Number.isInteger(Number(val
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
 const json = (data, status=200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
-const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - 75 * Math.log10(1 + 9 * (distance / Math.max(1, actual)))) * 1000) / 1000));
+const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - 100 * Math.log10(1 + 9 * (distance / Math.max(1, actual)))) * 1000) / 1000));
 function scoreDuel(room) {
   const actual=Number(room.currentRound.streams);
   const distances=room.players.map(p=>{
