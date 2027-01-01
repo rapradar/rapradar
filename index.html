@@ -815,7 +815,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
   <p class="game-status" id="rrMpIntroStatus" aria-live="polite"></p>
  </div>
  <div id="rrMpLobby" class="rr-mp-section" hidden>
-  <div class="rr-mp-step"><span>2</span><div><b>Raum erstellen oder beitreten</b><small>Ein Raum ist für zwei Spieler.</small></div></div>
+  <div class="rr-mp-step"><span>2</span><div><b>Raum erstellen oder beitreten</b><small>Tic Tac Toe: 2 Spieler · Schätzduell: bis zu 4 Spieler. Der Code ist 10 Minuten gültig.</small></div></div>
   <div class="rr-mp-lobby-actions">
    <button type="button" class="rr-mp-choice" id="rrMpCreate"><b>Raum erstellen</b><small>Du bekommst einen sechsstelligen Code.</small></button>
    <div class="rr-mp-join"><label class="rr-mp-label" for="rrMpCode">Sechsstelligen Code eingeben</label><input id="rrMpCode" class="rr-mp-input" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="000000"><button type="button" class="game-primary rr-mp-primary" id="rrMpJoin">Raum beitreten</button></div>
@@ -823,7 +823,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
   <p class="game-status" id="rrMpLobbyStatus" aria-live="polite"></p>
  </div>
  <div id="rrMpRoom" class="rr-mp-section" hidden>
-  <div class="rr-mp-room-top"><div><span class="rr-mp-kicker">DEIN SPIELRAUM</span><div class="rr-mp-code-line"><strong id="rrMpRoomCode">000000</strong><button type="button" id="rrMpCopy" class="rr-mp-copy">Code kopieren</button></div></div><span id="rrMpConnection" class="rr-mp-connection">Verbunden</span></div>
+  <div class="rr-mp-room-top"><div><span class="rr-mp-kicker">DEIN SPIELRAUM</span><div class="rr-mp-code-line"><strong id="rrMpRoomCode">000000</strong><button type="button" id="rrMpCopy" class="rr-mp-copy">Code kopieren</button></div><small id="rrMpRoomExpiry" class="rr-mp-expiry"></small></div><span id="rrMpConnection" class="rr-mp-connection">Verbunden</span></div>
   <div class="rr-mp-players" id="rrMpPlayers"></div>
   <p class="rr-mp-room-status" id="rrMpRoomStatus" aria-live="polite">Warte auf den zweiten Spieler …</p>
   <div id="rrMpGameArea"></div>
@@ -3074,18 +3074,18 @@ document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el
 });
 
 /* RAP RADAR Multiplayer – shared room flow and two playable MVPs. */
-const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,catalog:null,selectedCell:null,busy:false};
+const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,expiryInterval:null,catalog:null,selectedCell:null,busy:false,lastResultKey:""};
 async function rrMpCheckBackend(){
  try{const health=await api("/api/health");if(health.multiplayerConfigured===true){$("rrMpContinue").disabled=false;rrMpStatus("rrMpIntroStatus","");}
  else{ $("rrMpContinue").disabled=true;rrMpStatus("rrMpIntroStatus","Die Raumfunktion ist vorbereitet, aber der Multiplayer-Server ist noch nicht bereitgestellt.");}}
  catch(_){$("rrMpContinue").disabled=true;rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist gerade nicht erreichbar.");}
 }
 function rrMpPlayerId(){let id=localStorage.getItem("rr-mp-player-id");if(!id){id="rr_"+(crypto.randomUUID?crypto.randomUUID().replace(/-/g,""):Math.random().toString(36).slice(2)+Date.now());localStorage.setItem("rr-mp-player-id",id);}return id;}
-function rrMpStopPoll(){if(rrMp.poll){clearInterval(rrMp.poll);rrMp.poll=null;}}
+function rrMpStopPoll(){if(rrMp.poll){clearInterval(rrMp.poll);rrMp.poll=null;}if(rrMp.expiryInterval){clearInterval(rrMp.expiryInterval);rrMp.expiryInterval=null;}}
 function rrMpStatus(id,msg){const el=$(id);if(el)el.textContent=msg||"";}
 async function rrMpCall(path,body){return await api(path,body?{method:"POST",body:JSON.stringify(body)}:{});}
 function rrMpOpen(game){
- rrMpStopPoll();rrMp.game=game;rrMp.name="";rrMp.code="";rrMp.room=null;rrMp.selectedCell=null;rrMp.playerId=rrMpPlayerId();
+ rrMpStopPoll();rrMp.game=game;rrMp.name="";rrMp.code="";rrMp.room=null;rrMp.selectedCell=null;rrMp.lastResultKey="";rrMp.playerId=rrMpPlayerId();
  $("rrMpTitle").textContent=game==="ttt"?"Rap Tic Tac Toe":"Schätzduell";
  $("rrMpIntro").hidden=false;$("rrMpLobby").hidden=true;$("rrMpRoom").hidden=true;
  $("rrMpName").value=localStorage.getItem("rr-mp-name")||"";
@@ -3119,7 +3119,7 @@ $("rrMpCreate").onclick=rrMpCreate;$("rrMpJoin").onclick=rrMpJoin;
 $("rrMpCode").addEventListener("input",e=>{e.target.value=e.target.value.replace(/\D/g,"").slice(0,6);});
 function rrMpEnterRoom(){
  $("rrMpIntro").hidden=true;$("rrMpLobby").hidden=true;$("rrMpRoom").hidden=false;
- $("rrMpRoomCode").textContent=rrMp.code;rrMpRender();rrMpPoll();rrMp.poll=setInterval(rrMpPoll,1400);
+ $("rrMpRoomCode").textContent=rrMp.code;rrMpRender();rrMpPoll();rrMp.poll=setInterval(rrMpPoll,1400);rrMp.expiryInterval=setInterval(rrMpCountdown,1000);
 }
 async function rrMpPoll(){
  if(!rrMp.code||document.hidden)return;
@@ -3127,8 +3127,9 @@ async function rrMpPoll(){
  catch(e){$("rrMpConnection").textContent="Verbindung prüfen";if(/nicht mehr|nicht gefunden|Mitglied/.test(e.message)){rrMpStopPoll();rrMpStatus("rrMpRoomStatus",e.message);}}
 }
 $("rrMpCopy").onclick=async()=>{try{await navigator.clipboard.writeText(rrMp.code);$("rrMpCopy").textContent="Kopiert ✓";}catch(_){$("rrMpCopy").textContent="Code: "+rrMp.code;}};
-$("rrMpBack").onclick=()=>{rrMpStopPoll();rrBackToGames();};
-$("rrMpLeave").onclick=async()=>{rrMpStopPoll();try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"leave",playerId:rrMp.playerId});}catch(_){}rrMp.room=null;rrMp.code="";$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst einen neuen Raum erstellen oder einem anderen beitreten.");};
+$("rrMpBack").onclick=async()=>{await rrMpLeaveCurrent();rrBackToGames();};
+async function rrMpLeaveCurrent(){const code=rrMp.code;rrMpStopPoll();if(code){try{await rrMpCall("/api/games/rooms/"+code,{action:"leave",playerId:rrMp.playerId});}catch(_){}}rrMp.room=null;rrMp.code="";rrMp.selectedCell=null;}
+$("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst einen neuen Raum erstellen oder einem anderen beitreten.");};
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
  $("rrMpRoomCode").textContent=room.code;
@@ -3137,6 +3138,11 @@ function rrMpRender(){
  if(room.status==="waiting"){rrMpStatus("rrMpRoomStatus","Raum ist offen. Teile den Code mit deinem Mitspieler.");area.innerHTML='<div class="rr-mp-wait"><div class="rr-mp-wait-orb">2</div><b>Warte auf Spieler 2</b><small>Sobald jemand mit dem Code beitritt, startet ihr gemeinsam.</small></div>';return;}
  if(room.game==="ttt")rrMpRenderTtt(room,area);else rrMpRenderDuel(room,area);
 }
+function rrMpFormatDate(value){const m=String(value||"").match(/^(\d{4})[\/-](\d{2})[\/-](\d{2})$/);if(!m)return "Datum nicht verfügbar";return new Date(Number(m[1]),Number(m[2])-1,Number(m[3])).toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});}
+function rrMpCountdown(){const el=$("rrMpRoomExpiry");if(!el||!rrMp.room)return;const remaining=Number(rrMp.room.joinExpiresAt||0)-Date.now();if(rrMp.room.status!=="waiting"){el.textContent="Raumcode gesperrt – die Partie läuft.";return;}if(remaining<=0){el.textContent="Code abgelaufen · Ersteller kann einen neuen Code erstellen.";const renew=$("rrMpRenew");if(renew&&rrMp.room.hostPlayerId===rrMp.playerId)renew.hidden=false;return;}const total=Math.ceil(remaining/1000),mm=String(Math.floor(total/60)).padStart(2,"0"),ss=String(total%60).padStart(2,"0");el.textContent="Code noch "+mm+":"+ss+" gültig";}
+async function rrMpStart(){try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"start",playerId:rrMp.playerId});await rrMpPoll();}catch(e){rrMpStatus("rrMpRoomStatus",e.message||"Spiel konnte nicht gestartet werden.");}}
+async function rrMpRenewCode(){const old=rrMp.code;rrMpStopPoll();try{await rrMpCall("/api/games/rooms/"+old,{action:"leave",playerId:rrMp.playerId});const data=await rrMpCall("/api/games/rooms",{action:"create",game:rrMp.game,name:rrMp.name,playerId:rrMp.playerId});rrMp.code=data.room.code;rrMp.room=data.room;rrMpEnterRoom();}catch(e){rrMp.code="";rrMp.room=null;$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus",e.message||"Neuer Raumcode konnte nicht erstellt werden.");}}
+function rrMpScoreFlash(points){const area=$("rrMpGameArea");if(!area)return;const flash=document.createElement("div");flash.className="rr-mp-score-flash "+(points>=0?"positive":"negative");flash.textContent=(points>=0?"+":"")+Number(points).toLocaleString("de-DE",{maximumFractionDigits:3})+" P.";area.appendChild(flash);setTimeout(()=>flash.remove(),1550);}
 async function rrMpCatalog(){
  if(rrMp.catalog)return rrMp.catalog;
  const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});if(!response.ok)throw Error("Der Rap-RADAR-Spielekatalog konnte nicht geladen werden.");
