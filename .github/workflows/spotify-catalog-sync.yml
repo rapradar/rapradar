@@ -7,13 +7,16 @@ on:
       - "scripts/fetch_spotify_catalog.mjs"
       - ".github/workflows/spotify-catalog-sync.yml"
   workflow_dispatch:
+  schedule:
+    # Retry the saved Spotify checkpoint every six hours after quota windows roll over.
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
 
 concurrency:
   group: spotify-catalog-sync-v3
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   fetch-catalog:
@@ -26,7 +29,7 @@ jobs:
           node-version: 22
       - name: Fetch all 39 Spotify catalogues, tracklists and features
         run: node scripts/fetch_spotify_catalog.mjs
-      - name: Save partial or complete results
+      - name: Save and safely push partial or complete results
         if: always()
         run: |
           if [ -f data/spotify-catalog-snapshot.json ]; then
@@ -35,7 +38,20 @@ jobs:
             git add data/spotify-catalog-snapshot.json
             if ! git diff --cached --quiet; then
               git commit -m "Update Spotify catalogue snapshot [skip ci]"
-              git push
             fi
+            # A checkpoint may already have been committed locally by the script.
+            # Rebase it on the newest main and retry instead of losing progress on a push race.
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                echo "Spotify checkpoint safely saved to main."
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying after fetch/rebase."
+              sleep $((attempt * 5))
+            done
+            echo "Could not push Spotify checkpoint after five attempts."
+            exit 1
           fi
-# Resume the saved catalogue checkpoint after the latest quota pause.
+# Resume the saved catalogue checkpoint every six hours and after workflow/script changes.
