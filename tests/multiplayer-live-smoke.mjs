@@ -21,7 +21,7 @@ async function state(code,id){return (await request("/api/games/rooms/"+code+"?p
 async function leave(code,id){await act(code,"leave",id);}
 const ttt=await create("ttt","QA X",playerA);
 try{
-  try{await join(ttt,"Wrong game",playerB,"duel");throw new Error("Wrong game unexpectedly joined the Tic Tac Toe room");}catch(error){if(!String(error.message).includes("anderes Multiplayer-Spiel"))throw error;}
+  try{await join(ttt,"Wrong game",playerB,"duel");throw new Error("Wrong game unexpectedly joined the Tic Tac Toe room");}catch(error){if(!String(error.message).includes("anderen Multiplayer-Spiel"))throw error;}
   const joined=await join(ttt,"QA O",playerB,"ttt");
   if(joined.status!=="waiting"||joined.players.length!==2)throw new Error("Tic Tac Toe room did not wait for host start");
   await act(ttt,"start",playerA);
