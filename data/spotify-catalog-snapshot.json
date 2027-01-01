@@ -118739,14 +118739,4042 @@
     {
       "name": "Marlo",
       "spotifyArtistId": "6ioU7VVUMpOhlsD1b9A4xP",
-      "releases": [],
+      "releases": [
+        {
+          "id": "4JT5OVv40LtuMHlxc4hTiX",
+          "name": "Hello Miss",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-11-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3YCLjLKCZN6U1t7IBJv8k2",
+              "name": "163Margs"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f38a6455bb7eb94fda61329c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4JT5OVv40LtuMHlxc4hTiX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4JT5OVv40LtuMHlxc4hTiX",
+            "name": "Hello Miss",
+            "release_date": "2026-11-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3YCLjLKCZN6U1t7IBJv8k2",
+                "name": "163Margs"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f38a6455bb7eb94fda61329c",
+            "label": "Believe Records",
+            "spotify_url": "https://open.spotify.com/album/4JT5OVv40LtuMHlxc4hTiX",
+            "tracks": [
+              {
+                "id": "2lTqrYLi6yKosaRmMPkonR",
+                "name": "Hello Miss",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3YCLjLKCZN6U1t7IBJv8k2",
+                    "name": "163Margs"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2lTqrYLi6yKosaRmMPkonR"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "15BM4PUzVrPGF11NaQt3dM",
+          "name": "shot!",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "697ZbUKLJSEWWhtayAGxBY",
+              "name": "Faroon"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731c103943e5083f0615e61585",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/15BM4PUzVrPGF11NaQt3dM",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "15BM4PUzVrPGF11NaQt3dM",
+            "name": "shot!",
+            "release_date": "2026-11-20",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "697ZbUKLJSEWWhtayAGxBY",
+                "name": "Faroon"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c103943e5083f0615e61585",
+            "label": "Faroon",
+            "spotify_url": "https://open.spotify.com/album/15BM4PUzVrPGF11NaQt3dM",
+            "tracks": [
+              {
+                "id": "56NwjwoqUnjXxHZts6TDym",
+                "name": "shot!",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/56NwjwoqUnjXxHZts6TDym"
+              },
+              {
+                "id": "05ubiHiTzoSify8uTek0Fq",
+                "name": "blocklist",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/05ubiHiTzoSify8uTek0Fq"
+              },
+              {
+                "id": "1CT7HEkKse0v2twqhKvgzn",
+                "name": "fine as shit",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1CT7HEkKse0v2twqhKvgzn"
+              },
+              {
+                "id": "3SPAOsSpg65c2f3SHlsb43",
+                "name": "one",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3SPAOsSpg65c2f3SHlsb43"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0B7vC5yJikXhn2JEEbOXkK",
+          "name": "Switch",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27358e193edd554fc56b1783c8e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0B7vC5yJikXhn2JEEbOXkK",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0B7vC5yJikXhn2JEEbOXkK",
+            "name": "Switch",
+            "release_date": "2026-10-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27358e193edd554fc56b1783c8e",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0B7vC5yJikXhn2JEEbOXkK",
+            "tracks": [
+              {
+                "id": "4IZRSzLAuiICRDCRkMcbZC",
+                "name": "Switch",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4IZRSzLAuiICRDCRkMcbZC"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1DwyC1P0vt8kq2bDkMM0Yz",
+          "name": "FTCU",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-09-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27345a78d3cb9e3a38b01f6c546",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1DwyC1P0vt8kq2bDkMM0Yz",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1DwyC1P0vt8kq2bDkMM0Yz",
+            "name": "FTCU",
+            "release_date": "2026-09-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27345a78d3cb9e3a38b01f6c546",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/1DwyC1P0vt8kq2bDkMM0Yz",
+            "tracks": [
+              {
+                "id": "7zxC8eW69eHiwFcEEzvNQM",
+                "name": "FTCU",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zxC8eW69eHiwFcEEzvNQM"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5he8JVAP9e55cUabiW8OD8",
+          "name": "Clipchaser",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-08-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "1EpUTpT8KmlB2uDzLNK9d5",
+              "name": "Mali"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27351fc221a93b01525cbb389d3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5he8JVAP9e55cUabiW8OD8",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5he8JVAP9e55cUabiW8OD8",
+            "name": "Clipchaser",
+            "release_date": "2026-08-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "1EpUTpT8KmlB2uDzLNK9d5",
+                "name": "Mali"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27351fc221a93b01525cbb389d3",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5he8JVAP9e55cUabiW8OD8",
+            "tracks": [
+              {
+                "id": "2VXUO3MCvzUWDJ4WD5WjWH",
+                "name": "Clipchaser",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1EpUTpT8KmlB2uDzLNK9d5",
+                    "name": "Mali"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VXUO3MCvzUWDJ4WD5WjWH"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4XBJ5dEMnrnLYinWTjdRl1",
+          "name": "4x4",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-25",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f83bc84b202b66d400641dce",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4XBJ5dEMnrnLYinWTjdRl1",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4XBJ5dEMnrnLYinWTjdRl1",
+            "name": "4x4",
+            "release_date": "2026-06-25",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f83bc84b202b66d400641dce",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4XBJ5dEMnrnLYinWTjdRl1",
+            "tracks": [
+              {
+                "id": "0r9ePQDsz098yvatC1vXtO",
+                "name": "4x4",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0r9ePQDsz098yvatC1vXtO"
+              },
+              {
+                "id": "2t42zTvXOeAWNDFVcZPGYg",
+                "name": "NO MISSES",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2t42zTvXOeAWNDFVcZPGYg"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3x1vLK0Ok9dWtZbYghAd8S",
+          "name": "NO MISSES",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-05-21",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cc2842435ced3c0e47e3b39a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3x1vLK0Ok9dWtZbYghAd8S",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3x1vLK0Ok9dWtZbYghAd8S",
+            "name": "NO MISSES",
+            "release_date": "2026-05-21",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cc2842435ced3c0e47e3b39a",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/3x1vLK0Ok9dWtZbYghAd8S",
+            "tracks": [
+              {
+                "id": "5Atfg9esYXT18gRXPxZv7g",
+                "name": "NO MISSES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Atfg9esYXT18gRXPxZv7g"
+              },
+              {
+                "id": "3pZBzTPWOOtfJIsNkZ71Lx",
+                "name": "FOR SURE",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3pZBzTPWOOtfJIsNkZ71Lx"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4qL2LgqtO8CEMXcwjWESVL",
+          "name": "FOR SURE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-04-23",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27339fd578a1a9cade8f68f83dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4qL2LgqtO8CEMXcwjWESVL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4qL2LgqtO8CEMXcwjWESVL",
+            "name": "FOR SURE",
+            "release_date": "2026-04-23",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27339fd578a1a9cade8f68f83dd",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4qL2LgqtO8CEMXcwjWESVL",
+            "tracks": [
+              {
+                "id": "72DRBNOhQZ907lFcLorcBJ",
+                "name": "FOR SURE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/72DRBNOhQZ907lFcLorcBJ"
+              },
+              {
+                "id": "0QqAcdmobjoVBzkRvkYx9g",
+                "name": "STOP PLAYIN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0QqAcdmobjoVBzkRvkYx9g"
+              },
+              {
+                "id": "6hEa5LBwg5vkQHk2ahD2Jx",
+                "name": "LEMME TALK",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6hEa5LBwg5vkQHk2ahD2Jx"
+              },
+              {
+                "id": "3kqHXwPC8gbYcaiKFQXCsY",
+                "name": "Moneyfique",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3kqHXwPC8gbYcaiKFQXCsY"
+              },
+              {
+                "id": "7kRHCXoKpBRN3X7k4OmGTE",
+                "name": "Left Right",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kRHCXoKpBRN3X7k4OmGTE"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5pzFhCUkentpByEbEaE8BD",
+          "name": "NO ONE (RED BULL 64 BARS)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-04-03",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "4Xz5sxFWivrXWQlDlO25is",
+              "name": "Jumpa"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d8bfa968140bf70ad12b8a9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5pzFhCUkentpByEbEaE8BD",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5pzFhCUkentpByEbEaE8BD",
+            "name": "NO ONE (RED BULL 64 BARS)",
+            "release_date": "2026-04-03",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "4Xz5sxFWivrXWQlDlO25is",
+                "name": "Jumpa"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736d8bfa968140bf70ad12b8a9",
+            "label": "Peak Nice",
+            "spotify_url": "https://open.spotify.com/album/5pzFhCUkentpByEbEaE8BD",
+            "tracks": [
+              {
+                "id": "4NLeTD6MFMxLhWoyAbhC6O",
+                "name": "NO ONE (RED BULL 64 BARS)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "4Xz5sxFWivrXWQlDlO25is",
+                    "name": "Jumpa"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4NLeTD6MFMxLhWoyAbhC6O"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7EImf8cQdOZEphYMFBLpe3",
+          "name": "STOP PLAYIN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-01-29",
+          "release_date_precision": "day",
+          "total_tracks": 9,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f94f703b084a34b268e6bfdd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7EImf8cQdOZEphYMFBLpe3",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7EImf8cQdOZEphYMFBLpe3",
+            "name": "STOP PLAYIN",
+            "release_date": "2026-01-29",
+            "total_tracks": 9,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f94f703b084a34b268e6bfdd",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7EImf8cQdOZEphYMFBLpe3",
+            "tracks": [
+              {
+                "id": "2iGzYgfG7FTctN80ryJZJU",
+                "name": "STOP PLAYIN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2iGzYgfG7FTctN80ryJZJU"
+              },
+              {
+                "id": "3ECI00u6vYU18nE8hBx13P",
+                "name": "LEMME TALK",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ECI00u6vYU18nE8hBx13P"
+              },
+              {
+                "id": "5EQfWbVhEZtGqw508HbS2P",
+                "name": "Moneyfique",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5EQfWbVhEZtGqw508HbS2P"
+              },
+              {
+                "id": "6jVC7WVpCI2aPqoBx0dZl3",
+                "name": "Left Right",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jVC7WVpCI2aPqoBx0dZl3"
+              },
+              {
+                "id": "1kCmIUZMSzX2MqrVhreH0Z",
+                "name": "Daily",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1kCmIUZMSzX2MqrVhreH0Z"
+              },
+              {
+                "id": "4958Ev546hGWC3BZUsotKu",
+                "name": "Pissed off",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4958Ev546hGWC3BZUsotKu"
+              },
+              {
+                "id": "3F4rDQwuamP7s6av8ZIHqV",
+                "name": "HUNNID$",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3F4rDQwuamP7s6av8ZIHqV"
+              },
+              {
+                "id": "5E62Z8FZvoTh2HKXXOYlGk",
+                "name": "One",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5E62Z8FZvoTh2HKXXOYlGk"
+              },
+              {
+                "id": "5cEKgSszLpGai7lInOD3EI",
+                "name": "Crashout",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5cEKgSszLpGai7lInOD3EI"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2PNji77blSbYmM1AswfrSb",
+          "name": "LEMME TALK",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 8,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273396e33d67ded4492bb266458",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2PNji77blSbYmM1AswfrSb",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2PNji77blSbYmM1AswfrSb",
+            "name": "LEMME TALK",
+            "release_date": "2025-11-20",
+            "total_tracks": 8,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273396e33d67ded4492bb266458",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2PNji77blSbYmM1AswfrSb",
+            "tracks": [
+              {
+                "id": "49IhHnfGTWvchAAaJsu1hZ",
+                "name": "LEMME TALK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/49IhHnfGTWvchAAaJsu1hZ"
+              },
+              {
+                "id": "6SqtM4OnVbkHEtzB9028aK",
+                "name": "Moneyfique",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6SqtM4OnVbkHEtzB9028aK"
+              },
+              {
+                "id": "3P03PcV66ft6aBuURhTnv5",
+                "name": "Left Right",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3P03PcV66ft6aBuURhTnv5"
+              },
+              {
+                "id": "59iDBt94zltEWXLF0sg6NZ",
+                "name": "Daily",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/59iDBt94zltEWXLF0sg6NZ"
+              },
+              {
+                "id": "68gdXd3h7o9WCMs4WEjmQ7",
+                "name": "Pissed off",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/68gdXd3h7o9WCMs4WEjmQ7"
+              },
+              {
+                "id": "4nzvgjBCfoVw2ccRBgCtcH",
+                "name": "HUNNID$",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4nzvgjBCfoVw2ccRBgCtcH"
+              },
+              {
+                "id": "5rVNbj5Kqd1Olj1ohDtMoi",
+                "name": "One",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5rVNbj5Kqd1Olj1ohDtMoi"
+              },
+              {
+                "id": "26Hl7O9uOVfiI9rcnGi6Ly",
+                "name": "Crashout",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/26Hl7O9uOVfiI9rcnGi6Ly"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1T6XkJKmDJFkkRUZ2Cg8xL",
+          "name": "¿HOLA?",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-10-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            },
+            {
+              "id": "6QJo3m62pMHNWqSwgwt2qz",
+              "name": "Geenaro & Ghana Beats"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27347d09930dbd6c08df82d0f06",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1T6XkJKmDJFkkRUZ2Cg8xL",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1T6XkJKmDJFkkRUZ2Cg8xL",
+            "name": "¿HOLA?",
+            "release_date": "2025-10-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              },
+              {
+                "id": "6QJo3m62pMHNWqSwgwt2qz",
+                "name": "Geenaro & Ghana Beats"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27347d09930dbd6c08df82d0f06",
+            "label": "GOLD LEAGUE/OG Scrpngang GmbH",
+            "spotify_url": "https://open.spotify.com/album/1T6XkJKmDJFkkRUZ2Cg8xL",
+            "tracks": [
+              {
+                "id": "3kyzepSOLugF77kId9Ij7P",
+                "name": "¿HOLA?",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "6QJo3m62pMHNWqSwgwt2qz",
+                    "name": "Geenaro & Ghana Beats"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3kyzepSOLugF77kId9Ij7P"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798062348438
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7LYjfIeQZkrsGQtLo0GGPb",
+          "name": "Moneyfique",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-16",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb58f53a9b7c5acc2cb2ec1c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7LYjfIeQZkrsGQtLo0GGPb",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7LYjfIeQZkrsGQtLo0GGPb",
+            "name": "Moneyfique",
+            "release_date": "2025-10-16",
+            "total_tracks": 7,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273eb58f53a9b7c5acc2cb2ec1c",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7LYjfIeQZkrsGQtLo0GGPb",
+            "tracks": [
+              {
+                "id": "2m5k9AygLcVy7J5jJ5AQ9O",
+                "name": "Moneyfique",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2m5k9AygLcVy7J5jJ5AQ9O"
+              },
+              {
+                "id": "36At8rFSjvvYc7Kmg1ofY5",
+                "name": "Left Right",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/36At8rFSjvvYc7Kmg1ofY5"
+              },
+              {
+                "id": "4ZvuWTrhU9TFa4BVP5zSLf",
+                "name": "Daily",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ZvuWTrhU9TFa4BVP5zSLf"
+              },
+              {
+                "id": "3kkb6t8FdiEJi3v5ygrhbt",
+                "name": "Pissed off",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3kkb6t8FdiEJi3v5ygrhbt"
+              },
+              {
+                "id": "7xVUe5jJevgDgVHWE3vsKj",
+                "name": "HUNNID$",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7xVUe5jJevgDgVHWE3vsKj"
+              },
+              {
+                "id": "6cYiDKMlnECsbuVnHR41kH",
+                "name": "One",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6cYiDKMlnECsbuVnHR41kH"
+              },
+              {
+                "id": "1lwOEoFkTPvl2fWsvdSFm8",
+                "name": "Crashout",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1lwOEoFkTPvl2fWsvdSFm8"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5m9NpV1pEdofShSzB2s3cg",
+          "name": "Left Right",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-25",
+          "release_date_precision": "day",
+          "total_tracks": 6,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a14650005cdff23160cf1f85",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5m9NpV1pEdofShSzB2s3cg",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5m9NpV1pEdofShSzB2s3cg",
+            "name": "Left Right",
+            "release_date": "2025-09-25",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a14650005cdff23160cf1f85",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/5m9NpV1pEdofShSzB2s3cg",
+            "tracks": [
+              {
+                "id": "5HK9LfZCNRcI8shbzj3IJk",
+                "name": "Left Right",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5HK9LfZCNRcI8shbzj3IJk"
+              },
+              {
+                "id": "0zKwqj5F2dTjWWtVTjBbYO",
+                "name": "Daily",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0zKwqj5F2dTjWWtVTjBbYO"
+              },
+              {
+                "id": "1Abvn6AXIzxONT70Owyp3X",
+                "name": "Pissed off",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Abvn6AXIzxONT70Owyp3X"
+              },
+              {
+                "id": "0Y4ngQDzqXEB7fOimGlRA5",
+                "name": "HUNNID$",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Y4ngQDzqXEB7fOimGlRA5"
+              },
+              {
+                "id": "4aivZSeSPuJZYzzWLcKDJ8",
+                "name": "One",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4aivZSeSPuJZYzzWLcKDJ8"
+              },
+              {
+                "id": "3hKJsxYV4Djin49lYM42UJ",
+                "name": "Crashout",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3hKJsxYV4Djin49lYM42UJ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2Qrh93Vqp2E9RKMWU7EoVS",
+          "name": "Daily",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-04",
+          "release_date_precision": "day",
+          "total_tracks": 5,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cad246c2e8789bab491e0e00",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Qrh93Vqp2E9RKMWU7EoVS",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2Qrh93Vqp2E9RKMWU7EoVS",
+            "name": "Daily",
+            "release_date": "2025-09-04",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cad246c2e8789bab491e0e00",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/2Qrh93Vqp2E9RKMWU7EoVS",
+            "tracks": [
+              {
+                "id": "2dyoEMWUfKjnDPc0X7MYxI",
+                "name": "Daily",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2dyoEMWUfKjnDPc0X7MYxI"
+              },
+              {
+                "id": "6XpQK6y5NnEw1Motjpy1t0",
+                "name": "Pissed off",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6XpQK6y5NnEw1Motjpy1t0"
+              },
+              {
+                "id": "68AFBy09A9tNvi9YPpoFU4",
+                "name": "HUNNID$",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/68AFBy09A9tNvi9YPpoFU4"
+              },
+              {
+                "id": "3V2pnoFM79vfj0S1TQuB1m",
+                "name": "One",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3V2pnoFM79vfj0S1TQuB1m"
+              },
+              {
+                "id": "2UA6xmh4jVpYWddGimfqDa",
+                "name": "Crashout",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2UA6xmh4jVpYWddGimfqDa"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4qxevIOrFbucYtuozeZW1u",
+          "name": "Pissed off",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-14",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273aa6eaf57926789779a61b655",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4qxevIOrFbucYtuozeZW1u",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4qxevIOrFbucYtuozeZW1u",
+            "name": "Pissed off",
+            "release_date": "2025-08-14",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                "name": "Pajel"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aa6eaf57926789779a61b655",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/4qxevIOrFbucYtuozeZW1u",
+            "tracks": [
+              {
+                "id": "74kxC1xVkIwtSNvk9yUAWK",
+                "name": "Pissed off",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/74kxC1xVkIwtSNvk9yUAWK"
+              },
+              {
+                "id": "7EZiUbpi8WIrWwSJMhA1zb",
+                "name": "HUNNID$",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7EZiUbpi8WIrWwSJMhA1zb"
+              },
+              {
+                "id": "21jNPJyrsMOtJl2jGOF0Py",
+                "name": "One",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/21jNPJyrsMOtJl2jGOF0Py"
+              },
+              {
+                "id": "2zgt00cdqxoMIjmm3LCRNP",
+                "name": "Crashout",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2zgt00cdqxoMIjmm3LCRNP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561404121
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7aiaCPiTDsMS7M3F8FN4HQ",
+          "name": "HUNNID$",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c17c11615e29a9e7f090173d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7aiaCPiTDsMS7M3F8FN4HQ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7aiaCPiTDsMS7M3F8FN4HQ",
+            "name": "HUNNID$",
+            "release_date": "2025-06-26",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c17c11615e29a9e7f090173d",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/7aiaCPiTDsMS7M3F8FN4HQ",
+            "tracks": [
+              {
+                "id": "6p0Wj5SRCRAS8W0zgxCcSm",
+                "name": "HUNNID$",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6p0Wj5SRCRAS8W0zgxCcSm"
+              },
+              {
+                "id": "4Qjwp2nJr6Lv12pd3rWoMJ",
+                "name": "One",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Qjwp2nJr6Lv12pd3rWoMJ"
+              },
+              {
+                "id": "14L98a25B90ivMlOhkFqUq",
+                "name": "Crashout",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/14L98a25B90ivMlOhkFqUq"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0rfl5tSqvjqs6FhH9rQLFe",
+          "name": "One",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-05-22",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739d6ca969b22437b7acf37990",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0rfl5tSqvjqs6FhH9rQLFe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0rfl5tSqvjqs6FhH9rQLFe",
+            "name": "One",
+            "release_date": "2025-05-22",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739d6ca969b22437b7acf37990",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0rfl5tSqvjqs6FhH9rQLFe",
+            "tracks": [
+              {
+                "id": "5sWa6W2ljgVPYIXgKtQ9wd",
+                "name": "One",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5sWa6W2ljgVPYIXgKtQ9wd"
+              },
+              {
+                "id": "6ILuWb8padLQOCCvZVyk9R",
+                "name": "Crashout",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ILuWb8padLQOCCvZVyk9R"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0PXNiOjmJqVzVdOQ0MZNvu",
+          "name": "Or nah",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-05-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e0652e1922d98efd55dfab05",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0PXNiOjmJqVzVdOQ0MZNvu",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0PXNiOjmJqVzVdOQ0MZNvu",
+            "name": "Or nah",
+            "release_date": "2025-05-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0652e1922d98efd55dfab05",
+            "label": "Warner Music Central Europe",
+            "spotify_url": "https://open.spotify.com/album/0PXNiOjmJqVzVdOQ0MZNvu",
+            "tracks": [
+              {
+                "id": "5ctaRm4jfIQbttzvZ5pQXO",
+                "name": "Or nah",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ctaRm4jfIQbttzvZ5pQXO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148644327
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ii2QE2S6b7uRL9FXS1v3L",
+          "name": "Crashout",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-04-24",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273423618fa4a36906f02421998",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ii2QE2S6b7uRL9FXS1v3L",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0ii2QE2S6b7uRL9FXS1v3L",
+            "name": "Crashout",
+            "release_date": "2025-04-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273423618fa4a36906f02421998",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/0ii2QE2S6b7uRL9FXS1v3L",
+            "tracks": [
+              {
+                "id": "19I3XwlCYkJ6qsmp45Ps0Z",
+                "name": "Crashout",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/19I3XwlCYkJ6qsmp45Ps0Z"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "36FUiT9wG49Ago4pl8ihBP",
+          "name": "NOT THE SAME",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-11-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "0IVTMmy722V3uUa9dqIHnY",
+              "name": "Saliou"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b0abd4293a0889637b2ef159",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/36FUiT9wG49Ago4pl8ihBP",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "36FUiT9wG49Ago4pl8ihBP",
+            "name": "NOT THE SAME",
+            "release_date": "2024-11-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "0IVTMmy722V3uUa9dqIHnY",
+                "name": "Saliou"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b0abd4293a0889637b2ef159",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/36FUiT9wG49Ago4pl8ihBP",
+            "tracks": [
+              {
+                "id": "2voFpQMO3hYfQQQZ8yr3eA",
+                "name": "NOT THE SAME",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2voFpQMO3hYfQQQZ8yr3eA"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148645504
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2zmfWHGcd8GF0FXibySEAf",
+          "name": "Tell em",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5wyWp867LWGjFmYZXVSFnZ",
+              "name": "MERO"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273fddf032193b339d9aefc9488",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2zmfWHGcd8GF0FXibySEAf",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2zmfWHGcd8GF0FXibySEAf",
+            "name": "Tell em",
+            "release_date": "2024-09-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5wyWp867LWGjFmYZXVSFnZ",
+                "name": "MERO"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273fddf032193b339d9aefc9488",
+            "label": "URBAN",
+            "spotify_url": "https://open.spotify.com/album/2zmfWHGcd8GF0FXibySEAf",
+            "tracks": [
+              {
+                "id": "2FLzhASV6OpdB0vSYMEeRO",
+                "name": "Tell em",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2FLzhASV6OpdB0vSYMEeRO"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4vXEBuqnBeqFJsun45BJko",
+          "name": "Wer bist du",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-08-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+              "name": "Pajel"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e4bb7a4947bf1daa599aba04",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4vXEBuqnBeqFJsun45BJko",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4vXEBuqnBeqFJsun45BJko",
+            "name": "Wer bist du",
+            "release_date": "2024-08-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                "name": "Pajel"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e4bb7a4947bf1daa599aba04",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/4vXEBuqnBeqFJsun45BJko",
+            "tracks": [
+              {
+                "id": "5osjTbhABExBCvbIjSIsvJ",
+                "name": "Wer bist du",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5osjTbhABExBCvbIjSIsvJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561405028
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7Im5t87EZ1Ur20bYOwasXQ",
+          "name": "Brick by Brick",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-06-14",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273131d91c9bba87d38eebb56dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7Im5t87EZ1Ur20bYOwasXQ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7Im5t87EZ1Ur20bYOwasXQ",
+            "name": "Brick by Brick",
+            "release_date": "2024-06-14",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273131d91c9bba87d38eebb56dd",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/7Im5t87EZ1Ur20bYOwasXQ",
+            "tracks": [
+              {
+                "id": "3XAdhRaQqRaJHT8dF6H4Au",
+                "name": "Brick by Brick",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3XAdhRaQqRaJHT8dF6H4Au"
+              },
+              {
+                "id": "1Lz0IyHzoqFfqnUizL76c1",
+                "name": "Pretty",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Lz0IyHzoqFfqnUizL76c1"
+              },
+              {
+                "id": "4QwmVT5fdW82UdVp1lW61y",
+                "name": "Madness & Badness",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  },
+                  {
+                    "id": "2y1VzMKAa5nmfXKtJL9jnj",
+                    "name": "Murda"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4QwmVT5fdW82UdVp1lW61y"
+              },
+              {
+                "id": "4YwhlrZVIY943EvQVM3Ywl",
+                "name": "N.S.Y.A Freestyle",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4YwhlrZVIY943EvQVM3Ywl"
+              },
+              {
+                "id": "05cRWjYE3ZAwNzPml1JZ7Q",
+                "name": "DUMM",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/05cRWjYE3ZAwNzPml1JZ7Q"
+              },
+              {
+                "id": "3ZCLZY1UmhMffGS14o5TgP",
+                "name": "Crazy",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ZCLZY1UmhMffGS14o5TgP"
+              },
+              {
+                "id": "73U8J48fDrwVyn4pwv3GmR",
+                "name": "On da $hit",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/73U8J48fDrwVyn4pwv3GmR"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3Sq66VBlsJ4t3UMcXY0svK",
+          "name": "Madness & Badness",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "5wyWp867LWGjFmYZXVSFnZ",
+              "name": "MERO"
+            },
+            {
+              "id": "2y1VzMKAa5nmfXKtJL9jnj",
+              "name": "Murda"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273630f3a335e9b6b93ab76631b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3Sq66VBlsJ4t3UMcXY0svK",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3Sq66VBlsJ4t3UMcXY0svK",
+            "name": "Madness & Badness",
+            "release_date": "2024-05-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "5wyWp867LWGjFmYZXVSFnZ",
+                "name": "MERO"
+              },
+              {
+                "id": "2y1VzMKAa5nmfXKtJL9jnj",
+                "name": "Murda"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273630f3a335e9b6b93ab76631b",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/3Sq66VBlsJ4t3UMcXY0svK",
+            "tracks": [
+              {
+                "id": "0JK2n9ZfIqI4Wb1sctG7po",
+                "name": "Madness & Badness",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  },
+                  {
+                    "id": "2y1VzMKAa5nmfXKtJL9jnj",
+                    "name": "Murda"
+                  },
+                  {
+                    "id": "6aCnsDwUUiBSNDdsmtuSRb",
+                    "name": "danielslump"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0JK2n9ZfIqI4Wb1sctG7po"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1F18o4B0PtVWKivM3r93OI",
+          "name": "DUMM",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-03-08",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273641dce9f56d99cc8a9aa6333",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1F18o4B0PtVWKivM3r93OI",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1F18o4B0PtVWKivM3r93OI",
+            "name": "DUMM",
+            "release_date": "2024-03-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273641dce9f56d99cc8a9aa6333",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/1F18o4B0PtVWKivM3r93OI",
+            "tracks": [
+              {
+                "id": "4ce3idV6AZL81GBwv8487G",
+                "name": "DUMM",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ce3idV6AZL81GBwv8487G"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6SJfGaFZCIJ0pkRag1ws7x",
+          "name": "On da $hit",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-12-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c32f95b39731b3b068ee49a3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6SJfGaFZCIJ0pkRag1ws7x",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6SJfGaFZCIJ0pkRag1ws7x",
+            "name": "On da $hit",
+            "release_date": "2023-12-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c32f95b39731b3b068ee49a3",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/6SJfGaFZCIJ0pkRag1ws7x",
+            "tracks": [
+              {
+                "id": "3rwu68vhqSrxgxs5yrGR78",
+                "name": "On da $hit",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3rwu68vhqSrxgxs5yrGR78"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798062349018
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6t5Rt9U4eaTUzO5vJ6ewlB",
+          "name": "I don´t care",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-10-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731fe0ce3cb8f8a57ee47a11b9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6t5Rt9U4eaTUzO5vJ6ewlB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6t5Rt9U4eaTUzO5vJ6ewlB",
+            "name": "I don´t care",
+            "release_date": "2023-10-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731fe0ce3cb8f8a57ee47a11b9",
+            "label": "Marlo",
+            "spotify_url": "https://open.spotify.com/album/6t5Rt9U4eaTUzO5vJ6ewlB",
+            "tracks": [
+              {
+                "id": "42CWrroqFoS333AWcNU3zx",
+                "name": "I don´t care",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/42CWrroqFoS333AWcNU3zx"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "733TX6DRqF4JMZaF1CjN2G",
+          "name": "Favorites",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "5wyWp867LWGjFmYZXVSFnZ",
+              "name": "MERO"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27374ad00af999babb128858763",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/733TX6DRqF4JMZaF1CjN2G",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "733TX6DRqF4JMZaF1CjN2G",
+            "name": "Favorites",
+            "release_date": "2023-05-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "5wyWp867LWGjFmYZXVSFnZ",
+                "name": "MERO"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27374ad00af999babb128858763",
+            "label": "Pentagon Records Plus",
+            "spotify_url": "https://open.spotify.com/album/733TX6DRqF4JMZaF1CjN2G",
+            "tracks": [
+              {
+                "id": "4pnVqiT1AEoXh8Cvk4D6DO",
+                "name": "Favorites",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pnVqiT1AEoXh8Cvk4D6DO"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1xmDeSQRwSkR8qxWN8OCn4",
+          "name": "CHAMPS-ÉLYSÉES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-04-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273711861882cce1b50bfaea154",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1xmDeSQRwSkR8qxWN8OCn4",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1xmDeSQRwSkR8qxWN8OCn4",
+            "name": "CHAMPS-ÉLYSÉES",
+            "release_date": "2021-04-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273711861882cce1b50bfaea154",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/1xmDeSQRwSkR8qxWN8OCn4",
+            "tracks": [
+              {
+                "id": "08dm4fnemHaLRybBblJuxo",
+                "name": "CHAMPS-ÉLYSÉES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/08dm4fnemHaLRybBblJuxo"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "53McMQYcBHPvSWn3BHPfSe",
+          "name": "MARLO",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-03-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b15085f0be35b611054381ad",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/53McMQYcBHPvSWn3BHPfSe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "53McMQYcBHPvSWn3BHPfSe",
+            "name": "MARLO",
+            "release_date": "2021-03-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b15085f0be35b611054381ad",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/53McMQYcBHPvSWn3BHPfSe",
+            "tracks": [
+              {
+                "id": "5MTQFFOdoxhulO6vsaYzZF",
+                "name": "MARLO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5MTQFFOdoxhulO6vsaYzZF"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5Gs7We2o89eMpcZkMWmNNV",
+          "name": "MI AMOR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-02-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a43fd8eb148720cb631bae56",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5Gs7We2o89eMpcZkMWmNNV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5Gs7We2o89eMpcZkMWmNNV",
+            "name": "MI AMOR",
+            "release_date": "2021-02-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a43fd8eb148720cb631bae56",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/5Gs7We2o89eMpcZkMWmNNV",
+            "tracks": [
+              {
+                "id": "4wEhKwbIrD8HsqohdendaZ",
+                "name": "MI AMOR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4wEhKwbIrD8HsqohdendaZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1CX1hAmhfPZfjJPkwwvnVC",
+          "name": "WAS LOS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2021-01-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bcbfed4456501a5384fabcfe",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1CX1hAmhfPZfjJPkwwvnVC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1CX1hAmhfPZfjJPkwwvnVC",
+            "name": "WAS LOS",
+            "release_date": "2021-01-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bcbfed4456501a5384fabcfe",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/1CX1hAmhfPZfjJPkwwvnVC",
+            "tracks": [
+              {
+                "id": "1B0aJjk1TrJdv6CkWYbz8M",
+                "name": "WAS LOS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1B0aJjk1TrJdv6CkWYbz8M"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6hCdMO6DS7iQLi9UhF6BLd",
+          "name": "ADIOS",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 8,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736ffae0528a97b4d4b938e261",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6hCdMO6DS7iQLi9UhF6BLd",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6hCdMO6DS7iQLi9UhF6BLd",
+            "name": "ADIOS",
+            "release_date": "2020-12-18",
+            "total_tracks": 8,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736ffae0528a97b4d4b938e261",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/6hCdMO6DS7iQLi9UhF6BLd",
+            "tracks": [
+              {
+                "id": "2GMAjtRDXEKbcI6L1NgSub",
+                "name": "ADIOS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2GMAjtRDXEKbcI6L1NgSub"
+              },
+              {
+                "id": "2oBBpAEpfOiP7gekgWmq6S",
+                "name": "SAG MIR WER",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2oBBpAEpfOiP7gekgWmq6S"
+              },
+              {
+                "id": "6vbZKSmCyy6mIY1pCavlcX",
+                "name": "CUANDO Y DONDE",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "3YSOixszL7RHlcxzsn1Qlx",
+                    "name": "Ombre"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6vbZKSmCyy6mIY1pCavlcX"
+              },
+              {
+                "id": "3koD2izy9E9qo4cQqGS9z4",
+                "name": "QUE QUE",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3koD2izy9E9qo4cQqGS9z4"
+              },
+              {
+                "id": "0pjUW1JAIoF7Ch6ZvA1sYA",
+                "name": "COHIBA",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0pjUW1JAIoF7Ch6ZvA1sYA"
+              },
+              {
+                "id": "4ysPkE4uZLS6ZzLbsIXUqg",
+                "name": "BANDOLERO",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ysPkE4uZLS6ZzLbsIXUqg"
+              },
+              {
+                "id": "5Dl5lBVpJLWva2hU32erTg",
+                "name": "NONO",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Dl5lBVpJLWva2hU32erTg"
+              },
+              {
+                "id": "0izBkEyh7jKo5KQr1XaPBG",
+                "name": "GRACIAS POR TODO",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0izBkEyh7jKo5KQr1XaPBG"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1Z4apLdEBX8WHRGGoff5fk",
+          "name": "ADIOS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-11-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273865037564a0507d1ce217c60",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1Z4apLdEBX8WHRGGoff5fk",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1Z4apLdEBX8WHRGGoff5fk",
+            "name": "ADIOS",
+            "release_date": "2020-11-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273865037564a0507d1ce217c60",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/1Z4apLdEBX8WHRGGoff5fk",
+            "tracks": [
+              {
+                "id": "1sgnyJOAaxwcZVls3vOlgL",
+                "name": "ADIOS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1sgnyJOAaxwcZVls3vOlgL"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "51Ah9ZYg9h1FLPWRn05S1b",
+          "name": "65 HALLOWEEN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-10-29",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273867514d2a3e560df022aef11",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/51Ah9ZYg9h1FLPWRn05S1b",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "51Ah9ZYg9h1FLPWRn05S1b",
+            "name": "65 HALLOWEEN",
+            "release_date": "2020-10-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273867514d2a3e560df022aef11",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/51Ah9ZYg9h1FLPWRn05S1b",
+            "tracks": [
+              {
+                "id": "7q8nHTpCRcaqhPLLxPycU4",
+                "name": "65 HALLOWEEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7q8nHTpCRcaqhPLLxPycU4"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4tbwImPvvKMGz90aHyORzQ",
+          "name": "Perdoname Mama",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-25",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273946df1848724f7bd6d755959",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4tbwImPvvKMGz90aHyORzQ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4tbwImPvvKMGz90aHyORzQ",
+            "name": "Perdoname Mama",
+            "release_date": "2020-09-25",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273946df1848724f7bd6d755959",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/4tbwImPvvKMGz90aHyORzQ",
+            "tracks": [
+              {
+                "id": "01P2lHCAxjSogZTW5Ta102",
+                "name": "PERDONAME MAMA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01P2lHCAxjSogZTW5Ta102"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "43xUvEVFXcQgupfJigyB8i",
+          "name": "MARLITOS WAY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-09-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f8ce7d352d590b69ecbda55d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/43xUvEVFXcQgupfJigyB8i",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "43xUvEVFXcQgupfJigyB8i",
+            "name": "MARLITOS WAY",
+            "release_date": "2020-09-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f8ce7d352d590b69ecbda55d",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/43xUvEVFXcQgupfJigyB8i",
+            "tracks": [
+              {
+                "id": "5g9zuyzBkf1K8GvXO9aLOm",
+                "name": "MARLITOS WAY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5g9zuyzBkf1K8GvXO9aLOm"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "48tA6kZcfbr4eH3YysqpFr",
+          "name": "AUF EX",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-07-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27327504f427615ddc08bde3826",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/48tA6kZcfbr4eH3YysqpFr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "48tA6kZcfbr4eH3YysqpFr",
+            "name": "AUF EX",
+            "release_date": "2020-07-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27327504f427615ddc08bde3826",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/48tA6kZcfbr4eH3YysqpFr",
+            "tracks": [
+              {
+                "id": "1Zjnkd2SkW0JGYD3gZzMY5",
+                "name": "AUF EX",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Zjnkd2SkW0JGYD3gZzMY5"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2jsKuNBM7r6v4UchS4K4Io",
+          "name": "ABGESICHERT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-06-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c1db14e14a0f33b30e23434d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2jsKuNBM7r6v4UchS4K4Io",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2jsKuNBM7r6v4UchS4K4Io",
+            "name": "ABGESICHERT",
+            "release_date": "2020-06-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c1db14e14a0f33b30e23434d",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/2jsKuNBM7r6v4UchS4K4Io",
+            "tracks": [
+              {
+                "id": "1MWcB8QONhyD3GRepLgc7U",
+                "name": "ABGESICHERT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1MWcB8QONhyD3GRepLgc7U"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "33BeUe4G9CqiSlmO8sQJMs",
+          "name": "Kein Wort",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-04-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b908940f0e7585bc30b1c1b2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/33BeUe4G9CqiSlmO8sQJMs",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "33BeUe4G9CqiSlmO8sQJMs",
+            "name": "Kein Wort",
+            "release_date": "2020-04-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b908940f0e7585bc30b1c1b2",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/33BeUe4G9CqiSlmO8sQJMs",
+            "tracks": [
+              {
+                "id": "1bShxCDzjubb3Op84aKlrn",
+                "name": "KEIN WORT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1bShxCDzjubb3Op84aKlrn"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6v58Alt4bXthwB3UeNEYXW",
+          "name": "Richard Mille",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-04-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "7btarWoKEG5z3ndq0g4XFQ",
+              "name": "Teflon030"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730950ff0120a0e93cb23f5b35",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6v58Alt4bXthwB3UeNEYXW",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6v58Alt4bXthwB3UeNEYXW",
+            "name": "Richard Mille",
+            "release_date": "2020-04-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "7btarWoKEG5z3ndq0g4XFQ",
+                "name": "Teflon030"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730950ff0120a0e93cb23f5b35",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/6v58Alt4bXthwB3UeNEYXW",
+            "tracks": [
+              {
+                "id": "7pxna5epc7SJgUgUeZOyWZ",
+                "name": "RICHARD MILLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "7btarWoKEG5z3ndq0g4XFQ",
+                    "name": "Teflon030"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7pxna5epc7SJgUgUeZOyWZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3AoJuvhatlt57UkHlyCsIj",
+          "name": "Hennessy",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739acfbbd94c949d49538883db",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3AoJuvhatlt57UkHlyCsIj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3AoJuvhatlt57UkHlyCsIj",
+            "name": "Hennessy",
+            "release_date": "2020-03-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739acfbbd94c949d49538883db",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/3AoJuvhatlt57UkHlyCsIj",
+            "tracks": [
+              {
+                "id": "2vu2ARmYJX7GCTVIdM9vdL",
+                "name": "HENNESSY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2vu2ARmYJX7GCTVIdM9vdL"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0WJfqDD6l0dmcfOWu8GH8B",
+          "name": "DÄMONEN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-05",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735335c90a6923f42928273de2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0WJfqDD6l0dmcfOWu8GH8B",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0WJfqDD6l0dmcfOWu8GH8B",
+            "name": "DÄMONEN",
+            "release_date": "2020-03-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735335c90a6923f42928273de2",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/0WJfqDD6l0dmcfOWu8GH8B",
+            "tracks": [
+              {
+                "id": "6bwH5BpEmrl3Wxlt0Ricv4",
+                "name": "DÄMONEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bwH5BpEmrl3Wxlt0Ricv4"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3nBfiGZZB4nmGjm0jEUHbr",
+          "name": "DESERT EAGLE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-02-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7u0cYeefrzVUt6CfDQCpT0",
+              "name": "Kilomatik"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732d214a4cc9d123ea6cda7239",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3nBfiGZZB4nmGjm0jEUHbr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3nBfiGZZB4nmGjm0jEUHbr",
+            "name": "DESERT EAGLE",
+            "release_date": "2020-02-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7u0cYeefrzVUt6CfDQCpT0",
+                "name": "Kilomatik"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732d214a4cc9d123ea6cda7239",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/3nBfiGZZB4nmGjm0jEUHbr",
+            "tracks": [
+              {
+                "id": "00ybJd96sibvSszSLVJCcL",
+                "name": "DESERT EAGLE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7u0cYeefrzVUt6CfDQCpT0",
+                    "name": "Kilomatik"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/00ybJd96sibvSszSLVJCcL"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7woDHfFJoquKzzePsen0tK",
+          "name": "VOLLGAS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-01-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7u0cYeefrzVUt6CfDQCpT0",
+              "name": "Kilomatik"
+            },
+            {
+              "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+              "name": "Ramo"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27361d68f443073db25dd8a8a69",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7woDHfFJoquKzzePsen0tK",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7woDHfFJoquKzzePsen0tK",
+            "name": "VOLLGAS",
+            "release_date": "2020-01-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7u0cYeefrzVUt6CfDQCpT0",
+                "name": "Kilomatik"
+              },
+              {
+                "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                "name": "Ramo"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27361d68f443073db25dd8a8a69",
+            "label": "Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/7woDHfFJoquKzzePsen0tK",
+            "tracks": [
+              {
+                "id": "3JuwejqjGDFLTq3K7fSnIp",
+                "name": "VOLLGAS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7u0cYeefrzVUt6CfDQCpT0",
+                    "name": "Kilomatik"
+                  },
+                  {
+                    "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                    "name": "Ramo"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3JuwejqjGDFLTq3K7fSnIp"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0ts1eWQeY1tEng1c77pckv",
+          "name": "KOMM MIT MIR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-12-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "7IENU7K9Qq8bd9U4pc5rbt",
+              "name": "Casar"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27377830fc4dfd469772c1e477e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0ts1eWQeY1tEng1c77pckv",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0ts1eWQeY1tEng1c77pckv",
+            "name": "KOMM MIT MIR",
+            "release_date": "2019-12-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "7IENU7K9Qq8bd9U4pc5rbt",
+                "name": "Casar"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27377830fc4dfd469772c1e477e",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/0ts1eWQeY1tEng1c77pckv",
+            "tracks": [
+              {
+                "id": "70GOCQpHb4la2vqIwuVPKU",
+                "name": "KOMM MIT MIR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "7IENU7K9Qq8bd9U4pc5rbt",
+                    "name": "Casar"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/70GOCQpHb4la2vqIwuVPKU"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5MJrkxbRn9s6KYLULF2DaZ",
+          "name": "MASSARI",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-11-01",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+              "name": "Ramo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f56601a411b42ecdb32ac438",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5MJrkxbRn9s6KYLULF2DaZ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5MJrkxbRn9s6KYLULF2DaZ",
+            "name": "MASSARI",
+            "release_date": "2019-11-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                "name": "Ramo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f56601a411b42ecdb32ac438",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/5MJrkxbRn9s6KYLULF2DaZ",
+            "tracks": [
+              {
+                "id": "0VrZqQ3Ag6rG0iVH7U29Ao",
+                "name": "MASSARI",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                    "name": "Ramo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0VrZqQ3Ag6rG0iVH7U29Ao"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Bsd4EwQICeT3T0Ii70BP2",
+          "name": "MERCEDES",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-10-11",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d067011bf910f235427bd71d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Bsd4EwQICeT3T0Ii70BP2",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Bsd4EwQICeT3T0Ii70BP2",
+            "name": "MERCEDES",
+            "release_date": "2019-10-11",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d067011bf910f235427bd71d",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/6Bsd4EwQICeT3T0Ii70BP2",
+            "tracks": [
+              {
+                "id": "0K0b0qInbCHI94ny1gwrVr",
+                "name": "MERCEDES",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0K0b0qInbCHI94ny1gwrVr"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3E7aJTNhoxT8zyDGkx6z0G",
+          "name": "NIKE",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-09-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736e4bf8a686445d01ec16cfa1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3E7aJTNhoxT8zyDGkx6z0G",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3E7aJTNhoxT8zyDGkx6z0G",
+            "name": "NIKE",
+            "release_date": "2019-09-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736e4bf8a686445d01ec16cfa1",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/3E7aJTNhoxT8zyDGkx6z0G",
+            "tracks": [
+              {
+                "id": "2zzHxycRGijO2AW67lcwbR",
+                "name": "NIKE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2zzHxycRGijO2AW67lcwbR"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3JehDoUYeWUW8PjgOOTF2F",
+          "name": "GROSSSTADTBANDITEN",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-08-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27309a866c194c38c78416774db",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3JehDoUYeWUW8PjgOOTF2F",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3JehDoUYeWUW8PjgOOTF2F",
+            "name": "GROSSSTADTBANDITEN",
+            "release_date": "2019-08-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27309a866c194c38c78416774db",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/3JehDoUYeWUW8PjgOOTF2F",
+            "tracks": [
+              {
+                "id": "3mQjiO6Bg3sDyzrdmIqJag",
+                "name": "GROSSSTADTBANDITEN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3mQjiO6Bg3sDyzrdmIqJag"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6IaopNLlhUYWlZGHKHjcGS",
+          "name": "TONY MONTANA",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-08-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27356b571e171bae870cfd6af46",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6IaopNLlhUYWlZGHKHjcGS",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6IaopNLlhUYWlZGHKHjcGS",
+            "name": "TONY MONTANA",
+            "release_date": "2019-08-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27356b571e171bae870cfd6af46",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/6IaopNLlhUYWlZGHKHjcGS",
+            "tracks": [
+              {
+                "id": "5IQfbxFqD3pm7tSABnuXL2",
+                "name": "TONY MONTANA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5IQfbxFqD3pm7tSABnuXL2"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2nzYO9ZIEOBpKXIccS4UuC",
+          "name": "INTERNATIONAL",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-08-09",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            },
+            {
+              "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+              "name": "Ramo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27389ab4a3f4484872aacbb8a38",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2nzYO9ZIEOBpKXIccS4UuC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2nzYO9ZIEOBpKXIccS4UuC",
+            "name": "INTERNATIONAL",
+            "release_date": "2019-08-09",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              },
+              {
+                "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                "name": "Ramo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27389ab4a3f4484872aacbb8a38",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/2nzYO9ZIEOBpKXIccS4UuC",
+            "tracks": [
+              {
+                "id": "7gfQeEEQuBtvCqK156r3N2",
+                "name": "INTERNATIONAL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                    "name": "Ramo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7gfQeEEQuBtvCqK156r3N2"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4RymKFTtGdtI6NbeX6BGJj",
+          "name": "BADBOY",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-07-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+              "name": "Ramo"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2737d04c08284d8886947c04222",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4RymKFTtGdtI6NbeX6BGJj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4RymKFTtGdtI6NbeX6BGJj",
+            "name": "BADBOY",
+            "release_date": "2019-07-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                "name": "Ramo"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737d04c08284d8886947c04222",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/4RymKFTtGdtI6NbeX6BGJj",
+            "tracks": [
+              {
+                "id": "4pm9Eq9upB6RzL12UCbzcA",
+                "name": "BADBOY",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                    "name": "Ramo"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4pm9Eq9upB6RzL12UCbzcA"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "37k8ozTlmluYkrKeaDVpdl",
+          "name": "Mamacita",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-07-12",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2730e2e720519e93104720307ef",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/37k8ozTlmluYkrKeaDVpdl",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "37k8ozTlmluYkrKeaDVpdl",
+            "name": "Mamacita",
+            "release_date": "2019-07-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2730e2e720519e93104720307ef",
+            "label": "Al Massiva",
+            "spotify_url": "https://open.spotify.com/album/37k8ozTlmluYkrKeaDVpdl",
+            "tracks": [
+              {
+                "id": "0gKM8CsxehLsIezIo9HsT4",
+                "name": "Mamacita",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0gKM8CsxehLsIezIo9HsT4"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Lxn78uTd0t9t0GmR1yaSw",
+          "name": "HOCH",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273617cd54e7cbade70f7f8aa1b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Lxn78uTd0t9t0GmR1yaSw",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Lxn78uTd0t9t0GmR1yaSw",
+            "name": "HOCH",
+            "release_date": "2019-06-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273617cd54e7cbade70f7f8aa1b",
+            "label": "Al Massiva",
+            "spotify_url": "https://open.spotify.com/album/6Lxn78uTd0t9t0GmR1yaSw",
+            "tracks": [
+              {
+                "id": "0aRQeAr6Y5a17C68eipKSG",
+                "name": "HOCH",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0aRQeAr6Y5a17C68eipKSG"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2nGvZD5I6KOmqfRqwj4pIr",
+          "name": "NIE MEHR",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273dff2c62f33c3fa9b2f21fb4c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2nGvZD5I6KOmqfRqwj4pIr",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2nGvZD5I6KOmqfRqwj4pIr",
+            "name": "NIE MEHR",
+            "release_date": "2019-06-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dff2c62f33c3fa9b2f21fb4c",
+            "label": "Al Massiva",
+            "spotify_url": "https://open.spotify.com/album/2nGvZD5I6KOmqfRqwj4pIr",
+            "tracks": [
+              {
+                "id": "5IkogRocdG001fXkZEG4Q3",
+                "name": "NIE MEHR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  },
+                  {
+                    "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                    "name": "Ramo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5IkogRocdG001fXkZEG4Q3"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5UleTtZ4WPKaYsZ1KX8Ncs",
+          "name": "Der Moment",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-06-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+              "name": "Ramo"
+            },
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739aeae8fd4319434bbc4347c2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5UleTtZ4WPKaYsZ1KX8Ncs",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5UleTtZ4WPKaYsZ1KX8Ncs",
+            "name": "Der Moment",
+            "release_date": "2019-06-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                "name": "Ramo"
+              },
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739aeae8fd4319434bbc4347c2",
+            "label": "Epic/Qualität'er Music",
+            "spotify_url": "https://open.spotify.com/album/5UleTtZ4WPKaYsZ1KX8Ncs",
+            "tracks": [
+              {
+                "id": "6cOUX7i4POfTiRVP0cKVJo",
+                "name": "Der Moment",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3eSn9mqkLzdmxzHJ9KDPmC",
+                    "name": "Ramo"
+                  },
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6cOUX7i4POfTiRVP0cKVJo"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3vDeKOoPP74pNrINQpleFj",
+          "name": "Carlo Colucci",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-05-31",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6ioU7VVUMpOhlsD1b9A4xP",
+              "name": "Marlo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e70e737760c8d5523dad09a7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3vDeKOoPP74pNrINQpleFj",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3vDeKOoPP74pNrINQpleFj",
+            "name": "Carlo Colucci",
+            "release_date": "2019-05-31",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                "name": "Marlo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e70e737760c8d5523dad09a7",
+            "label": "Al Massiva",
+            "spotify_url": "https://open.spotify.com/album/3vDeKOoPP74pNrINQpleFj",
+            "tracks": [
+              {
+                "id": "57bhVGZa6Fcn7ogTahQeJZ",
+                "name": "Carlo Colucci",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6ioU7VVUMpOhlsD1b9A4xP",
+                    "name": "Marlo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57bhVGZa6Fcn7ogTahQeJZ"
+              }
+            ]
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Marlo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "6ioU7VVUMpOhlsD1b9A4xP",
+        "name": "Marlo",
+        "spotify_url": "https://open.spotify.com/artist/6ioU7VVUMpOhlsD1b9A4xP",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebba1d79712250100577cb9b24",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 6,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-01T19:14:01.170Z"
     },
     {
       "name": "Idolinjo",
@@ -118881,7 +122909,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T19:11:35.286Z",
+  "updatedAt": "2027-01-01T19:14:01.170Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
