@@ -110,7 +110,7 @@ require("const artistBios=Object.fromEntries(Object.entries(ARTIST_BIOS" in html
 require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr-typing" in motion, "AI response loading state is missing")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
-require('CACHE_NAME = "rap-radar-shell-v89"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v90"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
@@ -533,8 +533,8 @@ require('rrMpCaptureName()' in html and 'rrMpCreate").onclick=rrMpCreate' in htm
         "multiplayer room creation must capture the fresh player name directly from the setup screen")
 require('id="rrMpContinue"' not in html and 'id="rrMpLobby"' not in html,
         "multiplayer setup must not require a separate intermediate swipe/continue screen")
-require('grid-template-columns:1fr!important;grid-auto-rows:minmax(34px,1fr)!important' in motion,
-        "all avatar choices must be visible in a fixed vertical, non-carousel list")
+require('grid-template-columns:repeat(2,minmax(0,56px))!important;grid-template-rows:repeat(5,56px)!important' in motion,
+        "avatar choices must use a fixed two-column, five-row illustrated grid")
 require('rr-mp-avatar-art' in html and 'Profilbild auswählen' in html and 'grid-template-columns:repeat(2,minmax(0,56px))' in motion,
         "avatar choices must use the clean RAP RADAR monogram set, not childish music glyphs")
 require('rr-mp-code-card' in html and 'z-index:30!important' in motion and 'visibility:visible!important' in motion,
@@ -548,8 +548,8 @@ require('.rr-mp-panel #rrMpIntro[hidden]' in motion and '.rr-mp-panel #rrMpRoom[
         "hidden multiplayer screens must remain hidden despite explicit grid/flex display")
 require('.rr-mp-panel #rrMpIntro:not([hidden]){display:grid!important' in motion and '.rr-mp-panel #rrMpRoom:not([hidden]){display:flex!important' in motion,
         "only the active multiplayer screen may be displayed")
-require('grid-template-columns:minmax(0,1fr)!important;grid-template-rows:repeat(10' in motion,
-        "avatar picker must use a single fixed vertical column with ten visible choices")
+require('grid-template-rows:repeat(5,56px)!important' in motion,
+        "avatar picker must keep five fixed rows without a carousel")
 require('autocomplete="off"' in html,
         "multiplayer player name field must not prompt browser-saved nicknames")
 
