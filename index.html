@@ -3112,10 +3112,12 @@ function rrMpRenderAvatarPicker(){const picker=$("rrMpAvatarPicker");if(!picker)
 async function rrMpSetArtists(names){if(rrMp.artistBusy||rrMp.room?.hostPlayerId!==rrMp.playerId)return;rrMp.artistBusy=true;try{const data=await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-artists",playerId:rrMp.playerId,artists:names});rrMp.room=data.room;rrMpRender();}catch(e){rrMpStatus("rrMpRoomStatus",e.message||"Künstlerauswahl konnte nicht gespeichert werden.");}finally{rrMp.artistBusy=false;}}
 function rrMpRenderArtistSetup(room){
  const el=$("rrMpArtistSetup");if(!el)return;
+ const previousGrid=el.querySelector(".rr-mp-artist-grid"),savedScrollTop=previousGrid?previousGrid.scrollTop:0;
  const names=ARTISTS,selected=room.selectedArtists||[],host=room.hostPlayerId===rrMp.playerId,locked=room.status!=="waiting";
  const header='<div class="rr-mp-artist-head"><b>ARTIST-POOL</b><span>'+selected.length+' / 5 ausgewählt</span></div>';
  if(locked){el.innerHTML=header+'<div class="rr-mp-artist-selected">'+selected.map(name=>'<span>'+esc(name)+'</span>').join("")+'</div>';return;}
  el.innerHTML=header+'<p>'+(host?"Nur du als Admin kannst bis zu fünf Künstler festlegen.":"Der Admin legt den Künstler-Pool fest. Die Auswahl sehen alle Spieler.")+'</p><div class="rr-mp-artist-grid">'+names.map(name=>'<button type="button" class="rr-mp-artist-chip '+(selected.includes(name)?"selected":"")+'" data-artist="'+esc(name)+'" '+(!host||(!selected.includes(name)&&selected.length>=5)?"disabled":"")+'><span>'+(selected.includes(name)?"✓":"+")+'</span>'+esc(name)+'</button>').join("")+'</div>'+(!selected.length?'<small class="rr-mp-artist-note">Wähle mindestens einen Künstler, bevor du startest.</small>':'<small class="rr-mp-artist-note">Dieser Pool gilt für alle Spieler und beide Spielmodi.</small>');
+ const nextGrid=el.querySelector(".rr-mp-artist-grid");if(nextGrid&&savedScrollTop)nextGrid.scrollTop=savedScrollTop;
  el.querySelectorAll("[data-artist]").forEach(btn=>btn.onclick=()=>{const name=btn.dataset.artist,next=selected.includes(name)?selected.filter(x=>x!==name):[...selected,name];if(next.length<=5)rrMpSetArtists(next);});
 }
 function rrMpEnterRoom(){
