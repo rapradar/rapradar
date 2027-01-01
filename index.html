@@ -3098,7 +3098,7 @@ async function rrMpCreate(){
  finally{rrMp.busy=false;$("rrMpCreate").disabled=false;}
 }
 async function rrMpJoin(){
- if(rrMp.busy)return;const code=$("rrMpCode").value.replace(/\D/g,"");
+ if(rrMp.busy||!rrMpCaptureName())return;const code=$("rrMpCode").value.replace(/\D/g,"");
  if(!/^\d{6}$/.test(code)){rrMpStatus("rrMpLobbyStatus","Bitte gib einen sechsstelligen Code ein.");return;}
  rrMp.busy=true;$("rrMpJoin").disabled=true;rrMpStatus("rrMpLobbyStatus","Raum wird gesucht …");
  try{const data=await rrMpCall("/api/games/rooms/"+code,{action:"join",game:rrMp.game,name:rrMp.name,avatar:rrMp.avatar,playerId:rrMp.playerId});rrMp.code=code;rrMp.room=data.room;rrMpEnterRoom();}
