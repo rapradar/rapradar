@@ -140,6 +140,8 @@ for marker in (
     'rrMpTimerMarkup(round.deadlineAt)',
     'rrMpAvatarGlyph(p.avatar)',
     'rrMpAnimateScores()',
+    'rrMpFlushDraft()',
+    'p.symbol==="X"?"×":"○"',
 ):
     require(marker in html, "missing multiplayer frontend invariant: " + marker)
 
