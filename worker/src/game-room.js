@@ -18,6 +18,7 @@ export class GameRoom {
     if(!room) return null;
     const copy=structuredClone(room);
     if(copy.currentQuestion) delete copy.currentQuestion.correctIndex;
+    if(copy.currentRound && !copy.roundResult) delete copy.currentRound.streams;
     return copy;
   }
   async fetch(request) {
@@ -60,6 +61,11 @@ export class GameRoom {
         if(!room) return {response:json({error:"Diesen Raum gibt es nicht mehr."},404)};
         const player=room.players.find(p=>p.id===playerId);
         if(!player) return {response:json({error:"Du bist nicht Mitglied dieses Raums."},403)};
+        if(action==="reset-ttt") {
+          if(room.game!=="ttt"||room.players.length!==2) return {response:json({error:"Diese Partie kann gerade nicht neu gestartet werden."},409)};
+          const next={...room,status:"playing",board:Array(9).fill(null),turnPlayerId:room.players[0].id,winner:null,currentQuestion:null,currentRound:null,guesses:{},roundResult:null,lastMove:null};
+          return {room:next,response:json({room:this.publicRoom(next)})};
+        }
         if(action==="set-question") {
           if(room.game!=="ttt"||room.status!=="playing"||room.turnPlayerId!==playerId||room.currentQuestion) return {response:json({error:"Gerade kann keine neue Frage gestartet werden."},409)};
           const q=body.question;
