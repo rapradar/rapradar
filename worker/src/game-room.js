@@ -4,7 +4,7 @@ const cleanName = value => String(value || "").trim().replace(/[<>]/g, "").slice
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
 const json = (data, status=200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
-const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - distance / Math.max(1, actual * 0.0001)) * 1000) / 1000));
+const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - distance / Math.max(1, actual * 0.001)) * 1000) / 1000));
 export class GameRoom {
   constructor(state, env) { this.state=state; this.env=env; }
   async read() {
