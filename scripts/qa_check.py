@@ -453,3 +453,26 @@ require('#home #mainSearchBox:focus-within{' in motion and 'border-bottom:2px so
 require('<h2>Letzte Releases</h2>' in html and 'ohne zeitliche Begrenzung' in html,
         "recent releases section must be named Letzte Releases and not be limited to seven days")
 require('rap-radar-shell-v81' in sw, "latest AI layout and releases label must invalidate service-worker cache")
+
+
+# Multiplayer room flow: persistent two-player rooms and server-validated game turns.
+game_room = Path("worker/src/game-room.js").read_text(encoding="utf-8")
+require('class GameRoom' in game_room and 'storage.transaction' in game_room,
+        "multiplayer rooms must use serialized Durable Object storage")
+require('action==="join"' in game_room and 'action==="answer"' in game_room and 'action==="guess"' in game_room,
+        "both multiplayer games must support room joining and real player actions")
+require('correctIndex' in game_room and 'roundResult' in game_room and 'winner' in game_room,
+        "multiplayer server must validate rap quiz answers and score stream guesses")
+require('name = "GAME_ROOMS"' in wrangler and 'new_sqlite_classes = ["GameRoom"]' in wrangler,
+        "Cloudflare Durable Object binding and SQLite migration must be configured")
+require('url.pathname === "/api/games/rooms"' in worker and '/api/games/rooms/' in worker and 'env.GAME_ROOMS' in worker,
+        "Worker must expose the shared multiplayer room API")
+require('id="multiplayerGamePanel"' in html and 'id="rrMpName"' in html and 'id="rrMpCode"' in html,
+        "multiplayer games must collect a player name and six-digit room code")
+require('id="openRapTicTacToe"' in html and 'id="openStreamDuel"' in html and 'setInterval(rrMpPoll,1400)' in html,
+        "both multiplayer tiles must open playable games with live room polling")
+require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'rrMpSubmitGuess' in html,
+        "Tic Tac Toe questions and Stream Duel songs must use the published catalogue")
+require('.rr-mp-board' in motion and '.rr-mp-room-top' in motion and '.rr-mp-options' in motion,
+        "multiplayer rooms must have rounded, high-contrast responsive styling")
+require('rap-radar-shell-v82' in sw, "multiplayer frontend must invalidate the cached app shell")
