@@ -1,74 +1,104 @@
-const BASE="https://rap-radar-api.laurinbaldauf4.workers.dev";
-const playerA="qa_"+crypto.randomUUID().replace(/-/g,"")+"_a";
-const playerB="qa_"+crypto.randomUUID().replace(/-/g,"")+"_b";
-const playerC="qa_"+crypto.randomUUID().replace(/-/g,"")+"_c";
-const playerD="qa_"+crypto.randomUUID().replace(/-/g,"")+"_d";
-async function request(path,body,playerId){
-  const response=await fetch(BASE+path,{method:body?"POST":"GET",headers:body?{"Content-Type":"application/json"}:{},body:body?JSON.stringify({...body,playerId}):undefined});
-  const data=await response.json().catch(()=>({}));
-  if(!response.ok)throw new Error(path+" returned "+response.status+": "+(data.error||"no detail"));
-  return data;
+import assert from "node:assert/strict";
+import { GameRoom } from "../worker/src/game-room.js";
+
+let now=Date.now();
+const realNow=Date.now;
+Date.now=()=>now;
+const trackId="0123456789012345678901";
+const artistId="1234567890123456789012";
+const kvData={
+  ["artist:"+artistId]:{
+    updated:"01.01.2027",
+    songs:[
+      {url:"https://kworb.net/spotify/track/"+trackId+".html",streams:68000000},
+      {url:"https://kworb.net/spotify/track/1123456789012345678901.html",streams:1200000}
+    ]
+  }
+};
+class Storage {
+  constructor(){this.value=null;this.storage={get:async()=>this.value,put:async(k,v)=>{this.value=v;},delete:async()=>{this.value=null;},transaction:async fn=>fn({get:async()=>this.value,put:async(k,v)=>{this.value=v;},delete:async()=>{this.value=null;}})};}
 }
-async function create(game,name,id){
-  const data=await request("/api/games/rooms",{action:"create",game,name,playerId:id},id);
-  if(!/^\d{6}$/.test(data.room?.code||""))throw new Error("Room code is not six digits");
-  if(data.room.maxPlayers!==(game==="duel"?4:2)||data.room.joinExpiresAt-data.room.createdAt!==600000)throw new Error("Room capacity or ten-minute join expiry is incorrect");
-  return data.room.code;
+const makeRoom=()=>new GameRoom({storage:new Storage()},{KWORB_KV:{get:async key=>kvData[key]||null}});
+async function post(room,action,playerId,extra={}){
+  const response=await room.fetch(new Request("https://room/action",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action,playerId,...extra})}));
+  const data=await response.json();
+  return {status:response.status,data};
 }
-async function join(code,name,id,game){return (await request("/api/games/rooms/"+code,{action:"join",name,playerId:id,game},id)).room;}
-async function act(code,action,id,extra={}){return (await request("/api/games/rooms/"+code,{action,playerId:id,...extra},id)).room;}
-async function state(code,id){return (await request("/api/games/rooms/"+code+"?playerId="+encodeURIComponent(id))).room;}
-async function leave(code,id){await act(code,"leave",id);}
-const ttt=await create("ttt","QA X",playerA);
+async function get(room,playerId){
+  const response=await room.fetch(new Request("https://room/state?playerId="+encodeURIComponent(playerId)));
+  const data=await response.json();
+  return {status:response.status,data};
+}
+const A="qa_player_A",B="qa_player_B",C="qa_player_C",D="qa_player_D";
 try{
-  try{await join(ttt,"Wrong game",playerB,"duel");throw new Error("Wrong game unexpectedly joined the Tic Tac Toe room");}catch(error){if(!String(error.message).includes("anderen Multiplayer-Spiel"))throw error;}
-  const joined=await join(ttt,"QA O",playerB,"ttt");
-  if(joined.status!=="waiting"||joined.players.length!==2)throw new Error("Tic Tac Toe room did not wait for host start");
-  await act(ttt,"start",playerA);
-  if((await state(ttt,playerB)).status!=="playing")throw new Error("Tic Tac Toe host start failed");
-  await act(ttt,"set-question",playerA,{question:{category:"Albumwissen",prompt:"QA: which option is correct?",options:["A","B","C","D"],correctIndex:2}});
-  const first=await act(ttt,"answer",playerA,{cell:0,answerIndex:2});
-  if(first.board[0]!=="X"||first.turnPlayerId!==playerB)throw new Error("Correct answer did not claim a Tic Tac Toe cell");
-  await act(ttt,"set-question",playerB,{question:{category:"Features",prompt:"QA: choose the wrong option.",options:["A","B","C","D"],correctIndex:1}});
-  const second=await act(ttt,"answer",playerB,{cell:1,answerIndex:0});
-  if(second.board[1]!==null||second.turnPlayerId!==playerA||second.lastMove.correct)throw new Error("Wrong answer should leave the cell free and pass the turn");
-  await act(ttt,"set-question",playerA,{question:{category:"Release-Jahr",prompt:"QA: third question.",options:["A","B","C","D"],correctIndex:0}});
-  const third=await act(ttt,"answer",playerA,{cell:3,answerIndex:0});
-  if(third.board[3]!=="X"||third.turnPlayerId!==playerB)throw new Error("Second correct Tic Tac Toe answer failed");
-  await act(ttt,"set-question",playerB,{question:{category:"Song erkennen",prompt:"QA: fourth question.",options:["A","B","C","D"],correctIndex:0}});
-  const fourth=await act(ttt,"answer",playerB,{cell:4,answerIndex:1});
-  if(fourth.board[4]!==null||fourth.turnPlayerId!==playerA)throw new Error("Second wrong answer should keep the cell free");
-  await act(ttt,"set-question",playerA,{question:{category:"Release-Reihenfolge",prompt:"QA: winning question.",options:["A","B","C","D"],correctIndex:0}});
-  const won=await act(ttt,"answer",playerA,{cell:6,answerIndex:0});
-  if(won.winner!==playerA||won.status!=="finished")throw new Error("Tic Tac Toe win detection failed");
-  await act(ttt,"reset-ttt",playerA);
-  const reset=await state(ttt,playerB);
-  if(reset.board.some(Boolean)||reset.status!=="playing")throw new Error("Tic Tac Toe reset failed");
+  // Room lifecycle, player avatars, host permissions and two-player Tic Tac Toe.
+  const ttt=makeRoom();
+  let r=await post(ttt,"create",A,{code:"123456",game:"ttt",name:"QA X",avatar:4});
+  assert.equal(r.status,200);assert.equal(r.data.room.players[0].avatar,4);
+  r=await post(ttt,"join",B,{game:"duel",name:"Wrong game"});
+  assert.equal(r.status,409);
+  r=await post(ttt,"join",B,{game:"ttt",name:"QA O",avatar:8});
+  assert.equal(r.status,200);assert.equal(r.data.room.players[1].avatar,8);
+  r=await post(ttt,"start",B);assert.equal(r.status,409,"Only host may start");
+  r=await post(ttt,"start",A);assert.equal(r.status,200);
+  const categories=["Albumwissen","Features","Release-Jahr","Song erkennen","Release-Reihenfolge"];
+  const cells=[0,1,3,4,6],answers=[2,0,0,1,0];
+  for(let i=0;i<cells.length;i++){
+    const player=i%2===0?A:B;
+    r=await post(ttt,"set-question",player,{cell:cells[i],question:{category:categories[i],prompt:"QA question",options:["A","B","C","D"],correctIndex:i===1?1:0}});
+    assert.equal(r.status,200);
+    const visible=await get(ttt,B);
+    assert.equal(visible.data.room.currentQuestion.correctIndex,undefined,"Correct answer must remain hidden");
+    r=await post(ttt,"answer",player,{cell:cells[i],answerIndex:answers[i]});
+    assert.equal(r.status,200);
+    if(i===0)assert.equal(r.data.room.board[0],"X");
+    if(i===1)assert.equal(r.data.room.board[1],null);
+  }
+  assert.equal(r.data.room.status,"finished");assert.equal(r.data.room.winner,A,"Three correct X fields should win");
+  r=await post(ttt,"reset-ttt",B);assert.equal(r.status,409,"Only host may restart");
+  r=await post(ttt,"reset-ttt",A);assert.equal(r.status,200);assert.equal(r.data.room.board.every(x=>x===null),true);
+
+  // The twelve-second server deadline expires a Tic Tac Toe question and passes the turn.
+  r=await post(ttt,"set-question",A,{cell:0,question:{category:"Albumwissen",prompt:"Timeout QA",options:["A","B","C","D"],correctIndex:0}});
+  assert.equal(r.status,200);now+=12001;
+  r=await get(ttt,A);assert.equal(r.status,200);assert.equal(r.data.room.currentQuestion,null);
+  assert.equal(r.data.room.turnPlayerId,B);assert.equal(r.data.room.lastMove.timeout,true);
+
+  // Four-player Stream Duel: server-verifies Kworb data, keeps guesses secret and scores at the deadline.
+  const duel=makeRoom();
+  r=await post(duel,"create",A,{code:"654321",game:"duel",name:"QA A"});
+  assert.equal(r.status,200);
+  await post(duel,"join",B,{game:"duel",name:"QA B"});
+  await post(duel,"join",C,{game:"duel",name:"QA C"});
+  await post(duel,"join",D,{game:"duel",name:"QA D"});
+  r=await post(duel,"start",A);assert.equal(r.status,200);assert.equal(r.data.room.players.length,4);
+  r=await post(duel,"set-round",A,{round:{trackId,artistId,title:"Verified QA Song",artist:"QA Artist",streams:999,image:"",kworbUpdated:"2020/01/01"}});
+  assert.equal(r.status,200);assert.equal(r.data.room.currentRound.streams,undefined,"Real stream count must stay hidden");
+  assert.equal(r.data.room.currentRound.kworbUpdated,"2027/01/01","Date must come from the server Kworb snapshot");
+  await post(duel,"draft",A,{guess:"55000000"});
+  await post(duel,"draft",B,{guess:"23000000"});
+  await post(duel,"draft",C,{guess:""});
+  const before=await get(duel,D);
+  assert.equal(before.data.room.roundResult,null,"All guesses stay hidden until the shared deadline");
+  assert.equal(before.data.room.drafts[A].own,undefined,"Other players cannot read a private guess");
+  assert.equal(before.data.room.drafts[A].hasDraft,true);
+  now+=12001;
+  r=await get(duel,A);
+  assert.equal(r.status,200);
+  const result=r.data.room.roundResult;
+  assert.equal(result.actual,68000000);
+  const pA=result.distances.find(x=>x.id===A).points,pB=result.distances.find(x=>x.id===B).points,pC=result.distances.find(x=>x.id===C).points;
+  assert.ok(pA>pB&&pB>pC,"Closer estimates receive more points");
+  assert.ok(pA>0&&pB>0,"A reasonable estimate stays positive even when another estimate is closer");
+  assert.equal(pC,0,"No estimate receives zero points");
+  r=await post(duel,"draft",D,{guess:"100"});assert.equal(r.status,409,"Drafts are locked after the deadline");
+  r=await post(duel,"next-round",B);assert.equal(r.status,409,"Only host may advance the game");
+  r=await post(duel,"next-round",A);assert.equal(r.status,200);assert.equal(r.data.room.round,2);
+
+  // Duplicate tracks and unverified client-provided stream counts are rejected.
+  r=await post(duel,"set-round",A,{round:{trackId,artistId,title:"Duplicate",artist:"QA",streams:123,kworbUpdated:"2027/01/01"}});
+  assert.equal(r.status,400);
+  console.log("Multiplayer room simulation: PASS (2–4 players, host permissions, avatars, shared 12-second deadlines, private auto-locked guesses, server-verified Kworb values, scoring, win/reset and duplicate protection).");
 }finally{
-  try{await leave(ttt,playerA);}catch{}
-  try{await leave(ttt,playerB);}catch{}
+  Date.now=realNow;
 }
-const duel=await create("duel","QA X",playerA);
-try{
-  await join(duel,"QA O",playerB,"duel");
-  await join(duel,"QA C",playerC,"duel");
-  const waiting=await join(duel,"QA D",playerD,"duel");
-  if(waiting.players.length!==4||waiting.status!=="waiting")throw new Error("Stream Duel did not accept four players before start");
-  await act(duel,"start",playerA);
-  if((await state(duel,playerD)).status!=="playing")throw new Error("Four-player Stream Duel did not start");
-  const round=await act(duel,"set-round",playerA,{round:{trackId:"qa-track-unique",title:"QA Song",artist:"RAP RADAR QA",streams:100000,image:"",spotifyUrl:"",kworbUpdated:"2026/12/24"}});
-  if(round.currentRound?.streams!==undefined)throw new Error("Stream answer leaked before all guesses");
-  await act(duel,"guess",playerA,{guess:99990});
-  await act(duel,"guess",playerB,{guess:99989});
-  await act(duel,"guess",playerC,{guess:99900});
-  const finished=await act(duel,"guess",playerD,{guess:200000});
-  if(finished.roundResult?.actual!==100000||finished.roundResult?.kworbUpdated!=="2026/12/24")throw new Error("Stream reveal did not include exact Kworb value and date");
-  const points=finished.roundResult.distances;
-  const pA=points.find(p=>p.id===playerA)?.points,pB=points.find(p=>p.id===playerB)?.points,pC=points.find(p=>p.id===playerC)?.points,pD=points.find(p=>p.id===playerD)?.points;
-  if(!(pA>pB&&pB>pC&&pC>pD&&pD<0))throw new Error("Plus/minus scoring did not rank guesses by distance");
-  if(Math.abs((pA-pB)-0.01)>0.0001)throw new Error("A one-stream difference should change the award by 0.01 points at this test scale");
-  if(finished.players.length!==4||finished.players.find(p=>p.id===playerD)?.score>=0)throw new Error("Negative score was not applied");
-}finally{
-  for(const id of [playerA,playerB,playerC,playerD]){try{await leave(duel,id);}catch{}}
-}
-console.log("Live multiplayer smoke test: PASS (10-minute codes, two-player Tic Tac Toe, four-player Stream Duel, plus/minus scoring and Kworb snapshot date)");
