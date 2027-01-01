@@ -110,7 +110,7 @@ require("const artistBios=Object.fromEntries(Object.entries(ARTIST_BIOS" in html
 require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr-typing" in motion, "AI response loading state is missing")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
-require('CACHE_NAME = "rap-radar-shell-v85"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v86"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
@@ -144,6 +144,11 @@ for marker in (
     'p.symbol==="X"?"×":"○"',
 ):
     require(marker in html, "missing multiplayer frontend invariant: " + marker)
+
+require('const TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer rounds must use a shared 20-second deadline")
+require('Gib deinen Spielernamen ein' in html and '$("rrMpName").value="";' in html and 'localStorage.setItem("rr-mp-name"' not in html, "multiplayer entry must request a fresh, private player name every time")
+for marker in ('rr-mp-open','rr-mp-duel-song','rr-mp-duel-clock','rr-mp-guess-grid','rr-mp-start-screen','replace(/\\\\D/g,"")','100 - 120 * Math.log10'):
+    require(marker in (html if marker != '100 - 120 * Math.log10' else Path("worker/src/game-room.js").read_text(encoding="utf-8")) or marker in motion, "missing multiplayer redesign invariant: " + marker)
 
 # Current game selection: Higher or Lower + Missing Track + Song Battle.
 for marker in (
