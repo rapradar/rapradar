@@ -484,7 +484,7 @@ require('rap-radar-shell-v85' in sw, "latest AI layout and releases label must i
 game_room = Path("worker/src/game-room.js").read_text(encoding="utf-8")
 require('class GameRoom' in game_room and 'storage.transaction' in game_room,
         "multiplayer rooms must use serialized Durable Object storage")
-require('action==="join"' in game_room and 'action==="answer"' in game_room and 'action==="guess"' in game_room,
+require('action==="join"' in game_room and 'action==="answer"' in game_room and 'action==="draft"' in game_room,
         "both multiplayer games must support room joining and real player actions")
 require('correctIndex' in game_room and 'roundResult' in game_room and 'winner' in game_room,
         "multiplayer server must validate rap quiz answers and score stream guesses")
@@ -494,9 +494,9 @@ require('url.pathname === "/api/games/rooms"' in worker and 'rooms' in worker an
         "Worker must expose the shared multiplayer room API")
 require('id="multiplayerGamePanel"' in html and 'id="rrMpName"' in html and 'id="rrMpCode"' in html,
         "multiplayer games must collect a player name and six-digit room code")
-require('id="openRapTicTacToe"' in html and 'id="openStreamDuel"' in html and 'setInterval(rrMpPoll,1400)' in html,
+require('id="openRapTicTacToe"' in html and 'id="openStreamDuel"' in html and 'setInterval(rrMpPoll,900)' in html,
         "both multiplayer tiles must open playable games with live room polling")
-require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'rrMpSubmitGuess' in html and 'rrMpCheckBackend' in html and 'health.multiplayerConfigured===true' in html,
+require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'action:"draft"' in html and 'rrMpCheckBackend' in html and 'health.multiplayerConfigured===true' in html,
         "Tic Tac Toe questions and Stream Duel songs must use the published catalogue")
 require('.rr-mp-board' in motion and '.rr-mp-room-top' in motion and '.rr-mp-options' in motion,
         "multiplayer rooms must have rounded, high-contrast responsive styling")
