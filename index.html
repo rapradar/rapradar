@@ -810,7 +810,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
  <div id="rrMpIntro" class="rr-mp-section">
   <div class="rr-mp-step"><span>1</span><div><b>Wie sollen wir dich nennen?</b><small>Der Name wird nur in diesem Spielraum angezeigt.</small></div></div>
   <label class="rr-mp-label" for="rrMpName">Dein Spielername</label>
-  <input id="rrMpName" class="rr-mp-input" maxlength="18" autocomplete="nickname" placeholder="z. B. Laurin">
+  <input id="rrMpName" class="rr-mp-input" maxlength="18" autocomplete="nickname" placeholder="Gib deinen Spielernamen ein">
   <label class="rr-mp-label">Dein Avatar</label><div class="rr-mp-avatar-picker" id="rrMpAvatarPicker" role="group" aria-label="Avatar auswählen"><button type="button" class="rr-mp-avatar-option" data-avatar="0" aria-label="Avatar 1">♫</button><button type="button" class="rr-mp-avatar-option" data-avatar="1" aria-label="Avatar 2">♪</button><button type="button" class="rr-mp-avatar-option" data-avatar="2" aria-label="Avatar 3">◉</button><button type="button" class="rr-mp-avatar-option" data-avatar="3" aria-label="Avatar 4">♬</button><button type="button" class="rr-mp-avatar-option" data-avatar="4" aria-label="Avatar 5">✦</button><button type="button" class="rr-mp-avatar-option" data-avatar="5" aria-label="Avatar 6">𝄞</button><button type="button" class="rr-mp-avatar-option" data-avatar="6" aria-label="Avatar 7">◌</button><button type="button" class="rr-mp-avatar-option" data-avatar="7" aria-label="Avatar 8">▣</button><button type="button" class="rr-mp-avatar-option" data-avatar="8" aria-label="Avatar 9">♢</button><button type="button" class="rr-mp-avatar-option" data-avatar="9" aria-label="Avatar 10">✧</button></div>
   <button type="button" class="game-primary rr-mp-primary" id="rrMpContinue">Weiter</button>
   <p class="game-status" id="rrMpIntroStatus" aria-live="polite"></p>
@@ -3087,10 +3087,10 @@ function rrMpStopPoll(){if(rrMp.poll){clearInterval(rrMp.poll);rrMp.poll=null;}i
 function rrMpStatus(id,msg){const el=$(id);if(el)el.textContent=msg||"";}
 async function rrMpCall(path,body){return await api(path,body?{method:"POST",body:JSON.stringify(body)}:{});}
 function rrMpOpen(game){
- rrMpStopPoll();rrMp.game=game;rrMp.name="";rrMp.code="";rrMp.room=null;rrMp.selectedCell=null;rrMp.lastResultKey="";rrMp.questionPending=false;rrMp.scoreCache={};rrMp.playerId=rrMpPlayerId();rrMp.avatar=Number(localStorage.getItem("rr-mp-avatar")||0);
+ document.body.classList.add("rr-mp-open");rrMpStopPoll();rrMp.game=game;rrMp.name="";rrMp.code="";rrMp.room=null;rrMp.selectedCell=null;rrMp.lastResultKey="";rrMp.questionPending=false;rrMp.scoreCache={};rrMp.playerId=rrMpPlayerId();rrMp.avatar=Number(localStorage.getItem("rr-mp-avatar")||0);
  $("rrMpTitle").textContent=game==="ttt"?"Rap Tic Tac Toe":"Schätzduell";
  $("rrMpIntro").hidden=false;$("rrMpLobby").hidden=true;$("rrMpRoom").hidden=true;
- $("rrMpName").value=localStorage.getItem("rr-mp-name")||"";rrMpRenderAvatarPicker();
+ $("rrMpName").value="";$("rrMpCode").value="";rrMp.avatar=0;rrMpRenderAvatarPicker();
  $("rrMpContinue").disabled=true;rrMpStatus("rrMpIntroStatus","Prüfe die Verbindung zum Multiplayer-Server …");
  rrMpStatus("rrMpLobbyStatus","");
  rrShowNewGame("multiplayerGamePanel",true);rrMpCheckBackend();
@@ -3100,7 +3100,7 @@ $("openStreamDuel").onclick=()=>rrMpOpen("duel");
 $("rrMpContinue").onclick=()=>{
  const name=$("rrMpName").value.trim().replace(/[<>]/g,"").slice(0,18);
  if(name.length<2){rrMpStatus("rrMpIntroStatus","Bitte gib mindestens zwei Zeichen ein.");return;}
- rrMp.name=name;localStorage.setItem("rr-mp-name",name);localStorage.setItem("rr-mp-avatar",String(rrMp.avatar));
+ rrMp.name=name;
  $("rrMpIntro").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","");
 };
 async function rrMpCreate(){
@@ -3126,15 +3126,20 @@ function rrMpEnterRoom(){
 }
 async function rrMpPoll(){
  if(!rrMp.code||document.hidden)return;
- try{const data=await rrMpCall("/api/games/rooms/"+rrMp.code+"?playerId="+encodeURIComponent(rrMp.playerId));if(rrMp.room&&rrMp.room.round!==data.room.round){rrMp.localDraft=null;rrMp.localDraftRound=data.room.round;rrMp.localDraftDirty=false;rrMp.localDraftDirty=false;}rrMp.room=data.room;$("rrMpConnection").textContent="Verbunden";rrMpRender();rrMpAnimateScores();if(rrMp.room.status==="playing"){if(rrMp.game==="ttt"){if(rrMp.selectedCell!==null&&rrMp.room.turnPlayerId===rrMp.playerId&&!rrMp.room.currentQuestion)rrMpEnsureQuestion(rrMp.selectedCell);}else rrMpEnsureRound();}}
+ try{const data=await rrMpCall("/api/games/rooms/"+rrMp.code+"?playerId="+encodeURIComponent(rrMp.playerId));if(rrMp.room&&rrMp.room.round!==data.room.round){rrMp.localDraft=null;rrMp.localDraftRound=data.room.round;rrMp.localDraftDirty=false;rrMp.localDraftDirty=false;}if(data.room.status==="playing"&&rrMp.room?.status!=="playing")rrMp.startAnimationUntil=Date.now()+5000;rrMp.room=data.room;$("rrMpConnection").textContent="Verbunden";rrMpRender();rrMpAnimateScores();if(rrMp.room.status==="playing"){if(rrMp.game==="ttt"){if(rrMp.selectedCell!==null&&rrMp.room.turnPlayerId===rrMp.playerId&&!rrMp.room.currentQuestion)rrMpEnsureQuestion(rrMp.selectedCell);}else rrMpEnsureRound();}}
  catch(e){$("rrMpConnection").textContent="Verbindung prüfen";if(/nicht mehr|nicht gefunden|Mitglied/.test(e.message)){rrMpStopPoll();rrMpStatus("rrMpRoomStatus",e.message);}}
 }
 $("rrMpCopy").onclick=async()=>{try{await navigator.clipboard.writeText(rrMp.code);$("rrMpCopy").textContent="Kopiert ✓";}catch(_){$("rrMpCopy").textContent="Code: "+rrMp.code;}};
-$("rrMpBack").onclick=async()=>{await rrMpLeaveCurrent();rrBackToGames();};
+$("rrMpBack").onclick=async()=>{await rrMpLeaveCurrent();document.body.classList.remove("rr-mp-open");rrBackToGames();};
 async function rrMpLeaveCurrent(){const code=rrMp.code;rrMpStopPoll();if(code){try{await rrMpCall("/api/games/rooms/"+code,{action:"leave",playerId:rrMp.playerId});}catch(_){}}rrMp.room=null;rrMp.code="";rrMp.selectedCell=null;}
 $("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst einen neuen Raum erstellen oder einem anderen beitreten.");};
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
+ if(rrMp.startAnimationUntil&&Date.now()<rrMp.startAnimationUntil){
+  const area=$("rrMpGameArea");if(area)area.innerHTML='<div class="rr-mp-start-screen"><div class="rr-mp-start-radar"><i></i><i></i><i></i></div><b>Das Spiel startet</b><small>Bereit machen · '+Math.ceil((rrMp.startAnimationUntil-Date.now())/1000)+'</small></div>';
+  rrMpStatus("rrMpRoomStatus","Spiel wird vorbereitet …");return;
+ }
+ if(rrMp.startAnimationUntil&&Date.now()>=rrMp.startAnimationUntil){rrMp.startAnimationUntil=0;}
  $("rrMpRoomCode").textContent=room.code;
  $("rrMpPlayers").innerHTML=room.players.map((p,i)=>'<div class="rr-mp-player '+(p.id===room.turnPlayerId&&room.status==="playing"?"is-turn":"")+'"><span class="rr-mp-avatar">'+rrMpAvatarGlyph(p.avatar)+'</span>'+(room.game==="ttt"?'<span class="rr-mp-player-mark '+(p.symbol==="X"?"mark-x":"mark-o")+'" aria-label="Spielzeichen '+p.symbol+'">'+(p.symbol==="X"?"×":"○")+'</span>':"")+'<span class="rr-mp-player-info"><b>'+esc(p.name)+'</b><small>'+(room.hostPlayerId===p.id?"SPIELLEITER":p.id===rrMp.playerId?"DU":"SPIELER")+'</small><strong data-score-player="'+p.id+'">'+Number(p.score||0).toLocaleString("de-DE",{maximumFractionDigits:2})+' P.</strong></span><i>'+(p.id===room.turnPlayerId&&room.status==="playing"?"Am Zug":"")+'</i></div>').join("");
  const abort=$("rrMpAbort");if(abort){abort.hidden=room.hostPlayerId!==rrMp.playerId||room.status!=="playing";abort.onclick=rrMpAbort;}const area=$("rrMpGameArea");
@@ -3148,12 +3153,12 @@ function rrMpRender(){
  }
  if(room.game==="ttt")rrMpRenderTtt(room,area);else rrMpRenderDuel(room,area);
 }
-const RR_MP_AVATARS=["♫","♪","◉","♬","✦","𝄞","◌","▣","♢","✧"];
+const RR_MP_AVATARS=["RR","808","R","✦","✳","✺","◆","▰","◈","✚"];
 function rrMpAvatarGlyph(index){return RR_MP_AVATARS[Math.max(0,Math.min(9,Number(index)||0))];}
-function rrMpTimerMarkup(deadline){return '<div class="rr-mp-timer" data-deadline="'+Number(deadline||0)+'" role="timer" aria-label="12 Sekunden Countdown"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="rr-mp-timer-track" cx="22" cy="22" r="18"></circle><circle class="rr-mp-timer-ring" cx="22" cy="22" r="18"></circle></svg><b>12</b></div>';}
+function rrMpTimerMarkup(deadline){return '<div class="rr-mp-timer" data-deadline="'+Number(deadline||0)+'" role="timer" aria-label="20 Sekunden Countdown"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="rr-mp-timer-track" cx="22" cy="22" r="18"></circle><circle class="rr-mp-timer-ring" cx="22" cy="22" r="18"></circle></svg><b>20</b></div>';}
 function rrMpAnimateScores(){document.querySelectorAll("[data-score-player]").forEach(el=>{const id=el.dataset.scorePlayer,p=rrMp.room?.players.find(x=>x.id===id);if(!p)return;const next=Number(p.score)||0,prev=rrMp.scoreCache[id];if(prev===undefined||prev===next){el.textContent=next.toLocaleString("de-DE",{maximumFractionDigits:2})+" P.";rrMp.scoreCache[id]=next;return;}const start=performance.now(),duration=520;const step=now=>{const t=Math.min(1,(now-start)/duration),value=prev+(next-prev)*(1-Math.pow(1-t,3));el.textContent=value.toLocaleString("de-DE",{maximumFractionDigits:2})+" P.";if(t<1)requestAnimationFrame(step);};el.classList.toggle("score-up",next>prev);el.classList.toggle("score-down",next<prev);requestAnimationFrame(step);rrMp.scoreCache[id]=next;});}
 async function rrMpFlushDraft(){const pending=rrMp.pendingDraft;if(!pending||pending.round!==rrMp.room?.round)return;clearTimeout(rrMp.draftTimer);rrMp.draftTimer=null;rrMp.pendingDraft=null;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"draft",playerId:rrMp.playerId,guess:pending.raw});const status=document.querySelector(".rr-mp-draft-status");if(status)status.textContent=pending.raw?"Tipp gespeichert – für andere Spieler verborgen.":"Noch kein Tipp gespeichert.";}catch(e){rrMpStatus("rrMpRoomStatus",e.message);}}
-function rrMpTick(){const now=Date.now();document.querySelectorAll(".rr-mp-timer[data-deadline]").forEach(el=>{const remaining=Math.max(0,Number(el.dataset.deadline)-now),seconds=Math.ceil(remaining/1000),ring=el.querySelector(".rr-mp-timer-ring"),label=el.querySelector("b");if(label)label.textContent=String(seconds);if(ring)ring.style.strokeDashoffset=String(113.1*(1-remaining/12000));});const room=rrMp.room,deadline=room?.currentRound?.deadlineAt||room?.currentQuestion?.deadlineAt;if(room?.status==="playing"&&room.game==="duel"&&deadline&&deadline-now<=1400&&rrMp.pendingDraft)rrMpFlushDraft();if(room?.status==="playing"&&deadline&&now>=deadline&&now-rrMp.lastTimerPoll>500){rrMp.lastTimerPoll=now;rrMpPoll();}}
+function rrMpTick(){const now=Date.now();document.querySelectorAll(".rr-mp-timer[data-deadline]").forEach(el=>{const remaining=Math.max(0,Number(el.dataset.deadline)-now),seconds=Math.ceil(remaining/1000),ring=el.querySelector(".rr-mp-timer-ring"),label=el.querySelector("b");if(label)label.textContent=String(seconds);if(ring)ring.style.strokeDashoffset=String(113.1*(1-remaining/20000));});const room=rrMp.room,deadline=room?.currentRound?.deadlineAt||room?.currentQuestion?.deadlineAt;if(room?.status==="playing"&&room.game==="duel"&&deadline&&deadline-now<=1400&&rrMp.pendingDraft)rrMpFlushDraft();if(room?.status==="playing"&&deadline&&now>=deadline&&now-rrMp.lastTimerPoll>500){rrMp.lastTimerPoll=now;rrMpPoll();}}
 function rrMpFormatDate(value){const m=String(value||"").match(/^(\d{4})[\/-](\d{2})[\/-](\d{2})$/);if(!m)return "Datum nicht verfügbar";return new Date(Number(m[1]),Number(m[2])-1,Number(m[3])).toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});}
 function rrMpCountdown(){const el=$("rrMpRoomExpiry");if(!el||!rrMp.room)return;const remaining=Number(rrMp.room.joinExpiresAt||0)-Date.now();if(rrMp.room.status!=="waiting"){el.textContent="Raumcode gesperrt – die Partie läuft.";return;}if(remaining<=0){el.textContent="Code abgelaufen · Ersteller kann die Gültigkeit verlängern.";const renew=$("rrMpRenew");if(renew&&rrMp.room.hostPlayerId===rrMp.playerId)renew.hidden=false;return;}const total=Math.ceil(remaining/1000),mm=String(Math.floor(total/60)).padStart(2,"0"),ss=String(total%60).padStart(2,"0");el.textContent="Code noch "+mm+":"+ss+" gültig";}
 async function rrMpAbort(){if(!confirm("Möchtest du die Partie wirklich abbrechen?"))return;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"abort",playerId:rrMp.playerId});await rrMpPoll();}catch(e){rrMpStatus("rrMpRoomStatus",e.message||"Partie konnte nicht abgebrochen werden.");}}
@@ -3280,23 +3285,32 @@ async function rrMpEnsureRound(){
  }catch(e){if(!/nicht bereit|schon gespielt/i.test(e.message||""))rrMpStatus("rrMpRoomStatus",e.message||"Song konnte nicht geladen werden.");await rrMpPoll();}
 }
 function rrMpRenderDuel(room,area){
- const round=room.currentRound,myGuess=rrMp.localDraftRound===room.round&&rrMp.localDraftDirty?rrMp.localDraft:room.drafts?.[rrMp.playerId]?.own;
- rrMpStatus("rrMpRoomStatus",room.status==="finished"?"Das Schätzduell ist beendet.":"Jeder schätzt geheim. Alle Tipps werden nach zwölf Sekunden gemeinsam aufgedeckt.");
- const fmt=n=>Number(n).toLocaleString("de-DE",{minimumFractionDigits:0,maximumFractionDigits:3});
- const scores="";
+ const round=room.currentRound;
+ const fmt=n=>Number(n||0).toLocaleString("de-DE",{maximumFractionDigits:3});
  let body="";
  if(room.status==="finished"){
   const winner=room.players.find(p=>p.id===room.winner);
   body='<div class="rr-mp-finish"><b>'+(room.winner==="aborted"?"Partie abgebrochen":room.winner==="draw"?"Unentschieden":winner?.name+" gewinnt das Duell!")+'</b><small>Endstand: '+room.players.map(p=>esc(p.name)+" "+fmt(p.score)+" P.").join(" · ")+'</small><button type="button" class="game-primary" id="rrMpBackToLobby">Raum verlassen</button></div>';
  }else if(room.roundResult){
-  const deltas=room.roundResult.distances.map(d=>{const p=room.players.find(x=>x.id===d.id);const sign=d.points>=0?"+":"";return '<span><b>'+esc(p?.name||"Spieler")+'</b><strong class="'+(d.points>=0?"rr-mp-positive":"rr-mp-negative")+'">'+sign+fmt(d.points)+' P.</strong><small>'+(d.submitted?fmt(d.distance)+' Streams daneben':'Kein Tipp · 0 Punkte')+'</small></span>';}).join("");
-  body='<div class="rr-mp-reveal"><span class="rr-mp-kicker">AUFLÖSUNG · RUNDE '+room.round+'</span><b>'+fmt(room.roundResult.actual)+' Streams</b><small>Kworb-Datenstand: '+rrMpFormatDate(room.roundResult.kworbUpdated)+'</small><div class="rr-mp-round-points">'+deltas+'</div><strong>'+(room.roundResult.winners.length===0?"Keine gültigen Tipps.":room.roundResult.winners.length>1?"Gleichstand beim Abstand.":esc(room.players.find(p=>p.id===room.roundResult.winners[0])?.name)+" lag am nächsten dran!")+'</strong><button type="button" class="game-primary" id="rrMpNextRound">'+(room.round>=10?"Endergebnis":"Nächste Runde")+'</button></div>';
+  const cards=room.roundResult.distances.map(d=>{const p=room.players.find(x=>x.id===d.id);return '<div class="rr-mp-guess-card"><b>'+esc(p?.name||"Spieler")+'</b><strong>'+fmt(d.guess)+' Streams</strong><small class="'+(d.points>=0?"rr-mp-positive":"rr-mp-negative")+'">'+(d.points>=0?"+":"")+fmt(d.points)+' Punkte</small></div>';}).join("");
+  const deltas=room.roundResult.distances.map(d=>{const p=room.players.find(x=>x.id===d.id);return '<span><b>'+esc(p?.name||"Spieler")+'</b><strong class="'+(d.points>=0?"rr-mp-positive":"rr-mp-negative")+'">'+(d.points>=0?"+":"")+fmt(d.points)+' P.</strong><small>'+(d.submitted?fmt(d.distance)+' Streams daneben':'Kein Tipp · als 0 gewertet')+'</small></span>';}).join("");
+  body='<div class="rr-mp-reveal"><span class="rr-mp-kicker">AUFLÖSUNG · RUNDE '+room.round+'</span><b>'+fmt(room.roundResult.actual)+' Streams</b><small>Kworb-Datenstand: '+rrMpFormatDate(room.roundResult.kworbUpdated)+'</small><div class="rr-mp-reveal-guesses">'+cards+'</div><div class="rr-mp-round-points">'+deltas+'</div><strong>'+(room.roundResult.winners.length===0?"Kein Tipp war näher.":room.roundResult.winners.length>1?"Gleichstand beim Abstand.":esc(room.players.find(p=>p.id===room.roundResult.winners[0])?.name)+" lag am nächsten dran!")+'</strong><button type="button" class="game-primary" id="rrMpNextRound">'+(room.round>=10?"Endergebnis":"Nächste Runde")+'</button></div>';
  }else if(round){
-  body='<div class="rr-mp-song">'+(round.image?'<img src="'+esc(round.image)+'" alt="" loading="lazy">':'<div class="rr-mp-song-placeholder">♪</div>')+'<span><b>'+esc(round.title)+'</b><small>'+esc(round.artist)+'</small></span></div><p class="rr-mp-kworb-date">Streams laut Kworb · Datenstand: '+rrMpFormatDate(round.kworbUpdated)+'</p>'+rrMpTimerMarkup(round.deadlineAt)+'<div class="rr-mp-guess"><label class="rr-mp-label" for="rrMpGuess">Deine Schätzung (nur für dich sichtbar)</label><input id="rrMpGuess" class="rr-mp-input" type="number" min="0" max="5000000000" inputmode="numeric" value="'+(Number.isSafeInteger(myGuess)?myGuess:"")+'" placeholder="z. B. 12500000" '+(Date.now()>=round.deadlineAt?"disabled":"")+'><small class="rr-mp-draft-status">'+(Number.isSafeInteger(myGuess)?"Dein Tipp ist gespeichert und bleibt bis zur Auflösung geheim.":"Dein Tipp wird automatisch gespeichert. Bei Ablauf der Zeit wird er gewertet.")+'</small></div>';
+  const song='<div class="rr-mp-duel-song"><div class="rr-mp-duel-cover">'+(round.image?'<img src="'+esc(round.image)+'" alt="Cover von '+esc(round.title)+'">':'♪')+'</div><div class="rr-mp-duel-meta"><small>RUNDE '+room.round+' / 10</small><b>'+esc(round.title)+'</b><span>'+esc(round.artist)+'</span><small class="rr-mp-kworb-date">Streams laut Kworb · '+rrMpFormatDate(round.kworbUpdated)+'</small></div></div>';
+  const players=room.players.map(p=>{
+   const mine=p.id===rrMp.playerId,own=rrMp.localDraftRound===room.round&&rrMp.localDraftDirty?rrMp.localDraft:room.drafts?.[p.id]?.own;
+   const value=Number.isSafeInteger(own)?fmt(own):"";
+   return '<div class="rr-mp-guess-card"><b>'+esc(p.name)+'</b>'+(mine?'<input id="rrMpGuess" class="rr-mp-input" type="text" inputmode="numeric" autocomplete="off" maxlength="13" value="'+value+'" placeholder="Deine Schätzung" '+(Date.now()>=round.deadlineAt?"disabled":"")+'><small class="rr-mp-draft-status">Dein Tipp bleibt bis zum Ende verborgen.</small>':'<div class="rr-mp-hidden-guess">? ? ? ? ?</div><small>Schätzung verborgen</small>')+'</div>';
+  }).join("");
+  body='<div class="rr-mp-duel-top"><div class="rr-mp-duel-art">'+song+'</div><div class="rr-mp-duel-clock">'+rrMpTimerMarkup(round.deadlineAt)+'</div></div><div class="rr-mp-guess-grid">'+players+'</div>';
  }else body='<div class="rr-mp-wait"><b>Song wird ausgewählt …</b></div>';
  const activeGuess=document.activeElement?.id==="rrMpGuess"&&rrMp.room?.round===room.round&&!room.roundResult&&!!round;
-  if(!activeGuess)area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL · RUNDE '+room.round+' / 10</span><span>MAX. +100 PUNKTE</span></div>'+body;
- const guessInput=$("rrMpGuess");if(guessInput&&!activeGuess)guessInput.oninput=()=>{const raw=guessInput.value.trim();if(raw!==""&&!/^[0-9]+$/.test(raw))return;rrMp.localDraft=raw===""?null:Number(raw);rrMp.localDraftRound=room.round;rrMp.localDraftDirty=true;rrMp.pendingDraft={round:room.round,raw};clearTimeout(rrMp.draftTimer);rrMp.draftTimer=setTimeout(()=>rrMpFlushDraft(),100);};
+ if(!activeGuess)area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL</span><span>10 RUNDEN</span></div>'+body;
+ const guessInput=$("rrMpGuess");if(guessInput&&!activeGuess)guessInput.oninput=()=>{
+  const raw=guessInput.value.replace(/\\D/g,"").slice(0,10),formatted=raw?Number(raw).toLocaleString("de-DE"):"";
+  guessInput.value=formatted;const start=guessInput.selectionStart||formatted.length;guessInput.setSelectionRange(start,start);
+  rrMp.localDraft=raw===""?null:Number(raw);rrMp.localDraftRound=room.round;rrMp.localDraftDirty=true;rrMp.pendingDraft={round:room.round,raw};clearTimeout(rrMp.draftTimer);rrMp.draftTimer=setTimeout(()=>rrMpFlushDraft(),100);
+ };
  const back=$("rrMpBackToLobby");if(back)back.onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;};
  const resultKey=room.roundResult?rrMp.code+":"+room.round:"";
  if(resultKey&&resultKey!==rrMp.lastResultKey){rrMp.lastResultKey=resultKey;const mine=room.roundResult.distances.find(d=>d.id===rrMp.playerId);if(mine)rrMpScoreFlash(mine.points);}
