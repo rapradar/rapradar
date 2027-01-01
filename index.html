@@ -805,8 +805,6 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
   <div class="st-result-actions"><button type="button" class="game-primary" id="stNewTournament">Neues Battle</button><button type="button" class="game-text-btn" id="stRestartCustom" hidden>Eigene Auswahl erneut spielen</button></div>
  </div>
 </section>
-</section>
-
 <div id="multiplayerGamePanel" class="game-panel rr-mp-panel" hidden>
  <div class="game-panel-head"><div><h2 id="rrMpTitle">Multiplayer</h2><p>Spielt gemeinsam in einem privaten Raum.</p></div><button class="game-text-btn" id="rrMpBack">Spielauswahl</button></div>
  <div id="rrMpIntro" class="rr-mp-section">
@@ -3125,7 +3123,7 @@ async function rrMpPoll(){
 }
 $("rrMpCopy").onclick=async()=>{try{await navigator.clipboard.writeText(rrMp.code);$("rrMpCopy").textContent="Kopiert ✓";}catch(_){$("rrMpCopy").textContent="Code: "+rrMp.code;}};
 $("rrMpBack").onclick=()=>{rrMpStopPoll();rrBackToGames();};
-$("rrMpLeave").onclick=()=>{rrMpStopPoll();rrMp.room=null;rrMp.code="";$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst einen neuen Raum erstellen oder einem anderen beitreten.");};
+$("rrMpLeave").onclick=async()=>{rrMpStopPoll();try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"leave",playerId:rrMp.playerId});}catch(_){}rrMp.room=null;rrMp.code="";$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst einen neuen Raum erstellen oder einem anderen beitreten.");};
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
  $("rrMpRoomCode").textContent=room.code;
