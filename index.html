@@ -3073,7 +3073,6 @@ document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el
  const p=el.getAttribute("placeholder");if(RR_I18N[p])el.setAttribute("data-placeholder-de",p);
 });
 
-</script><script src="./song-tournament.js">
 /* RAP RADAR Multiplayer – shared room flow and two playable MVPs. */
 const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,catalog:null,selectedCell:null,busy:false};
 function rrMpPlayerId(){let id=localStorage.getItem("rr-mp-player-id");if(!id){id="rr_"+(crypto.randomUUID?crypto.randomUUID().replace(/-/g,""):Math.random().toString(36).slice(2)+Date.now());localStorage.setItem("rr-mp-player-id",id);}return id;}
@@ -3200,4 +3199,6 @@ function rrMpRenderDuel(room,area){
  const submit=$("rrMpSubmitGuess");if(submit)submit.onclick=async()=>{const value=Number($("rrMpGuess").value);if(!Number.isSafeInteger(value)||value<0){rrMpStatus("rrMpRoomStatus","Bitte gib eine gültige Zahl ein.");return;}submit.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"guess",playerId:rrMp.playerId,guess:value});await rrMpPoll();}catch(e){submit.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
  const next=$("rrMpNextRound");if(next)next.onclick=async()=>{next.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"next-round",playerId:rrMp.playerId});await rrMpPoll();}catch(e){next.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
 }
+
+</script><script src="./song-tournament.js">
 </script></body></html>
