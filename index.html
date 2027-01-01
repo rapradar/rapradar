@@ -3200,5 +3200,4 @@ function rrMpRenderDuel(room,area){
  const next=$("rrMpNextRound");if(next)next.onclick=async()=>{next.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"next-round",playerId:rrMp.playerId});await rrMpPoll();}catch(e){next.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
 }
 
-</script><script src="./song-tournament.js">
-</script></body></html>
+</script><script src="./song-tournament.js"></script></body></html>
