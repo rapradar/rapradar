@@ -924,3 +924,5 @@ body.rr-ai-open .rr-chat-brand small{display:none!important}
 .rr-mp-leave{justify-self:center;margin-top:3px;color:#aab5a8!important}
 @media(max-width:420px){.rr-mp-players{grid-template-columns:1fr 1fr}.rr-mp-options{grid-template-columns:1fr}.rr-mp-code-line strong{font-size:25px}.rr-mp-room-top{padding:12px}}
 @media(prefers-reduced-motion:reduce){.rr-mp-panel *{scroll-behavior:auto!important;transition:none!important}}
+
+.rr-mp-primary:disabled{opacity:.48!important;filter:saturate(.45);cursor:not-allowed!important;box-shadow:none!important}
