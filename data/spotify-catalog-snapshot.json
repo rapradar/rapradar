@@ -132346,8 +132346,8 @@
         "Katalog: Dardan releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "status": "paused",
+      "pauseReason": "QUOTA_EXCEEDED"
     },
     {
       "name": "Azet",
@@ -132410,7 +132410,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T19:21:33.968Z",
+  "updatedAt": "2027-01-01T19:21:38.639Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
