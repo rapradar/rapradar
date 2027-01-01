@@ -1220,3 +1220,32 @@ body.rr-mp-open #rrMpRoom:has(.rr-mp-board){overflow-y:auto!important}
  overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;
  touch-action:pan-y!important;scrollbar-gutter:stable!important
 }
+
+
+/* Multiplayer gesture contract: no horizontal swipes, pinch zoom or viewport drift.
+   Vertical scrolling remains available only in the setup/lobby and artist picker. */
+body.rr-mp-open,
+body.rr-mp-open #multiplayerGamePanel,
+body.rr-mp-open #rrMpIntro,
+body.rr-mp-open #rrMpRoom,
+body.rr-mp-open #rrMpGameArea{
+ touch-action:pan-y!important;
+ overscroll-behavior-x:none!important;
+}
+body.rr-mp-open #multiplayerGamePanel,
+body.rr-mp-open #rrMpIntro,
+body.rr-mp-open #rrMpRoom,
+body.rr-mp-open #rrMpGameArea{
+ overflow-x:hidden!important;
+ max-width:100vw!important;
+}
+body.rr-mp-open #rrMpIntro{overflow-y:auto!important}
+body.rr-mp-open #rrMpRoom:not(:has(.rr-mp-duel-shell)):not(:has(.rr-mp-board)){overflow-y:auto!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell),
+body.rr-mp-open #rrMpRoom:has(.rr-mp-board){overflow-y:hidden!important}
+body.rr-mp-open .rr-mp-artist-grid{
+ touch-action:pan-y!important;
+ overscroll-behavior-x:none!important;
+ overflow-x:hidden!important;
+ overflow-y:auto!important;
+}
