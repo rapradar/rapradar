@@ -947,3 +947,36 @@ body.rr-ai-open .rr-chat-brand small{display:none!important}
 .rr-mp-score-flash.negative::before{background:radial-gradient(ellipse at center,rgba(190,55,55,.24),rgba(190,55,55,.08) 42%,transparent 75%)}
 @keyframes rr-mp-score-flash{0%{opacity:0;transform:scale(.72)}18%{opacity:1;transform:scale(1.05)}70%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.rr-mp-score-flash{animation:none;opacity:1}}
+
+
+/* Multiplayer v2: player identity, synchronized timer and score motion. */
+.rr-mp-avatar-picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.rr-mp-avatar-option{aspect-ratio:1;border:1px solid rgba(190,211,180,.2);border-radius:14px;background:#111713;color:#dce8d3;font-size:24px;font-weight:800;display:grid;place-items:center}
+.rr-mp-avatar-option.selected{background:#dce8d3;color:#172017;border-color:#dce8d3;box-shadow:0 0 0 2px rgba(185,214,167,.18)}
+.rr-mp-players{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rr-mp-player{min-height:82px;position:relative;align-items:center;padding:11px 12px;gap:10px;transition:border-color .2s ease,background .2s ease,transform .2s ease}
+.rr-mp-player.is-turn{border-color:#9fbd8b;background:#1a241b;box-shadow:inset 0 0 0 1px rgba(169,199,151,.15)}
+.rr-mp-avatar{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:13px;background:#263329;color:#dce8d3;font-size:23px;font-weight:850}
+.rr-mp-player-info{display:grid;gap:3px;min-width:0}
+.rr-mp-player-info b{font-size:12px;color:#f4f6f1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rr-mp-player-info small{font-size:8px;letter-spacing:.1em;color:#aab5a8}
+.rr-mp-player-info strong{font-size:13px;color:#dce8d3;font-variant-numeric:tabular-nums;transition:color .2s ease}
+.rr-mp-player-info strong.score-up{color:#b7ed9a}
+.rr-mp-player-info strong.score-down{color:#f18a83}
+.rr-mp-player>i{position:absolute;right:9px;top:7px;font-size:8px;color:#b9d6a7}
+.rr-mp-timer{position:relative;width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;margin:2px auto 8px}
+.rr-mp-timer svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.rr-mp-timer circle{fill:none;stroke-width:3.5}
+.rr-mp-timer-track{stroke:#465047}
+.rr-mp-timer-ring{stroke:#a9d48f;stroke-linecap:round;stroke-dasharray:113.1;stroke-dashoffset:0;transition:stroke .15s linear}
+.rr-mp-timer b{position:relative;color:#f4f6f1;font-size:18px;font-variant-numeric:tabular-nums}
+.rr-mp-question-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rr-mp-question-top .rr-mp-timer{margin:0;width:48px;height:48px;flex-basis:48px}
+.rr-mp-question-cover{width:76px;height:76px;object-fit:cover;border-radius:12px;border:1px solid rgba(190,211,180,.2)}
+.rr-mp-draft-status{color:#b7c8b0;font-size:10px;line-height:1.4}
+.rr-mp-abort{justify-self:center;color:#aab5a8!important}
+.rr-mp-feedback.is-correct{background:#1d3020;color:#c7e9b5}
+.rr-mp-feedback.is-wrong{background:#332020;color:#f0aaa5}
+.rr-mp-round-points strong{font-variant-numeric:tabular-nums}
+@media(max-width:430px){.rr-mp-player{padding:10px 8px;gap:7px;min-height:76px}.rr-mp-avatar{width:36px;height:36px;flex-basis:36px;font-size:20px}.rr-mp-player>i{font-size:7px}.rr-mp-avatar-picker{gap:6px}}
+@media(prefers-reduced-motion:reduce){.rr-mp-timer-ring,.rr-mp-player,.rr-mp-player-info strong{transition:none!important}}
