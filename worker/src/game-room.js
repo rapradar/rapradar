@@ -83,7 +83,7 @@ export class GameRoom {
         return await this.mutate(async room=>{
           if(room)return {response:json({error:"Der Raumcode ist bereits vergeben."},409)};
           const createdAt=Date.now(),maxPlayers=body.game==="duel"?4:2;
-          const next={code:String(body.code||""),game:body.game,status:"waiting",createdAt,joinExpiresAt:createdAt+JOIN_WINDOW_MS,hostPlayerId:playerId,maxPlayers,players:[{id:playerId,name,avatar:cleanAvatar(body.avatar),symbol:body.game==="ttt"?"X":"1",score:0}],board:Array(9).fill(null),turnPlayerId:playerId,winner:null,round:1,currentQuestion:null,lastQuestionCategory:null,currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
+          const next={code:String(body.code||""),game:body.game,status:"waiting",createdAt,joinExpiresAt:createdAt+JOIN_WINDOW_MS,hostPlayerId:playerId,maxPlayers,players:[{id:playerId,name,avatar:cleanAvatar(body.avatar),symbol:body.game==="ttt"?"X":"1",score:0}],board:Array(9).fill(null),turnPlayerId:playerId,winner:null,round:1,currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }).then(x=>x.response);
       }
@@ -111,7 +111,7 @@ export class GameRoom {
           const remaining=room.players.filter(p=>p.id!==playerId);
           if(!remaining.length){await tx.delete("room");return {room:null,response:json({ok:true})};}
           const players=remaining.map((p,i)=>({...p,symbol:room.game==="ttt"?(i===0?"X":"O"):String(i+1),score:0}));
-          const next={...room,players,hostPlayerId:remaining[0].id,status:"waiting",round:1,board:Array(9).fill(null),turnPlayerId:remaining[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
+          const next={...room,players,hostPlayerId:remaining[0].id,status:"waiting",round:1,board:Array(9).fill(null),turnPlayerId:remaining[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next,remaining[0].id)})};
         }
         if(action==="renew-code"){
@@ -139,8 +139,9 @@ export class GameRoom {
         if(action==="set-question"){
           if(room.game!=="ttt"||room.status!=="playing"||room.turnPlayerId!==playerId||room.currentQuestion)return {response:json({error:"Gerade kann keine neue Frage gestartet werden."},409)};
           const q=body.question,cell=Number(body.cell),categories=["Song erkennen","Albumwissen","Features","Release-Reihenfolge","Release-Jahr"];
-          if(!Number.isInteger(cell)||cell<0||cell>8||room.board[cell]||!q||!Array.isArray(q.options)||q.options.length!==4||!Number.isInteger(q.correctIndex)||q.correctIndex<0||q.correctIndex>3||!q.prompt||!categories.includes(q.category)||q.category===room.lastQuestionCategory)return {response:json({error:"Die Rap-Frage ist ungültig oder die Kategorie kam gerade erst dran."},400)};
-          const next={...room,currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,image:String(q.image||"").slice(0,500),cell,deadlineAt:Date.now()+TURN_MS}};
+          const questionKey=String(q?.category||"")+"|"+String(q?.prompt||"").trim().toLowerCase();
+          if(!Number.isInteger(cell)||cell<0||cell>8||room.board[cell]||!q||!Array.isArray(q.options)||q.options.length!==4||!Number.isInteger(q.correctIndex)||q.correctIndex<0||q.correctIndex>3||!q.prompt||!categories.includes(q.category)||q.category===room.lastQuestionCategory||(room.usedQuestionKeys||[]).includes(questionKey))return {response:json({error:"Die Frage ist ungültig oder wurde bereits gestellt."},409)};
+          const next={...room,usedQuestionKeys:[...(room.usedQuestionKeys||[]),questionKey],currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,image:String(q.image||"").slice(0,500),cell,deadlineAt:Date.now()+TURN_MS}};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }
         if(action==="answer"){
