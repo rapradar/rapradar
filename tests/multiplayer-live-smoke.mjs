@@ -18,7 +18,7 @@ const kvData={
 class Storage {
   constructor(){this.value=null;this.storage={get:async()=>this.value,put:async(k,v)=>{this.value=v;},delete:async()=>{this.value=null;},transaction:async fn=>fn({get:async()=>this.value,put:async(k,v)=>{this.value=v;},delete:async()=>{this.value=null;}})};}
 }
-const makeRoom=()=>new GameRoom({storage:new Storage()},{KWORB_KV:{get:async key=>kvData[key]||null}});
+const makeRoom=()=>new GameRoom({storage:new Storage().storage},{KWORB_KV:{get:async key=>kvData[key]||null}});
 async function post(room,action,playerId,extra={}){
   const response=await room.fetch(new Request("https://room/action",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action,playerId,...extra})}));
   const data=await response.json();
