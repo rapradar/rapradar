@@ -32,6 +32,15 @@ try{
   await act(ttt,"set-question",playerB,{question:{category:"Features",prompt:"QA: choose the wrong option.",options:["A","B","C","D"],correctIndex:1}});
   const second=await act(ttt,"answer",playerB,{cell:1,answerIndex:0});
   if(second.board[1]!==null||second.turnPlayerId!==playerA||second.lastMove.correct)throw new Error("Wrong answer should leave the cell free and pass the turn");
+  await act(ttt,"set-question",playerA,{question:{category:"Release-Jahr",prompt:"QA: third question.",options:["A","B","C","D"],correctIndex:0}});
+  const third=await act(ttt,"answer",playerA,{cell:3,answerIndex:0});
+  if(third.board[3]!=="X"||third.turnPlayerId!==playerB)throw new Error("Second correct Tic Tac Toe answer failed");
+  await act(ttt,"set-question",playerB,{question:{category:"Song erkennen",prompt:"QA: fourth question.",options:["A","B","C","D"],correctIndex:0}});
+  const fourth=await act(ttt,"answer",playerB,{cell:4,answerIndex:1});
+  if(fourth.board[4]!==null||fourth.turnPlayerId!==playerA)throw new Error("Second wrong answer should keep the cell free");
+  await act(ttt,"set-question",playerA,{question:{category:"Release-Reihenfolge",prompt:"QA: winning question.",options:["A","B","C","D"],correctIndex:0}});
+  const won=await act(ttt,"answer",playerA,{cell:6,answerIndex:0});
+  if(won.winner!==playerA||won.status!=="finished")throw new Error("Tic Tac Toe win detection failed");
   await act(ttt,"reset-ttt",playerA);
   const reset=await state(ttt,playerB);
   if(reset.board.some(Boolean)||reset.status!=="playing")throw new Error("Tic Tac Toe reset failed");
