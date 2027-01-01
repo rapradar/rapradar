@@ -1189,3 +1189,34 @@ body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell) .rr-mp-artist-head{gap:7px;font
 .rr-mp-artist-selected{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px;min-width:0}
 .rr-mp-artist-selected span{padding:3px 7px;border-radius:99px;background:#d1e4c6;color:#1b2a1c;font-size:9px;font-weight:850;white-space:nowrap}
 body.rr-mp-open #rrMpRoom:has(.rr-mp-board){overflow-y:auto!important}
+
+
+/* Multiplayer interaction fixes: stable avatar hit targets, visible room code, persistent artist-list scroll. */
+.rr-mp-avatar-picker{
+ display:grid!important;grid-template-columns:repeat(2,56px)!important;
+ grid-template-rows:repeat(5,56px)!important;grid-auto-flow:row!important;
+ grid-auto-rows:56px!important;align-content:start!important;justify-content:center!important;
+ align-items:stretch!important;justify-items:stretch!important;gap:9px!important;
+ width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important
+}
+.rr-mp-avatar-option{
+ position:relative!important;z-index:1!important;display:block!important;flex:none!important;
+ width:56px!important;height:56px!important;min-width:56px!important;min-height:56px!important;
+ max-width:56px!important;max-height:56px!important;margin:0!important;padding:0!important;
+ transform:none!important;pointer-events:auto!important;isolation:isolate!important
+}
+.rr-mp-avatar-option:before,.rr-mp-avatar-option:after,
+.rr-mp-avatar-art,.rr-mp-avatar-art:before,.rr-mp-avatar-art:after{pointer-events:none!important}
+.rr-mp-avatar-art{z-index:1!important}
+.rr-mp-avatar-option:before,.rr-mp-avatar-option:after{z-index:0!important}
+.rr-mp-avatar-option.selected{transform:none!important;outline:2px solid #cce7b9!important;outline-offset:2px!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:0!important;margin:0 0 4px!important;align-self:stretch!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-players{order:1!important}
+.rr-mp-panel #rrMpRoom>#rrMpArtistSetup{order:2!important;min-height:0!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-room-status{order:3!important}
+.rr-mp-panel #rrMpRoom>#rrMpGameArea{order:4!important}
+.rr-mp-artist-grid{
+ max-height:clamp(170px,38dvh,290px)!important;overflow-x:hidden!important;overflow-y:auto!important;
+ overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;
+ touch-action:pan-y!important;scrollbar-gutter:stable!important
+}
