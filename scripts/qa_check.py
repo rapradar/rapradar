@@ -521,7 +521,7 @@ for category in ["Song erkennen", "Albumwissen", "Features", "Release-Reihenfolg
     require(category in html and category in game_room, f"missing Tic Tac Toe question category: {category}")
 require('rrMpCountdown' in html and 'rrMpRenewCode' in html and 'rrMpLeaveCurrent' in html,
         "room countdown, renewal and leave actions must be available")
-require('rrMpFormatDate(room.roundResult.kworbUpdated)' in html and 'Kworb-Datenstand:' in html,
+require('rrMpFormatDate(result.kworbUpdated)' in html and 'Kworb-Datenstand' in html,
         "stream reveal must show the precise Kworb snapshot date")
 require('rr-mp-player-points' in html and '.rr-mp-positive' in motion and '.rr-mp-negative' in motion,
         "plus/minus scoring feedback must animate in green/red")
