@@ -353,7 +353,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v89' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v90' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
@@ -366,12 +366,12 @@ require('button.disabled=pending||unavailable' in song_tournament, "Song Battle 
 require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
-require('rap-radar-shell-v89' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+require('rap-radar-shell-v90' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
 
 require('maximum-scale=1,user-scalable=no' in html, "Mobile pinch zoom must be disabled across the site")
 require('touch-action:pan-x pan-y' in html and 'text-size-adjust:100%' in html, "Mobile touch and text scaling must stay stable")
 require('.cards>.release:first-child{grid-column:1/-1;display:block;width:100%;min-width:0;align-self:stretch}' in html, "Published Spotify catalogue notice must span the full release grid and not squeeze its text")
-require('rap-radar-shell-v89' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
+require('rap-radar-shell-v90' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
 
 require('stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name).slice(0,10)' in song_tournament, "Custom Song Battle search must include album and EP tracks, not only one-track Spotify singles")
 require('["album","ep"].includes(String(a.album_type||"").toLowerCase())' in song_tournament, "Custom Song Battle album search must include EPs")
@@ -470,7 +470,7 @@ require('const key=String(release.id||release.spotify_url||norm(release.name)+"|
         "recent releases must deduplicate shared releases by Spotify release ID")
 require('const shown=items.slice(0,20)' in html and '<h1 class="viewtitle">Letzte Releases</h1>' in html and 'ohne zeitliche Begrenzung' in html,
         "recent releases must show the 20 newest unique releases and disclose catalogue coverage")
-require('rap-radar-shell-v89' in sw, "final AI composer and search focus fixes must invalidate the app shell cache")
+require('rap-radar-shell-v90' in sw, "final AI composer and search focus fixes must invalidate the app shell cache")
 
 
 # Canonical fixed-position AI layout: header, chat viewport and composer are anchored independently.
@@ -484,7 +484,7 @@ require('#home #mainSearchBox:focus-within{' in motion and 'border-bottom:2px so
         "homepage AI launcher must show a simple writing underline on focus")
 require('<h2>Letzte Releases</h2>' in html and 'ohne zeitliche Begrenzung' in html,
         "recent releases section must be named Letzte Releases and not be limited to seven days")
-require('rap-radar-shell-v89' in sw, "latest AI layout and releases label must invalidate service-worker cache")
+require('rap-radar-shell-v90' in sw, "latest AI layout and releases label must invalidate service-worker cache")
 
 
 # Multiplayer room flow: persistent two-player rooms and server-validated game turns.
@@ -507,7 +507,7 @@ require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'action:"draft"
         "Tic Tac Toe questions and Stream Duel songs must use the published catalogue")
 require('.rr-mp-board' in motion and '.rr-mp-room-top' in motion and '.rr-mp-options' in motion,
         "multiplayer rooms must have rounded, high-contrast responsive styling")
-require('rap-radar-shell-v89' in sw, "multiplayer frontend must invalidate the cached app shell")
+require('rap-radar-shell-v90' in sw, "multiplayer frontend must invalidate the cached app shell")
 
 
 # Expanded multiplayer requirements: ten-minute join window, five quiz types, four-player stream scoring.
@@ -525,7 +525,7 @@ require('rrMpFormatDate(result.kworbUpdated)' in html and 'Kworb-Datenstand' in 
         "stream reveal must show the precise Kworb snapshot date")
 require('rr-mp-player-points' in html and '.rr-mp-positive' in motion and '.rr-mp-negative' in motion,
         "plus/minus scoring feedback must animate in green/red")
-require('rap-radar-shell-v89' in sw, "multiplayer improvements must invalidate the app shell")
+require('rap-radar-shell-v90' in sw, "multiplayer improvements must invalidate the app shell")
 
 
 # Multiplayer setup and room-code visibility regression checks.
@@ -559,4 +559,4 @@ require('room.selectedArtists.includes(x.artist)' in html and 'selected.includes
 require('rr-mp-duel-actual' in html and 'rr-mp-next-round' in html and 'DER ADMIN STARTET DIE NÄCHSTE RUNDE' in html, "Duel resolution must keep the stable board and make the host next-round action explicit")
 require('Math.round(100 - 120 * Math.log10' in game_room and 'Math.round(p.score+' in game_room, "Duel points and totals must be whole integers")
 require('grid-template-columns:repeat(2,minmax(0,56px))' in motion and 'rr-mp-avatar-art' in html and 'grid-template-rows:repeat(5,56px)' in motion, "Avatar picker must be a compact two-column five-row illustrated grid")
-require('rap-radar-shell-v89' in sw, "Multiplayer v89 interface must invalidate the app shell cache")
+require('rap-radar-shell-v90' in sw, "Multiplayer v89 interface must invalidate the app shell cache")
