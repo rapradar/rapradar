@@ -1052,3 +1052,34 @@ body.rr-mp-open{overflow:hidden!important}
 
 .rr-mp-panel #rrMpGameArea{min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .rr-mp-panel #rrMpGameArea>.rr-mp-game-head{flex:0 0 auto}
+
+
+/* Multiplayer setup: all profile choices stay visible in a fixed vertical list. */
+.rr-mp-panel #rrMpIntro{display:grid!important;grid-template-rows:auto auto auto minmax(0,1fr) auto auto!important;gap:8px!important;align-content:stretch!important;max-width:560px!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-step{padding:9px 12px!important;margin:0!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-step>span{width:28px;height:28px;flex-basis:28px}
+.rr-mp-panel #rrMpIntro>.rr-mp-label{margin:0!important}
+.rr-mp-avatar-picker{display:grid!important;grid-template-columns:1fr!important;grid-auto-rows:minmax(34px,1fr)!important;gap:5px!important;min-height:0!important;overflow:visible!important;touch-action:pan-y!important}
+.rr-mp-avatar-option{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important;width:100%!important;min-height:34px!important;height:100%!important;max-height:42px!important;aspect-ratio:auto!important;padding:4px 10px!important;border-radius:10px!important;text-align:left!important;background:#121914!important;color:#e8eee5!important}
+.rr-mp-avatar-mark{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:8px;background:#28342b;color:#e4ecdf;font-size:12px;font-weight:900;letter-spacing:-.04em}
+.rr-mp-avatar-name{font-size:11px;font-weight:700;color:#dbe4d7}
+.rr-mp-avatar-option.selected{border-color:#b9d6a7!important;background:#202b22!important;box-shadow:inset 3px 0 #b9d6a7!important}
+.rr-mp-avatar-option.selected .rr-mp-avatar-mark{background:#dce8d3;color:#172017}
+.rr-mp-lobby-actions{display:grid!important;grid-template-columns:1fr!important;gap:7px!important;margin:0!important}
+.rr-mp-create-choice{min-height:48px!important;padding:10px 13px!important;border-radius:12px!important;background:#dce8d3!important;color:#172017!important;text-align:center!important;border:0!important}
+.rr-mp-create-choice b{font-size:14px!important;color:#172017!important}
+.rr-mp-create-choice small{font-size:10px!important;color:#40513e!important}
+.rr-mp-join{grid-template-columns:minmax(0,1fr) auto!important;align-items:center!important;padding:8px 10px!important;gap:7px!important;border-radius:12px!important}
+.rr-mp-join .rr-mp-label{grid-column:1/-1!important}
+.rr-mp-join .rr-mp-input{min-height:40px!important}
+.rr-mp-join .rr-mp-primary{width:auto!important;min-height:40px!important;padding:8px 12px!important}
+.rr-mp-panel #rrMpIntro .game-status{margin:0!important;min-height:0!important;font-size:10px!important}
+.rr-mp-panel #rrMpRoom{display:flex!important;flex-direction:column!important;gap:10px!important;align-content:stretch!important;padding-bottom:env(safe-area-inset-bottom)!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:10!important;flex:0 0 auto!important;margin-top:auto!important;position:relative!important;z-index:30!important;isolation:isolate!important;opacity:1!important;visibility:visible!important;background:#111914!important;border:1px solid #73836e!important;box-shadow:0 8px 24px rgba(0,0,0,.35)!important}
+.rr-mp-code-card .rr-mp-code-line strong{display:block!important;position:relative!important;z-index:2!important;color:#fff!important;font-size:clamp(27px,6vw,36px)!important;letter-spacing:.18em!important;line-height:1.2!important}
+.rr-mp-code-card .rr-mp-kicker,.rr-mp-code-card .rr-mp-expiry{position:relative!important;z-index:2!important;color:#c5d5bd!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-players{order:1!important;flex:0 0 auto!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-room-status{order:2!important;flex:0 0 auto!important;background:#172119!important;position:relative!important;z-index:2!important}
+.rr-mp-panel #rrMpRoom>#rrMpGameArea{order:3!important;flex:1 1 auto!important;min-height:0!important;overflow:auto!important;overscroll-behavior:contain!important}
+.rr-mp-panel #rrMpRoom>#rrMpAbort,.rr-mp-panel #rrMpRoom>#rrMpLeave{order:4!important;flex:0 0 auto!important}
+@media(max-height:760px){.rr-mp-panel{padding:8px 12px!important}.rr-mp-panel>.game-panel-head{margin-bottom:5px!important}.rr-mp-panel #rrMpIntro{gap:5px!important}.rr-mp-avatar-option{min-height:30px!important;max-height:34px!important}.rr-mp-avatar-mark{width:24px;height:24px;flex-basis:24px}.rr-mp-step{padding:7px 10px!important}}
