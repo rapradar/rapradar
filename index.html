@@ -3078,8 +3078,8 @@ document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el
 /* RAP RADAR Multiplayer – shared room flow and two playable MVPs. */
 const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,expiryInterval:null,catalog:null,selectedCell:null,busy:false,lastResultKey:"",avatar:0,questionPending:false,lastTimerPoll:0,draftTimer:null,scoreCache:{},localDraft:null,localDraftRound:0,localDraftDirty:false,localDraftDirty:false};
 async function rrMpCheckBackend(){
- try{const health=await api("/api/health");if(health.multiplayerConfigured===true){$("rrMpContinue").disabled=false;rrMpStatus("rrMpIntroStatus","");}
- else{ $("rrMpContinue").disabled=true;rrMpStatus("rrMpIntroStatus","Die Raumfunktion ist vorbereitet, aber der Multiplayer-Server ist noch nicht bereitgestellt.");}}
+ try{const health=await api("/api/health");if(health.multiplayerConfigured===true&&health.multiplayerVersion===2){$("rrMpContinue").disabled=false;rrMpStatus("rrMpIntroStatus","");}
+ else{ $("rrMpContinue").disabled=true;rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist noch nicht auf die aktuelle Spielversion aktualisiert.");}}
  catch(_){$("rrMpContinue").disabled=true;rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist gerade nicht erreichbar.");}
 }
 function rrMpPlayerId(){let id=localStorage.getItem("rr-mp-player-id");if(!id){id="rr_"+(crypto.randomUUID?crypto.randomUUID().replace(/-/g,""):Math.random().toString(36).slice(2)+Date.now());localStorage.setItem("rr-mp-player-id",id);}return id;}
