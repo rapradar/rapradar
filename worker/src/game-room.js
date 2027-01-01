@@ -114,6 +114,11 @@ export class GameRoom {
           const next={...room,players,hostPlayerId:remaining[0].id,status:"waiting",round:1,board:Array(9).fill(null),turnPlayerId:remaining[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next,remaining[0].id)})};
         }
+        if(action==="renew-code"){
+          if(room.status!=="waiting"||room.hostPlayerId!==playerId)return {response:json({error:"Nur der Spielleiter kann den Raumcode verlängern."},403)};
+          const next={...room,joinExpiresAt:Date.now()+JOIN_WINDOW_MS};
+          return {room:next,response:json({room:this.publicRoom(next,playerId)})};
+        }
         if(action==="abort"){
           if(room.hostPlayerId!==playerId)return {response:json({error:"Nur der Spielleiter kann die Partie abbrechen."},403)};
           const next={...room,status:"finished",winner:"aborted",currentQuestion:null,currentRound:null,roundResult:null};
@@ -135,7 +140,7 @@ export class GameRoom {
           if(room.game!=="ttt"||room.status!=="playing"||room.turnPlayerId!==playerId||room.currentQuestion)return {response:json({error:"Gerade kann keine neue Frage gestartet werden."},409)};
           const q=body.question,cell=Number(body.cell),categories=["Song erkennen","Albumwissen","Features","Release-Reihenfolge","Release-Jahr"];
           if(!Number.isInteger(cell)||cell<0||cell>8||room.board[cell]||!q||!Array.isArray(q.options)||q.options.length!==4||!Number.isInteger(q.correctIndex)||q.correctIndex<0||q.correctIndex>3||!q.prompt||!categories.includes(q.category)||q.category===room.lastQuestionCategory)return {response:json({error:"Die Rap-Frage ist ungültig oder die Kategorie kam gerade erst dran."},400)};
-          const next={...room,currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,cell,deadlineAt:Date.now()+TURN_MS}};
+          const next={...room,currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,image:String(q.image||"").slice(0,500),cell,deadlineAt:Date.now()+TURN_MS}};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }
         if(action==="answer"){
@@ -146,7 +151,7 @@ export class GameRoom {
           const correct=answerIndex===room.currentQuestion.correctIndex,correctAnswer=room.currentQuestion.options[room.currentQuestion.correctIndex],category=room.currentQuestion.category,board=room.board.slice();
           if(correct)board[cell]=player.symbol;
           const line=wins(board),draw=!line&&!board.includes(null),nextPlayer=room.players.find(p=>p.id!==playerId);
-          const next={...room,board,turnPlayerId:line||draw?playerId:nextPlayer.id,currentQuestion:null,lastQuestionCategory:category,lastMove:{playerId,playerName:player.name,correct,cell,correctAnswer,category},status:line||draw?"finished":"playing",winner:line?playerId:draw?"draw":null};
+          const next={...room,board,turnPlayerId:line||draw?playerId:nextPlayer.id,currentQuestion:null,lastQuestionCategory:category,lastMove:{playerId,playerName:player.name,correct,cell,correctAnswer,selectedAnswer:room.currentQuestion.options[answerIndex],category},status:line||draw?"finished":"playing",winner:line?playerId:draw?"draw":null};
           return {room:next,response:json({room:this.publicRoom(next,playerId),correct,correctAnswer})};
         }
         if(action==="set-round"){
