@@ -63,8 +63,10 @@ export class GameRoom {
         const player=room.players.find(p=>p.id===playerId);
         if(!player) return {response:json({error:"Du bist nicht Mitglied dieses Raums."},403)};
         if(action==="leave") {
-          const players=room.players.filter(p=>p.id!==playerId);
-          const next={...room,players,status:"waiting",board:Array(9).fill(null),turnPlayerId:players[0]?.id||"",winner:null,currentQuestion:null,currentRound:null,guesses:{},roundResult:null,lastMove:null};
+          const remaining=room.players.filter(p=>p.id!==playerId);
+          if(!remaining.length){await tx.delete("room");return {response:json({ok:true})};}
+          const players=remaining.map((p,i)=>({...p,symbol:i===0?"X":"O"}));
+          const next={...room,players,status:"waiting",board:Array(9).fill(null),turnPlayerId:players[0].id,winner:null,currentQuestion:null,currentRound:null,guesses:{},roundResult:null,lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next)})};
         }
         if(action==="reset-ttt") {
