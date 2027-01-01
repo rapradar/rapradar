@@ -526,3 +526,18 @@ require('rrMpFormatDate(room.roundResult.kworbUpdated)' in html and 'Kworb-Daten
 require('rrMpScoreFlash(mine.points)' in html and '.rr-mp-score-flash.positive' in motion and '.rr-mp-score-flash.negative' in motion,
         "plus/minus scoring feedback must animate in green/red")
 require('rap-radar-shell-v86' in sw, "multiplayer improvements must invalidate the app shell")
+
+
+# Multiplayer setup and room-code visibility regression checks.
+require('rrMpCaptureName()' in html and 'rrMpCreate").onclick=rrMpCreate' in html,
+        "multiplayer room creation must capture the fresh player name directly from the setup screen")
+require('id="rrMpContinue"' not in html and 'id="rrMpLobby"' not in html,
+        "multiplayer setup must not require a separate intermediate swipe/continue screen")
+require('grid-template-columns:1fr!important;grid-auto-rows:minmax(34px,1fr)!important' in motion,
+        "all avatar choices must be visible in a fixed vertical, non-carousel list")
+require('rr-mp-avatar-mark' in html and '808' in html and 'Profilbild auswählen' in html,
+        "avatar choices must use the clean RAP RADAR monogram set, not childish music glyphs")
+require('.rr-mp-code-card' in html and 'z-index:30!important' in motion and 'visibility:visible!important' in motion,
+        "room code card must remain on top and unobscured at the bottom of the room screen")
+require('id="rrMpCreate"' in html and 'id="rrMpJoin"' in html and 'id="rrMpCode"' in html,
+        "room create and join controls must remain available directly below avatar selection")
