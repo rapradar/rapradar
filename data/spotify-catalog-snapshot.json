@@ -82862,9 +82862,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2TqFK2Y2WLdA1zlzGr9V7y",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending",
-          "tracklistError": "Amo / Coração: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+          "tracklist": {
+            "id": "2TqFK2Y2WLdA1zlzGr9V7y",
+            "name": "Coração",
+            "release_date": "2025-06-12",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6OBEI1JlLksVqrVOJXWdRe",
+                "name": "Haaland936"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0121cbb0136d864e1d20979",
+            "label": "Haaland936 & Capitol Records",
+            "spotify_url": "https://open.spotify.com/album/2TqFK2Y2WLdA1zlzGr9V7y",
+            "tracks": [
+              {
+                "id": "7JYpBP1DXOAyC8oFZlifMl",
+                "name": "Coração",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6OBEI1JlLksVqrVOJXWdRe",
+                    "name": "Haaland936"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7JYpBP1DXOAyC8oFZlifMl"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561118096
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "3xjvHGF6q5tJ80iVYtBvWz",
@@ -82884,8 +82925,66 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3xjvHGF6q5tJ80iVYtBvWz",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "3xjvHGF6q5tJ80iVYtBvWz",
+            "name": "Gardinen vor Augen",
+            "release_date": "2025-06-04",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e84b7af4dc522b8da3a04aa7",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/3xjvHGF6q5tJ80iVYtBvWz",
+            "tracks": [
+              {
+                "id": "0o21krLnv3FnBGmeziAuYi",
+                "name": "Gardinen vor Augen",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0o21krLnv3FnBGmeziAuYi"
+              },
+              {
+                "id": "4ewQ5mMDiZaHcJUmEgv1o2",
+                "name": "AMO",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4ewQ5mMDiZaHcJUmEgv1o2"
+              },
+              {
+                "id": "5e7iFE78iiRIHDEAWxvavz",
+                "name": "Luana",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5e7iFE78iiRIHDEAWxvavz"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561120382
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "1RsQb2EpDcbyfEJBCK17nY",
@@ -82909,8 +83008,78 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1RsQb2EpDcbyfEJBCK17nY",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "1RsQb2EpDcbyfEJBCK17nY",
+            "name": "Capri Sun",
+            "release_date": "2025-05-30",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "28TqrmNSPiKo5w3WVb3A3N",
+                "name": "Aymen"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d5279cacab221678f1b50391",
+            "label": "Epic/Moon Boys",
+            "spotify_url": "https://open.spotify.com/album/1RsQb2EpDcbyfEJBCK17nY",
+            "tracks": [
+              {
+                "id": "2U07Gukj3QGlLh0krokPdG",
+                "name": "Capri Sun",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2U07Gukj3QGlLh0krokPdG"
+              },
+              {
+                "id": "2gQY5Jl8w601h90ChzI74F",
+                "name": "Plug",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gQY5Jl8w601h90ChzI74F"
+              },
+              {
+                "id": "7cFMtE8oiQ3W4thmuIL58p",
+                "name": "Therapie",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "706cem551IzKiczuAQIEDw",
+                    "name": "Kauta"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7cFMtE8oiQ3W4thmuIL58p"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468305184
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "0TqtmV5W3vgPLBXHKgVNys",
@@ -82930,8 +83099,66 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0TqtmV5W3vgPLBXHKgVNys",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0TqtmV5W3vgPLBXHKgVNys",
+            "name": "AMO",
+            "release_date": "2025-05-21",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733395e3c067af356081a89072",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/0TqtmV5W3vgPLBXHKgVNys",
+            "tracks": [
+              {
+                "id": "67JQWSl5RnfQyqkpaYz8vO",
+                "name": "AMO",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/67JQWSl5RnfQyqkpaYz8vO"
+              },
+              {
+                "id": "6IJUqf80QuujtMnj3n4izW",
+                "name": "Luana",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IJUqf80QuujtMnj3n4izW"
+              },
+              {
+                "id": "24XP33EkdNJRdcMYP9RTVF",
+                "name": "Ideal",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/24XP33EkdNJRdcMYP9RTVF"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561123891
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "7m2MO0WmxtKlZcPXsDRxJI",
@@ -82955,8 +83182,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7m2MO0WmxtKlZcPXsDRxJI",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "7m2MO0WmxtKlZcPXsDRxJI",
+            "name": "OL im SL",
+            "release_date": "2025-05-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2Z9KL8Zmqx5Sg3cd7Fldhl",
+                "name": "Olexesh"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27370996183a6bda66f124812fe",
+            "label": "385ideal",
+            "spotify_url": "https://open.spotify.com/album/7m2MO0WmxtKlZcPXsDRxJI",
+            "tracks": [
+              {
+                "id": "4BOOoPBkxVSYHWypPT8qCI",
+                "name": "OL im SL",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2Z9KL8Zmqx5Sg3cd7Fldhl",
+                    "name": "Olexesh"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4BOOoPBkxVSYHWypPT8qCI"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561126093
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "4npbI3QTquSmLvIFrx12UQ",
@@ -82976,8 +83245,66 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4npbI3QTquSmLvIFrx12UQ",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "4npbI3QTquSmLvIFrx12UQ",
+            "name": "Luana",
+            "release_date": "2025-05-07",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27312fc41d7beb1fbc6f8b66bf1",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/4npbI3QTquSmLvIFrx12UQ",
+            "tracks": [
+              {
+                "id": "5ezb6cdXEM97nyIXWE92Ya",
+                "name": "Luana",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ezb6cdXEM97nyIXWE92Ya"
+              },
+              {
+                "id": "1YuJXU6nmzxrgWIYmtgbbr",
+                "name": "Ideal",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1YuJXU6nmzxrgWIYmtgbbr"
+              },
+              {
+                "id": "1R0RkhO3l6KditmwDy6zb8",
+                "name": "Dunya",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1R0RkhO3l6KditmwDy6zb8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561128226
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "3OkXNauoV9PS1FUoeClZ4X",
@@ -82997,8 +83324,66 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3OkXNauoV9PS1FUoeClZ4X",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "3OkXNauoV9PS1FUoeClZ4X",
+            "name": "Ideal",
+            "release_date": "2025-04-23",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273511e36d06000be2518c8a071",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/3OkXNauoV9PS1FUoeClZ4X",
+            "tracks": [
+              {
+                "id": "4S0m76panTQupVL0AQuesV",
+                "name": "Ideal",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4S0m76panTQupVL0AQuesV"
+              },
+              {
+                "id": "4dJOA7e86jFmOrEAQTFrAO",
+                "name": "Dunya",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4dJOA7e86jFmOrEAQTFrAO"
+              },
+              {
+                "id": "3JEtlphBejXYxFyuXiI4wh",
+                "name": "Uhr",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3JEtlphBejXYxFyuXiI4wh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561130842
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2w6QNteaT1zNP0BgCNZ7ji",
@@ -83018,8 +83403,54 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2w6QNteaT1zNP0BgCNZ7ji",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "2w6QNteaT1zNP0BgCNZ7ji",
+            "name": "Dunya",
+            "release_date": "2025-02-19",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738ec7a6d2e0d6840095cb05e6",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/2w6QNteaT1zNP0BgCNZ7ji",
+            "tracks": [
+              {
+                "id": "4eIdT2bW2gaTDdJnMgt7Ue",
+                "name": "Dunya",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4eIdT2bW2gaTDdJnMgt7Ue"
+              },
+              {
+                "id": "6MpCBm8kHjUq9EP25LPu3Q",
+                "name": "Uhr",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6MpCBm8kHjUq9EP25LPu3Q"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561133015
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "0Pka0G5bghp0oCm6piVyTL",
@@ -83039,8 +83470,42 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0Pka0G5bghp0oCm6piVyTL",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0Pka0G5bghp0oCm6piVyTL",
+            "name": "Uhr",
+            "release_date": "2025-01-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733ad29ec708de8ea5435eb3df",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/0Pka0G5bghp0oCm6piVyTL",
+            "tracks": [
+              {
+                "id": "2Qd7CMkV1FeZfTBi8Ib0VT",
+                "name": "Uhr",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Qd7CMkV1FeZfTBi8Ib0VT"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561135249
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2uIywPDRrWwfMzYBnaHic3",
@@ -83068,8 +83533,82 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2uIywPDRrWwfMzYBnaHic3",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "2uIywPDRrWwfMzYBnaHic3",
+            "name": "TirTak",
+            "release_date": "2025-01-01",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "28TqrmNSPiKo5w3WVb3A3N",
+                "name": "Aymen"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                "name": "Ché Salah"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738d7a200d6d8b18f3d9c1c32a",
+            "label": "Epic/Moon Boys",
+            "spotify_url": "https://open.spotify.com/album/2uIywPDRrWwfMzYBnaHic3",
+            "tracks": [
+              {
+                "id": "7cCdHHl3V2Z9kqNhmmh3vg",
+                "name": "TirTak",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7cCdHHl3V2Z9kqNhmmh3vg"
+              },
+              {
+                "id": "7kzzpNVxmgRS6gUlcunPyz",
+                "name": "Schon seit Jahren",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7kzzpNVxmgRS6gUlcunPyz"
+              },
+              {
+                "id": "623QE3H6q4ZBMlsdFSz9vq",
+                "name": "Mein Herz ist meine Strafe",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/623QE3H6q4ZBMlsdFSz9vq"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621899
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "3gJVZJ0e22hsGddlEZyEBW",
@@ -83097,8 +83636,58 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3gJVZJ0e22hsGddlEZyEBW",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "3gJVZJ0e22hsGddlEZyEBW",
+            "name": "GTA",
+            "release_date": "2024-12-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0i9OWm62ob5N5f6NTqhSts",
+                "name": "Jiyo"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                "name": "Ché Salah"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273aac582eb7d2f11988b58549f",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/3gJVZJ0e22hsGddlEZyEBW",
+            "tracks": [
+              {
+                "id": "3VHMllVTILt6QH9Qg7uLQj",
+                "name": "GTA",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3VHMllVTILt6QH9Qg7uLQj"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148621970
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "4z7rpngckYYoVDe2IeN2WK",
@@ -83122,8 +83711,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4z7rpngckYYoVDe2IeN2WK",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "4z7rpngckYYoVDe2IeN2WK",
+            "name": "Blutbad",
+            "release_date": "2024-11-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "5wyWp867LWGjFmYZXVSFnZ",
+                "name": "MERO"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734e457947d1d3507c328508e0",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/4z7rpngckYYoVDe2IeN2WK",
+            "tracks": [
+              {
+                "id": "5DylBC46ctdTFQl5e9Ri36",
+                "name": "Blutbad",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5DylBC46ctdTFQl5e9Ri36"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561140374
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "65hxxHs6vhOoQnzQe2eefr",
@@ -83143,8 +83774,318 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/65hxxHs6vhOoQnzQe2eefr",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "65hxxHs6vhOoQnzQe2eefr",
+            "name": "Amo aller Amos",
+            "release_date": "2024-11-06",
+            "total_tracks": 20,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d4b3a520502e4ec160e6c422",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/65hxxHs6vhOoQnzQe2eefr",
+            "tracks": [
+              {
+                "id": "5iMuGEBMrBIpKtQyOc9027",
+                "name": "Intro",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5iMuGEBMrBIpKtQyOc9027"
+              },
+              {
+                "id": "3zCNlPM3yar4j37WfCQG2v",
+                "name": "Amo aller Amos",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3zCNlPM3yar4j37WfCQG2v"
+              },
+              {
+                "id": "7F6FOHui07xNhZCuLk58di",
+                "name": "Mariam",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "2Z9KL8Zmqx5Sg3cd7Fldhl",
+                    "name": "Olexesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7F6FOHui07xNhZCuLk58di"
+              },
+              {
+                "id": "48H3vwGOQhfvnFJPQ0rCbN",
+                "name": "Bereit",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/48H3vwGOQhfvnFJPQ0rCbN"
+              },
+              {
+                "id": "24aaPmRho7d1BnHTST8vIE",
+                "name": "Arielle",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/24aaPmRho7d1BnHTST8vIE"
+              },
+              {
+                "id": "4Z80ua2S8375eUk0GX1LqH",
+                "name": "Wo ich wohn",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Z80ua2S8375eUk0GX1LqH"
+              },
+              {
+                "id": "4DoPLR7b3FSO6eKlbd0SoP",
+                "name": "Baba aller Babas",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4DoPLR7b3FSO6eKlbd0SoP"
+              },
+              {
+                "id": "60a3mq4xxDFBv1RAFO1Js9",
+                "name": "Saroukh (feat. Celo)",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/60a3mq4xxDFBv1RAFO1Js9"
+              },
+              {
+                "id": "1pByUFTfniWhp1EL6Dt7mY",
+                "name": "Arbeitsamt (feat. Abdï)",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1pByUFTfniWhp1EL6Dt7mY"
+              },
+              {
+                "id": "7iK4z6ORzRzDEcvgzIFrRb",
+                "name": "Benjamins",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7iK4z6ORzRzDEcvgzIFrRb"
+              },
+              {
+                "id": "1sdBWKlSyv4x4HWcJ6ec6T",
+                "name": "Milano",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1sdBWKlSyv4x4HWcJ6ec6T"
+              },
+              {
+                "id": "4BDEzRHyXxk0kBze9fAUXS",
+                "name": "Rapstar",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4BDEzRHyXxk0kBze9fAUXS"
+              },
+              {
+                "id": "5HOxC8RmLa54T6yL88s2hz",
+                "name": "Picasso",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5HOxC8RmLa54T6yL88s2hz"
+              },
+              {
+                "id": "4kVLSww7cVF4AYjRhsFqz6",
+                "name": "Veronika",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4kVLSww7cVF4AYjRhsFqz6"
+              },
+              {
+                "id": "6OVt0df6h4JM0eEHv5Qlzu",
+                "name": "A General",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6OVt0df6h4JM0eEHv5Qlzu"
+              },
+              {
+                "id": "5dMe5CVEg9tUiP8csm08JB",
+                "name": "Reich oder tot",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dMe5CVEg9tUiP8csm08JB"
+              },
+              {
+                "id": "0TqO98B0Ms0FdNELFgKxOa",
+                "name": "Blue Lights",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0TqO98B0Ms0FdNELFgKxOa"
+              },
+              {
+                "id": "4QuzAPUjXp7Er4gCUUkhUr",
+                "name": "Benz Series Black",
+                "track_number": 18,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "1xlPEhjbFqhrDjaAvyvueX",
+                    "name": "Safraoui"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4QuzAPUjXp7Er4gCUUkhUr"
+              },
+              {
+                "id": "5wlCZrXwXw1tFpQi34ot06",
+                "name": "MDLR",
+                "track_number": 19,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3HjE47TE0eAsXavKpEOp7i",
+                    "name": "AVIE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5wlCZrXwXw1tFpQi34ot06"
+              },
+              {
+                "id": "615gmC4ZlxT5aOoaY1lADV",
+                "name": "???",
+                "track_number": 20,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/615gmC4ZlxT5aOoaY1lADV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561142582
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2DAS703ELyAwEnIe7YH67A",
@@ -83168,8 +84109,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2DAS703ELyAwEnIe7YH67A",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "2DAS703ELyAwEnIe7YH67A",
+            "name": "Benz Series Black",
+            "release_date": "2024-11-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "1xlPEhjbFqhrDjaAvyvueX",
+                "name": "Safraoui"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27395692ee8b06d2d3aa8ca25ae",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/2DAS703ELyAwEnIe7YH67A",
+            "tracks": [
+              {
+                "id": "38HK5hMNYCD9a9IIiq20yP",
+                "name": "Benz Series Black",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "1xlPEhjbFqhrDjaAvyvueX",
+                    "name": "Safraoui"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/38HK5hMNYCD9a9IIiq20yP"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561144751
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "0q8wMIwQ24SBdtsB0p3IZY",
@@ -83193,8 +84176,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0q8wMIwQ24SBdtsB0p3IZY",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0q8wMIwQ24SBdtsB0p3IZY",
+            "name": "Saroukh (feat. Celo)",
+            "release_date": "2024-11-05",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "48Fq6GV3S6on56TxSBu5NO",
+                "name": "Celo & Abdi"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733124d02cfa28b35d6d134940",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/0q8wMIwQ24SBdtsB0p3IZY",
+            "tracks": [
+              {
+                "id": "41TobySgp4HrUO6dVZpcOC",
+                "name": "Saroukh (feat. Celo)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/41TobySgp4HrUO6dVZpcOC"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561147113
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "1pU8sBz1Mzv8rpKcVWp6vS",
@@ -83214,8 +84239,78 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1pU8sBz1Mzv8rpKcVWp6vS",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "1pU8sBz1Mzv8rpKcVWp6vS",
+            "name": "Blue Lights",
+            "release_date": "2024-10-23",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c98926b5e93b2d9d3525b75e",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/1pU8sBz1Mzv8rpKcVWp6vS",
+            "tracks": [
+              {
+                "id": "2u9N4Gwql6V5GggEbVlB4x",
+                "name": "Blue Lights",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2u9N4Gwql6V5GggEbVlB4x"
+              },
+              {
+                "id": "07k2qPqJrKcqcxB1WAmCV6",
+                "name": "Veronika",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/07k2qPqJrKcqcxB1WAmCV6"
+              },
+              {
+                "id": "5WCbct7YDkqKGCfrnQ9rdk",
+                "name": "Picasso",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5WCbct7YDkqKGCfrnQ9rdk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561149347
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "240K3sF58qndBlB8Q69gXG",
@@ -83243,8 +84338,90 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/240K3sF58qndBlB8Q69gXG",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "240K3sF58qndBlB8Q69gXG",
+            "name": "Veronika",
+            "release_date": "2024-10-09",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                "name": "Ché Salah"
+              },
+              {
+                "id": "4iusgX5y3xsAn824nywHVI",
+                "name": "SOTT"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2737beca5727c139f2700755ded",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/240K3sF58qndBlB8Q69gXG",
+            "tracks": [
+              {
+                "id": "5VFRrjZZzTcuiVCEk0fYD5",
+                "name": "Veronika",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5VFRrjZZzTcuiVCEk0fYD5"
+              },
+              {
+                "id": "0RJsROSoYSQpAtN8r8ANnJ",
+                "name": "Rapstar",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0RJsROSoYSQpAtN8r8ANnJ"
+              },
+              {
+                "id": "2vra57cO38hnKfSZ13Wi1h",
+                "name": "Picasso",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2vra57cO38hnKfSZ13Wi1h"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798148622861
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "3p7qWThejBpUUmUaSkSw1P",
@@ -83268,8 +84445,78 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/3p7qWThejBpUUmUaSkSw1P",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "3p7qWThejBpUUmUaSkSw1P",
+            "name": "Picasso",
+            "release_date": "2024-09-25",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "28TqrmNSPiKo5w3WVb3A3N",
+                "name": "Aymen"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733e38e8e1be44b951f7ec6e02",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/3p7qWThejBpUUmUaSkSw1P",
+            "tracks": [
+              {
+                "id": "5AQyVssLj6Xj5ryPENxntm",
+                "name": "Picasso",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5AQyVssLj6Xj5ryPENxntm"
+              },
+              {
+                "id": "58RMjIIUOAzB63my0OZobX",
+                "name": "Rapstar",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/58RMjIIUOAzB63my0OZobX"
+              },
+              {
+                "id": "381PydtkA8pfQItlMZw0Q4",
+                "name": "Milano",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/381PydtkA8pfQItlMZw0Q4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468308188
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "0cFeIIO2YVok8hKk1HPjxd",
@@ -83293,8 +84540,74 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/0cFeIIO2YVok8hKk1HPjxd",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "0cFeIIO2YVok8hKk1HPjxd",
+            "name": "Rapstar",
+            "release_date": "2024-09-04",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                "name": "Nimo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27355011bd7440c41b087f72000",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/0cFeIIO2YVok8hKk1HPjxd",
+            "tracks": [
+              {
+                "id": "57gjUsErLOYxTOqyiK6CVm",
+                "name": "Rapstar",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/57gjUsErLOYxTOqyiK6CVm"
+              },
+              {
+                "id": "5i5KnNj9fFu1oDqI2NKQX2",
+                "name": "Amo aller Amos",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5i5KnNj9fFu1oDqI2NKQX2"
+              },
+              {
+                "id": "2OrwIexrpHUcC18kKvSPyX",
+                "name": "Milano",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2OrwIexrpHUcC18kKvSPyX"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561154503
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "6XY09Dk3iJQSF7vlri1SPw",
@@ -83314,8 +84627,106 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6XY09Dk3iJQSF7vlri1SPw",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "6XY09Dk3iJQSF7vlri1SPw",
+            "name": "Milano",
+            "release_date": "2024-08-21",
+            "total_tracks": 6,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27305dd559043b212989b79bb62",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/6XY09Dk3iJQSF7vlri1SPw",
+            "tracks": [
+              {
+                "id": "1vjLSrChWwFaA59qlovjAv",
+                "name": "Milano",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1vjLSrChWwFaA59qlovjAv"
+              },
+              {
+                "id": "11f6p2ndH095kBFzUBdNu4",
+                "name": "Arbeitsamt (feat. Abdï)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/11f6p2ndH095kBFzUBdNu4"
+              },
+              {
+                "id": "6ycjM16wc8UW8pLT5K7WTJ",
+                "name": "Baba aller Babas",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6ycjM16wc8UW8pLT5K7WTJ"
+              },
+              {
+                "id": "58DXjxyyJexNy7m7pnkIkW",
+                "name": "A General",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/58DXjxyyJexNy7m7pnkIkW"
+              },
+              {
+                "id": "3WWqBu2Mssz4PzXnUglEJG",
+                "name": "Arielle",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3WWqBu2Mssz4PzXnUglEJG"
+              },
+              {
+                "id": "6jlqASr94qocd55XCWpUq0",
+                "name": "Amo aller Amos",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6jlqASr94qocd55XCWpUq0"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561156724
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "7GhjEYpDQQ8sEGwwBEeuWV",
@@ -83343,8 +84754,66 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7GhjEYpDQQ8sEGwwBEeuWV",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "7GhjEYpDQQ8sEGwwBEeuWV",
+            "name": "Schlimmer denn je (feat. Amo, Aymen, Nimo x SOTT)",
+            "release_date": "2024-08-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                "name": "Soufian"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "28TqrmNSPiKo5w3WVb3A3N",
+                "name": "Aymen"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a9aa9437e5c641f94e917f47",
+            "label": "Azzlackz",
+            "spotify_url": "https://open.spotify.com/album/7GhjEYpDQQ8sEGwwBEeuWV",
+            "tracks": [
+              {
+                "id": "0aUpHkYuEAT5DZkkuwmS9w",
+                "name": "Schlimmer denn je (feat. Amo, Aymen, Nimo x SOTT)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0aUpHkYuEAT5DZkkuwmS9w"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468308751
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "1aABtgGxYhwPw3FL5HrKkQ",
@@ -83368,8 +84837,98 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1aABtgGxYhwPw3FL5HrKkQ",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "1aABtgGxYhwPw3FL5HrKkQ",
+            "name": "Arbeitsamt (feat. Abdï)",
+            "release_date": "2024-07-31",
+            "total_tracks": 5,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "48Fq6GV3S6on56TxSBu5NO",
+                "name": "Celo & Abdi"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734efcbc852470082e87ee7d90",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/1aABtgGxYhwPw3FL5HrKkQ",
+            "tracks": [
+              {
+                "id": "2VgLF1R5P4tunR4BPmj1xW",
+                "name": "Arbeitsamt (feat. Abdï)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VgLF1R5P4tunR4BPmj1xW"
+              },
+              {
+                "id": "0bjSCxJdI4hcGWi4HsrE35",
+                "name": "Baba aller Babas",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0bjSCxJdI4hcGWi4HsrE35"
+              },
+              {
+                "id": "05PFjYL0dkjqlotSo0hKY8",
+                "name": "A General",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/05PFjYL0dkjqlotSo0hKY8"
+              },
+              {
+                "id": "0Cr6lf4ZkJ4sjuejFNI0wx",
+                "name": "Arielle",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Cr6lf4ZkJ4sjuejFNI0wx"
+              },
+              {
+                "id": "71Xz8wFEVf2nJaxoSLoWMb",
+                "name": "Amo aller Amos",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/71Xz8wFEVf2nJaxoSLoWMb"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561160377
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5gK9gv1bvSQvjKM2AKPpsA",
@@ -83389,8 +84948,78 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5gK9gv1bvSQvjKM2AKPpsA",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5gK9gv1bvSQvjKM2AKPpsA",
+            "name": "Baba aller Babas",
+            "release_date": "2024-07-10",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273441d8723e3207e36d498edb8",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/5gK9gv1bvSQvjKM2AKPpsA",
+            "tracks": [
+              {
+                "id": "7jcPPlNh3SigakZU69jJ5p",
+                "name": "Baba aller Babas",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7jcPPlNh3SigakZU69jJ5p"
+              },
+              {
+                "id": "48aoTpYng0yVv3GVSITsXW",
+                "name": "A General",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/48aoTpYng0yVv3GVSITsXW"
+              },
+              {
+                "id": "5fS28L2ZPjFwRipfo0MiTJ",
+                "name": "Arielle",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5fS28L2ZPjFwRipfo0MiTJ"
+              },
+              {
+                "id": "0p1GkTeoPCvt9fIP3OY3Y9",
+                "name": "Amo aller Amos",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0p1GkTeoPCvt9fIP3OY3Y9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561162649
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "6vFNeBtzBg0c5bknMv6RTe",
@@ -83418,8 +85047,58 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6vFNeBtzBg0c5bknMv6RTe",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "6vFNeBtzBg0c5bknMv6RTe",
+            "name": "X",
+            "release_date": "2024-07-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "1pOuPivcxEwA8lnpMYYVsO",
+                "name": "SHABAB"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "4iusgX5y3xsAn824nywHVI",
+                "name": "SOTT"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273243671d7b73d685249d7e353",
+            "label": "Urban",
+            "spotify_url": "https://open.spotify.com/album/6vFNeBtzBg0c5bknMv6RTe",
+            "tracks": [
+              {
+                "id": "44uztQHKr4q9Qnd3hKdjkO",
+                "name": "X",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "1pOuPivcxEwA8lnpMYYVsO",
+                    "name": "SHABAB"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/44uztQHKr4q9Qnd3hKdjkO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561164847
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "7EdwNSZ4cOO8trSKlywPpA",
@@ -83443,8 +85122,150 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/7EdwNSZ4cOO8trSKlywPpA",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "7EdwNSZ4cOO8trSKlywPpA",
+            "name": "Champion (feat. Amo)",
+            "release_date": "2024-06-27",
+            "total_tracks": 8,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "48Fq6GV3S6on56TxSBu5NO",
+                "name": "Celo & Abdi"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273df52fb10360ddc5f1ba4be18",
+            "label": "385ideal",
+            "spotify_url": "https://open.spotify.com/album/7EdwNSZ4cOO8trSKlywPpA",
+            "tracks": [
+              {
+                "id": "1BcMzuSjTXuA99dY5l9Ijx",
+                "name": "Champion (feat. Amo)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1BcMzuSjTXuA99dY5l9Ijx"
+              },
+              {
+                "id": "2iUCHJJxoboiPsJEO9mvTN",
+                "name": "J Puncher",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2iUCHJJxoboiPsJEO9mvTN"
+              },
+              {
+                "id": "5Lzu5prUf59mN3TXYMZ4Y9",
+                "name": "So So Def",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  },
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Lzu5prUf59mN3TXYMZ4Y9"
+              },
+              {
+                "id": "7A7DNdcxw5nb87yVsfZ0kD",
+                "name": "Tag und Nacht",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  },
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7A7DNdcxw5nb87yVsfZ0kD"
+              },
+              {
+                "id": "08oASSDkm5X0RUtl20Ugzs",
+                "name": "Ché & A",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/08oASSDkm5X0RUtl20Ugzs"
+              },
+              {
+                "id": "3Gcdge9q3ti0dDodEcF40k",
+                "name": "Go Fast",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  },
+                  {
+                    "id": "6F9QTYrJgiLY80BZGzWIHO",
+                    "name": "Vega"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Gcdge9q3ti0dDodEcF40k"
+              },
+              {
+                "id": "0H8qjBAJLAMyhVVawRKGie",
+                "name": "Metzeral",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0H8qjBAJLAMyhVVawRKGie"
+              },
+              {
+                "id": "2HeaMFmcKOuayBuSWic6HD",
+                "name": "La Haine Rap",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "48Fq6GV3S6on56TxSBu5NO",
+                    "name": "Celo & Abdi"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2HeaMFmcKOuayBuSWic6HD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561167044
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "1p5fgrfGKOAM60frbWOnOc",
@@ -83468,8 +85289,102 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1p5fgrfGKOAM60frbWOnOc",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "1p5fgrfGKOAM60frbWOnOc",
+            "name": "Alles Paletti",
+            "release_date": "2024-06-21",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "0i9OWm62ob5N5f6NTqhSts",
+                "name": "Jiyo"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738cd5e84fcd7d0ede99e1ca8f",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/1p5fgrfGKOAM60frbWOnOc",
+            "tracks": [
+              {
+                "id": "1kopMSQ5mCkdFls7fn5vaZ",
+                "name": "Alles Paletti",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1kopMSQ5mCkdFls7fn5vaZ"
+              },
+              {
+                "id": "2Gnd50DWiq90Bcl2cPGuyo",
+                "name": "Coco Chanel",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2Gnd50DWiq90Bcl2cPGuyo"
+              },
+              {
+                "id": "1ONvDZYIDBR8ji7cojpacM",
+                "name": "Katastrophe",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ONvDZYIDBR8ji7cojpacM"
+              },
+              {
+                "id": "5UP77fbXZ2gVzWAa4UGfO5",
+                "name": "Alles Flauschig",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5UP77fbXZ2gVzWAa4UGfO5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561169214
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "23bBB4d1Mrl4UCM28U369H",
@@ -83489,8 +85404,66 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/23bBB4d1Mrl4UCM28U369H",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "23bBB4d1Mrl4UCM28U369H",
+            "name": "A General",
+            "release_date": "2024-06-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739f6912a5324a6a8fe331d3a9",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/23bBB4d1Mrl4UCM28U369H",
+            "tracks": [
+              {
+                "id": "5IOIC3i2ogbXYVv0QjaCNL",
+                "name": "A General",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5IOIC3i2ogbXYVv0QjaCNL"
+              },
+              {
+                "id": "049Kz63Qj9Bbod0n9nLoAf",
+                "name": "Arielle",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/049Kz63Qj9Bbod0n9nLoAf"
+              },
+              {
+                "id": "5A5mmXbhjcNQo6565CHubp",
+                "name": "Amo aller Amos",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5A5mmXbhjcNQo6565CHubp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561171492
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "27VDB0adsQVGOMlWOZ4Bhi",
@@ -83514,8 +85487,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/27VDB0adsQVGOMlWOZ4Bhi",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "27VDB0adsQVGOMlWOZ4Bhi",
+            "name": "Violett",
+            "release_date": "2024-05-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2SveKtmknwwMpYJtuFkYZj",
+                "name": "Schubi AKpella"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2738982874ddc6cbfff822408db",
+            "label": "385idéal",
+            "spotify_url": "https://open.spotify.com/album/27VDB0adsQVGOMlWOZ4Bhi",
+            "tracks": [
+              {
+                "id": "0zy2iecr31Gzenc8SCvMu8",
+                "name": "Violett",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2SveKtmknwwMpYJtuFkYZj",
+                    "name": "Schubi AKpella"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0zy2iecr31Gzenc8SCvMu8"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561173629
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2PIJtojIojRlk1U98MUpq9",
@@ -83535,8 +85550,54 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2PIJtojIojRlk1U98MUpq9",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "2PIJtojIojRlk1U98MUpq9",
+            "name": "Arielle",
+            "release_date": "2024-05-15",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27319b8d943421482747efd02fa",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/2PIJtojIojRlk1U98MUpq9",
+            "tracks": [
+              {
+                "id": "2L3kah3IshgHiwUcxdTsgb",
+                "name": "Arielle",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2L3kah3IshgHiwUcxdTsgb"
+              },
+              {
+                "id": "6IARxzqav5LIjyqXYIR7Fd",
+                "name": "Amo aller Amos",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6IARxzqav5LIjyqXYIR7Fd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561175792
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "2tlaiOi78UcXOTtsD3k48j",
@@ -83556,8 +85617,42 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/2tlaiOi78UcXOTtsD3k48j",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "2tlaiOi78UcXOTtsD3k48j",
+            "name": "Amo aller Amos",
+            "release_date": "2024-04-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732270374db3c43e4fbe8013e2",
+            "label": "Epic/385i",
+            "spotify_url": "https://open.spotify.com/album/2tlaiOi78UcXOTtsD3k48j",
+            "tracks": [
+              {
+                "id": "7eBo7oeGFWJ9GlL1Me6NuV",
+                "name": "Amo aller Amos",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7eBo7oeGFWJ9GlL1Me6NuV"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561177955
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5C9HOITiIxu8tsXwFipspe",
@@ -83581,8 +85676,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5C9HOITiIxu8tsXwFipspe",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5C9HOITiIxu8tsXwFipspe",
+            "name": "Solo",
+            "release_date": "2024-04-04",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273144af1c63aee142e91b060d4",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5C9HOITiIxu8tsXwFipspe",
+            "tracks": [
+              {
+                "id": "0N2TrUxRrC8D55J0NHRW1e",
+                "name": "Solo",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0N2TrUxRrC8D55J0NHRW1e"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561180077
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5MMyBEmIbKkJEEvo9pv4RW",
@@ -83610,8 +85747,58 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5MMyBEmIbKkJEEvo9pv4RW",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5MMyBEmIbKkJEEvo9pv4RW",
+            "name": "Eredivisie",
+            "release_date": "2024-03-29",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "6OBEI1JlLksVqrVOJXWdRe",
+                "name": "Haaland936"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b8b389cf9372c0cfa7bfc081",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5MMyBEmIbKkJEEvo9pv4RW",
+            "tracks": [
+              {
+                "id": "1IaZUglHDN0kO6yhuyYta2",
+                "name": "Eredivisie",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "6OBEI1JlLksVqrVOJXWdRe",
+                    "name": "Haaland936"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1IaZUglHDN0kO6yhuyYta2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561182389
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "6s67fxMNmZIBYwAPFfRhkS",
@@ -83635,8 +85822,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/6s67fxMNmZIBYwAPFfRhkS",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "6s67fxMNmZIBYwAPFfRhkS",
+            "name": "Hass",
+            "release_date": "2024-03-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27342ece854b63d1489f4a65480",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/6s67fxMNmZIBYwAPFfRhkS",
+            "tracks": [
+              {
+                "id": "7p0UdW49j5vtM7qzGXTEhm",
+                "name": "Hass",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7p0UdW49j5vtM7qzGXTEhm"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561184567
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5q8jjme4PTVwTL3VxIldzy",
@@ -83660,8 +85889,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5q8jjme4PTVwTL3VxIldzy",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5q8jjme4PTVwTL3VxIldzy",
+            "name": "Umbrella",
+            "release_date": "2024-03-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273946283b2edf4ce84d5a24517",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5q8jjme4PTVwTL3VxIldzy",
+            "tracks": [
+              {
+                "id": "1DrVwZK66Q1VdgUEx0woHo",
+                "name": "Umbrella",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1DrVwZK66Q1VdgUEx0woHo"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561187009
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "4aEpO1voUnPH8zHZlovtpc",
@@ -83689,8 +85960,62 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/4aEpO1voUnPH8zHZlovtpc",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "4aEpO1voUnPH8zHZlovtpc",
+            "name": "Baile (feat. Amo, Haaland936 & Kauta)",
+            "release_date": "2024-03-08",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              },
+              {
+                "id": "706cem551IzKiczuAQIEDw",
+                "name": "Kauta"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b77dbcb6d08b03acbf4471f0",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/4aEpO1voUnPH8zHZlovtpc",
+            "tracks": [
+              {
+                "id": "6p5snXqHBtG6rjO7bwiGZT",
+                "name": "Baile (feat. Amo, Haaland936 & Kauta)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "706cem551IzKiczuAQIEDw",
+                    "name": "Kauta"
+                  },
+                  {
+                    "id": "6OBEI1JlLksVqrVOJXWdRe",
+                    "name": "Haaland936"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6p5snXqHBtG6rjO7bwiGZT"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561189130
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5WkmLyviU6toDwuIb4Mr38",
@@ -83718,8 +86043,58 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5WkmLyviU6toDwuIb4Mr38",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5WkmLyviU6toDwuIb4Mr38",
+            "name": "Alles Flauschig",
+            "release_date": "2024-02-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "0i9OWm62ob5N5f6NTqhSts",
+                "name": "Jiyo"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a1bd42fb7531554ced7b47f",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5WkmLyviU6toDwuIb4Mr38",
+            "tracks": [
+              {
+                "id": "2gGzeaglnps6Bae517EoBc",
+                "name": "Alles Flauschig",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2gGzeaglnps6Bae517EoBc"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561191538
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5n343jIX1gfyu4HWKUEKNk",
@@ -83743,8 +86118,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5n343jIX1gfyu4HWKUEKNk",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5n343jIX1gfyu4HWKUEKNk",
+            "name": "Telele",
+            "release_date": "2023-12-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273dc7b99b8981108ce31fea45d",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5n343jIX1gfyu4HWKUEKNk",
+            "tracks": [
+              {
+                "id": "4MJOS9rWu0UWuuUQNLwAC2",
+                "name": "Telele",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4MJOS9rWu0UWuuUQNLwAC2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561193788
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "1b4U9odqbHRZwgoOpkWQID",
@@ -83772,8 +86189,58 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/1b4U9odqbHRZwgoOpkWQID",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "1b4U9odqbHRZwgoOpkWQID",
+            "name": "Danse",
+            "release_date": "2023-11-24",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "6yljBnmcExcQrkUMJOhgga",
+                "name": "ILO 7ARAGA"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273885b9b7c820f5c552d5bdbea",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/1b4U9odqbHRZwgoOpkWQID",
+            "tracks": [
+              {
+                "id": "0fSDFIgm08NU3wciUVsIu4",
+                "name": "Danse",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "6yljBnmcExcQrkUMJOhgga",
+                    "name": "ILO 7ARAGA"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fSDFIgm08NU3wciUVsIu4"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561196008
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "5UZI6ZfGjrzymDa8THHvMM",
@@ -83797,8 +86264,50 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/5UZI6ZfGjrzymDa8THHvMM",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "5UZI6ZfGjrzymDa8THHvMM",
+            "name": "Ayaya",
+            "release_date": "2023-10-14",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27398229926af337791f0d62e10",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/5UZI6ZfGjrzymDa8THHvMM",
+            "tracks": [
+              {
+                "id": "7zlC4ovwyHQuzCccnHqImK",
+                "name": "Ayaya",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zlC4ovwyHQuzCccnHqImK"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561198444
+            }
+          },
+          "tracklistStatus": "complete"
         },
         {
           "id": "05S9WgDAYOPEtLsWir0zLW",
@@ -83822,16 +86331,58 @@
           "label": null,
           "spotify_url": "https://open.spotify.com/album/05S9WgDAYOPEtLsWir0zLW",
           "source": "Spotify Artist-Release-Index",
-          "tracklist": null,
-          "tracklistStatus": "pending"
+          "tracklist": {
+            "id": "05S9WgDAYOPEtLsWir0zLW",
+            "name": "Sharmuta",
+            "release_date": "2023-07-01",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "3oaGNYMn968LbpA1sthjos",
+                "name": "Rap La Rue"
+              },
+              {
+                "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                "name": "Amo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734fd88b9d0fdc165c4bd2814f",
+            "label": "Epic/DOPE/Raplarue",
+            "spotify_url": "https://open.spotify.com/album/05S9WgDAYOPEtLsWir0zLW",
+            "tracks": [
+              {
+                "id": "0XBDIEDlqmnWeQwPBQcHnR",
+                "name": "Sharmuta",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XBDIEDlqmnWeQwPBQcHnR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798561200650
+            }
+          },
+          "tracklistStatus": "complete"
         }
       ],
       "features": null,
       "errors": [
         "Katalog: Amo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "partial",
-      "status": "paused",
+      "primaryStatus": "complete",
+      "status": "complete",
       "pauseReason": "QUOTA_EXCEEDED",
       "artist": {
         "id": "3F2BUPEkX9IDaRYAeJN0Gh",
@@ -83845,7 +86396,9 @@
       "catalogComplete": true,
       "catalogPages": 9,
       "supplementaryTracksChecked": 5,
-      "supplementaryReleasesAdded": 0
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-01T18:02:56.862Z"
     },
     {
       "name": "Aymen",
@@ -84064,7 +86617,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2026-12-28T20:21:39.889Z",
+  "updatedAt": "2027-01-01T18:02:56.862Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
