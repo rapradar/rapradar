@@ -552,3 +552,11 @@ require('grid-template-columns:minmax(0,1fr)!important;grid-template-rows:repeat
         "avatar picker must use a single fixed vertical column with ten visible choices")
 require('autocomplete="off"' in html,
         "multiplayer player name field must not prompt browser-saved nicknames")
+
+require('rrMpRenderArtistSetup(room)' in html and 'rrMpSetArtists(names)' in html, "Multiplayer rooms must expose a shared admin-controlled artist pool")
+require('action==="set-artists"' in game_room and 'selectedArtists:[]' in game_room and 'room.selectedArtists.length<1' in game_room, "Worker must persist and validate the admin's one-to-five artist selection")
+require('room.selectedArtists.includes(x.artist)' in html and 'selected.includes(a.name)' in html, "Both multiplayer games must be filtered to the selected artist pool")
+require('rr-mp-duel-actual' in html and 'rr-mp-next-round' in html and 'DER ADMIN STARTET DIE NÄCHSTE RUNDE' in html, "Duel resolution must keep the stable board and make the host next-round action explicit")
+require('Math.round(100 - 120 * Math.log10' in game_room and 'Math.round(p.score+' in game_room, "Duel points and totals must be whole integers")
+require('repeat(2,56px)' in motion and 'rr-mp-avatar-art' in html and 'grid-template-rows:repeat(5,56px)' in motion, "Avatar picker must be a compact two-column five-row illustrated grid")
+require('rap-radar-shell-v89' in sw, "Multiplayer v89 interface must invalidate the app shell cache")

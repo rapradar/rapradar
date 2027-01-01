@@ -1109,3 +1109,73 @@ body.rr-mp-open{overflow:hidden!important}
  .rr-mp-join{padding:5px 8px!important;gap:4px!important}
  .rr-mp-join .rr-mp-input,.rr-mp-join .rr-mp-primary{min-height:34px!important}
 }
+
+/* Multiplayer v89 — fixed, premium match screen and compact illustrated avatar grid. */
+.rr-mp-panel{overflow:hidden!important;overscroll-behavior:contain!important}
+.rr-mp-panel #rrMpIntro{overflow-y:auto!important;overscroll-behavior:contain!important;max-height:calc(100dvh - 150px)!important;padding:4px 8px 18px!important}
+.rr-mp-avatar-picker{display:grid!important;grid-template-columns:repeat(2,minmax(0,56px))!important;grid-template-rows:repeat(5,56px)!important;gap:9px!important;justify-content:center!important;overflow:visible!important}
+.rr-mp-avatar-option{position:relative!important;width:56px!important;height:56px!important;min-height:56px!important;padding:0!important;border:2px solid rgba(169,199,151,.22)!important;border-radius:16px!important;background:linear-gradient(145deg,#202c23,#101712)!important;overflow:hidden!important;box-shadow:inset 0 1px 0 #ffffff12,0 5px 14px #0005!important;transition:transform .16s,border-color .16s,box-shadow .16s!important}
+.rr-mp-avatar-option:before,.rr-mp-avatar-option:after,.rr-mp-avatar-art:before,.rr-mp-avatar-art:after{content:"";position:absolute;display:block;pointer-events:none}
+.rr-mp-avatar-option:before{width:29px;height:29px;left:11px;top:11px;border:3px solid #c5ddb5;border-radius:50%;box-shadow:0 0 18px #9dc58c55}
+.rr-mp-avatar-option:after{width:9px;height:9px;right:9px;top:8px;border-radius:50%;background:#a9c797;box-shadow:0 0 12px #a9c797}
+.rr-mp-avatar-art{position:absolute;inset:0;display:block}
+.rr-mp-avatar-art:before{width:17px;height:17px;left:19px;top:19px;border-radius:5px;background:#a9c797;transform:rotate(45deg)}
+.rr-mp-avatar-art:after{width:4px;height:4px;left:26px;top:26px;border-radius:50%;background:#172219}
+.rr-mp-avatar-option:nth-child(2n):before{border-radius:8px;transform:rotate(45deg);border-color:#d6c69c}
+.rr-mp-avatar-option:nth-child(2n):after{background:#d6c69c}
+.rr-mp-avatar-option:nth-child(3n):before{width:33px;height:21px;left:9px;top:16px;border-radius:50%;transform:rotate(-28deg);border-color:#a9c7d0}
+.rr-mp-avatar-option:nth-child(3n):after{background:#a9c7d0}
+.rr-mp-avatar-option:nth-child(4n):before{width:20px;height:32px;left:15px;top:10px;border-radius:12px;border-color:#c3a9d2}
+.rr-mp-avatar-option:nth-child(4n):after{background:#c3a9d2}
+.rr-mp-avatar-option:nth-child(5n):before{width:29px;height:29px;border-radius:6px;transform:rotate(45deg);border-color:#d2ad9b}
+.rr-mp-avatar-option:nth-child(5n):after{background:#d2ad9b}
+.rr-mp-avatar-option.selected{border-color:#cce7b9!important;background:radial-gradient(circle at 50% 45%,#344b36,#17231a)!important;box-shadow:0 0 0 3px #a9c79735,0 0 22px #8fbe7b44!important;transform:scale(1.04)!important}
+.rr-mp-avatar-option.selected:before{filter:drop-shadow(0 0 5px #c7efad)}
+.rr-mp-artist-setup{padding:14px;border:1px solid rgba(169,199,151,.28);border-radius:17px;background:linear-gradient(145deg,#17221a,#101612);display:grid;gap:9px}
+.rr-mp-artist-head{display:flex;justify-content:space-between;align-items:center;color:#eaf1e5;font-size:12px;letter-spacing:.08em}
+.rr-mp-artist-head span{color:#b9d6a7;font-variant-numeric:tabular-nums}
+.rr-mp-artist-setup>p,.rr-mp-artist-note{margin:0;color:#aab8a7;font-size:11px}
+.rr-mp-artist-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-height:170px;overflow-y:auto;overscroll-behavior:contain}
+.rr-mp-artist-chip{display:flex;align-items:center;gap:6px;min-width:0;padding:8px 7px;border:1px solid #3b493c;border-radius:9px;background:#101712;color:#dce7d7;font-size:10px;font-weight:750;text-align:left}
+.rr-mp-artist-chip span{color:#a9c797;font-size:13px;font-weight:900}
+.rr-mp-artist-chip.selected{background:#cfe3c2;color:#182219;border-color:#cfe3c2}
+.rr-mp-artist-chip.selected span{color:#315039}
+.rr-mp-artist-chip:disabled{opacity:.52}
+.rr-mp-duel-shell{display:grid;grid-template-rows:minmax(0,1fr) auto auto auto auto;gap:12px;min-height:0;height:100%;overflow:hidden}
+.rr-mp-duel-center{display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:12px;align-items:stretch;min-height:0}
+.rr-mp-duel-center .rr-mp-duel-song{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:0;padding:10px;min-height:0;border:2px solid #547b50;background:linear-gradient(145deg,#1b2b1d,#111812);box-shadow:0 0 0 1px #8cbd7d35,inset 0 0 35px #8ebc7a12}
+.rr-mp-duel-center .rr-mp-duel-cover{width:100%;height:100%;max-height:none;min-height:0;aspect-ratio:1/1;border-radius:12px;overflow:hidden}
+.rr-mp-duel-center .rr-mp-duel-meta{gap:4px;padding:8px 5px 3px;text-align:center}
+.rr-mp-duel-center .rr-mp-duel-meta>b{font-size:clamp(17px,4.2vw,25px);line-height:1.05}
+.rr-mp-duel-center .rr-mp-duel-meta>span{font-size:13px}
+.rr-mp-duel-center .rr-mp-duel-meta>small:first-child{font-size:9px}
+.rr-mp-duel-clock-wrap{display:grid;place-items:center;border:2px solid rgba(169,199,151,.28);border-radius:17px;background:#111a13}
+.rr-mp-duel-clock-wrap .rr-mp-timer{width:66px;height:66px}
+.rr-mp-duel-clock-wrap .rr-mp-timer b{font-size:23px}
+.rr-mp-duel-actual{display:grid;justify-items:center;gap:2px;padding:9px 12px;border:2px solid #537d4d;border-radius:14px;background:linear-gradient(90deg,#244b2c,#172d1d 55%,#244b2c);text-align:center}
+.rr-mp-duel-actual small{font-size:9px;letter-spacing:.15em;font-weight:900;color:#c5e5b7}
+.rr-mp-duel-actual b{font-size:clamp(22px,6vw,32px);line-height:1.1;color:#fff;font-variant-numeric:tabular-nums}
+.rr-mp-duel-actual span{font-size:9px;color:#c4d2c0}
+.rr-mp-actual-placeholder{opacity:.5}
+.rr-mp-duel-shell .rr-mp-guess-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:0}
+.rr-mp-duel-shell .rr-mp-guess-card{display:grid;grid-template-columns:1fr;align-content:start;gap:8px;min-width:0;padding:10px;border:2px solid #3d6140;border-radius:15px;background:linear-gradient(155deg,#1a291c,#101612);box-shadow:inset 0 1px 0 #ffffff10}
+.rr-mp-guess-player{display:flex;align-items:center;gap:7px;min-width:0}
+.rr-mp-guess-player .rr-mp-avatar{flex:0 0 27px;width:27px;height:27px;border-radius:9px}
+.rr-mp-guess-player b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#f2f6ef}
+.rr-mp-duel-shell .rr-mp-guess-card .rr-mp-input{width:100%;min-height:48px;border:2px solid #587b51;border-radius:11px;background:#0b100c;color:#fff;font-size:18px;font-weight:850}
+.rr-mp-duel-shell .rr-mp-hidden-guess{min-height:48px;display:grid;place-items:center;border:2px solid #3b4e3b;border-radius:11px;background:#0d140f;font-size:18px}
+.rr-mp-player-points{font-size:19px;font-weight:950;line-height:1}
+.rr-mp-distance,.rr-mp-player-hint{font-size:9px;color:#b1beb0}
+.rr-mp-duel-next-state{display:grid;gap:3px;text-align:center;padding:8px;color:#dce8d7}
+.rr-mp-duel-next-state b{font-size:13px}.rr-mp-duel-next-state span{font-size:10px;color:#aab8a7}
+.rr-mp-next-round{width:100%;min-height:54px;border:0;border-radius:14px;background:linear-gradient(90deg,#8fbd7e,#c9e6b8,#8fbd7e);color:#152117;font-size:15px;font-weight:950;letter-spacing:.1em;box-shadow:0 5px 20px #86b87844}
+.rr-mp-next-wait{min-height:48px;display:grid;place-items:center;border:2px solid #4b6148;border-radius:13px;color:#c2d6b8;font-size:11px;font-weight:900;letter-spacing:.08em}
+.rr-mp-song-loading{display:grid;place-items:center;min-height:160px}
+@media(max-width:420px){.rr-mp-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.rr-mp-duel-center{grid-template-columns:minmax(0,1fr) 62px;gap:8px}.rr-mp-duel-clock-wrap .rr-mp-timer{width:54px;height:54px}.rr-mp-duel-shell .rr-mp-guess-card{padding:8px}.rr-mp-guess-player b{font-size:10px}}
+@media(max-height:740px){.rr-mp-duel-shell{gap:7px}.rr-mp-duel-center .rr-mp-duel-song{padding:7px}.rr-mp-duel-center .rr-mp-duel-meta{gap:2px;padding-top:5px}.rr-mp-duel-center .rr-mp-duel-cover{max-height:34dvh}.rr-mp-duel-actual{padding:5px}.rr-mp-duel-shell .rr-mp-guess-card{padding:7px;gap:5px}}
+body.rr-mp-open{touch-action:pan-y!important}
+body.rr-mp-open #multiplayerGamePanel{position:fixed!important;inset:0!important;z-index:10001!important;width:100vw!important;height:100dvh!important;max-height:100dvh!important;margin:0!important;border:0!important;border-radius:0!important;padding:12px!important;overflow:hidden!important}
+body.rr-mp-open #rrMpRoom{height:calc(100dvh - 72px)!important;max-height:calc(100dvh - 72px)!important;overflow:hidden!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell){display:grid!important;grid-template-rows:auto auto auto minmax(0,1fr) auto!important;gap:7px!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell) #rrMpGameArea{min-height:0!important;overflow:hidden!important}
+body.rr-mp-open .rr-mp-panel #rrMpIntro[hidden],body.rr-mp-open .rr-mp-panel #rrMpRoom[hidden]{display:none!important}

@@ -6,7 +6,7 @@ const cleanAvatar = value => Math.max(0, Math.min(9, Number.isInteger(Number(val
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
 const json = (data, status=200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
-const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round((100 - 120 * Math.log10(1 + 9 * (distance / Math.max(1, actual)))) * 1000) / 1000));
+const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round(100 - 120 * Math.log10(1 + 9 * (distance / Math.max(1, actual))))));
 function scoreDuel(room) {
   const actual=Number(room.currentRound.streams);
   const distances=room.players.map(p=>{
@@ -19,7 +19,7 @@ function scoreDuel(room) {
   const eligible=distances.filter(x=>x.submitted);
   const best=eligible.length?Math.min(...eligible.map(x=>x.distance)):null;
   const winners=best===null?[]:eligible.filter(x=>x.distance===best).map(x=>x.id);
-  const players=room.players.map(p=>({...p,score:Math.round((p.score+(distances.find(d=>d.id===p.id)?.points||0))*1000)/1000}));
+  const players=room.players.map(p=>({...p,score:Math.round(p.score+(distances.find(d=>d.id===p.id)?.points||0))}));
   return {...room,players,guesses:Object.fromEntries(distances.filter(x=>x.submitted).map(x=>[x.id,x.guess])),roundResult:{actual,kworbUpdated:room.currentRound.kworbUpdated,winners,distances,revealedAt:Date.now()},drafts:{}};
 }
 function advance(room) {
@@ -84,7 +84,7 @@ export class GameRoom {
         return await this.mutate(async room=>{
           if(room)return {response:json({error:"Der Raumcode ist bereits vergeben."},409)};
           const createdAt=Date.now(),maxPlayers=body.game==="duel"?4:2;
-          const next={code:String(body.code||""),game:body.game,status:"waiting",createdAt,joinExpiresAt:createdAt+JOIN_WINDOW_MS,hostPlayerId:playerId,maxPlayers,players:[{id:playerId,name,avatar:cleanAvatar(body.avatar),symbol:body.game==="ttt"?"X":"1",score:0}],board:Array(9).fill(null),turnPlayerId:playerId,winner:null,round:1,currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
+          const next={code:String(body.code||""),game:body.game,status:"waiting",createdAt,joinExpiresAt:createdAt+JOIN_WINDOW_MS,hostPlayerId:playerId,maxPlayers,players:[{id:playerId,name,avatar:cleanAvatar(body.avatar),symbol:body.game==="ttt"?"X":"1",score:0}],board:Array(9).fill(null),turnPlayerId:playerId,winner:null,round:1,selectedArtists:[],currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }).then(x=>x.response);
       }
@@ -112,7 +112,7 @@ export class GameRoom {
           const remaining=room.players.filter(p=>p.id!==playerId);
           if(!remaining.length){await tx.delete("room");return {room:null,response:json({ok:true})};}
           const players=remaining.map((p,i)=>({...p,symbol:room.game==="ttt"?(i===0?"X":"O"):String(i+1),score:0}));
-          const next={...room,players,hostPlayerId:remaining[0].id,status:"waiting",round:1,board:Array(9).fill(null),turnPlayerId:remaining[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
+          const next={...room,players,hostPlayerId:remaining[0].id,status:"waiting",round:1,selectedArtists:[],board:Array(9).fill(null),turnPlayerId:remaining[0].id,winner:null,currentQuestion:null,lastQuestionCategory:null,usedQuestionKeys:[],currentRound:null,usedTrackIds:[],guesses:{},drafts:{},roundResult:null,lastMove:null};
           return {room:next,response:json({room:this.publicRoom(next,remaining[0].id)})};
         }
         if(action==="renew-code"){
@@ -125,8 +125,16 @@ export class GameRoom {
           const next={...room,status:"finished",winner:"aborted",currentQuestion:null,currentRound:null,roundResult:null};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }
+        if(action==="set-artists"){
+          if(room.status!=="waiting"||room.hostPlayerId!==playerId)return {response:json({error:"Nur der Admin kann den Künstler-Pool vor Spielbeginn ändern."},403)};
+          const artists=Array.isArray(body.artists)?[...new Set(body.artists.map(x=>String(x).trim()).filter(Boolean))]:[];
+          if(artists.length>5||artists.some(x=>x.length>80))return {response:json({error:"Es können maximal fünf Künstler ausgewählt werden."},400)};
+          const next={...room,selectedArtists:artists};
+          return {room:next,response:json({room:this.publicRoom(next,playerId)})};
+        }
         if(action==="start"){
           if(room.status!=="waiting"||room.hostPlayerId!==playerId)return {response:json({error:"Nur der Ersteller kann das Spiel starten."},409)};
+          if(!Array.isArray(room.selectedArtists)||room.selectedArtists.length<1||room.selectedArtists.length>5)return {response:json({error:"Der Admin muss zuerst ein bis fünf Künstler auswählen."},409)};
           if(room.players.length<2)return {response:json({error:"Mindestens zwei Spieler werden benötigt."},409)};
           if(room.game==="ttt"&&room.players.length!==2)return {response:json({error:"Rap Tic Tac Toe ist für genau zwei Spieler."},409)};
           const next={...room,status:"playing",turnPlayerId:room.players[0].id,round:1};
