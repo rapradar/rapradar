@@ -588,7 +588,7 @@ require('const RR_MP_AVATARS=["RR","808","✦","⚡","◉","≋","✚","♛","�
         "player cards must use the same ten distinct avatar marks as the picker")
 require('function rrMpAvatarClass(index)' in html and 'rr-mp-avatar-tone-"+Math.max' in html,
         "player avatar cards must retain the selected avatar's individual color")
-avatar_cleanup = motion[motion.rfind("/* Multiplayer avatar cleanup v94 */"):]
+avatar_cleanup = motion[motion.rfind("/* Multiplayer avatar cleanup v94:"): ]
 require('content:none!important;display:none!important' in avatar_cleanup,
         "avatar tiles must not layer decorative pseudo-elements over one another")
 require('contain:layout paint!important' in avatar_cleanup and 'overflow:hidden!important;isolation:isolate!important' in avatar_cleanup,
