@@ -16,6 +16,8 @@ jobs:
           node-version: 22
       - name: Check Cloudflare Worker syntax
         run: node --check worker/src/index.js
+      - name: Check multiplayer Durable Object syntax
+        run: node --check worker/src/game-room.js
       - name: Check Song Tournament syntax
         run: node --check song-tournament.js
       - name: Check frontend inline JavaScript
@@ -55,5 +57,7 @@ jobs:
           with open("worker/src/index.js", encoding="utf-8") as source:
               worker = source.read()
           assert "env.WORKERS_AI_MODEL ||" in worker
+          assert any(x.get("name") == "GAME_ROOMS" and x.get("class_name") == "GameRoom" for x in config.get("durable_objects", {}).get("bindings", []))
+          assert any("GameRoom" in x.get("new_sqlite_classes", []) for x in config.get("migrations", []))
           print("Wrangler TOML and Workers AI model configuration OK:", crons, model)
           PY
