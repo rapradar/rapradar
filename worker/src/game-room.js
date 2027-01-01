@@ -8,7 +8,8 @@ export class GameRoom {
   async read() { const room=await this.state.storage.get("room") || null; if(room&&Date.now()-Number(room.createdAt||0)>ROOM_TTL_SECONDS*1000){await this.state.storage.delete("room");return null;} return room; }
   async mutate(fn) {
     return await this.state.storage.transaction(async tx => {
-      const room=await tx.get("room");
+      let room=await tx.get("room");
+      if(room&&Date.now()-Number(room.createdAt||0)>ROOM_TTL_SECONDS*1000){await tx.delete("room");room=null;}
       const result=await fn(room,tx);
       if(result?.room) await tx.put("room",result.room);
       return result;
