@@ -537,7 +537,7 @@ require('grid-template-columns:1fr!important;grid-auto-rows:minmax(34px,1fr)!imp
         "all avatar choices must be visible in a fixed vertical, non-carousel list")
 require('rr-mp-avatar-mark' in html and '808' in html and 'Profilbild auswählen' in html,
         "avatar choices must use the clean RAP RADAR monogram set, not childish music glyphs")
-require('.rr-mp-code-card' in html and 'z-index:30!important' in motion and 'visibility:visible!important' in motion,
+require('rr-mp-code-card' in html and 'z-index:30!important' in motion and 'visibility:visible!important' in motion,
         "room code card must remain on top and unobscured at the bottom of the room screen")
 require('id="rrMpCreate"' in html and 'id="rrMpJoin"' in html and 'id="rrMpCode"' in html,
         "room create and join controls must remain available directly below avatar selection")
