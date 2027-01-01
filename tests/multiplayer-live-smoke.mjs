@@ -39,6 +39,9 @@ try{
   assert.equal(r.status,409);
   r=await post(ttt,"join",B,{game:"ttt",name:"QA O",avatar:8});
   assert.equal(r.status,200);assert.equal(r.data.room.players[1].avatar,8);
+  r=await post(ttt,"set-artists",B,{artists:["Dorian"]});assert.equal(r.status,403,"Only the host may set the artist pool");
+  r=await post(ttt,"set-artists",A,{artists:["Jazeek","Reezy"]});assert.equal(r.status,200);assert.deepEqual(r.data.room.selectedArtists,["Jazeek","Reezy"]);
+  r=await post(ttt,"set-artists",A,{artists:["A","B","C","D","E","F"]});assert.equal(r.status,400,"Artist pool is capped at five");
   r=await post(ttt,"start",B);assert.equal(r.status,409,"Only host may start");
   r=await post(ttt,"start",A);assert.equal(r.status,200);
   const categories=["Albumwissen","Features","Release-Jahr","Song erkennen","Release-Reihenfolge"];
@@ -71,6 +74,7 @@ try{
   await post(duel,"join",B,{game:"duel",name:"QA B"});
   await post(duel,"join",C,{game:"duel",name:"QA C"});
   await post(duel,"join",D,{game:"duel",name:"QA D"});
+  r=await post(duel,"set-artists",A,{artists:["Jazeek"]});assert.equal(r.status,200);assert.deepEqual(r.data.room.selectedArtists,["Jazeek"]);
   r=await post(duel,"start",A);assert.equal(r.status,200);assert.equal(r.data.room.players.length,4);
   r=await post(duel,"set-round",A,{round:{trackId,artistId,title:"Verified QA Song",artist:"QA Artist",streams:999,image:"",kworbUpdated:"2020/01/01"}});
   assert.equal(r.status,200);assert.equal(r.data.room.currentRound.streams,undefined,"Real stream count must stay hidden");
