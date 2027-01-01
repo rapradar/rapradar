@@ -496,7 +496,7 @@ require('id="multiplayerGamePanel"' in html and 'id="rrMpName"' in html and 'id=
         "multiplayer games must collect a player name and six-digit room code")
 require('id="openRapTicTacToe"' in html and 'id="openStreamDuel"' in html and 'setInterval(rrMpPoll,900)' in html,
         "both multiplayer tiles must open playable games with live room polling")
-require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'action:"draft"' in html and 'rrMpCheckBackend' in html and 'health.multiplayerConfigured===true' in html,
+require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'action:"draft"' in html and 'rrMpCheckBackend' in html and 'health.multiplayerConfigured===true&&health.multiplayerVersion===2' in html,
         "Tic Tac Toe questions and Stream Duel songs must use the published catalogue")
 require('.rr-mp-board' in motion and '.rr-mp-room-top' in motion and '.rr-mp-options' in motion,
         "multiplayer rooms must have rounded, high-contrast responsive styling")
