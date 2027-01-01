@@ -3095,7 +3095,7 @@ async function rrMpCreate(){
  if(rrMp.busy||!rrMpCaptureName())return;rrMp.busy=true;$("rrMpCreate").disabled=true;rrMpStatus("rrMpLobbyStatus","Raum wird erstellt …");
  try{const data=await rrMpCall("/api/games/rooms",{action:"create",game:rrMp.game,name:rrMp.name,avatar:rrMp.avatar,playerId:rrMp.playerId});rrMp.code=data.room.code;rrMp.room=data.room;rrMpEnterRoom();}
  catch(e){rrMpStatus("rrMpLobbyStatus",e.message||"Raum konnte nicht erstellt werden.");}
- finally{rrMp.busy=false;}
+ finally{rrMp.busy=false;$("rrMpCreate").disabled=false;}
 }
 async function rrMpJoin(){
  if(rrMp.busy)return;const code=$("rrMpCode").value.replace(/\D/g,"");
@@ -3120,7 +3120,7 @@ async function rrMpPoll(){
 $("rrMpCopy").onclick=async()=>{try{await navigator.clipboard.writeText(rrMp.code);$("rrMpCopy").textContent="Kopiert ✓";}catch(_){$("rrMpCopy").textContent="Code: "+rrMp.code;}};
 $("rrMpBack").onclick=async()=>{await rrMpLeaveCurrent();document.body.classList.remove("rr-mp-open");rrBackToGames();};
 async function rrMpLeaveCurrent(){const code=rrMp.code;rrMpStopPoll();if(code){try{await rrMpCall("/api/games/rooms/"+code,{action:"leave",playerId:rrMp.playerId});}catch(_){}}rrMp.room=null;rrMp.code="";rrMp.selectedCell=null;}
-$("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst direkt einen neuen Raum erstellen oder einem anderen beitreten.");$("rrMpIntro").hidden=false;$("rrMpRoom").hidden=true;};
+$("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpIntro").hidden=false;$("rrMpName").value="";rrMp.name="";rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Du kannst direkt einen neuen Raum erstellen oder einem anderen beitreten.");$("rrMpRoom").hidden=true;};
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
  if(rrMp.startAnimationUntil&&Date.now()<rrMp.startAnimationUntil){
@@ -3299,7 +3299,7 @@ function rrMpRenderDuel(room,area){
   guessInput.value=formatted;const start=guessInput.selectionStart||formatted.length;guessInput.setSelectionRange(start,start);
   rrMp.localDraft=raw===""?null:Number(raw);rrMp.localDraftRound=room.round;rrMp.localDraftDirty=true;rrMp.pendingDraft={round:room.round,raw};clearTimeout(rrMp.draftTimer);rrMp.draftTimer=setTimeout(()=>rrMpFlushDraft(),100);
  };
- const back=$("rrMpBackToLobby");if(back)back.onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;};
+ const back=$("rrMpBackToLobby");if(back)back.onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpIntro").hidden=false;$("rrMpName").value="";rrMp.name="";};
  const resultKey=room.roundResult?rrMp.code+":"+room.round:"";
  if(resultKey&&resultKey!==rrMp.lastResultKey){rrMp.lastResultKey=resultKey;const mine=room.roundResult.distances.find(d=>d.id===rrMp.playerId);if(mine)rrMpScoreFlash(mine.points);}
  const next=$("rrMpNextRound");
