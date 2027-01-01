@@ -3307,7 +3307,7 @@ function rrMpRenderDuel(room,area){
  const activeGuess=document.activeElement?.id==="rrMpGuess"&&rrMp.room?.round===room.round&&!room.roundResult&&!!round;
  if(!activeGuess)area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL</span><span>10 RUNDEN</span></div>'+body;
  const guessInput=$("rrMpGuess");if(guessInput&&!activeGuess)guessInput.oninput=()=>{
-  const raw=guessInput.value.replace(/\\D/g,"").slice(0,10),formatted=raw?Number(raw).toLocaleString("de-DE"):"";
+  const raw=guessInput.value.replace(/\D/g,"").slice(0,10),formatted=raw?Number(raw).toLocaleString("de-DE"):"";
   guessInput.value=formatted;const start=guessInput.selectionStart||formatted.length;guessInput.setSelectionRange(start,start);
   rrMp.localDraft=raw===""?null:Number(raw);rrMp.localDraftRound=room.round;rrMp.localDraftDirty=true;rrMp.pendingDraft={round:room.round,raw};clearTimeout(rrMp.draftTimer);rrMp.draftTimer=setTimeout(()=>rrMpFlushDraft(),100);
  };
