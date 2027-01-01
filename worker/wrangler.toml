@@ -18,3 +18,11 @@ id = "36c5a3e02779419baba08ca97aebfaea"
 
 [triggers]
 crons = ["0 0 * * *", "0 1 * * *", "0 2 * * *", "0 23 * * *"]
+
+[[durable_objects.bindings]]
+name = "GAME_ROOMS"
+class_name = "GameRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["GameRoom"]
