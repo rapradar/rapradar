@@ -1,3 +1,4 @@
+// Worker deployment refresh: publish the current multiplayer implementation and verify the configured Durable Object runtime.
 import { GameRoom } from "./game-room.js";
 // RAP-RADAR Spotify API Worker – Cloudflare deployment entry point.
 // Cloudflare rebuild trigger: latest syntax fix is on main.
