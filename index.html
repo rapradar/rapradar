@@ -3285,7 +3285,7 @@ function rrMpRenderDuel(room,area){
  }else body='<div class="rr-mp-wait"><b>Song wird ausgewählt …</b></div>';
  area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL · RUNDE '+room.round+' / 10</span><span>MAX. +100 PUNKTE</span></div><div class="rr-mp-scoreline">'+scores+'</div>'+body;
  const submit=$("rrMpSubmitGuess");
- if(submit)submit.onclick=async()=>{const value=Number($("rrMpGuess").value);if(!Number.isSafeInteger(value)||value<0){rrMpStatus("rrMpRoomStatus","Bitte gib eine gültige Zahl ein.");return;}submit.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"guess",playerId:rrMp.playerId,guess:value});await rrMpPoll();}catch(e){submit.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
+ if(submit)submit.onclick=async()=>{const raw=$("rrMpGuess").value.trim(),value=Number(raw);if(!raw||!/^[0-9]+$/.test(raw)||!Number.isSafeInteger(value)||value<0){rrMpStatus("rrMpRoomStatus","Bitte gib eine gültige ganze Streamzahl ein.");return;}submit.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"guess",playerId:rrMp.playerId,guess:value});await rrMpPoll();}catch(e){submit.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
  const back=$("rrMpBackToLobby");if(back)back.onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpLobby").hidden=false;};
  const resultKey=room.roundResult?rrMp.code+":"+room.round:"";
  if(resultKey&&resultKey!==rrMp.lastResultKey){rrMp.lastResultKey=resultKey;const mine=room.roundResult.distances.find(d=>d.id===rrMp.playerId);if(mine)rrMpScoreFlash(mine.points);}
