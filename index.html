@@ -3159,7 +3159,7 @@ async function rrMpCatalog(){
   const tracks=release.tracklist?.tracks||[];
   tracks.forEach(track=>{
    const streams=Number(track.kworb?.streams),updated=String(track.kworb?.updated||"");
-   if(Number.isFinite(streams)&&streams>0&&/^\\d{4}\\/\\d{2}\\/\\d{2}$/.test(updated)&&track.id&&!seen.has(track.id)){
+   if(Number.isFinite(streams)&&streams>0&&/^\d{4}\/\d{2}\/\d{2}$/.test(updated)&&track.id&&!seen.has(track.id)){
     seen.add(track.id);songs.push({trackId:track.id,title:track.name,artist:artist.name,image:release.image||"",spotifyUrl:track.spotify_url||"",streams,kworbUpdated:updated,release:release.name,releaseDate:release.release_date});
    }
   });
