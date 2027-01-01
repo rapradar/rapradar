@@ -3133,9 +3133,16 @@ $("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=t
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
  $("rrMpRoomCode").textContent=room.code;
- $("rrMpPlayers").innerHTML=room.players.map((p,i)=>'<div class="rr-mp-player"><span class="rr-mp-player-mark">'+(i===0?"X":"O")+'</span><span><b>'+esc(p.name)+'</b><small>'+(p.id===rrMp.playerId?"Du":"Mitspieler")+'</small></span><i>'+(p.id===room.turnPlayerId&&room.status==="playing"?"Am Zug":"")+'</i></div>').join("");
+ $("rrMpPlayers").innerHTML=room.players.map((p,i)=>'<div class="rr-mp-player"><span class="rr-mp-player-mark">'+(room.game==="ttt"?(i===0?"X":"O"):String(i+1))+'</span><span><b>'+esc(p.name)+'</b><small>'+(p.id===rrMp.playerId?"Du":room.game==="duel"?Number(p.score).toLocaleString("de-DE",{maximumFractionDigits:3})+" P.":"Mitspieler")+'</small></span><i>'+(p.id===room.turnPlayerId&&room.status==="playing"?"Am Zug":room.hostPlayerId===p.id?"Ersteller":"")+'</i></div>').join("");
  const area=$("rrMpGameArea");
- if(room.status==="waiting"){rrMpStatus("rrMpRoomStatus","Raum ist offen. Teile den Code mit deinem Mitspieler.");area.innerHTML='<div class="rr-mp-wait"><div class="rr-mp-wait-orb">2</div><b>Warte auf Spieler 2</b><small>Sobald jemand mit dem Code beitritt, startet ihr gemeinsam.</small></div>';return;}
+ if(room.status==="waiting"){
+  const host=room.hostPlayerId===rrMp.playerId,canStart=host&&room.players.length>=2;
+  rrMpStatus("rrMpRoomStatus",host?"Du bist der Raumersteller. Starte, sobald alle da sind.":"Warte, bis der Ersteller das Spiel startet.");
+  area.innerHTML='<div class="rr-mp-wait"><div class="rr-mp-wait-orb">'+room.players.length+'/'+room.maxPlayers+'</div><b>'+room.players.length+' von '+room.maxPlayers+' Spielern im Raum</b><small>'+(room.game==="duel"?"Bis zu vier Spieler können mitspielen.":"Tic Tac Toe startet mit zwei Spielern.")+'</small>'+(canStart?'<button type="button" class="game-primary" id="rrMpStart">Spiel starten</button>':'<small>Der Ersteller kann starten, sobald mindestens zwei Spieler da sind.</small>')+'<button type="button" class="game-text-btn rr-mp-leave" id="rrMpRenew" hidden>Neuen Code erstellen</button></div>';
+  const start=$("rrMpStart");if(start)start.onclick=rrMpStart;
+  const renew=$("rrMpRenew");if(renew)renew.onclick=rrMpRenewCode;
+  rrMpCountdown();return;
+ }
  if(room.game==="ttt")rrMpRenderTtt(room,area);else rrMpRenderDuel(room,area);
 }
 function rrMpFormatDate(value){const m=String(value||"").match(/^(\d{4})[\/-](\d{2})[\/-](\d{2})$/);if(!m)return "Datum nicht verfügbar";return new Date(Number(m[1]),Number(m[2])-1,Number(m[3])).toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});}
