@@ -66,6 +66,7 @@ try{
   const points=finished.roundResult.distances;
   const pA=points.find(p=>p.id===playerA)?.points,pB=points.find(p=>p.id===playerB)?.points,pC=points.find(p=>p.id===playerC)?.points,pD=points.find(p=>p.id===playerD)?.points;
   if(!(pA>pB&&pB>pC&&pC>pD&&pD<0))throw new Error("Plus/minus scoring did not rank guesses by distance");
+  if(Math.abs((pA-pB)-0.1)>0.0001)throw new Error("A one-stream difference should change the award by 0.1 points at this test scale");
   if(finished.players.length!==4||finished.players.find(p=>p.id===playerD)?.score>=0)throw new Error("Negative score was not applied");
 }finally{
   for(const id of [playerA,playerB,playerC,playerD]){try{await leave(duel,id);}catch{}}
