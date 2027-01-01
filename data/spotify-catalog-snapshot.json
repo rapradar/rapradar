@@ -122779,14 +122779,2061 @@
     {
       "name": "Idolinjo",
       "spotifyArtistId": "7slJ8mgbVwvyPEzQMJ5qYO",
-      "releases": [],
+      "releases": [
+        {
+          "id": "1REBeQA274pwrPllpXNlPV",
+          "name": "DON QUIJOTE",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-12-18",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739158da73be12187bde415734",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1REBeQA274pwrPllpXNlPV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1REBeQA274pwrPllpXNlPV",
+            "name": "DON QUIJOTE",
+            "release_date": "2026-12-18",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739158da73be12187bde415734",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/1REBeQA274pwrPllpXNlPV",
+            "tracks": [
+              {
+                "id": "5Y9CB5dLRGP44j6JCUlr7k",
+                "name": "DON QUIJOTE",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Y9CB5dLRGP44j6JCUlr7k"
+              },
+              {
+                "id": "1QnmWP3YHUBJr0Mfc6pDKi",
+                "name": "DER ALTE GITARRIST",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1QnmWP3YHUBJr0Mfc6pDKi"
+              },
+              {
+                "id": "6qLPvNrgXUyxdYFhUcGH4y",
+                "name": "VIOLON",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6qLPvNrgXUyxdYFhUcGH4y"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652362616
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3NpF8NyOFAi3fCoaPLO3cX",
+          "name": "DER ALTE GITARRIST",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-11-20",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eef3af0ce8484c677155fb49",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3NpF8NyOFAi3fCoaPLO3cX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3NpF8NyOFAi3fCoaPLO3cX",
+            "name": "DER ALTE GITARRIST",
+            "release_date": "2026-11-20",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273eef3af0ce8484c677155fb49",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/3NpF8NyOFAi3fCoaPLO3cX",
+            "tracks": [
+              {
+                "id": "6LjprIj7FBcLwg9dxZwOCX",
+                "name": "DER ALTE GITARRIST",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6LjprIj7FBcLwg9dxZwOCX"
+              },
+              {
+                "id": "1CtilovC71VzLzDLbYP8X7",
+                "name": "VIOLON",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1CtilovC71VzLzDLbYP8X7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652362655
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5sqmmJTov1SshpTN3gRFMV",
+          "name": "VIOLON",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-10-30",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739e48c92e13c89d57e05953b3",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5sqmmJTov1SshpTN3gRFMV",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5sqmmJTov1SshpTN3gRFMV",
+            "name": "VIOLON",
+            "release_date": "2026-10-30",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739e48c92e13c89d57e05953b3",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/5sqmmJTov1SshpTN3gRFMV",
+            "tracks": [
+              {
+                "id": "3SzcF62dh7FA2HhZ1Sts0s",
+                "name": "VIOLON",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3SzcF62dh7FA2HhZ1Sts0s"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652362640
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3MArMlARKt5XhMD4Y2VsHB",
+          "name": "2012",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-07-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bb554cfcce4af8203b45677d",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3MArMlARKt5XhMD4Y2VsHB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3MArMlARKt5XhMD4Y2VsHB",
+            "name": "2012",
+            "release_date": "2026-07-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bb554cfcce4af8203b45677d",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/3MArMlARKt5XhMD4Y2VsHB",
+            "tracks": [
+              {
+                "id": "0rQ9ASisgCotchc3EzHvi4",
+                "name": "2012",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0rQ9ASisgCotchc3EzHvi4"
+              },
+              {
+                "id": "3FYnv1aYK3XddlkL0jep1k",
+                "name": "EVIAN",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3FYnv1aYK3XddlkL0jep1k"
+              },
+              {
+                "id": "4Fwnb2F0MaZp7iP7a57chN",
+                "name": "MADAME",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Fwnb2F0MaZp7iP7a57chN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652363248
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7jo1rxqAPMJIedOPX5sb1N",
+          "name": "EVIAN",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-26",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736f8e9e3419e5bfbec9658b1c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7jo1rxqAPMJIedOPX5sb1N",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7jo1rxqAPMJIedOPX5sb1N",
+            "name": "EVIAN",
+            "release_date": "2026-06-26",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736f8e9e3419e5bfbec9658b1c",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/7jo1rxqAPMJIedOPX5sb1N",
+            "tracks": [
+              {
+                "id": "4hANXBKEVPABTgbNE0VjCN",
+                "name": "EVIAN",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4hANXBKEVPABTgbNE0VjCN"
+              },
+              {
+                "id": "5Qx0qJqOlHR01gI6zrbhUW",
+                "name": "MADAME",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Qx0qJqOlHR01gI6zrbhUW"
+              },
+              {
+                "id": "0003A75RkAVYqlaNj0pCBk",
+                "name": "QUARTER ZIP",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0003A75RkAVYqlaNj0pCBk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652363306
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7hQKIdU1e6Kw6Q3rstynqw",
+          "name": "MADAME",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2026-06-05",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733818613d0bb177e37a0cda51",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7hQKIdU1e6Kw6Q3rstynqw",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7hQKIdU1e6Kw6Q3rstynqw",
+            "name": "MADAME",
+            "release_date": "2026-06-05",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733818613d0bb177e37a0cda51",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/7hQKIdU1e6Kw6Q3rstynqw",
+            "tracks": [
+              {
+                "id": "3KMOuIzFllJVurn4QSNPCE",
+                "name": "MADAME",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3KMOuIzFllJVurn4QSNPCE"
+              },
+              {
+                "id": "2C1IeXiQzNjxDOKVVx88dv",
+                "name": "QUARTER ZIP",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2C1IeXiQzNjxDOKVVx88dv"
+              },
+              {
+                "id": "4QjTXcwpf4QGS9jhaHL4DR",
+                "name": "G-SHOCK",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4QjTXcwpf4QGS9jhaHL4DR"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652363374
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4DoIXYudn6sY9xkx2sGZUB",
+          "name": "QUARTER ZIP",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-03-13",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2739997f2d8d557f3f063629c54",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4DoIXYudn6sY9xkx2sGZUB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4DoIXYudn6sY9xkx2sGZUB",
+            "name": "QUARTER ZIP",
+            "release_date": "2026-03-13",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2739997f2d8d557f3f063629c54",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/4DoIXYudn6sY9xkx2sGZUB",
+            "tracks": [
+              {
+                "id": "1DZaYKifLF1zyOrFYGwE0Q",
+                "name": "QUARTER ZIP",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1DZaYKifLF1zyOrFYGwE0Q"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652364012
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1tKKoVHw9b86BWQyDbADmR",
+          "name": "G-SHOCK",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2026-02-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2736aedeea66b3c3501222b76b2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1tKKoVHw9b86BWQyDbADmR",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1tKKoVHw9b86BWQyDbADmR",
+            "name": "G-SHOCK",
+            "release_date": "2026-02-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2736aedeea66b3c3501222b76b2",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/1tKKoVHw9b86BWQyDbADmR",
+            "tracks": [
+              {
+                "id": "5VjhQOJKdJbM6VG8nUSzPy",
+                "name": "G-SHOCK",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5VjhQOJKdJbM6VG8nUSzPy"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652363855
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2AAIg7NPhLFtbYbZLTkcOP",
+          "name": "DUNAMIS",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-12-12",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad2682a6a0427a0e86462430",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2AAIg7NPhLFtbYbZLTkcOP",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2AAIg7NPhLFtbYbZLTkcOP",
+            "name": "DUNAMIS",
+            "release_date": "2025-12-12",
+            "total_tracks": 12,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ad2682a6a0427a0e86462430",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/2AAIg7NPhLFtbYbZLTkcOP",
+            "tracks": [
+              {
+                "id": "55Nvnr2RfeJv1WzK7orK5b",
+                "name": "2006 (INTRO)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/55Nvnr2RfeJv1WzK7orK5b"
+              },
+              {
+                "id": "1FJFl2gvEo7fpXC3dx73UG",
+                "name": "UNDANKBAR",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1FJFl2gvEo7fpXC3dx73UG"
+              },
+              {
+                "id": "5QNscJMhAAr8xYnMMOjHQD",
+                "name": "DUNAMIS",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5QNscJMhAAr8xYnMMOjHQD"
+              },
+              {
+                "id": "4YL3FSBkBekZZT3kkc5Qqn",
+                "name": "SKENG",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4YL3FSBkBekZZT3kkc5Qqn"
+              },
+              {
+                "id": "4tvmPUliCJMNncIhlLhVae",
+                "name": "QUELLE/VERSTÄNDNIS",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4tvmPUliCJMNncIhlLhVae"
+              },
+              {
+                "id": "0aacA1MaB5NNnRDWUGxz6t",
+                "name": "VERSTÄNDNIS SKIT",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0aacA1MaB5NNnRDWUGxz6t"
+              },
+              {
+                "id": "3xf2LGiuagiArtFNXyNatL",
+                "name": "NACHVOLLZIEHEN",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3xf2LGiuagiArtFNXyNatL"
+              },
+              {
+                "id": "4LDY1JTC2xHRa0FxNWHXgY",
+                "name": "TIMMY TURNER",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LDY1JTC2xHRa0FxNWHXgY"
+              },
+              {
+                "id": "6030udvxGCeo9ZWZ3do3BI",
+                "name": "OVERTHINKER",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6030udvxGCeo9ZWZ3do3BI"
+              },
+              {
+                "id": "3va1HmRy5jXkUTO6Rn3XuU",
+                "name": "BIGGER PICTURE",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3va1HmRy5jXkUTO6Rn3XuU"
+              },
+              {
+                "id": "2VAdtyPDgPCPbU4DN69IDh",
+                "name": "PEACE",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VAdtyPDgPCPbU4DN69IDh"
+              },
+              {
+                "id": "1m2a0d0ZAox4mygz5TSF4e",
+                "name": "OUTRO",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1m2a0d0ZAox4mygz5TSF4e"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652364022
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4kD9zRa4PxJji3r6z6njhe",
+          "name": "UNDANKBAR",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-28",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27302e26e89324c1b48e45774b4",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4kD9zRa4PxJji3r6z6njhe",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4kD9zRa4PxJji3r6z6njhe",
+            "name": "UNDANKBAR",
+            "release_date": "2025-11-28",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27302e26e89324c1b48e45774b4",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/4kD9zRa4PxJji3r6z6njhe",
+            "tracks": [
+              {
+                "id": "2S3LlMagL19C8pK1IaYdxO",
+                "name": "UNDANKBAR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2S3LlMagL19C8pK1IaYdxO"
+              },
+              {
+                "id": "0Rqb3ym8ItoUOPQ05ZXMVH",
+                "name": "SKENG",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0Rqb3ym8ItoUOPQ05ZXMVH"
+              },
+              {
+                "id": "6QK8X3I0OnepoWPv7SIjUk",
+                "name": "TIMMY TURNER",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6QK8X3I0OnepoWPv7SIjUk"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652364488
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7tBlKacqu1mt9d8ZpWqNbf",
+          "name": "SKENG",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-11-07",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732f420734b7af122514caaf3c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7tBlKacqu1mt9d8ZpWqNbf",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7tBlKacqu1mt9d8ZpWqNbf",
+            "name": "SKENG",
+            "release_date": "2025-11-07",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732f420734b7af122514caaf3c",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/7tBlKacqu1mt9d8ZpWqNbf",
+            "tracks": [
+              {
+                "id": "2QhSe5bLe30ay6hFkVCqsh",
+                "name": "SKENG",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2QhSe5bLe30ay6hFkVCqsh"
+              },
+              {
+                "id": "4eSoMfX9WqOpkkIxH4ZrJ1",
+                "name": "TIMMY TURNER",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4eSoMfX9WqOpkkIxH4ZrJ1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652364643
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2Ir4IM9Ma7KNVZfPm1T7s0",
+          "name": "TIMMY TURNER",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-10-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f5597f5d14089a2845400437",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2Ir4IM9Ma7KNVZfPm1T7s0",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2Ir4IM9Ma7KNVZfPm1T7s0",
+            "name": "TIMMY TURNER",
+            "release_date": "2025-10-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f5597f5d14089a2845400437",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/2Ir4IM9Ma7KNVZfPm1T7s0",
+            "tracks": [
+              {
+                "id": "3G4hjymgJfsnx5v1i9D7rk",
+                "name": "TIMMY TURNER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3G4hjymgJfsnx5v1i9D7rk"
+              },
+              {
+                "id": "2xRLZaVgIJ4QHI0ISsyuuo",
+                "name": "DIFFERENT",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2xRLZaVgIJ4QHI0ISsyuuo"
+              },
+              {
+                "id": "3AGkKr0slPLprEelbBbxz3",
+                "name": "SUPERSTAR",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3AGkKr0slPLprEelbBbxz3"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652364649
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2sD3q1R3YdXl8pprfrfRu4",
+          "name": "DIFFERENT",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-09-12",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2731035d3447d781bdba967c38a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2sD3q1R3YdXl8pprfrfRu4",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2sD3q1R3YdXl8pprfrfRu4",
+            "name": "DIFFERENT",
+            "release_date": "2025-09-12",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2731035d3447d781bdba967c38a",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/2sD3q1R3YdXl8pprfrfRu4",
+            "tracks": [
+              {
+                "id": "4VRMF1nn8d1BlcOsgdCC1l",
+                "name": "DIFFERENT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4VRMF1nn8d1BlcOsgdCC1l"
+              },
+              {
+                "id": "3Sryy4t8NZs4IOOhYEDmCv",
+                "name": "SUPERSTAR",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Sryy4t8NZs4IOOhYEDmCv"
+              },
+              {
+                "id": "3R25nATYB19MPCflC5D7MJ",
+                "name": "HAST DU WIRKLICH ???",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3R25nATYB19MPCflC5D7MJ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652365285
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "18phBBhvHf7EyEx5CxYQHy",
+          "name": "SUPERSTAR",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-08-15",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d9064c456c137c53692dbbb6",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/18phBBhvHf7EyEx5CxYQHy",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "18phBBhvHf7EyEx5CxYQHy",
+            "name": "SUPERSTAR",
+            "release_date": "2025-08-15",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d9064c456c137c53692dbbb6",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/18phBBhvHf7EyEx5CxYQHy",
+            "tracks": [
+              {
+                "id": "7fPuIiGGwGj6R55ZFq429k",
+                "name": "SUPERSTAR",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7fPuIiGGwGj6R55ZFq429k"
+              },
+              {
+                "id": "0ATuGueavu74w7tjwE2KWm",
+                "name": "HAST DU WIRKLICH ???",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ATuGueavu74w7tjwE2KWm"
+              },
+              {
+                "id": "5CI2e0OaHTUz9Ud77gPYIS",
+                "name": "YOUNG KING",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5CI2e0OaHTUz9Ud77gPYIS"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652365394
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3ry0D7onaw6yuWEIyb1zrC",
+          "name": "HAST DU WIRKLICH ???",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-07-18",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            },
+            {
+              "id": "72y6W9pGy97xTM44dwy3F6",
+              "name": "BILLA JOE"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b455b0df7812c2a53497e4d1",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3ry0D7onaw6yuWEIyb1zrC",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3ry0D7onaw6yuWEIyb1zrC",
+            "name": "HAST DU WIRKLICH ???",
+            "release_date": "2025-07-18",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              },
+              {
+                "id": "72y6W9pGy97xTM44dwy3F6",
+                "name": "BILLA JOE"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b455b0df7812c2a53497e4d1",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/3ry0D7onaw6yuWEIyb1zrC",
+            "tracks": [
+              {
+                "id": "6NyB2QJYgmXgH91JSBuUq6",
+                "name": "HAST DU WIRKLICH ???",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6NyB2QJYgmXgH91JSBuUq6"
+              },
+              {
+                "id": "03l8rBgnFi2MoFn9XUqCtv",
+                "name": "YOUNG KING",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/03l8rBgnFi2MoFn9XUqCtv"
+              },
+              {
+                "id": "0vHpBVDa90N4Obbq4J9VYh",
+                "name": "Young & Hungry",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0vHpBVDa90N4Obbq4J9VYh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652365399
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0cXUeYUL3mzjwLj7pguqip",
+          "name": "YOUNG KING",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-06-06",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c6f8d153ee6d853ef7c91693",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0cXUeYUL3mzjwLj7pguqip",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0cXUeYUL3mzjwLj7pguqip",
+            "name": "YOUNG KING",
+            "release_date": "2025-06-06",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c6f8d153ee6d853ef7c91693",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/0cXUeYUL3mzjwLj7pguqip",
+            "tracks": [
+              {
+                "id": "6G6ZKbgR8mRvJNYpheeE5m",
+                "name": "YOUNG KING",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6G6ZKbgR8mRvJNYpheeE5m"
+              },
+              {
+                "id": "0BoNGFbCzM7Sa53iI4fJ9D",
+                "name": "Baller",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0BoNGFbCzM7Sa53iI4fJ9D"
+              },
+              {
+                "id": "2djHjnH2p9Ehz5PDZdTSp5",
+                "name": "Hustle & Prayer",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2djHjnH2p9Ehz5PDZdTSp5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652366127
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1ZI2DIidkMc0WJt7ZwVKDb",
+          "name": "Hotline Bling",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2025-03-20",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4qMPc7lyf44akP8e1FMZ4a",
+              "name": "Brasco"
+            },
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273cd8615026cc41a978a6ef696",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1ZI2DIidkMc0WJt7ZwVKDb",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1ZI2DIidkMc0WJt7ZwVKDb",
+            "name": "Hotline Bling",
+            "release_date": "2025-03-20",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4qMPc7lyf44akP8e1FMZ4a",
+                "name": "Brasco"
+              },
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273cd8615026cc41a978a6ef696",
+            "label": "DUTY FREE",
+            "spotify_url": "https://open.spotify.com/album/1ZI2DIidkMc0WJt7ZwVKDb",
+            "tracks": [
+              {
+                "id": "1FHN9VIe78LmtLFA0t7KP1",
+                "name": "Hotline Bling",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4qMPc7lyf44akP8e1FMZ4a",
+                    "name": "Brasco"
+                  },
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1FHN9VIe78LmtLFA0t7KP1"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652366145
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6oXYYkfoiwfr9t3jnwX5hQ",
+          "name": "Baller",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-03-07",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f75b71beba477f9048142b2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6oXYYkfoiwfr9t3jnwX5hQ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6oXYYkfoiwfr9t3jnwX5hQ",
+            "name": "Baller",
+            "release_date": "2025-03-07",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f75b71beba477f9048142b2",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/6oXYYkfoiwfr9t3jnwX5hQ",
+            "tracks": [
+              {
+                "id": "0HC1H02wwYyCFYAimqyOkF",
+                "name": "Baller",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0HC1H02wwYyCFYAimqyOkF"
+              },
+              {
+                "id": "4RsMhOtoIikgomaJ18udeU",
+                "name": "Hala Madrid",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "4qMPc7lyf44akP8e1FMZ4a",
+                    "name": "Brasco"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4RsMhOtoIikgomaJ18udeU"
+              },
+              {
+                "id": "4mt3qTvExhxnW2gN9y4Sl7",
+                "name": "Hustle & Prayer",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4mt3qTvExhxnW2gN9y4Sl7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652366092
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2JzpjNtSEvuugVSvHbCGew",
+          "name": "Hala Madrid",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-02-07",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            },
+            {
+              "id": "4qMPc7lyf44akP8e1FMZ4a",
+              "name": "Brasco"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273089d680ad0ad036350ac32e2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2JzpjNtSEvuugVSvHbCGew",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2JzpjNtSEvuugVSvHbCGew",
+            "name": "Hala Madrid",
+            "release_date": "2025-02-07",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              },
+              {
+                "id": "4qMPc7lyf44akP8e1FMZ4a",
+                "name": "Brasco"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273089d680ad0ad036350ac32e2",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/2JzpjNtSEvuugVSvHbCGew",
+            "tracks": [
+              {
+                "id": "32wSOXobJuH34ebt8OaXAV",
+                "name": "Hala Madrid",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "4qMPc7lyf44akP8e1FMZ4a",
+                    "name": "Brasco"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/32wSOXobJuH34ebt8OaXAV"
+              },
+              {
+                "id": "3cSNHCtkhUuKtXxHQcZ84r",
+                "name": "Hustle & Prayer",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3cSNHCtkhUuKtXxHQcZ84r"
+              },
+              {
+                "id": "2a3zC6ObGTpajxUgEd1kw0",
+                "name": "Young & Hungry",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2a3zC6ObGTpajxUgEd1kw0"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652366718
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4lqGUoGBmg5BPNP9G073Uo",
+          "name": "Hustle & Prayer",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2025-01-17",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            },
+            {
+              "id": "2vUksNaSYwWudCDXabAwvB",
+              "name": "Juh-Dee"
+            },
+            {
+              "id": "5YaK0DIsPwmvRYaadmVKys",
+              "name": "Young Mesh"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2733503f9fd1d9a231424c81d3c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4lqGUoGBmg5BPNP9G073Uo",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4lqGUoGBmg5BPNP9G073Uo",
+            "name": "Hustle & Prayer",
+            "release_date": "2025-01-17",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              },
+              {
+                "id": "2vUksNaSYwWudCDXabAwvB",
+                "name": "Juh-Dee"
+              },
+              {
+                "id": "5YaK0DIsPwmvRYaadmVKys",
+                "name": "Young Mesh"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2733503f9fd1d9a231424c81d3c",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/4lqGUoGBmg5BPNP9G073Uo",
+            "tracks": [
+              {
+                "id": "7er18shbtZK7sqTtjGTR68",
+                "name": "Hustle & Prayer",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7er18shbtZK7sqTtjGTR68"
+              },
+              {
+                "id": "7cnYgddtINQkZlkoZjMvm9",
+                "name": "Entspannter Typ (Chill Guy)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7cnYgddtINQkZlkoZjMvm9"
+              },
+              {
+                "id": "5xxK7pGj79GQhPgVVtpKmp",
+                "name": "Ambitioniert",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5xxK7pGj79GQhPgVVtpKmp"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652366756
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "6Wx7JGckFH3lpP9w9Q2GOB",
+          "name": "Entspannter Typ (Chill Guy)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-12-13",
+          "release_date_precision": "day",
+          "total_tracks": 3,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            },
+            {
+              "id": "2vUksNaSYwWudCDXabAwvB",
+              "name": "Juh-Dee"
+            },
+            {
+              "id": "5YaK0DIsPwmvRYaadmVKys",
+              "name": "Young Mesh"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27337b888a8022200e12338d6dd",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/6Wx7JGckFH3lpP9w9Q2GOB",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "6Wx7JGckFH3lpP9w9Q2GOB",
+            "name": "Entspannter Typ (Chill Guy)",
+            "release_date": "2024-12-13",
+            "total_tracks": 3,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              },
+              {
+                "id": "2vUksNaSYwWudCDXabAwvB",
+                "name": "Juh-Dee"
+              },
+              {
+                "id": "5YaK0DIsPwmvRYaadmVKys",
+                "name": "Young Mesh"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27337b888a8022200e12338d6dd",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/6Wx7JGckFH3lpP9w9Q2GOB",
+            "tracks": [
+              {
+                "id": "1ajDIzo7IAHb7DB8dqBl7i",
+                "name": "Entspannter Typ (Chill Guy)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ajDIzo7IAHb7DB8dqBl7i"
+              },
+              {
+                "id": "7DLiBb4ZfyRFQHubj3KfKZ",
+                "name": "Ambitioniert",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7DLiBb4ZfyRFQHubj3KfKZ"
+              },
+              {
+                "id": "25m4yC9RGxQ4kKb4IFfOcn",
+                "name": "Young & Hungry",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/25m4yC9RGxQ4kKb4IFfOcn"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652366687
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5o4h2Tsui7J3umOt0MY1P4",
+          "name": "Ambitioniert",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2024-10-25",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273eacad58d9044e2c690ccd9c8",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5o4h2Tsui7J3umOt0MY1P4",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5o4h2Tsui7J3umOt0MY1P4",
+            "name": "Ambitioniert",
+            "release_date": "2024-10-25",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273eacad58d9044e2c690ccd9c8",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/5o4h2Tsui7J3umOt0MY1P4",
+            "tracks": [
+              {
+                "id": "6Kus0SxuEEUFA3Nf7ZcaDV",
+                "name": "Ambitioniert",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Kus0SxuEEUFA3Nf7ZcaDV"
+              },
+              {
+                "id": "7lSSPV2efVqgWTO6XKCUtN",
+                "name": "Young & Hungry",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7lSSPV2efVqgWTO6XKCUtN"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652367369
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1oRpgV07ug35gPSyVZbcgP",
+          "name": "Young & Hungry",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-09-27",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c38cc32af7c69400b7846756",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1oRpgV07ug35gPSyVZbcgP",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1oRpgV07ug35gPSyVZbcgP",
+            "name": "Young & Hungry",
+            "release_date": "2024-09-27",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c38cc32af7c69400b7846756",
+            "label": "Epic Local",
+            "spotify_url": "https://open.spotify.com/album/1oRpgV07ug35gPSyVZbcgP",
+            "tracks": [
+              {
+                "id": "4TeOYOY4BoxjdoYdWQBe8w",
+                "name": "Young & Hungry",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4TeOYOY4BoxjdoYdWQBe8w"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652367224
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3QGXjUBNeZERefDF5Bvy4p",
+          "name": "SECRET LUV",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2024-05-10",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c0547ab77af59edef0afc1a2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3QGXjUBNeZERefDF5Bvy4p",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3QGXjUBNeZERefDF5Bvy4p",
+            "name": "SECRET LUV",
+            "release_date": "2024-05-10",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c0547ab77af59edef0afc1a2",
+            "label": "PICASSO RECORDS",
+            "spotify_url": "https://open.spotify.com/album/3QGXjUBNeZERefDF5Bvy4p",
+            "tracks": [
+              {
+                "id": "3cSuIwQNsdnKb72wirQH7E",
+                "name": "SECRET LUV",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3cSuIwQNsdnKb72wirQH7E"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652367287
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "43qZS6qwm19OkPBAJmMzCd",
+          "name": "Hear No Evil (Street Sesh)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2023-05-19",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6BK9A1WhcQr5wLdzbpC0cE",
+              "name": "Stu Sesh"
+            },
+            {
+              "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+              "name": "idolinjo"
+            },
+            {
+              "id": "5VmEPPjt97PnpmnLfLYY4m",
+              "name": "Calum The Engineer"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b38961559317e20c66fcbce2",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/43qZS6qwm19OkPBAJmMzCd",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "43qZS6qwm19OkPBAJmMzCd",
+            "name": "Hear No Evil (Street Sesh)",
+            "release_date": "2023-05-19",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6BK9A1WhcQr5wLdzbpC0cE",
+                "name": "Stu Sesh"
+              },
+              {
+                "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                "name": "idolinjo"
+              },
+              {
+                "id": "5VmEPPjt97PnpmnLfLYY4m",
+                "name": "Calum The Engineer"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b38961559317e20c66fcbce2",
+            "label": "Miloo Pictures",
+            "spotify_url": "https://open.spotify.com/album/43qZS6qwm19OkPBAJmMzCd",
+            "tracks": [
+              {
+                "id": "4g9DCEI2jqsB37yHyH36SG",
+                "name": "Hear No Evil (Street Sesh)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6BK9A1WhcQr5wLdzbpC0cE",
+                    "name": "Stu Sesh"
+                  },
+                  {
+                    "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+                    "name": "idolinjo"
+                  },
+                  {
+                    "id": "5VmEPPjt97PnpmnLfLYY4m",
+                    "name": "Calum The Engineer"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4g9DCEI2jqsB37yHyH36SG"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798652367900
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: Idolinjo releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "7slJ8mgbVwvyPEzQMJ5qYO",
+        "name": "idolinjo",
+        "spotify_url": "https://open.spotify.com/artist/7slJ8mgbVwvyPEzQMJ5qYO",
+        "image": "https://i.scdn.co/image/ab6761610000e5ebaef7a45eef0dc74862069a62",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 3,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-01T19:14:40.006Z"
     },
     {
       "name": "Billa Joe",
@@ -122909,7 +124956,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T19:14:01.170Z",
+  "updatedAt": "2027-01-01T19:14:40.006Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
