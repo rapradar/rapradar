@@ -523,7 +523,7 @@ require('rrMpCountdown' in html and 'rrMpRenewCode' in html and 'rrMpLeaveCurren
         "room countdown, renewal and leave actions must be available")
 require('rrMpFormatDate(room.roundResult.kworbUpdated)' in html and 'Kworb-Datenstand:' in html,
         "stream reveal must show the precise Kworb snapshot date")
-require('rrMpScoreFlash(mine.points)' in html and '.rr-mp-score-flash.positive' in motion and '.rr-mp-score-flash.negative' in motion,
+require('rr-mp-player-points' in html and '.rr-mp-positive' in motion and '.rr-mp-negative' in motion,
         "plus/minus scoring feedback must animate in green/red")
 require('rap-radar-shell-v88' in sw, "multiplayer improvements must invalidate the app shell")
 

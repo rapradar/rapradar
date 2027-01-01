@@ -1179,3 +1179,13 @@ body.rr-mp-open #rrMpRoom{height:calc(100dvh - 72px)!important;max-height:calc(1
 body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell){display:grid!important;grid-template-rows:auto auto auto minmax(0,1fr) auto!important;gap:7px!important}
 body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell) #rrMpGameArea{min-height:0!important;overflow:hidden!important}
 body.rr-mp-open .rr-mp-panel #rrMpIntro[hidden],body.rr-mp-open .rr-mp-panel #rrMpRoom[hidden]{display:none!important}
+
+/* Room and match layout: scroll the lobby, never the active duel. */
+body.rr-mp-open #rrMpRoom:not(:has(.rr-mp-duel-shell)):not(:has(.rr-mp-board)){overflow-y:auto!important;display:grid!important;grid-template-rows:auto auto auto auto minmax(120px,1fr) auto auto!important;align-content:start!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell){display:grid!important;grid-template-rows:auto auto auto minmax(0,1fr) auto!important;gap:7px!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell) #rrMpRoomStatus{display:none!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell) #rrMpArtistSetup{padding:5px 9px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:7px!important;min-height:28px!important}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell) .rr-mp-artist-head{gap:7px;font-size:8px!important;white-space:nowrap}
+.rr-mp-artist-selected{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:5px;min-width:0}
+.rr-mp-artist-selected span{padding:3px 7px;border-radius:99px;background:#d1e4c6;color:#1b2a1c;font-size:9px;font-weight:850;white-space:nowrap}
+body.rr-mp-open #rrMpRoom:has(.rr-mp-board){overflow-y:auto!important}
