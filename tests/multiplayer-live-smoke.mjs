@@ -52,7 +52,7 @@ try{
     r=await post(ttt,"answer",player,{cell:cells[i],answerIndex:answers[i]});
     assert.equal(r.status,200);
     if(i===0)assert.equal(r.data.room.board[0],"X");
-    if(i===1)assert.equal(r.data.room.board[1],null);
+    if(i===1){assert.equal(r.data.room.board[1],null);const duplicate=await post(ttt,"set-question",A,{cell:2,question:{category:"Albumwissen",prompt:"QA question",options:["A","B","C","D"],correctIndex:0}});assert.equal(duplicate.status,409,"Previously used question must be rejected");}
   }
   assert.equal(r.data.room.status,"finished");assert.equal(r.data.room.winner,A,"Three correct X fields should win");
   r=await post(ttt,"reset-ttt",B);assert.equal(r.status,409,"Only host may restart");
