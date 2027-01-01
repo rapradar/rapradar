@@ -110,13 +110,38 @@ require("const artistBios=Object.fromEntries(Object.entries(ARTIST_BIOS" in html
 require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr-typing" in motion, "AI response loading state is missing")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
-require('CACHE_NAME = "rap-radar-shell-v84"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v85"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
 duplicates = sorted({item for item in ids if ids.count(item) > 1})
 require(not duplicates, "duplicate HTML IDs: " + ", ".join(duplicates))
 require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
+
+
+# Multiplayer: shared server deadlines, private drafts, verified Kworb and player identity.
+for marker in (
+    'deadlineAt:Date.now()+TURN_MS',
+    'action==="draft"',
+    'this.verifiedKworbTrack(artistId,trackId)',
+    'scoreForDistance = (distance, actual)',
+    'action==="renew-code"',
+    'action==="abort"',
+    'currentQuestion.cell',
+):
+    require(marker in Path("worker/src/game-room.js").read_text(encoding="utf-8"),
+            "missing multiplayer server invariant: " + marker)
+for marker in (
+    'id="rrMpAvatarPicker"',
+    'data-deadline=',
+    'action:"draft"',
+    'rrMpEnsureQuestion(cell)',
+    'rrMpTimerMarkup(room.currentQuestion.deadlineAt)',
+    'rrMpTimerMarkup(round.deadlineAt)',
+    'rrMpAvatarGlyph(p.avatar)',
+    'rrMpAnimateScores()',
+):
+    require(marker in html, "missing multiplayer frontend invariant: " + marker)
 
 # Current game selection: Higher or Lower + Missing Track + Song Battle.
 for marker in (
