@@ -864,3 +864,14 @@ body.rr-ai-open .rr-chat-brand small{display:none!important}
 #home #mainSearchBox:focus-within textarea:focus{
  outline:none!important;border:0!important;box-shadow:none!important;background:transparent!important;
 }
+
+
+/* Game hub: Solo / Multiplayer category switch and matching game tiles. */
+.game-category-switch{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:4px;margin:17px 0 12px;border:1px solid var(--line);border-radius:13px;background:var(--card)}
+.game-category-tab{min-height:39px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:12px;font-weight:800;transition:background .18s ease,color .18s ease}
+.game-category-tab.active{background:var(--dark);color:#fff}
+.game-choice-grid{display:grid;gap:9px}
+.game-choice-grid[hidden]{display:none}
+.game-choice-grid .game-choice{min-height:82px}
+.game-choice-art-duel{background:#e8ecdf}.game-choice-art-ttt{background:#e8e9e3}
+@media(prefers-reduced-motion:reduce){.game-category-tab{transition:none}}
