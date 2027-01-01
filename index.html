@@ -3178,12 +3178,15 @@ async function rrMpMakeQuestion(avoidCategory){
   tracks.forEach(track=>trackRows.push({artist:artist.name,release,track}));
  }));
  const questions=[];
- // 1. Song erkennen: identify a real track credited to one artist.
- const songRows=trackRows.filter(x=>x.track.name&&x.artist&&x.track.id);
- if(songRows.length>4){
-  const row=songRows[Math.floor(Math.random()*songRows.length)];
-  const distractors=rrMpShuffle([...new Set(songRows.filter(x=>x.artist!==row.artist&&x.track.name.toLowerCase()!==row.track.name.toLowerCase()).map(x=>x.track.name))]).slice(0,3);
-  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher dieser Songs stammt von "+row.artist+"?",options,correctIndex:options.indexOf(row.track.name)});}
+ // 1. Song erkennen: identify a track from a real album/EP clue.
+ const songProjectRows=trackRows.filter(x=>Number(x.release.total_tracks||0)>=4&&(x.release.rr_type==="Album"||x.release.rr_type==="EP / Single"||x.release.album_type==="album"));
+ const songProjectGroups=new Map();
+ songProjectRows.forEach(x=>{const key=x.artist+"|"+x.release.id;if(!songProjectGroups.has(key))songProjectGroups.set(key,[]);songProjectGroups.get(key).push(x);});
+ const songProjects=[...songProjectGroups.values()].filter(rows=>rows.length>=4);
+ if(songProjects.length){
+  const rows=songProjects[Math.floor(Math.random()*songProjects.length)],row=rows[Math.floor(Math.random()*rows.length)];
+  const distractors=rrMpShuffle([...new Set(songProjectRows.filter(x=>x.artist===row.artist&&x.release.id!==row.release.id).map(x=>x.track.name).filter(n=>n&&n.toLowerCase()!==row.track.name.toLowerCase()))]).slice(0,3);
+  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher Song ist auf „"+row.release.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(row.track.name)});}
  }
  // 2. Albumwissen: use only unambiguous track-to-album/EP assignments.
  const projectRows=trackRows.filter(x=>Number(x.release.total_tracks||0)>=4&&(x.release.rr_type==="Album"||x.release.rr_type==="EP / Single"||x.release.album_type==="album"));
