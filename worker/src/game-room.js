@@ -5,7 +5,7 @@ const json = (data, status=200) => new Response(JSON.stringify(data), {status, h
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
 export class GameRoom {
   constructor(state, env) { this.state=state; this.env=env; }
-  async read() { return await this.state.storage.get("room") || null; }
+  async read() { const room=await this.state.storage.get("room") || null; if(room&&Date.now()-Number(room.createdAt||0)>ROOM_TTL_SECONDS*1000){await this.state.storage.delete("room");return null;} return room; }
   async mutate(fn) {
     return await this.state.storage.transaction(async tx => {
       const room=await tx.get("room");
@@ -61,6 +61,11 @@ export class GameRoom {
         if(!room) return {response:json({error:"Diesen Raum gibt es nicht mehr."},404)};
         const player=room.players.find(p=>p.id===playerId);
         if(!player) return {response:json({error:"Du bist nicht Mitglied dieses Raums."},403)};
+        if(action==="leave") {
+          const players=room.players.filter(p=>p.id!==playerId);
+          const next={...room,players,status:"waiting",board:Array(9).fill(null),turnPlayerId:players[0]?.id||"",winner:null,currentQuestion:null,currentRound:null,guesses:{},roundResult:null,lastMove:null};
+          return {room:next,response:json({room:this.publicRoom(next)})};
+        }
         if(action==="reset-ttt") {
           if(room.game!=="ttt"||room.players.length!==2) return {response:json({error:"Diese Partie kann gerade nicht neu gestartet werden."},409)};
           const next={...room,status:"playing",board:Array(9).fill(null),turnPlayerId:room.players[0].id,winner:null,currentQuestion:null,currentRound:null,guesses:{},roundResult:null,lastMove:null};
