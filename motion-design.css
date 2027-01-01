@@ -926,3 +926,24 @@ body.rr-ai-open .rr-chat-brand small{display:none!important}
 @media(prefers-reduced-motion:reduce){.rr-mp-panel *{scroll-behavior:auto!important;transition:none!important}}
 
 .rr-mp-primary:disabled{opacity:.48!important;filter:saturate(.45);cursor:not-allowed!important;box-shadow:none!important}
+
+
+.rr-mp-expiry{display:block;margin-top:6px;color:#aab5a8;font-size:10px;font-variant-numeric:tabular-nums}
+.rr-mp-wait{display:grid;justify-items:center;gap:11px}
+.rr-mp-wait .game-primary{width:min(100%,260px);margin-top:5px}
+.rr-mp-scoreline{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.rr-mp-scoreline span{display:grid;gap:4px;padding:8px 10px;border-radius:11px;background:#1a211c}
+.rr-mp-scoreline strong{color:#dce8d3;font-size:14px;font-variant-numeric:tabular-nums}
+.rr-mp-round-points{display:grid;gap:8px;margin:6px 0}
+.rr-mp-round-points span{display:grid;grid-template-columns:1fr auto;gap:3px 8px;padding:9px 11px;border:1px solid rgba(190,211,180,.15);border-radius:11px;background:#101612;text-align:left}
+.rr-mp-round-points span small{grid-column:1/-1;color:#aab5a8;font-size:10px}
+.rr-mp-round-points strong{font-variant-numeric:tabular-nums}
+.rr-mp-positive{color:#a9d48f!important}.rr-mp-negative{color:#f18a83!important}
+.rr-mp-kworb-date{margin:0;color:#aab5a8;text-align:center;font-size:10px}
+.rr-mp-score-flash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;pointer-events:none;font-size:clamp(34px,10vw,64px);font-weight:950;letter-spacing:-.04em;text-shadow:0 6px 30px rgba(0,0,0,.4);animation:rr-mp-score-flash 1.5s ease-out forwards}
+.rr-mp-score-flash::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(74,157,72,.25),rgba(74,157,72,.08) 42%,transparent 75%)}
+.rr-mp-score-flash.positive{color:#b7ed9a}
+.rr-mp-score-flash.negative{color:#ff918b}
+.rr-mp-score-flash.negative::before{background:radial-gradient(ellipse at center,rgba(190,55,55,.24),rgba(190,55,55,.08) 42%,transparent 75%)}
+@keyframes rr-mp-score-flash{0%{opacity:0;transform:scale(.72)}18%{opacity:1;transform:scale(1.05)}70%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.rr-mp-score-flash{animation:none;opacity:1}}
