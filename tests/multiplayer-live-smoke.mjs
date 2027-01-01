@@ -12,13 +12,14 @@ async function create(game,name,id){
   if(!/^\d{6}$/.test(data.room?.code||""))throw new Error("Room code is not six digits");
   return data.room.code;
 }
-async function join(code,name,id){return (await request("/api/games/rooms/"+code,{action:"join",name,playerId:id},id)).room;}
+async function join(code,name,id,game){return (await request("/api/games/rooms/"+code,{action:"join",name,playerId:id,game},id)).room;}
 async function act(code,action,id,extra={}){return (await request("/api/games/rooms/"+code,{action,playerId:id,...extra},id)).room;}
 async function state(code,id){return (await request("/api/games/rooms/"+code+"?playerId="+encodeURIComponent(id))).room;}
 async function leave(code,id){await act(code,"leave",id);}
 const ttt=await create("ttt","QA X",playerA);
 try{
-  const joined=await join(ttt,"QA O",playerB);
+  try{await join(ttt,"Wrong game",playerB,"duel");throw new Error("Wrong game unexpectedly joined the Tic Tac Toe room");}catch(error){if(!String(error.message).includes("anderes Multiplayer-Spiel"))throw error;}
+  const joined=await join(ttt,"QA O",playerB,"ttt");
   if(joined.status!=="playing"||joined.players.length!==2)throw new Error("Tic Tac Toe room did not become a two-player room");
   await act(ttt,"set-question",playerA,{question:{prompt:"QA: which option is correct?",options:["A","B","C","D"],correctIndex:2}});
   const first=await act(ttt,"answer",playerA,{cell:0,answerIndex:2});
@@ -35,7 +36,7 @@ try{
 }
 const duel=await create("duel","QA X",playerA);
 try{
-  await join(duel,"QA O",playerB);
+  await join(duel,"QA O",playerB,"duel");
   const round=await act(duel,"set-round",playerA,{round:{title:"QA Song",artist:"RAP RADAR QA",streams:100000,image:"",spotifyUrl:""}});
   if(round.currentRound?.streams!==undefined)throw new Error("Stream answer leaked before both guesses");
   await act(duel,"guess",playerA,{guess:98000});
