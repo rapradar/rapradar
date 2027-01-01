@@ -132304,10 +132304,11 @@
       "releases": [],
       "features": null,
       "errors": [
-        "Katalog: Faroon releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Katalog: Faroon releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Katalog: Faroon releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
+      "primaryStatus": "error",
+      "status": "error",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -132407,7 +132408,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-01T19:16:55.940Z",
+  "updatedAt": "2027-01-01T19:18:28.656Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 20,
