@@ -82,7 +82,7 @@ try{
   assert.equal(before.data.room.roundResult,null,"All guesses stay hidden until the shared deadline");
   assert.equal(before.data.room.drafts[A].own,undefined,"Other players cannot read a private guess");
   assert.equal(before.data.room.drafts[A].hasDraft,true);
-  now+=12001;
+  now+=20001;
   r=await get(duel,A);
   assert.equal(r.status,200);
   const result=r.data.room.roundResult;
