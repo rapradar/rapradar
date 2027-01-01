@@ -3133,7 +3133,7 @@ $("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=t
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
  $("rrMpRoomCode").textContent=room.code;
- $("rrMpPlayers").innerHTML=room.players.map((p,i)=>'<div class="rr-mp-player"><span class="rr-mp-player-mark">'+(room.game==="ttt"?(i===0?"X":"O"):String(i+1))+'</span><span><b>'+esc(p.name)+'</b><small>'+(p.id===rrMp.playerId?"Du":room.game==="duel"?Number(p.score).toLocaleString("de-DE",{maximumFractionDigits:3})+" P.":"Mitspieler")+'</small></span><i>'+(p.id===room.turnPlayerId&&room.status==="playing"?"Am Zug":room.hostPlayerId===p.id?"Ersteller":"")+'</i></div>').join("");
+ $("rrMpPlayers").innerHTML=room.players.map((p,i)=>'<div class="rr-mp-player"><span class="rr-mp-player-mark">'+(room.game==="ttt"?(i===0?"X":"O"):String(i+1))+'</span><span><b>'+esc(p.name)+'</b><small>'+(p.id===rrMp.playerId?"Du":"Mitspieler")+'</small></span><i>'+(p.id===room.turnPlayerId&&room.status==="playing"?"Am Zug":room.hostPlayerId===p.id?"Ersteller":"")+'</i></div>').join("");
  const area=$("rrMpGameArea");
  if(room.status==="waiting"){
   const host=room.hostPlayerId===rrMp.playerId,canStart=host&&room.players.length>=2;
