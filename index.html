@@ -3264,7 +3264,7 @@ async function rrMpMakeQuestion(avoidCategory){
  if(songProjects.length){
   const rows=songProjects[Math.floor(Math.random()*songProjects.length)],row=rows[Math.floor(Math.random()*rows.length)];
   const distractors=rrMpShuffle([...new Set(trackRows.filter(x=>x.artist===row.artist&&x.release.id!==row.release.id).map(x=>x.track.name).filter(n=>n&&rrMpNormTitle(n)!==rrMpNormTitle(row.track.name)))]).slice(0,3);
-  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher Song ist auf dem Album „"+row.release.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(row.track.name)});}
+  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher Song ist auf dem "+(row.release.rrQuestionKind==="EP"?"EP":"Album")+" „"+row.release.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(row.track.name)});}
  }
  const associations=new Map();
  trackRows.forEach(x=>{const key=x.artist+"|"+rrMpNormTitle(x.track.name);if(!associations.has(key))associations.set(key,[]);associations.get(key).push(x);});
@@ -3294,7 +3294,7 @@ async function rrMpMakeQuestion(avoidCategory){
  if(projects.length){
   const row=projects[Math.floor(Math.random()*projects.length)],year=String(row.release_date).slice(0,4);
   const years=rrMpShuffle([...new Set(projects.map(r=>String(r.release_date).slice(0,4)).filter(y=>/^20\d\d$/.test(y)&&y!==year))]).slice(0,3);
-  if(/^20\d\d$/.test(year)&&years.length===3){const options=rrMpShuffle([year,...years]);questions.push({category:"Release-Jahr",prompt:"In welchem Jahr erschien das Album „"+row.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(year)});}
+  if(/^20\d\d$/.test(year)&&years.length===3){const options=rrMpShuffle([year,...years]);questions.push({category:"Release-Jahr",prompt:"In welchem Jahr erschien "+(row.rrQuestionKind==="EP"?"die EP":"das Album")+" „"+row.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(year)});}
  }
  const firstDates=new Map();
  trackRows.forEach(x=>{const key=x.artist+"|"+rrMpNormTitle(x.track.name);if(!x.track.name||!x.release.release_date)return;const old=firstDates.get(key);if(!old||x.release.release_date<old.date)firstDates.set(key,{artist:x.artist,name:x.track.name,date:x.release.release_date});});
