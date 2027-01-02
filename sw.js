@@ -1,4 +1,4 @@
-const CACHE_NAME = "rap-radar-shell-v111";
+const CACHE_NAME = "rap-radar-shell-v112";
 const BASE = self.registration.scope;
 const APP_SHELL = [
   new URL("./", BASE).href,
