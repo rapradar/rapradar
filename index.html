@@ -3234,9 +3234,8 @@ async function rrMpCatalog(){
 }
 function rrMpShuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 async function rrMpMakeQuestion(avoidCategory){
- const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});
- if(!response.ok)throw Error("Der Rap-Katalog ist gerade nicht erreichbar.");
- const data=await response.json(),selected=rrMp.room?.selectedArtists||[],artists=(data.artists||[]).filter(a=>!selected.length||selected.includes(a.name)),trackRows=[],projects=[];
+ if(!rrMp.questionCatalogPromise)rrMp.questionCatalogPromise=(async()=>{const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});if(!response.ok)throw Error("Der Rap-Katalog ist gerade nicht erreichbar.");return response.json();})();
+ const data=await rrMp.questionCatalogPromise,selected=rrMp.room?.selectedArtists||[],artists=(data.artists||[]).filter(a=>!selected.length||selected.includes(a.name)),trackRows=[],projects=[];
  artists.forEach(artist=>(artist.releases||[]).forEach(release=>{
   const tracks=release.tracklist?.tracks||[];
   const isProject=Number(release.total_tracks||tracks.length)>=4&&(release.rr_type==="Album"||release.rr_type==="EP / Single"||release.album_type==="album");
