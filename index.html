@@ -3138,7 +3138,7 @@ async function rrMpSetArtists(names){
 function rrMpRenderArtistSetup(room){
  const el=$("rrMpArtistSetup");if(!el)return;
  const previousGrid=el.querySelector(".rr-mp-artist-grid"),savedScrollTop=previousGrid?previousGrid.scrollTop:0;
- const names=ARTISTS,selected=room.selectedArtists||[],host=room.hostPlayerId===rrMp.playerId,locked=room.status!=="waiting";
+ const names=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"})),selected=room.selectedArtists||[],host=room.hostPlayerId===rrMp.playerId,locked=room.status!=="waiting";
  const header='<div class="rr-mp-artist-head"><b>ARTIST-POOL</b><span>'+selected.length+' / 5 ausgewählt</span></div>';
  if(locked){el.innerHTML=header+'<div class="rr-mp-artist-selected">'+selected.map(name=>'<span>'+esc(name)+'</span>').join("")+'</div>';return;}
  el.innerHTML=header+'<p>'+(host?"Nur du als Admin kannst bis zu fünf Künstler festlegen.":"Der Admin legt den Künstler-Pool fest. Die Auswahl sehen alle Spieler.")+'</p><div class="rr-mp-artist-grid">'+names.map(name=>'<button type="button" class="rr-mp-artist-chip '+(selected.includes(name)?"selected":"")+'" data-artist="'+esc(name)+'" '+(!host||(!selected.includes(name)&&selected.length>=5)?"disabled":"")+'><span>'+(selected.includes(name)?"✓":"+")+'</span>'+esc(name)+'</button>').join("")+'</div>'+(!selected.length?'<small class="rr-mp-artist-note">Wähle mindestens einen Künstler, bevor du startest.</small>':'<small class="rr-mp-artist-note">Dieser Pool gilt für alle Spieler und beide Spielmodi.</small>');
@@ -3200,10 +3200,10 @@ function rrMpRender(){
 const RR_MP_AVATARS=["♛","808","⚡","🎤"];
 function rrMpAvatarGlyph(index){return RR_MP_AVATARS[Math.max(0,Math.min(3,Number(index)||0))];}
 function rrMpAvatarClass(index){return "rr-mp-avatar rr-mp-avatar-tone-"+Math.max(0,Math.min(3,Number(index)||0));}
-function rrMpTimerMarkup(deadline){return '<div class="rr-mp-timer" data-deadline="'+Number(deadline||0)+'" role="timer" aria-label="15 Sekunden Countdown"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="rr-mp-timer-track" cx="22" cy="22" r="18"></circle><circle class="rr-mp-timer-ring" cx="22" cy="22" r="18"></circle></svg><b>15</b></div>';}
+function rrMpTimerMarkup(deadline,seconds=15){return '<div class="rr-mp-timer" data-deadline="'+Number(deadline||0)+'" data-duration="'+Number(seconds)+'" role="timer" aria-label="'+Number(seconds)+' Sekunden Countdown"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="rr-mp-timer-track" cx="22" cy="22" r="18"></circle><circle class="rr-mp-timer-ring" cx="22" cy="22" r="18"></circle></svg><b>'+Number(seconds)+'</b></div>';}
 function rrMpAnimateScores(){document.querySelectorAll("[data-score-player]").forEach(el=>{const id=el.dataset.scorePlayer,p=rrMp.room?.players.find(x=>x.id===id);if(!p)return;const next=Number(p.score)||0,prev=rrMp.scoreCache[id];if(prev===undefined||prev===next){el.textContent=Math.round(next).toLocaleString("de-DE")+" P.";rrMp.scoreCache[id]=next;return;}const start=performance.now(),duration=520;const step=now=>{const t=Math.min(1,(now-start)/duration),value=prev+(next-prev)*(1-Math.pow(1-t,3));el.textContent=Math.round(value).toLocaleString("de-DE")+" P.";if(t<1)requestAnimationFrame(step);};el.classList.toggle("score-up",next>prev);el.classList.toggle("score-down",next<prev);requestAnimationFrame(step);rrMp.scoreCache[id]=next;});}
 async function rrMpFlushDraft(){const pending=rrMp.pendingDraft;if(!pending||pending.round!==rrMp.room?.round)return;const session=rrMp.session,code=rrMp.code,playerId=rrMp.playerId;clearTimeout(rrMp.draftTimer);rrMp.draftTimer=null;rrMp.pendingDraft=null;try{await rrMpCall("/api/games/rooms/"+code,{action:"draft",playerId,guess:pending.raw});if(session!==rrMp.session||code!==rrMp.code)return;const status=document.querySelector(".rr-mp-draft-status");if(status)status.textContent=pending.raw?"Tipp gespeichert – für andere Spieler verborgen.":"Noch kein Tipp gespeichert.";}catch(e){if(session===rrMp.session&&code===rrMp.code)rrMpStatus("rrMpRoomStatus",e.message);}}
-function rrMpTick(){const now=Date.now();document.querySelectorAll(".rr-mp-timer[data-deadline]").forEach(el=>{const remaining=Math.max(0,Number(el.dataset.deadline)-now),seconds=Math.ceil(remaining/1000),ring=el.querySelector(".rr-mp-timer-ring"),label=el.querySelector("b");if(label)label.textContent=String(seconds);if(ring)ring.style.strokeDashoffset=String(113.1*(1-remaining/15000));});const room=rrMp.room,deadline=room?.currentRound?.deadlineAt||room?.currentQuestion?.deadlineAt;if(room?.status==="playing"&&room.game==="duel"&&deadline&&deadline-now<=1400&&rrMp.pendingDraft)rrMpFlushDraft();if(room?.status==="playing"&&deadline&&now>=deadline&&now-rrMp.lastTimerPoll>500){rrMp.lastTimerPoll=now;rrMpPoll();}}
+function rrMpTick(){const now=Date.now();document.querySelectorAll(".rr-mp-timer[data-deadline]").forEach(el=>{const remaining=Math.max(0,Number(el.dataset.deadline)-now),seconds=Math.ceil(remaining/1000),ring=el.querySelector(".rr-mp-timer-ring"),label=el.querySelector("b");if(label)label.textContent=String(seconds);if(ring)ring.style.strokeDashoffset=String(113.1*(1-remaining/(Math.max(1,Number(el.dataset.duration)||15)*1000)));});const room=rrMp.room,deadline=room?.currentRound?.deadlineAt||room?.currentQuestion?.deadlineAt;if(room?.status==="playing"&&room.game==="duel"&&deadline&&deadline-now<=1400&&rrMp.pendingDraft)rrMpFlushDraft();if(room?.status==="playing"&&deadline&&now>=deadline&&now-rrMp.lastTimerPoll>500){rrMp.lastTimerPoll=now;rrMpPoll();}}
 function rrMpFormatDate(value){const m=String(value||"").match(/^(\d{4})[\/-](\d{2})[\/-](\d{2})$/);if(!m)return "Datum nicht verfügbar";return new Date(Number(m[1]),Number(m[2])-1,Number(m[3])).toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});}
 function rrMpCountdown(){const el=$("rrMpRoomExpiry");if(!el||!rrMp.room)return;const remaining=Number(rrMp.room.joinExpiresAt||0)-Date.now();if(rrMp.room.status!=="waiting"){el.textContent="Raumcode gesperrt – die Partie läuft.";return;}if(remaining<=0){el.textContent="Code abgelaufen · Ersteller kann die Gültigkeit verlängern.";const renew=$("rrMpRenew");if(renew&&rrMp.room.hostPlayerId===rrMp.playerId)renew.hidden=false;return;}const total=Math.ceil(remaining/1000),mm=String(Math.floor(total/60)).padStart(2,"0"),ss=String(total%60).padStart(2,"0");el.textContent="Code noch "+mm+":"+ss+" gültig";}
 async function rrMpAbort(){if(!confirm("Möchtest du die Partie wirklich abbrechen?"))return;const session=rrMp.session,code=rrMp.code,playerId=rrMp.playerId;try{await rrMpCall("/api/games/rooms/"+code,{action:"abort",playerId});if(session===rrMp.session&&code===rrMp.code)await rrMpPoll();}catch(e){if(session===rrMp.session&&code===rrMp.code)rrMpStatus("rrMpRoomStatus",e.message||"Partie konnte nicht abgebrochen werden.");}}
@@ -3233,63 +3233,83 @@ async function rrMpCatalog(){
  rrMp.catalog=songs;return songs;
 }
 function rrMpShuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function rrMpReleaseKind(release){
+ const label=String(release.rr_type||release.release_type||release.type||"").trim().toLowerCase();
+ if(release.album_type==="album"||label==="album")return "Album";
+ if(release.is_ep===true||label==="ep"||label==="extended play")return "EP";
+ return "Single";
+}
+function rrMpNormTitle(value){return String(value||"").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();}
 async function rrMpMakeQuestion(avoidCategory){
  if(!rrMp.questionCatalogPromise)rrMp.questionCatalogPromise=(async()=>{const response=await fetch("./data/published-spotify-catalog.json",{cache:"force-cache"});if(!response.ok)throw Error("Der Rap-Katalog ist gerade nicht erreichbar.");return response.json();})();
- const data=await rrMp.questionCatalogPromise,selected=rrMp.room?.selectedArtists||[],artists=(data.artists||[]).filter(a=>!selected.length||selected.includes(a.name)),trackRows=[],projects=[];
+ const data=await rrMp.questionCatalogPromise,selected=rrMp.room?.selectedArtists||[],artists=(data.artists||[]).filter(a=>!selected.length||selected.includes(a.name));
+ const projects=[],trackRows=[],singleLeadRows=[];
  artists.forEach(artist=>(artist.releases||[]).forEach(release=>{
-  const tracks=release.tracklist?.tracks||[];
-  const isProject=Number(release.total_tracks||tracks.length)>=4&&(release.rr_type==="Album"||release.rr_type==="EP / Single"||release.album_type==="album");
-  if(isProject&&release.release_date)projects.push({artist:artist.name,...release});
-  tracks.forEach(track=>trackRows.push({artist:artist.name,release,track}));
+  if(release.album_type==="compilation"||release.rr_type==="Compilation"||/^feature\b/i.test(String(release.rr_type||"")))return;
+  const tracks=release.tracklist?.tracks||[],kind=rrMpReleaseKind(release);
+  if((kind==="Album"||kind==="EP")&&release.release_date&&release.release_date_precision==="day"){
+   const project={artist:artist.name,...release,rrQuestionKind:kind};projects.push(project);
+   tracks.forEach(track=>trackRows.push({artist:artist.name,release:project,track}));
+  }else if(release.album_type==="single"&&release.release_date&&release.release_date_precision==="day"&&tracks.length){
+   // A multi-track Spotify single is not an album. Only its clearly matching lead/title track
+   // may contribute an original single-release date; bundled extra tracks are ignored.
+   const lead=tracks[0];
+   if(rrMpNormTitle(lead.name)===rrMpNormTitle(release.name))singleLeadRows.push({artist:artist.name,release,track:lead});
+  }
  }));
  const questions=[];
- // 1. Song erkennen: identify a track from a real album/EP clue.
- const songProjectRows=trackRows.filter(x=>Number(x.release.total_tracks||0)>=4&&(x.release.rr_type==="Album"||x.release.rr_type==="EP / Single"||x.release.album_type==="album"));
  const songProjectGroups=new Map();
- songProjectRows.forEach(x=>{const key=x.artist+"|"+x.release.id;if(!songProjectGroups.has(key))songProjectGroups.set(key,[]);songProjectGroups.get(key).push(x);});
+ trackRows.forEach(x=>{const key=x.artist+"|"+x.release.id;if(!songProjectGroups.has(key))songProjectGroups.set(key,[]);songProjectGroups.get(key).push(x);});
  const songProjects=[...songProjectGroups.values()].filter(rows=>rows.length>=4);
  if(songProjects.length){
   const rows=songProjects[Math.floor(Math.random()*songProjects.length)],row=rows[Math.floor(Math.random()*rows.length)];
-  const distractors=rrMpShuffle([...new Set(songProjectRows.filter(x=>x.artist===row.artist&&x.release.id!==row.release.id).map(x=>x.track.name).filter(n=>n&&n.toLowerCase()!==row.track.name.toLowerCase()))]).slice(0,3);
-  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher Song ist auf „"+row.release.name+"“ von "+row.artist+"?",image:row.release.image||"",options,correctIndex:options.indexOf(row.track.name)});}
+  const distractors=rrMpShuffle([...new Set(trackRows.filter(x=>x.artist===row.artist&&x.release.id!==row.release.id).map(x=>x.track.name).filter(n=>n&&rrMpNormTitle(n)!==rrMpNormTitle(row.track.name)))]).slice(0,3);
+  if(distractors.length===3){const options=rrMpShuffle([row.track.name,...distractors]);questions.push({category:"Song erkennen",prompt:"Welcher Song ist auf dem Album „"+row.release.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(row.track.name)});}
  }
- // 2. Albumwissen: use only unambiguous track-to-album/EP assignments.
- const projectRows=trackRows.filter(x=>Number(x.release.total_tracks||0)>=4&&(x.release.rr_type==="Album"||x.release.rr_type==="EP / Single"||x.release.album_type==="album"));
  const associations=new Map();
- projectRows.forEach(x=>{const key=x.artist+"|"+String(x.track.name||"").toLowerCase();if(!associations.has(key))associations.set(key,[]);associations.get(key).push(x);});
+ trackRows.forEach(x=>{const key=x.artist+"|"+rrMpNormTitle(x.track.name);if(!associations.has(key))associations.set(key,[]);associations.get(key).push(x);});
  const albumCandidates=[...associations.values()].filter(rows=>rows.length===1&&rows[0].track.name&&rows[0].release.name);
  if(albumCandidates.length){
-  const row=albumCandidates[Math.floor(Math.random()*albumCandidates.length)][0];
-  const distractors=rrMpShuffle([...new Set(projectRows.filter(x=>x.artist===row.artist&&x.release.name!==row.release.name).map(x=>x.release.name))]).slice(0,3);
-  if(distractors.length===3){const options=rrMpShuffle([row.release.name,...distractors]);questions.push({category:"Albumwissen",prompt:"Auf welchem Album oder welcher EP von "+row.artist+" ist „"+row.track.name+"“?",options,correctIndex:options.indexOf(row.release.name)});}
+  const row=albumCandidates[Math.floor(Math.random()*albumCandidates.length)][0],kind=row.release.rrQuestionKind;
+  const distractors=rrMpShuffle([...new Set(trackRows.filter(x=>x.artist===row.artist&&x.release.name!==row.release.name).map(x=>x.release.name))]).slice(0,3);
+  if(distractors.length===3){const options=rrMpShuffle([row.release.name,...distractors]);questions.push({category:"Albumwissen",prompt:"Auf welchem "+(kind==="EP"?"Projekt":"Album")+" von "+row.artist+" ist „"+row.track.name+"“?",options,correctIndex:options.indexOf(row.release.name)});}
  }
- // 3. Features: read the actual Spotify track credits.
  const featureRows=trackRows.filter(x=>Array.isArray(x.track.artists)&&x.track.artists.some(a=>a.name&&a.name.toLowerCase()!==x.artist.toLowerCase()));
  if(featureRows.length){
-  const row=featureRows[Math.floor(Math.random()*featureRows.length)];
-  const feature=row.track.artists.find(a=>a.name&&a.name.toLowerCase()!==row.artist.toLowerCase())?.name;
-  const pool=[...new Set(trackRows.flatMap(x=>(x.track.artists||[]).map(a=>a.name)).filter(n=>n&&n!==feature&&n.toLowerCase()!==row.artist.toLowerCase()))];
-  const distractors=rrMpShuffle(pool).slice(0,3);
-  if(feature&&distractors.length===3){const options=rrMpShuffle([feature,...distractors]);questions.push({category:"Features",prompt:"Mit wem hat "+row.artist+" den Song „"+row.track.name+"“ aufgenommen?",image:row.release.image||"",options,correctIndex:options.indexOf(feature)});}
+  const row=featureRows[Math.floor(Math.random()*featureRows.length)],feature=row.track.artists.find(a=>a.name&&a.name.toLowerCase()!==row.artist.toLowerCase())?.name;
+  const pool=[...new Set(trackRows.flatMap(x=>(x.track.artists||[]).map(a=>a.name)).filter(n=>n&&n!==feature&&n.toLowerCase()!==row.artist.toLowerCase()))],distractors=rrMpShuffle(pool).slice(0,3);
+  if(feature&&distractors.length===3){const options=rrMpShuffle([feature,...distractors]);questions.push({category:"Features",prompt:"Mit wem hat "+row.artist+" den Song „"+row.track.name+"“ aufgenommen?",options,correctIndex:options.indexOf(feature)});}
  }
- // 4. Release order: compare four projects with distinct Spotify release dates.
  const releaseGroups=new Map();
- projects.filter(r=>r.release_date_precision==="day").forEach(r=>{const kind=r.rr_type==="Album"||r.album_type==="album"?"Album":"EP",key=r.artist+"::"+kind;if(!releaseGroups.has(key))releaseGroups.set(key,[]);releaseGroups.get(key).push(r);});
+ projects.forEach(r=>{const kind=r.rrQuestionKind,key=r.artist+"::"+kind;if(!releaseGroups.has(key))releaseGroups.set(key,[]);releaseGroups.get(key).push(r);});
  const orderGroups=[...releaseGroups.entries()].filter(([key,rows])=>new Set(rows.map(r=>r.release_date)).size>=4);
  if(orderGroups.length){
-  const group=orderGroups[Math.floor(Math.random()*orderGroups.length)],artist=group[0].slice(0,group[0].lastIndexOf("::")),kind=group[0].endsWith("::Album")?"Alben":"EPs",questionWord=kind==="Alben"?"Welches dieser Alben":"Welche dieser EPs";
+  const group=orderGroups[Math.floor(Math.random()*orderGroups.length)],artist=group[0].slice(0,group[0].lastIndexOf("::")),kind=group[0].endsWith("::Album")?"Alben":"EPs";
   const chosen=rrMpShuffle(group[1]).slice(0,4);
   if(chosen.length===4&&new Set(chosen.map(r=>r.release_date)).size===4){
-   const earliest=chosen.slice().sort((x,y)=>x.release_date.localeCompare(y.release_date))[0];
-   const options=rrMpShuffle(chosen.map(r=>r.name));
-   questions.push({category:"Release-Reihenfolge",prompt:questionWord+" von "+artist+" erschien zuerst?",options,correctIndex:options.indexOf(earliest.name)});
+   const earliest=chosen.slice().sort((x,y)=>x.release_date.localeCompare(y.release_date))[0],options=rrMpShuffle(chosen.map(r=>r.name));
+   questions.push({category:"Release-Reihenfolge",prompt:"Welches dieser "+kind+" von "+artist+" erschien zuerst?",options,correctIndex:options.indexOf(earliest.name)});
   }
  }
- // 5. Release year: ask only for the year, never the month.
  if(projects.length){
   const row=projects[Math.floor(Math.random()*projects.length)],year=String(row.release_date).slice(0,4);
   const years=rrMpShuffle([...new Set(projects.map(r=>String(r.release_date).slice(0,4)).filter(y=>/^20\d\d$/.test(y)&&y!==year))]).slice(0,3);
-  if(/^20\d\d$/.test(year)&&years.length===3){const options=rrMpShuffle([year,...years]);questions.push({category:"Release-Jahr",prompt:"In welchem Jahr erschien „"+row.name+"“ von "+row.artist+"?",image:row.image||"",options,correctIndex:options.indexOf(year)});}
+  if(/^20\d\d$/.test(year)&&years.length===3){const options=rrMpShuffle([year,...years]);questions.push({category:"Release-Jahr",prompt:"In welchem Jahr erschien das Album „"+row.name+"“ von "+row.artist+"?",options,correctIndex:options.indexOf(year)});}
+ }
+ const firstDates=new Map();
+ trackRows.forEach(x=>{const key=x.artist+"|"+rrMpNormTitle(x.track.name);if(!x.track.name||!x.release.release_date)return;const old=firstDates.get(key);if(!old||x.release.release_date<old.date)firstDates.set(key,{artist:x.artist,name:x.track.name,date:x.release.release_date});});
+ singleLeadRows.forEach(x=>{const key=x.artist+"|"+rrMpNormTitle(x.track.name),old=firstDates.get(key);if(old&&x.release.release_date<old.date)old.date=x.release.release_date;});
+ const songGroups=new Map();
+ [...firstDates.values()].forEach(x=>{if(!songGroups.has(x.artist))songGroups.set(x.artist,[]);songGroups.get(x.artist).push(x);});
+ const chronologyGroups=[...songGroups.entries()].filter(([artist,rows])=>new Set(rows.map(r=>r.date)).size>=4);
+ if(chronologyGroups.length){
+  const group=chronologyGroups[Math.floor(Math.random()*chronologyGroups.length)],artist=group[0],unique=new Map();
+  group[1].forEach(row=>{const key=rrMpNormTitle(row.name);if(!unique.has(key))unique.set(key,row);});
+  const chosen=rrMpShuffle([...unique.values()]).slice(0,4);
+  if(chosen.length===4&&new Set(chosen.map(x=>x.date)).size===4){
+   const earliest=chosen.slice().sort((a,b)=>a.date.localeCompare(b.date))[0],options=rrMpShuffle(chosen.map(x=>x.name));
+   questions.push({category:"Song-Reihenfolge",prompt:"Welcher dieser vier Songs von "+artist+" wurde zuerst veröffentlicht?",options,correctIndex:options.indexOf(earliest.name)});
+  }
  }
  const available=questions.filter(q=>q.category!==avoidCategory);
  if(!available.length)throw Error("Für diesen Datenstand gibt es gerade nicht genug unterschiedliche Rap-Fragen.");
@@ -3378,9 +3398,9 @@ async function rrMpEnsureRound(){
 function rrMpRenderDuel(room,area){
  const round=room.currentRound,result=room.roundResult,fmt=n=>Math.round(Number(n||0)).toLocaleString("de-DE");
  const winner=room.players.find(p=>p.id===room.winner);
- const actual=result?'<div class="rr-mp-duel-actual"><small>RICHTIGE STREAMZAHL</small><b>'+fmt(result.actual)+'</b><span>Streams · Kworb-Datenstand '+rrMpFormatDate(result.kworbUpdated)+'</span></div>':'<div class="rr-mp-duel-actual rr-mp-actual-placeholder"><small>RICHTIGE STREAMZAHL</small><b>—</b><span>Wird nach 15 Sekunden aufgelöst</span></div>';
+ const actual=result?'<div class="rr-mp-duel-actual"><small>RICHTIGE STREAMZAHL</small><b>'+fmt(result.actual)+'</b><span>Streams · Kworb-Datenstand '+rrMpFormatDate(result.kworbUpdated)+'</span></div>':'<div class="rr-mp-duel-actual rr-mp-actual-placeholder"><small>RICHTIGE STREAMZAHL</small><b>—</b><span>Wird nach 20 Sekunden aufgelöst</span></div>';
  const song=round?'<div class="rr-mp-duel-square"><div class="rr-mp-duel-cover">'+(round.image?'<img src="'+esc(round.image)+'" alt="Cover von '+esc(round.title)+'">':'♪')+'</div><div class="rr-mp-duel-meta"><small>RUNDE '+room.round+' / 10</small><b>'+esc(round.title)+'</b><span>'+esc(round.artist)+'</span><small class="rr-mp-kworb-date">DATENSTAND '+rrMpFormatDate(round.kworbUpdated)+' · KWORB</small></div></div>':'<div class="rr-mp-duel-square rr-mp-song-loading"><b>Song wird ausgewählt …</b></div>';
- const timer=round&&!result&&room.status==="playing"?rrMpTimerMarkup(round.deadlineAt):'<div class="rr-mp-duel-clock rr-mp-clock-static"><b>'+(result?"✓":"15")+'</b></div>';
+ const timer=round&&!result&&room.status==="playing"?rrMpTimerMarkup(round.deadlineAt,20):'<div class="rr-mp-duel-clock rr-mp-clock-static"><b>'+(result?"✓":"15")+'</b></div>';
  const cards=room.players.map(p=>{
   const mine=p.id===rrMp.playerId,d=result?.distances.find(x=>x.id===p.id),own=rrMp.localDraftRound===room.round&&rrMp.localDraftDirty?rrMp.localDraft:room.drafts?.[p.id]?.own;
   const value=Number.isSafeInteger(own)?fmt(own):"";
@@ -3388,7 +3408,7 @@ function rrMpRenderDuel(room,area){
   let points=result&&d?'<strong class="rr-mp-player-points '+(d.points>=0?"rr-mp-positive":"rr-mp-negative")+'">'+(d.points>=0?"+":"")+fmt(d.points)+' P.</strong><small class="rr-mp-distance">'+(d.submitted?fmt(d.distance)+" Streams Abstand":"Kein Tipp · als 0 gewertet")+'</small>':'<small class="rr-mp-player-hint">'+(mine?"Dein Tipp bleibt bis zum Ende verborgen.":"Tipp des Mitspielers verborgen")+'</small>';
   return '<div class="rr-mp-guess-card '+(mine?"is-mine":"")+(result?" is-revealed":"")+'"><div class="rr-mp-guess-player"><span class="'+rrMpAvatarClass(p.avatar)+'">'+rrMpAvatarGlyph(p.avatar)+'</span><b>'+esc(p.name)+'</b></div>'+entry+points+'</div>';
  }).join("");
- const state=room.status==="finished"?'<div class="rr-mp-duel-next-state"><b>'+(room.winner==="aborted"?"Partie abgebrochen":room.winner==="draw"?"Unentschieden":esc(winner?.name||"Sieger")+" gewinnt!")+'</b><span>Endstand · '+room.players.map(p=>esc(p.name)+" "+fmt(p.score)+" P.").join(" · ")+'</span></div>':result?'<div class="rr-mp-duel-next-state"><b>'+(room.round>=10?"Alle 10 Runden abgeschlossen":"Runde "+room.round+" von 10 abgeschlossen")+'</b><span>'+(room.hostPlayerId===rrMp.playerId?"Du bist Admin – starte die nächste Runde unten.":"Der Admin startet die nächste Runde.")+'</span></div>':'<div class="rr-mp-duel-next-state"><b>'+(round?"Deine Schätzung":"Runde wird vorbereitet")+'</b><span>'+(round?"15 Sekunden · ganze Zahlen · automatische Auflösung":"Bitte kurz warten")+'</span></div>';
+ const state=room.status==="finished"?'<div class="rr-mp-duel-next-state"><b>'+(room.winner==="aborted"?"Partie abgebrochen":room.winner==="draw"?"Unentschieden":esc(winner?.name||"Sieger")+" gewinnt!")+'</b><span>Endstand · '+room.players.map(p=>esc(p.name)+" "+fmt(p.score)+" P.").join(" · ")+'</span></div>':result?'<div class="rr-mp-duel-next-state"><b>'+(room.round>=10?"Alle 10 Runden abgeschlossen":"Runde "+room.round+" von 10 abgeschlossen")+'</b><span>'+(room.hostPlayerId===rrMp.playerId?"Du bist Admin – starte die nächste Runde unten.":"Der Admin startet die nächste Runde.")+'</span></div>':'<div class="rr-mp-duel-next-state"><b>'+(round?"Deine Schätzung":"Runde wird vorbereitet")+'</b><span>'+(round?"20 Sekunden · ganze Zahlen · automatische Auflösung":"Bitte kurz warten")+'</span></div>';
  const action=result&&room.status!=="finished"?(room.hostPlayerId===rrMp.playerId?'<button type="button" class="rr-mp-next-round" id="rrMpNextRound">'+(room.round>=10?"Endergebnis anzeigen":"NÄCHSTE RUNDE")+'</button>':'<div class="rr-mp-next-wait">DER ADMIN STARTET DIE NÄCHSTE RUNDE</div>'):room.status==="finished"?'<button type="button" class="game-primary" id="rrMpBackToLobby">Raum verlassen</button>':'<div class="rr-mp-next-wait">RUNDE LÄUFT · AUTOMATISCHE AUFLÖSUNG</div>';
  const activeGuess=document.activeElement?.id==="rrMpGuess"&&rrMp.room?.round===room.round&&!result&&!!round;
  if(!activeGuess)area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL</span><span>10 RUNDEN</span></div><div class="rr-mp-duel-shell"><div class="rr-mp-duel-center">'+song+'<div class="rr-mp-duel-clock-wrap">'+timer+'</div></div>'+actual+'<div class="rr-mp-guess-grid">'+cards+'</div>'+state+action+'</div>';
