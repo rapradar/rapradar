@@ -953,7 +953,7 @@ body.rr-ai-open .rr-chat-brand small{display:none!important}
 .rr-mp-avatar-picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:8px}
 .rr-mp-avatar-option{aspect-ratio:1;min-width:0;overflow:hidden;padding:0;border:1px solid rgba(190,211,180,.2);border-radius:12px;background:#111713;display:grid;place-items:stretch}
 .rr-mp-avatar-option.selected{border:2px solid #c3dfae;box-shadow:0 0 0 2px rgba(185,214,167,.2),0 0 18px rgba(169,199,151,.2)}
-.rr-mp-avatar-art{display:block;width:100%;height:100%;background-image:url("./assets/multiplayer-avatars.webp");background-size:500% 200%;background-repeat:no-repeat;background-color:#101510}
+.rr-mp-avatar-art{display:block;width:100%;height:100%;background-image:url("/rapradar/assets/multiplayer-avatars.webp");background-size:500% 200%;background-repeat:no-repeat;background-color:#101510}
 .avatar-art-0{background-position:0% 0%;}
 .avatar-art-1{background-position:25% 0%;}
 .avatar-art-2{background-position:50% 0%;}
@@ -2202,7 +2202,7 @@ body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]) .rr-mp-
   height:100%!important;
   min-width:0!important;
   min-height:0!important;
-  background-image:url("./assets/multiplayer-avatars.webp")!important;
+  background-image:url("/rapradar/assets/multiplayer-avatars.webp")!important;
   background-size:500% 200%!important;
   background-repeat:no-repeat!important;
 }
