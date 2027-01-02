@@ -1,0 +1,65 @@
+name: Validate RAP RADAR
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check Cloudflare Worker syntax
+        run: node --check worker/src/index.js
+      - name: Check multiplayer Durable Object syntax
+        run: node --check worker/src/game-room.js
+      - name: Check Song Tournament syntax
+        run: node --check song-tournament.js
+      - name: Check frontend inline JavaScript
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = [x for x in re.findall(r"<script\b[^>]*>([\s\S]*?)</script>", html) if x.strip()]
+          if not scripts:
+              raise SystemExit("No inline JavaScript found")
+          Path("/tmp/rap-radar-inline.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/rap-radar-inline.js
+      - name: Check RAP RADAR regression invariants
+        run: python scripts/qa_check.py
+      - name: Simulate multiplayer rooms, games and server deadlines
+        run: node tests/multiplayer-live-smoke.mjs
+      - name: Check discography audit ledger
+        run: node tests/discography-audit.test.mjs
+      - name: Exercise persisted song-pair rotation
+        run: node tests/higher-lower-rotation.test.mjs
+      - name: Test Song Tournament brackets and validation
+        run: node tests/song-tournament.test.cjs
+      - name: Check navigation and responsive layout invariants
+        run: node tests/navigation-layout.test.mjs
+      - name: Check Kworb parser summary rows
+        run: node tests/kworb-parser.test.mjs
+      - name: Check Wrangler configuration
+        run: |
+          python - <<'PY'
+          import tomllib
+          with open("worker/wrangler.toml", "rb") as f:
+              config = tomllib.load(f)
+          crons = config.get("triggers", {}).get("crons", [])
+          assert len(crons) == 4, crons
+          model = config.get("vars", {}).get("WORKERS_AI_MODEL")
+          assert model == "@cf/google/gemma-4-26b-a4b-it", model
+          with open("worker/src/index.js", encoding="utf-8") as source:
+              worker = source.read()
+          assert "env.WORKERS_AI_MODEL ||" in worker
+          assert any(x.get("name") == "GAME_ROOMS" and x.get("class_name") == "GameRoom" for x in config.get("durable_objects", {}).get("bindings", []))
+          assert any("GameRoom" in x.get("new_sqlite_classes", []) for x in config.get("migrations", []))
+          print("Wrangler TOML and Workers AI model configuration OK:", crons, model)
+          PY
