@@ -148,7 +148,7 @@ export class GameRoom {
         }
         if(action==="set-question"){
           if(room.game!=="ttt"||room.status!=="playing"||room.turnPlayerId!==playerId||room.currentQuestion)return {response:json({error:"Gerade kann keine neue Frage gestartet werden."},409)};
-          const q=body.question,cell=Number(body.cell),categories=["Song erkennen","Albumwissen","Features","Release-Reihenfolge","Release-Jahr"];
+          const q=body.question,cell=Number(body.cell),categories=["Song erkennen","Albumwissen","Features","Release-Reihenfolge","Release-Jahr","Song-Reihenfolge"];
           const questionKey=String(q?.category||"")+"|"+String(q?.prompt||"").trim().toLowerCase();
           if(!Number.isInteger(cell)||cell<0||cell>8||room.board[cell]||!q||!Array.isArray(q.options)||q.options.length!==4||new Set(q.options.map(x=>String(x).trim().toLowerCase())).size!==4||!Number.isInteger(q.correctIndex)||q.correctIndex<0||q.correctIndex>3||!q.prompt||!categories.includes(q.category)||q.category===room.lastQuestionCategory||(room.usedQuestionKeys||[]).includes(questionKey))return {response:json({error:"Die Frage ist ungültig oder wurde bereits gestellt."},409)};
           const next={...room,usedQuestionKeys:[...(room.usedQuestionKeys||[]),questionKey],currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,image:String(q.image||"").slice(0,500),cell,deadlineAt:Date.now()+TTT_TURN_MS}};
