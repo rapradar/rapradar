@@ -110,7 +110,7 @@ require("const artistBios=Object.fromEntries(Object.entries(ARTIST_BIOS" in html
 require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr-typing" in motion, "AI response loading state is missing")
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
-require('CACHE_NAME = "rap-radar-shell-v103"' in sw, "service-worker cache was not bumped")
+require('CACHE_NAME = "rap-radar-shell-v104"' in sw, "service-worker cache was not bumped")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
@@ -353,7 +353,7 @@ require('grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)' in html, "Song 
 require('TIPPE DIREKT AUF DEN SONG' in html and 'st-artist-expand' in song_tournament, "Song Battle must use direct card selection and expandable artist credits")
 require('stTournamentBracket' in html and 'stChampionContinue' in html and 'stChampionConfetti' in html, "Song Battle winner reveal and bracket flow missing")
 require('.game-mode{border:0;border-radius:8px;background:transparent;padding:10px;color:#50564d!important' in html, "Song Battle mode switch contrast missing")
-require('rap-radar-shell-v103' in sw, "Song Battle update must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "Song Battle update must invalidate the app shell cache")
 
 require('stRefreshArtistSongCounts' in song_tournament and 'stCountForSelectedAlbums' in song_tournament, "Song Battle must count songs for selected artists and albums")
 require('stSelectedArtists.size>=7' in song_tournament and 'stSelectedAlbums.size>=5' in song_tournament, "Song Battle artist and album selection caps missing")
@@ -366,12 +366,12 @@ require('button.disabled=pending||unavailable' in song_tournament, "Song Battle 
 require('#songTournamentPlay .st-progress-card *' in html and '#songTournamentPlay .st-bracket-match>div' in html, "Song Battle progress and bracket text must have explicit contrast")
 require('#songTournamentSetup .st-size-picker button.active:not(.st-size-unavailable)' in html and 'stSizeTouched' in song_tournament, "Song Battle size buttons must only turn green after an explicit click")
 require('#songTournamentSetup .game-panel-head p' in html and 'background:#111!important;color:#fff!important' in html, "Song Battle description must use white text on black")
-require('rap-radar-shell-v103' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "Song Battle visual and catalog fixes must invalidate the app shell cache")
 
 require('maximum-scale=1,user-scalable=no' in html, "Mobile pinch zoom must be disabled across the site")
 require('touch-action:pan-x pan-y' in html and 'text-size-adjust:100%' in html, "Mobile touch and text scaling must stay stable")
 require('.cards>.release:first-child{grid-column:1/-1;display:block;width:100%;min-width:0;align-self:stretch}' in html, "Published Spotify catalogue notice must span the full release grid and not squeeze its text")
-require('rap-radar-shell-v103' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "Mobile zoom and release layout fixes must invalidate the app shell cache")
 
 require('stSearchResults=stCustomCategory==="singles"?(data.tracks||[]).filter(t=>t.id&&t.name).slice(0,10)' in song_tournament, "Custom Song Battle search must include album and EP tracks, not only one-track Spotify singles")
 require('["album","ep"].includes(String(a.album_type||"").toLowerCase())' in song_tournament, "Custom Song Battle album search must include EPs")
@@ -470,7 +470,7 @@ require('const key=String(release.id||release.spotify_url||norm(release.name)+"|
         "recent releases must deduplicate shared releases by Spotify release ID")
 require('const shown=items.slice(0,20)' in html and '<h1 class="viewtitle">Letzte Releases</h1>' in html and 'ohne zeitliche Begrenzung' in html,
         "recent releases must show the 20 newest unique releases and disclose catalogue coverage")
-require('rap-radar-shell-v103' in sw, "final AI composer and search focus fixes must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "final AI composer and search focus fixes must invalidate the app shell cache")
 
 
 # Canonical fixed-position AI layout: header, chat viewport and composer are anchored independently.
@@ -484,7 +484,7 @@ require('#home #mainSearchBox:focus-within{' in motion and 'border-bottom:2px so
         "homepage AI launcher must show a simple writing underline on focus")
 require('<h2>Letzte Releases</h2>' in html and 'ohne zeitliche Begrenzung' in html,
         "recent releases section must be named Letzte Releases and not be limited to seven days")
-require('rap-radar-shell-v103' in sw, "latest AI layout and releases label must invalidate service-worker cache")
+require('rap-radar-shell-v104' in sw, "latest AI layout and releases label must invalidate service-worker cache")
 
 
 # Multiplayer room flow: persistent two-player rooms and server-validated game turns.
@@ -507,7 +507,7 @@ require('rrMpMakeQuestion' in html and 'rrMpCatalog' in html and 'action:"draft"
         "Tic Tac Toe questions and Stream Duel songs must use the published catalogue")
 require('.rr-mp-board' in motion and '.rr-mp-room-top' in motion and '.rr-mp-options' in motion,
         "multiplayer rooms must have rounded, high-contrast responsive styling")
-require('rap-radar-shell-v103' in sw, "multiplayer frontend must invalidate the cached app shell")
+require('rap-radar-shell-v104' in sw, "multiplayer frontend must invalidate the cached app shell")
 
 
 # Expanded multiplayer requirements: ten-minute join window, five quiz types, four-player stream scoring.
@@ -525,7 +525,7 @@ require('rrMpFormatDate(result.kworbUpdated)' in html and 'Kworb-Datenstand' in 
         "stream reveal must show the precise Kworb snapshot date")
 require('rr-mp-player-points' in html and '.rr-mp-positive' in motion and '.rr-mp-negative' in motion,
         "plus/minus scoring feedback must animate in green/red")
-require('rap-radar-shell-v103' in sw, "multiplayer improvements must invalidate the app shell")
+require('rap-radar-shell-v104' in sw, "multiplayer improvements must invalidate the app shell")
 
 
 # Multiplayer setup and room-code visibility regression checks.
@@ -559,23 +559,23 @@ require('room.selectedArtists.includes(x.artist)' in html and 'selected.includes
 require('rr-mp-duel-actual' in html and 'rr-mp-next-round' in html and 'DER ADMIN STARTET DIE NÄCHSTE RUNDE' in html, "Duel resolution must keep the stable board and make the host next-round action explicit")
 require('Math.round(100 - 120 * Math.log10' in game_room and 'Math.round(p.score+' in game_room, "Duel points and totals must be whole integers")
 require('grid-template-columns:repeat(2,minmax(0,56px))' in motion and 'rr-mp-avatar-art' in html and 'grid-template-rows:repeat(5,56px)' in motion, "Avatar picker must be a compact two-column five-row illustrated grid")
-require('rap-radar-shell-v103' in sw, "Multiplayer v89 interface must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "Multiplayer v89 interface must invalidate the app shell cache")
 
 # Multiplayer interaction regressions: avatars remain individually tappable, room code stays first, artist scroll survives polling rerenders.
 require('savedScrollTop=previousGrid?previousGrid.scrollTop:0' in html and 'if(nextGrid&&savedScrollTop)nextGrid.scrollTop=savedScrollTop' in html, "artist picker must preserve its scroll position when the room state rerenders")
 require('.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:0!important' in motion, "room code must stay at the top of the multiplayer room")
 require('grid-template-rows:repeat(5,56px)!important' in motion and 'pointer-events:auto!important' in motion and 'transform:none!important' in motion, "avatar grid must have non-overlapping, individually tappable profile buttons")
-require('rap-radar-shell-v103' in sw, "multiplayer interaction fixes must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "multiplayer interaction fixes must invalidate the app shell cache")
 
 # Multiplayer gesture and layout regression checks.
 require('touch-action:pan-y!important' in motion and 'overscroll-behavior-x:none!important' in motion, "multiplayer must block horizontal swipes and pinch zoom while allowing vertical scroll")
 require('overflow-x:hidden!important' in motion and 'overflow-y:auto!important' in motion, "multiplayer screens must prevent horizontal overflow while retaining intended vertical scrolling")
-require('rap-radar-shell-v103' in sw, "multiplayer gesture fixes must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "multiplayer gesture fixes must invalidate the app shell cache")
 
 # Every room child has a stable grid order, avoiding implicit overlapping/extra tracks.
 require('rrMpRoom>.rr-mp-abort{order:5!important' in motion and 'rrMpRoom>.rr-mp-leave{order:6!important' in motion, "room abort and leave controls must occupy explicit rows below the game content")
 require('grid-template-rows:auto auto auto minmax(0,1fr) auto auto!important' in motion, "active duel must reserve separate rows for both bottom actions")
-require('rap-radar-shell-v103' in sw, "final multiplayer layout fix must invalidate the app shell cache")
+require('rap-radar-shell-v104' in sw, "final multiplayer layout fix must invalidate the app shell cache")
 
 
 # Multiplayer avatar cleanup: exactly four profile options with contained targets.
@@ -597,7 +597,7 @@ require('id="rrMpIdentityPreview"' in html and 'id="rrMpAvatarPicker"' in html,
         "step two must preview the selected player profile")
 require('grid-template-columns:repeat(4,64px)!important' in motion and 'justify-content:center!important' in motion,
         "four avatar choices must stay centered in one row")
-require('rap-radar-shell-v103' in sw, "multiplayer setup must invalidate the previous app shell")
+require('rap-radar-shell-v104' in sw, "multiplayer setup must invalidate the previous app shell")
 
 
 # v96: multiplayer profile selection is stacked above room actions; solo games are true full-screen screens.
@@ -610,7 +610,7 @@ require('document.body.classList.toggle("rr-solo-game-open"' in html,
 for solo_screen in ["higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay","songTournamentSetup","songTournamentPlay"]:
     require(solo_screen in motion and 'position:fixed!important;inset:0!important;z-index:10020!important' in motion,
             f"{solo_screen} must open as a full-screen independent screen")
-require('rap-radar-shell-v103' in sw, "v96 layout changes must invalidate the previous cached app shell")
+require('rap-radar-shell-v104' in sw, "v96 layout changes must invalidate the previous cached app shell")
 
 
 # Multiplayer v97: direct setup stack, exactly four avatars, member count and full-page 39-artist area.
@@ -619,7 +619,7 @@ require('room.players.length+" von "+room.maxPlayers+" Spielern im Raum"' in htm
 require('grid-template-columns:repeat(4,minmax(0,1fr))!important' in motion and 'grid-template-rows:76px!important' in motion, "setup must show four profile images in one row below the name field")
 require('max-height:none!important;height:auto!important' in motion and 'flex:1 1 auto!important;min-height:120px!important' in motion, "the 39-artist grid must occupy the available room page height instead of a small nested box")
 require('position:fixed!important;inset:0!important;z-index:10020!important' in motion, "Chatduell setup and room must open as a full-page screen")
-require('rap-radar-shell-v103' in sw, "multiplayer v97 changes must invalidate the previous cached app shell")
+require('rap-radar-shell-v104' in sw, "multiplayer v97 changes must invalidate the previous cached app shell")
 
 
 # v98: the solo title must scroll away; multiplayer uses a single vertical page scroll.
@@ -633,7 +633,7 @@ require('body.rr-mp-open #rrMpRoom:not([hidden])' in motion and 'overflow:visibl
         "the multiplayer room must flow in the page without a nested scroll container")
 require('body.rr-mp-open #rrMpRoom .rr-mp-artist-grid' in motion and 'overflow:visible!important;overscroll-behavior:unset!important' in motion,
         "the full 39-artist selection must be part of the page, not an independently scrollable box")
-require('rap-radar-shell-v103' in sw, "v98 layout changes must invalidate the previous app shell")
+require('rap-radar-shell-v104' in sw, "v98 layout changes must invalidate the previous app shell")
 
 
 # v99: one document scroll for solo games and multiplayer; no inner scroll traps.
@@ -648,4 +648,16 @@ require('body.rr-mp-open #rrMpRoom .rr-mp-artist-grid' in motion and 'overflow:v
         "the artist list must not have its own scroll container")
 require('place-self:center!important' in motion and 'align-items:center!important;justify-content:center!important' in motion and 'text-align:center!important;line-height:1!important' in motion,
         "avatar glyphs must be centered inside their profile tiles")
-require('rap-radar-shell-v103' in sw, "v99 must invalidate the previous cached layout")
+require('rap-radar-shell-v104' in sw, "v99 must invalidate the previous cached layout")
+
+
+# v104: 12-second synchronized rounds, stale async guards, and room header order.
+require('const TURN_MS = 12 * 1000;' in worker, "multiplayer rounds must use the specified 12-second deadline")
+require('aria-label="12 Sekunden Countdown"' in html and 'remaining/12000' in html and 'Wird nach 12 Sekunden aufgelöst' in html,
+        "multiplayer countdown UI and ring must match the server's 12-second deadline")
+require('const session=rrMp.session,code=rrMp.code,playerId=rrMp.playerId' in html and 'if(session!==rrMp.session||code!==rrMp.code||playerId!==rrMp.playerId)return' in html,
+        "multiplayer async room actions must ignore stale responses after leaving or switching rooms")
+require('.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:0!important;margin-top:0!important}' in motion,
+        "room code card must remain at the top of the lobby")
+require('.rr-mp-panel #rrMpRoom>#rrMpGameArea{order:4!important;flex:0 0 auto!important;min-height:0!important;max-height:none!important;overflow:visible!important' in motion,
+        "multiplayer room content must not create a nested scroll area")
