@@ -171,3 +171,7 @@ assert.ok(html.includes('const RR_MP_AVATARS=["♛","808","⚡","🎤"];'), 'Mul
 assert.ok(html.includes('rr-mp-duel-square')&&css.includes('.rr-mp-duel-square{'), 'Stream Duel must use a large square song stage');
 assert.ok(css.includes('.rr-mp-options{')&&css.includes('grid-template-columns:repeat(2,minmax(0,1fr))!important'), 'Tic Tac Toe answers must display in a two-by-two grid');
 assert.ok(html.includes('rrMpWinningLine(room.board)')&&css.includes('.rr-mp-win-line.line-6'), 'Tic Tac Toe must draw the winning three-in-a-row line');
+
+assert.ok(html.includes('id="rrMpCodeCard" hidden')&&html.includes('<strong id="rrMpRoomCode"></strong>'), 'room code must not show a fake zero placeholder before room creation');
+assert.ok(html.includes('roomCodeCard.hidden=false')&&html.includes('rrMpCodeCard").hidden=true'), 'room code must be revealed only for an active room and hidden on leave');
+assert.ok(css.includes('body.rr-mp-intro-page #rrMpCodeCard')&&css.includes('order:0!important'), 'single room code card must be hidden in setup and stay at the top of an active room');
