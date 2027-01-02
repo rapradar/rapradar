@@ -135,6 +135,10 @@ for marker in (
             "missing multiplayer server invariant: " + marker)
 for marker in (
     'id="rrMpAvatarPicker"',
+    'grid-template-columns:repeat(5,minmax(0,1fr))',
+    'grid-template-rows:repeat(2,1fr)',
+    'avatar-art-9',
+    'rrMpAvatarIndex(index)',
     'data-deadline=',
     'action:"draft"',
     'rrMpEnsureQuestion(cell)',
@@ -147,6 +151,7 @@ for marker in (
 ):
     require(marker in html, "missing multiplayer frontend invariant: " + marker)
 
+require('Math.max(0, Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0))' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer must accept all ten avatar IDs")
 require('const TTT_TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8") and 'const DUEL_TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "Tic Tac Toe must use 15 seconds and Stream Duel 20 seconds")
 require('Gib deinen Spielernamen ein' in html and '$("rrMpName").value="";' in html and 'localStorage.setItem("rr-mp-name"' not in html, "multiplayer entry must request a fresh, private player name every time")
 for marker in ('rr-mp-open','rr-mp-duel-song','rr-mp-duel-clock','rr-mp-guess-grid','rr-mp-start-screen','toLocaleString("de-DE")','100 - 60 * Math.log10'):
