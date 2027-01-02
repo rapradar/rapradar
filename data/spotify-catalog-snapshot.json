@@ -3,7 +3,7 @@
   "source": "RAP RADAR Cloudflare Worker / Spotify Web API",
   "scope": "Eigene Alben, EP-/Single-Veröffentlichungen, vollständige Tracklisten und Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",
   "retrievedAt": "2026-12-25T14:51:56.386Z",
-  "phase": "paused_quota",
+  "phase": "features",
   "artists": [
     {
       "name": "CAVE",
@@ -4161,8 +4161,109 @@
           "spotify_url": "https://open.spotify.com/artist/2LAMcjEMXfL8mWohcAkCF9"
         },
         "checked_tracks": 5,
-        "found_tracks": 1,
+        "found_tracks": 29,
         "albums": [
+          {
+            "id": "0q27Tev1SJXQ4yRjeOib24",
+            "name": "NRW ALLSTARS",
+            "release_date": "2026-12-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f85feea02d28abd18b64b74f",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/0q27Tev1SJXQ4yRjeOib24",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6vXYq7lJszfhfVRgjAJixH",
+                "name": "NRW ALLSTARS",
+                "artists": [
+                  {
+                    "id": "0oxWjDXa2iXcVB11n8RY3U",
+                    "name": "BOJAN"
+                  },
+                  {
+                    "id": "3HjE47TE0eAsXavKpEOp7i",
+                    "name": "AVIE"
+                  },
+                  {
+                    "id": "1Y5ZPIMVOc1QgWPYnaiBSp",
+                    "name": "Azu"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "6kJecYoaFUabX8F2of5ZAn",
+                    "name": "MVRO"
+                  },
+                  {
+                    "id": "2iReGc3ItZlbaaSWymMJve",
+                    "name": "Manuellsen"
+                  },
+                  {
+                    "id": "1qE4CSDyGGLsSBOtlWoYqX",
+                    "name": "Delil"
+                  },
+                  {
+                    "id": "1EZIni3W4CmC2bTy75Q053",
+                    "name": "benno!"
+                  },
+                  {
+                    "id": "1vLew3o8JIJ9XTCRkOCCbb",
+                    "name": "Sipo"
+                  },
+                  {
+                    "id": "4bZVLoQBUBvGj058GUTaj1",
+                    "name": "Qassem"
+                  },
+                  {
+                    "id": "2gRcuby898lRpJlaFVNTos",
+                    "name": "KIARABABA"
+                  },
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  },
+                  {
+                    "id": "59qNA3x8KEFnzFWINGlkyt",
+                    "name": "Der Yavuz"
+                  },
+                  {
+                    "id": "3dlbn1zjw9AHOTYwsD95Rr",
+                    "name": "Omerta075"
+                  },
+                  {
+                    "id": "3m785bWzNnoLuIJP88DUN1",
+                    "name": "SAMY"
+                  },
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "2TEhS6z8As3fQZMXLeeL6i",
+                    "name": "Mauvaisboy"
+                  },
+                  {
+                    "id": "0tpkQWbXfrvkPYr56L4xaf",
+                    "name": "Hvmodi"
+                  },
+                  {
+                    "id": "64NNRZT3lIEnaavebMacBw",
+                    "name": "Jasko"
+                  },
+                  {
+                    "id": "0wBwLFp1PdNbFrykIA4rom",
+                    "name": "BANGWHITE"
+                  }
+                ],
+                "release_date": "2026-12-31",
+                "spotify_url": "https://open.spotify.com/track/6vXYq7lJszfhfVRgjAJixH"
+              }
+            ]
+          },
           {
             "id": "0E4jmtLtCImlBdY0pyCGzs",
             "name": "capeesh?",
@@ -4171,6 +4272,8 @@
             "album_type": "album",
             "total_tracks": 7,
             "spotify_url": "https://open.spotify.com/album/0E4jmtLtCImlBdY0pyCGzs",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "5JNwBXjBc7bKi9ibPql2GG",
@@ -4189,20 +4292,871 @@
                 "spotify_url": "https://open.spotify.com/track/5JNwBXjBc7bKi9ibPql2GG"
               }
             ]
+          },
+          {
+            "id": "1um7QvBqDWunTyV8moXcio",
+            "name": "SSJ2",
+            "release_date": "2026-09-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b27333b6781d47970f7397e3030b",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/1um7QvBqDWunTyV8moXcio",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6T9wB9iguQehtrZoBhndZy",
+                "name": "Juana",
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2026-09-30",
+                "spotify_url": "https://open.spotify.com/track/6T9wB9iguQehtrZoBhndZy"
+              }
+            ]
+          },
+          {
+            "id": "2ldLHY3XujqXaK5BSTBNlr",
+            "name": "Gangsta Chick",
+            "release_date": "2026-09-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c64011c4ce7db7a169bc4805",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/2ldLHY3XujqXaK5BSTBNlr",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0dBuqChIl2qsJU21DYl6Xw",
+                "name": "Juana",
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2026-09-16",
+                "spotify_url": "https://open.spotify.com/track/0dBuqChIl2qsJU21DYl6Xw"
+              }
+            ]
+          },
+          {
+            "id": "0ExzxUs58qgIVOiOjEaIhI",
+            "name": "LINK UP",
+            "release_date": "2026-06-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273aaca98cb57ed56c859cbbdd9",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/0ExzxUs58qgIVOiOjEaIhI",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4Mx0wJEmHzI37menOcKIAJ",
+                "name": "ICH WEISS ES BESSER",
+                "artists": [
+                  {
+                    "id": "2FyxcdLSH7XqsfJE6Iu0tJ",
+                    "name": "Musso"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2026-06-25",
+                "spotify_url": "https://open.spotify.com/track/4Mx0wJEmHzI37menOcKIAJ"
+              }
+            ]
+          },
+          {
+            "id": "21M5e9ecP8SYF0AgdHVK3m",
+            "name": "30unter30",
+            "release_date": "2025-12-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e5bf2306c0b9f76e7c256998",
+            "album_type": "album",
+            "total_tracks": 30,
+            "spotify_url": "https://open.spotify.com/album/21M5e9ecP8SYF0AgdHVK3m",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2BTcvjjZWDnApCNUjvjYfD",
+                "name": "Lolo ma Killy",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-12-25",
+                "spotify_url": "https://open.spotify.com/track/2BTcvjjZWDnApCNUjvjYfD"
+              }
+            ]
+          },
+          {
+            "id": "0j2IrEnZJdZBLDdq48r3aJ",
+            "name": "G7",
+            "release_date": "2025-07-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739bfdab0bd0d8a1e361fa827f",
+            "album_type": "album",
+            "total_tracks": 9,
+            "spotify_url": "https://open.spotify.com/album/0j2IrEnZJdZBLDdq48r3aJ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0y2ggctuTzTEtTJ6jKxE3f",
+                "name": "Draussen",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-07-18",
+                "spotify_url": "https://open.spotify.com/track/0y2ggctuTzTEtTJ6jKxE3f"
+              }
+            ]
+          },
+          {
+            "id": "3q6Zxbj32zrKWYpSU8GtL3",
+            "name": "RLR2 - Runde 5 - Tag 6: G8 Gipfel",
+            "release_date": "2025-07-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273146557077741bd1a20634eb0",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/3q6Zxbj32zrKWYpSU8GtL3",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6v61ZB9PotOaA7DNFu7uJP",
+                "name": "Tu nicht so",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/6v61ZB9PotOaA7DNFu7uJP"
+              }
+            ]
+          },
+          {
+            "id": "2Yc5yNRgXq1KvidBNXENyr",
+            "name": "RLR2 - Runde 5 - Tag 5: Der Wüstenfuchs",
+            "release_date": "2025-07-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273098d72db984ad15eb368c4d7",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/2Yc5yNRgXq1KvidBNXENyr",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "50kd7paargbTcxiMTq8p1f",
+                "name": "La Ferrari",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "48MK5SlYzMfHwMaBbEoSLs",
+                    "name": "Finessim"
+                  }
+                ],
+                "release_date": "2025-07-04",
+                "spotify_url": "https://open.spotify.com/track/50kd7paargbTcxiMTq8p1f"
+              }
+            ]
+          },
+          {
+            "id": "2vdgInE0i50lTRVCq9eP20",
+            "name": "RLR2 - Runde 5 - Tag 4: Ying & Yang",
+            "release_date": "2025-06-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b27325ce03a0e09b1c7c14087374",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/2vdgInE0i50lTRVCq9eP20",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "31souae9Wn6DBAJw937a7V",
+                "name": "Mi Gna",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  }
+                ],
+                "release_date": "2025-06-27",
+                "spotify_url": "https://open.spotify.com/track/31souae9Wn6DBAJw937a7V"
+              },
+              {
+                "id": "65t5gWG9trsflNsx4iZsGl",
+                "name": "Licht aus",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-06-27",
+                "spotify_url": "https://open.spotify.com/track/65t5gWG9trsflNsx4iZsGl"
+              }
+            ]
+          },
+          {
+            "id": "3LYQeIsc7XLvkwBeLfntSm",
+            "name": "RLR2 - Runde 5 - Tag 3: Es war einmal",
+            "release_date": "2025-06-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ecb8823f53fe270e1cbd4614",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/3LYQeIsc7XLvkwBeLfntSm",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0kMPFx19AJKPKglcRgshlo",
+                "name": "Rammbock",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-06-20",
+                "spotify_url": "https://open.spotify.com/track/0kMPFx19AJKPKglcRgshlo"
+              }
+            ]
+          },
+          {
+            "id": "0XkvdbYkXKZKEkvDnOZiM5",
+            "name": "RLR2 - Runde 5 - Tag 2: Die Dreisten Drei",
+            "release_date": "2025-06-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a453beb080d662ee93f14cf",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/0XkvdbYkXKZKEkvDnOZiM5",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "43u0QnGNzsjIAZ3vuxcFCT",
+                "name": "Leben lang",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "59qNA3x8KEFnzFWINGlkyt",
+                    "name": "Der Yavuz"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-06-13",
+                "spotify_url": "https://open.spotify.com/track/43u0QnGNzsjIAZ3vuxcFCT"
+              }
+            ]
+          },
+          {
+            "id": "2WD1VoxQ0wrZYwZ0Vk0UcT",
+            "name": "RLR2 - Runde 5 - Tag 1: Mitgehangen, mitgefangen",
+            "release_date": "2025-06-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273bb5555cae69ac0691f409017",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/2WD1VoxQ0wrZYwZ0Vk0UcT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4fVsBmK1pYVnuJN7HEToNN",
+                "name": "Evian",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  }
+                ],
+                "release_date": "2025-06-06",
+                "spotify_url": "https://open.spotify.com/track/4fVsBmK1pYVnuJN7HEToNN"
+              }
+            ]
+          },
+          {
+            "id": "2Fmpujwc3OlXYoyFMBNPy7",
+            "name": "RLR2 - Runde 4 - Tag 5: 1001 Nacht",
+            "release_date": "2025-03-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736ee0d93dd0c2f3a6ad2088f9",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/2Fmpujwc3OlXYoyFMBNPy7",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5gTBYjgaYP3xvNfHWDyCBn",
+                "name": "Noch einmal",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-03-28",
+                "spotify_url": "https://open.spotify.com/track/5gTBYjgaYP3xvNfHWDyCBn"
+              }
+            ]
+          },
+          {
+            "id": "1NlieTDO0j82IJ2kW5oPJN",
+            "name": "RLR2 - Runde 4 - Tag 4: Disco Fever",
+            "release_date": "2025-03-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b27301242741e5041cf976891d12",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/1NlieTDO0j82IJ2kW5oPJN",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6ZwvUJIgqevTDCeIcV9cfW",
+                "name": "ab und zu (feat. Cave, Erda & Infinit)",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "0Zd813hYpR0qlSmJt5T8E7",
+                    "name": "Erda"
+                  },
+                  {
+                    "id": "3VDh3hIeQKMHrBKDG9oCwj",
+                    "name": "Infinit"
+                  }
+                ],
+                "release_date": "2025-03-21",
+                "spotify_url": "https://open.spotify.com/track/6ZwvUJIgqevTDCeIcV9cfW"
+              },
+              {
+                "id": "0xHs7V2XTpsS6Y6PrHQrLg",
+                "name": "Paranoia",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-03-21",
+                "spotify_url": "https://open.spotify.com/track/0xHs7V2XTpsS6Y6PrHQrLg"
+              }
+            ]
+          },
+          {
+            "id": "6unybyZ9p3WEzWD8NibfXa",
+            "name": "RLR2 - Runde 4 - Tag 3: Social Day",
+            "release_date": "2025-03-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e5b0bd7163f18bc7c3f7e946",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/6unybyZ9p3WEzWD8NibfXa",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6rwIKG94Qon8lRVp8W5Q75",
+                "name": "Spanisch",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-03-14",
+                "spotify_url": "https://open.spotify.com/track/6rwIKG94Qon8lRVp8W5Q75"
+              }
+            ]
+          },
+          {
+            "id": "3okO6NX2vUupMFF95laDAO",
+            "name": "RLR2 - Runde 4 - Tag 2: Switch the Lyrics",
+            "release_date": "2025-03-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c008de141d966149d6c2f30",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/3okO6NX2vUupMFF95laDAO",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "04gUtt6JzqiSpBOLeHgHhS",
+                "name": "HARLEY QUINN",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-03-07",
+                "spotify_url": "https://open.spotify.com/track/04gUtt6JzqiSpBOLeHgHhS"
+              }
+            ]
+          },
+          {
+            "id": "5iGAjfrLwgMTeCgLPpqZAM",
+            "name": "RLR2 - Runde 4 - Tag 1: Kampf der großen Häuser",
+            "release_date": "2025-02-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734c76b7fa16f6f25bdd0755c6",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/5iGAjfrLwgMTeCgLPpqZAM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "326YDuo33F0vZofufZIwOo",
+                "name": "Easy",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0MXOOWASgeNN1aaFqYzXWS",
+                    "name": "ALECO"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-02-28",
+                "spotify_url": "https://open.spotify.com/track/326YDuo33F0vZofufZIwOo"
+              }
+            ]
+          },
+          {
+            "id": "2McogUjZZugs2HHb70aNt7",
+            "name": "RLR2 - Runde 3 - Tag 7: Jenseits aller Grenzen",
+            "release_date": "2025-02-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fca7d23cb637b97393d91b67",
+            "album_type": "album",
+            "total_tracks": 19,
+            "spotify_url": "https://open.spotify.com/album/2McogUjZZugs2HHb70aNt7",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5fjSmTgHqQ8e2SpEXHxznd",
+                "name": "okay",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  }
+                ],
+                "release_date": "2025-02-07",
+                "spotify_url": "https://open.spotify.com/track/5fjSmTgHqQ8e2SpEXHxznd"
+              },
+              {
+                "id": "5jDyNAwU6QBB3cNOy5UeZh",
+                "name": "2L2R",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-02-07",
+                "spotify_url": "https://open.spotify.com/track/5jDyNAwU6QBB3cNOy5UeZh"
+              }
+            ]
+          },
+          {
+            "id": "3zxW69ih62gN2sUYRTusqJ",
+            "name": "RLR2 - Runde 3 - Tag 6: Ein vertrautes Echo - PT. I",
+            "release_date": "2025-01-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734ba09a1ef68f6b74fb322c85",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/3zxW69ih62gN2sUYRTusqJ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "65bgM6JTI56caxCm3iH5lF",
+                "name": "Dein Herz Klopft",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2025-01-24",
+                "spotify_url": "https://open.spotify.com/track/65bgM6JTI56caxCm3iH5lF"
+              }
+            ]
+          },
+          {
+            "id": "0RML301yNW62JmJttjX7bR",
+            "name": "RLR2 - Runde 3 - Tag 5: Wenn Welten kollidieren",
+            "release_date": "2025-01-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731bb8e7ffd6b4b0c448990c90",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/0RML301yNW62JmJttjX7bR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3yhAsvNHn5xUtYKfvNeu7M",
+                "name": "Macarena (feat. JUU, Cave & LeoLaBandit)",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "6XMzUDYpIRqxbSUdpXUysl",
+                    "name": "JUU"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "7mHe47ruTMBfqIZz4hSWxR",
+                    "name": "LeoLaBandit"
+                  }
+                ],
+                "release_date": "2025-01-17",
+                "spotify_url": "https://open.spotify.com/track/3yhAsvNHn5xUtYKfvNeu7M"
+              }
+            ]
+          },
+          {
+            "id": "09MS1XOFBzeXhXEYkwWNQd",
+            "name": "RLR2 - Runde 3 - Tag 2: Vier Gewinnt",
+            "release_date": "2024-12-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b273cb4a6317c3b0baf2c3ed1e3a",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/09MS1XOFBzeXhXEYkwWNQd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6eiAFp75DkNspcwPcrUwEo",
+                "name": "Allô (feat. Ego, GORGY, Cave & Elisa Loah)",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "1XAjZavYOBnX4lpzbGWX9R",
+                    "name": "GORGY"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "00605AnrQOdRhZEnRKtT1L",
+                    "name": "Elisa Loah"
+                  }
+                ],
+                "release_date": "2024-12-20",
+                "spotify_url": "https://open.spotify.com/track/6eiAFp75DkNspcwPcrUwEo"
+              }
+            ]
+          },
+          {
+            "id": "0MaZUczPfTFaV9Gdq0PIpA",
+            "name": "Allô (feat. Ego, GORGY, Cave & Elisa Loah)",
+            "release_date": "2024-12-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f5d10837c18b21c779ee7494",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/0MaZUczPfTFaV9Gdq0PIpA",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5HLMdblumzODdqdvTzWMUY",
+                "name": "Allô (feat. Ego, GORGY, Cave & Elisa Loah)",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  },
+                  {
+                    "id": "1XAjZavYOBnX4lpzbGWX9R",
+                    "name": "GORGY"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "00605AnrQOdRhZEnRKtT1L",
+                    "name": "Elisa Loah"
+                  }
+                ],
+                "release_date": "2024-12-19",
+                "spotify_url": "https://open.spotify.com/track/5HLMdblumzODdqdvTzWMUY"
+              }
+            ]
+          },
+          {
+            "id": "0zXyCImyqz9JP4jqW5ElUd",
+            "name": "RLR2 - Runde 2",
+            "release_date": "2024-11-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e735f157a6859c72af2bdf03",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/0zXyCImyqz9JP4jqW5ElUd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "49pYFF1HQlT2t29BunC2bW",
+                "name": "DUMM (feat. ALECO, KOZIKOZA, Josethirty5, Cave & Jadi435)",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0MXOOWASgeNN1aaFqYzXWS",
+                    "name": "ALECO"
+                  },
+                  {
+                    "id": "3onAIVX9X9UqpfI3EIOl8B",
+                    "name": "KOZIKOZA"
+                  },
+                  {
+                    "id": "5ZH0kAFwcaBGsG1TSK0zC2",
+                    "name": "Josethirty5"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "7dAOMWZiCi9Uipcg2bjsN3",
+                    "name": "Jadi435"
+                  }
+                ],
+                "release_date": "2024-11-23",
+                "spotify_url": "https://open.spotify.com/track/49pYFF1HQlT2t29BunC2bW"
+              }
+            ]
+          },
+          {
+            "id": "5oYslQhpoMSfFaoCyqfOX0",
+            "name": "DUMM (feat. ALECO, KOZIKOZA, Josethirty5, Cave & Jadi435)",
+            "release_date": "2024-11-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273132b2271525ff55d71206b3c",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/5oYslQhpoMSfFaoCyqfOX0",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "64JIsUMAT0tJ4iZatJ26ID",
+                "name": "DUMM (feat. ALECO, KOZIKOZA, Josethirty5, Cave & Jadi435)",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "0MXOOWASgeNN1aaFqYzXWS",
+                    "name": "ALECO"
+                  },
+                  {
+                    "id": "3onAIVX9X9UqpfI3EIOl8B",
+                    "name": "KOZIKOZA"
+                  },
+                  {
+                    "id": "5ZH0kAFwcaBGsG1TSK0zC2",
+                    "name": "Josethirty5"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  },
+                  {
+                    "id": "7dAOMWZiCi9Uipcg2bjsN3",
+                    "name": "Jadi435"
+                  }
+                ],
+                "release_date": "2024-11-21",
+                "spotify_url": "https://open.spotify.com/track/64JIsUMAT0tJ4iZatJ26ID"
+              }
+            ]
+          },
+          {
+            "id": "3cleJWM9Wq0ZvMyJwQprc1",
+            "name": "RLR2 - Runde 1 - Folge 5: STRASSENRAP",
+            "release_date": "2024-09-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f94a21261a1bb4d4672e84f7",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/3cleJWM9Wq0ZvMyJwQprc1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "49AGqTgK73pSjXLmCr9kqr",
+                "name": "DEMO state of mind",
+                "artists": [
+                  {
+                    "id": "3oaGNYMn968LbpA1sthjos",
+                    "name": "Rap La Rue"
+                  },
+                  {
+                    "id": "2LAMcjEMXfL8mWohcAkCF9",
+                    "name": "Cave"
+                  }
+                ],
+                "release_date": "2024-09-01",
+                "spotify_url": "https://open.spotify.com/track/49AGqTgK73pSjXLmCr9kqr"
+              }
+            ]
           }
         ],
         "collaboration_albums": [],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148628178,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 26,
+        "appears_on_pages": 3,
+        "appears_on_complete": true,
+        "tracklists_checked": 26,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "partial",
+      "status": "retrieved",
       "artist": {
         "id": "2LAMcjEMXfL8mWohcAkCF9",
         "name": "Cave",
@@ -4214,9 +5168,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 6,
-      "featuresStatus": "partial",
+      "featuresStatus": "complete",
       "primaryRetrievedAt": "2026-12-25T14:52:09.111Z",
-      "retrievedAt": "2026-12-25T16:10:02.966Z"
+      "retrievedAt": "2027-01-02T19:24:50.364Z"
     },
     {
       "name": "Ché Salah",
@@ -183687,7 +184641,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:24:40.670Z",
+  "updatedAt": "2027-01-02T19:24:50.364Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
