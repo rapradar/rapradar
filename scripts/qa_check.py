@@ -615,3 +615,16 @@ require('grid-template-columns:repeat(2,58px)!important' in layout_v95 and 'grid
 require('contain:layout paint!important' in layout_v95 and 'transform:none!important' in layout_v95,
         "avatar buttons must stay inside their own fixed hit targets")
 require('rap-radar-shell-v95' in sw, "multiplayer setup layout must invalidate the old app shell")
+
+
+# v96: multiplayer profile selection is stacked above room actions; solo games are true full-screen screens.
+require('order:3!important;position:static!important;display:flex!important' in motion and 'order:4!important;position:relative!important;z-index:1!important' in motion,
+        "multiplayer avatar section must be a separate vertical row above room actions")
+require('grid-template-columns:repeat(2,58px)!important;grid-template-rows:repeat(5,58px)!important' in motion,
+        "multiplayer avatar picker must stay a two-column, five-row grid")
+require('document.body.classList.toggle("rr-solo-game-open"' in html,
+        "opening or leaving a solo game must toggle the independent full-screen state")
+for solo_screen in ["higherLowerSetup","higherLowerPlay","tracklistSetup","tracklistPlay","songTournamentSetup","songTournamentPlay"]:
+    require(solo_screen in motion and 'position:fixed!important;inset:0!important;z-index:10020!important' in motion,
+            f"{solo_screen} must open as a full-screen independent screen")
+require('rap-radar-shell-v96' in sw, "v96 layout changes must invalidate the previous cached app shell")
