@@ -158,7 +158,7 @@ console.log('Multiplayer 15/20-second timers, stale-session guards and lobby ord
 assert.ok(html.includes('rrMpPrepareQuestionPool()')&&html.includes('rrMp.questionPoolReady')&&html.includes('rrMp.questionPool.splice(index,1)'), 'Tic Tac Toe must use a preloaded question pool before a cell can open a question');
 assert.ok(html.includes('Geschätzte Wartezeit: 15 Sekunden')&&html.includes('Bis zu 20 unterschiedliche Fragen werden für die Runde geladen.'), 'Question preparation must show a progress estimate and the target question count');
 assert.ok(html.includes('window.scrollTo({top:Math.max(0,window.scrollY+roomCodeCard.getBoundingClientRect().top-18)'), 'Entering a room must scroll to the room code');
-assert.ok(html.includes('const RR_MP_AVATARS=["♛","808","⚡","🎤"];'), 'Multiplayer must use crown, 808, lightning and microphone profiles');
+assert.ok(html.includes("avatar-art-9")&&html.includes("rrMpAvatarIndex(index)"), "Multiplayer must use all ten photo profiles");
 assert.ok(html.includes('rr-mp-duel-square')&&css.includes('.rr-mp-duel-square{'), 'Stream Duel must use a large square song stage');
 assert.ok(css.includes('.rr-mp-options{')&&css.includes('grid-template-columns:repeat(2,minmax(0,1fr))!important'), 'Tic Tac Toe answers must display in a two-by-two grid');
 assert.ok(html.includes('rrMpWinningLine(room.board)')&&css.includes('.rr-mp-win-line.line-6'), 'Tic Tac Toe must draw the winning three-in-a-row line');
