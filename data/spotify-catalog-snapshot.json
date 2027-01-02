@@ -16868,14 +16868,248 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "742hF8NzfLAfwg7pwSh1x9",
+          "name": "Jamin",
+          "spotify_url": "https://open.spotify.com/artist/742hF8NzfLAfwg7pwSh1x9"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 6,
+        "albums": [
+          {
+            "id": "3dtDQkfCTJQw7uQc7ODZML",
+            "name": "Dilemma",
+            "release_date": "2026-11-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b7825cc47f6c291618b41c4c",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/3dtDQkfCTJQw7uQc7ODZML",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4rAXKovoyf2PJJjCkkvbWI",
+                "name": "Connection",
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "release_date": "2026-11-06",
+                "spotify_url": "https://open.spotify.com/track/4rAXKovoyf2PJJjCkkvbWI"
+              }
+            ]
+          },
+          {
+            "id": "0wqQ5avF8r5DKkQKSYb5bm",
+            "name": "CATCH ME IF YOU CAN",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b27377a00910cc4ccdd828d606d3",
+            "album_type": "album",
+            "total_tracks": 26,
+            "spotify_url": "https://open.spotify.com/album/0wqQ5avF8r5DKkQKSYb5bm",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0nd48LMAguVX2qHmHlA7lr",
+                "name": "Highlight",
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/0nd48LMAguVX2qHmHlA7lr"
+              },
+              {
+                "id": "4GgyQc5Sa9wMveKI86TSNd",
+                "name": "Money & Power",
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "6XFQvBHGEr3mRfOHcqPXv8",
+                    "name": "XATAR"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/4GgyQc5Sa9wMveKI86TSNd"
+              }
+            ]
+          },
+          {
+            "id": "2cggSEmFKg90j03SUCx4KT",
+            "name": "Deutschrap Vibes by STOKED",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a811efe32918bb7e1f1f961",
+            "album_type": "compilation",
+            "total_tracks": 54,
+            "spotify_url": "https://open.spotify.com/album/2cggSEmFKg90j03SUCx4KT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6IDlUeG65t8tVzDrfbMfEW",
+                "name": "Daydreams",
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/6IDlUeG65t8tVzDrfbMfEW"
+              }
+            ]
+          },
+          {
+            "id": "0vFSjLZ5wjKjxJTcyOmLaF",
+            "name": "Deutscher R&B",
+            "release_date": "2025-01-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738b0fc9977f1635717dc1bcbd",
+            "album_type": "compilation",
+            "total_tracks": 35,
+            "spotify_url": "https://open.spotify.com/album/0vFSjLZ5wjKjxJTcyOmLaF",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7jAfGQz0fCaEmQxeUe64GH",
+            "name": "Shisha Bar by STOKED",
+            "release_date": "2024-10-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730480ffe114bc47cbfafe6118",
+            "album_type": "compilation",
+            "total_tracks": 57,
+            "spotify_url": "https://open.spotify.com/album/7jAfGQz0fCaEmQxeUe64GH",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4aSM8YA9sCPho3iTEC3BZg",
+                "name": "Hips don't lie",
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "release_date": "2024-10-11",
+                "spotify_url": "https://open.spotify.com/track/4aSM8YA9sCPho3iTEC3BZg"
+              }
+            ]
+          },
+          {
+            "id": "3BF0MzPxXnBRCdHT8bRXab",
+            "name": "CL1B Magic",
+            "release_date": "2024-08-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273149c220b018a216f4b99c71a",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/3BF0MzPxXnBRCdHT8bRXab",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7liFQC6Fft3sRdeF8FqsRs",
+            "name": "(MIT) MIR ZUR LIEBÆ",
+            "release_date": "2023-04-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733fb8a5ac5a15c321ab4f1807",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/7liFQC6Fft3sRdeF8FqsRs",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "04n8ykZiVoU3Q06FNu4SD9",
+            "name": "DARDYNEXTDOOR",
+            "release_date": "2022-07-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738d618be5b0858d985d81eb6b",
+            "album_type": "album",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/04n8ykZiVoU3Q06FNu4SD9",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4tIKqT9p4LRIDS59PUyo4y",
+                "name": "PERSIAN OUD (feat. Jamin)",
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  }
+                ],
+                "release_date": "2022-07-28",
+                "spotify_url": "https://open.spotify.com/track/4tIKqT9p4LRIDS59PUyo4y"
+              }
+            ]
+          },
+          {
+            "id": "74jjahlarspwVefjkKU9qn",
+            "name": "CEO OF BABY",
+            "release_date": "2022-06-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ba6fbf6eeaca772519153e91",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/74jjahlarspwVefjkKU9qn",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0SoezOyIDHJI9onlQhqjTa",
+            "name": "On My Mind",
+            "release_date": "2022-05-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739ce5ec8a1c148f651cd4df43",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/0SoezOyIDHJI9onlQhqjTa",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          }
+        ],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 10,
+        "appears_on_pages": 1,
+        "appears_on_complete": true,
+        "tracklists_checked": 5,
+        "tracklists_incomplete": 5,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Katalog: Jamin releases: HTTP 429",
         "Katalog: Jamin releases: HTTP 429",
         "Katalog: Jamin releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "pauseReason": "QUOTA_EXCEEDED",
       "artist": {
         "id": "742hF8NzfLAfwg7pwSh1x9",
@@ -16890,8 +17124,9 @@
       "catalogPages": 6,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-27T10:56:02.312Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-27T10:56:02.312Z",
+      "retrievedAt": "2027-01-02T19:25:15.745Z"
     },
     {
       "name": "Jazeek",
@@ -186667,7 +186902,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:10.687Z",
+  "updatedAt": "2027-01-02T19:25:15.745Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
