@@ -3077,11 +3077,11 @@ document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el
 });
 
 /* RAP RADAR Multiplayer – shared room flow and two playable MVPs. */
-const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,expiryInterval:null,catalog:null,selectedCell:null,busy:false,lastResultKey:"",avatar:null,setupStep:1,questionPending:false,questionRetryAt:0,questionError:"",lastTimerPoll:0,draftTimer:null,scoreCache:{},localDraft:null,localDraftRound:0,localDraftDirty:false,artistBusy:false,roundLoading:false,roundRetryAt:0,roundFailures:0,roundError:"",pollInFlight:false,lastRenderSignature:"",startPending:false};
+const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,expiryInterval:null,catalog:null,selectedCell:null,busy:false,lastResultKey:"",avatar:null,setupStep:1,backendReady:false,questionPending:false,questionRetryAt:0,questionError:"",lastTimerPoll:0,draftTimer:null,scoreCache:{},localDraft:null,localDraftRound:0,localDraftDirty:false,artistBusy:false,roundLoading:false,roundRetryAt:0,roundFailures:0,roundError:"",pollInFlight:false,lastRenderSignature:"",startPending:false};
 async function rrMpCheckBackend(){
- try{const health=await api("/api/health");if(health.multiplayerConfigured===true&&health.multiplayerVersion===3){$("rrMpCreate").disabled=false;$("rrMpJoin").disabled=false;rrMpStatus("rrMpIntroStatus","");}
- else{$("rrMpCreate").disabled=true;$("rrMpJoin").disabled=true;rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist noch nicht auf die aktuelle Spielversion aktualisiert.");}}
- catch(_){$("rrMpCreate").disabled=true;$("rrMpJoin").disabled=true;rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist gerade nicht erreichbar.");}
+ try{const health=await api("/api/health");if(health.multiplayerConfigured===true&&health.multiplayerVersion===3){rrMp.backendReady=true;rrMpStatus("rrMpIntroStatus","");rrMpUpdateSetup();}
+ else{rrMp.backendReady=false;rrMpUpdateSetup();rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist noch nicht auf die aktuelle Spielversion aktualisiert.");}}
+ catch(_){rrMp.backendReady=false;rrMpUpdateSetup();rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist gerade nicht erreichbar.");}
 }
 function rrMpPlayerId(){let id=localStorage.getItem("rr-mp-player-id");if(!id){id="rr_"+(crypto.randomUUID?crypto.randomUUID().replace(/-/g,""):Math.random().toString(36).slice(2)+Date.now());localStorage.setItem("rr-mp-player-id",id);}return id;}
 function rrMpStopPoll(){if(rrMp.poll){clearInterval(rrMp.poll);rrMp.poll=null;}if(rrMp.expiryInterval){clearInterval(rrMp.expiryInterval);rrMp.expiryInterval=null;}if(rrMp.turnInterval){clearInterval(rrMp.turnInterval);rrMp.turnInterval=null;}if(rrMp.draftTimer){clearTimeout(rrMp.draftTimer);rrMp.draftTimer=null;}}
@@ -3105,7 +3105,7 @@ function rrMpUpdateSetup(){
  const error=$("rrMpStepOneError");if(error)error.textContent=valid?"Profil vollständig – du kannst weitergehen.":"Fülle zuerst deinen Namen aus und wähle ein Profilbild.";
  if(stepTwo){stepTwo.classList.toggle("is-locked",rrMp.setupStep<2);stepTwo.setAttribute("aria-disabled",String(rrMp.setupStep<2));}
  const preview=$("rrMpIdentityPreview");if(preview)preview.innerHTML='<span class="'+rrMpAvatarClass(rrMp.avatar??0)+'">'+rrMpAvatarGlyph(rrMp.avatar??0)+'</span><b>'+esc(name||"Dein Spielername")+'</b>';
- ["rrMpCreate","rrMpJoin","rrMpCode"].forEach(id=>{const el=$(id);if(el)el.disabled=rrMp.setupStep<2||(id!=="rrMpCode"&&id!=="rrMpJoin"&&id!=="rrMpCreate"&&el.disabled);});
+ ["rrMpCreate","rrMpJoin","rrMpCode"].forEach(id=>{const el=$(id);if(el)el.disabled=rrMp.setupStep<2||!rrMp.backendReady;});
 }
 $("rrMpName").addEventListener("input",rrMpUpdateSetup);
 $("rrMpContinue").onclick=()=>{if(!rrMpCaptureName())return;rrMp.setupStep=2;rrMpUpdateSetup();$("rrMpStepTwo").scrollIntoView({behavior:"smooth",block:"start"});};
