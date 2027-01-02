@@ -132339,10 +132339,11 @@
         "Katalog: Sampagne releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
+        "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
+      "primaryStatus": "error",
+      "status": "error",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -132418,7 +132419,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-02T13:11:02.329Z",
+  "updatedAt": "2027-01-02T13:12:34.571Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
