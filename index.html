@@ -3155,7 +3155,7 @@ function rrMpRender(){
  if(room.game==="ttt")rrMpRenderTtt(room,area);else rrMpRenderDuel(room,area);
 }
 const RR_MP_AVATARS=["RR","808","⚡","♛"];
-function rrMpAvatarGlyph(index){return RR_MP_AVATARS[Math.max(0,Math.min(9,Number(index)||0))];}
+function rrMpAvatarGlyph(index){return RR_MP_AVATARS[Math.max(0,Math.min(3,Number(index)||0))];}
 function rrMpAvatarClass(index){return "rr-mp-avatar rr-mp-avatar-tone-"+Math.max(0,Math.min(3,Number(index)||0));}
 function rrMpTimerMarkup(deadline){return '<div class="rr-mp-timer" data-deadline="'+Number(deadline||0)+'" role="timer" aria-label="20 Sekunden Countdown"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="rr-mp-timer-track" cx="22" cy="22" r="18"></circle><circle class="rr-mp-timer-ring" cx="22" cy="22" r="18"></circle></svg><b>20</b></div>';}
 function rrMpAnimateScores(){document.querySelectorAll("[data-score-player]").forEach(el=>{const id=el.dataset.scorePlayer,p=rrMp.room?.players.find(x=>x.id===id);if(!p)return;const next=Number(p.score)||0,prev=rrMp.scoreCache[id];if(prev===undefined||prev===next){el.textContent=Math.round(next).toLocaleString("de-DE")+" P.";rrMp.scoreCache[id]=next;return;}const start=performance.now(),duration=520;const step=now=>{const t=Math.min(1,(now-start)/duration),value=prev+(next-prev)*(1-Math.pow(1-t,3));el.textContent=Math.round(value).toLocaleString("de-DE")+" P.";if(t<1)requestAnimationFrame(step);};el.classList.toggle("score-up",next>prev);el.classList.toggle("score-down",next<prev);requestAnimationFrame(step);rrMp.scoreCache[id]=next;});}

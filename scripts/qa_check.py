@@ -620,7 +620,7 @@ require('rap-radar-shell-v97' in sw, "v96 layout changes must invalidate the pre
 
 
 # Multiplayer v97: direct setup stack, exactly four avatars, member count and full-page 39-artist area.
-require(html.includes('id="rrMpPlayerCount"'), "room must show the live player occupancy directly under the member cards")
+require('id="rrMpPlayerCount"' in html, "room must show the live player occupancy directly under the member cards")
 require('room.players.length+" von "+room.maxPlayers+" Spielern im Raum"' in html, "room occupancy must be displayed beside the member list")
 require('grid-template-columns:repeat(4,minmax(0,1fr))!important' in motion and 'grid-template-rows:76px!important' in motion, "setup must show four profile images in one row below the name field")
 require('max-height:none!important;height:auto!important' in motion and 'flex:1 1 auto!important;min-height:120px!important' in motion, "the 39-artist grid must occupy the available room page height instead of a small nested box")
