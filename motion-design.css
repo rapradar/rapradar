@@ -1758,3 +1758,23 @@ body.rr-mp-open #rrMpRoom>.rr-mp-leave{
  }
  body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+
+/* v100: distinct multiplayer stages, real preparation state, and smooth full-screen feedback. */
+body.rr-mp-open #multiplayerGamePanel{min-height:100dvh}
+body.rr-mp-intro-page #rrMpRoom{display:none!important}
+body.rr-mp-room-page #rrMpIntro{display:none!important}
+body.rr-mp-room-page #rrMpRoom:not([hidden]){display:flex!important;flex-direction:column!important}
+body.rr-mp-open #rrMpIntro[hidden],body.rr-mp-open #rrMpRoom[hidden]{display:none!important}
+.rr-mp-host-note{display:block!important;margin-top:12px!important;padding:11px 12px!important;border:1px solid rgba(173,203,157,.25)!important;border-radius:10px!important;background:#172119!important;color:#dce8d3!important;font-weight:700!important}
+.rr-mp-preparing{min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:26px 18px;text-align:center;border:1px solid rgba(173,203,157,.2);border-radius:16px;background:linear-gradient(145deg,#111914,#1a241c);color:#f4f6f0}
+.rr-mp-preparing>b{font-size:15px;letter-spacing:.01em}
+.rr-mp-preparing>small{font-size:11px;color:#aeb9aa}
+.rr-mp-preparing-bar{width:min(280px,82%);height:7px;overflow:hidden;border-radius:99px;background:#303b31;box-shadow:inset 0 0 0 1px #ffffff12}
+.rr-mp-preparing-bar>i{display:block;width:38%;height:100%;border-radius:inherit;background:linear-gradient(90deg,#78936b,#c6e4ad);animation:rr-mp-bar-travel 1.15s cubic-bezier(.45,.05,.55,.95) infinite}
+@keyframes rr-mp-bar-travel{0%{transform:translateX(-110%)}100%{transform:translateX(300%)}}
+body.game-feedback-correct:after,body.game-feedback-wrong:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2147483000;animation:rr-hl-screen-flash .62s cubic-bezier(.2,.7,.25,1) forwards}
+body.game-feedback-correct:after{background:rgba(38,205,111,.34)}
+body.game-feedback-wrong:after{background:rgba(238,53,64,.25)}
+@keyframes rr-hl-screen-flash{0%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.rr-mp-preparing-bar>i{animation:none;width:70%;margin:auto}body.game-feedback-correct:after,body.game-feedback-wrong:after{animation:none;opacity:.15}}
