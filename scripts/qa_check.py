@@ -690,8 +690,9 @@ require('body.rr-mp-intro-page #rrMpCodeCard' in motion and 'order:0!important' 
 
 require('function rrMpReleaseKind(release)' in html and 'if(release.album_type==="album"||label==="album")return "Album"' in html and 'return "Single"' in html,
         "Tic Tac Toe must distinguish real albums from Spotify single releases")
-require('if(rrMpNormTitle(lead.name)===rrMpNormTitle(release.name))singleLeadRows.push' in html and 'const trackRows=[]'=== 'never',
-        "only a single release's matching lead track may contribute a first-release date")
+question_logic = html[html.find("function rrMpReleaseKind"):html.find("async function rrMpPrepareQuestionPool")]
+require('if(rrMpNormTitle(lead.name)===rrMpNormTitle(release.name))singleLeadRows.push' in question_logic and 'image:' not in question_logic,
+        "single bonus tracks must be excluded from chronology and quiz artwork must not reveal answers")
 require('category:"Song-Reihenfolge"' in html and 'Welcher dieser vier Songs' in html,
         "Tic Tac Toe must include first-released-song chronology questions")
 require('const names=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"}))' in html,
