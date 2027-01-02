@@ -45,7 +45,7 @@ try{
   r=await post(ttt,"set-artists",A,{artists:["A","B","C","D","E","F"]});assert.equal(r.status,400,"Artist pool is capped at five");
   r=await post(ttt,"start",B);assert.equal(r.status,409,"Only host may start");
   r=await post(ttt,"start",A);assert.equal(r.status,200);
-  const categories=["Albumwissen","Features","Release-Jahr","Song erkennen","Release-Reihenfolge"];
+  const categories=["Albumwissen","Features","Release-Jahr","Song erkennen","Song-Reihenfolge"];
   const cells=[0,1,3,4,6],answers=[0,0,0,1,0];
   for(let i=0;i<cells.length;i++){
     const player=i%2===0?A:B;
