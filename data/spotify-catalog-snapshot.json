@@ -144315,10 +144315,11 @@
       "releases": [],
       "features": null,
       "errors": [
-        "Katalog: Azet releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
+        "Katalog: Azet releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet.",
+        "Katalog: Azet releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
+      "primaryStatus": "error",
+      "status": "error",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -144370,7 +144371,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-02T19:12:38.556Z",
+  "updatedAt": "2027-01-02T19:14:11.158Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
