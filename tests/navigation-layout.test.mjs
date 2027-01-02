@@ -127,3 +127,5 @@ assert.ok(html.includes('rrMp.roundFailures>=3') && html.includes('id="rrMpRetry
 assert.ok(html.includes('rrMp.questionRetryAt') && html.includes('Frage konnte nicht geladen werden. Neuer Versuch folgt'), 'Tic Tac Toe question preparation must back off after a failed request');
 assert.ok(html.includes('if(rrMp.startPending)return') && html.includes('Spiel wird gestartet …'), 'Room start must be protected against repeated taps');
 console.log('Multiplayer polling, retry handling, start locking and viewport flash: PASS');
+
+assert.ok(html.includes('rrMp.questionError);rrMpRender()') && html.includes('if(rrMp.roundFailures>=3)rrMpRender()'), 'Local preparation failures must re-render even when server room state is unchanged');
