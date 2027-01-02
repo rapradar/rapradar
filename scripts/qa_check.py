@@ -585,14 +585,14 @@ require('grid-template-rows:auto auto auto minmax(0,1fr) auto auto!important' in
 require('rap-radar-shell-v108' in sw, "final multiplayer layout fix must invalidate the app shell cache")
 
 
-# Multiplayer avatar cleanup: exactly four profile options with contained targets.
-require(html.count('class="rr-mp-avatar-option avatar-art-') == 4,
-        "avatar picker must contain exactly four profile options")
-for mark in ["♛", "808", "⚡", "🎤"]:
-    require('aria-hidden="true">' + mark + '</span>' in html,
-            "missing one of the four multiplayer avatar marks: " + mark)
-require('const RR_MP_AVATARS=["♛","808","⚡","🎤"];' in html,
-        "player cards must use the same four avatar marks as the picker")
+# Multiplayer photo avatars: ten unique image positions in a five-by-two picker.
+require(html.count('class="rr-mp-avatar-option avatar-art-') == 10,
+        "avatar picker must contain exactly ten photo options")
+require('function rrMpAvatarIndex(index)' in html and 'Math.min(9,Number(index)||0)' in html.replaceAll(" ",""),
+        "player avatar IDs must be clamped to the ten available photos")
+for i in range(10):
+    require(f'avatar-art-{i}' in motion and f'data-avatar="{i}"' in html,
+            "missing multiplayer photo avatar " + str(i))
 require('function rrMpAvatarClass(index)' in html and 'Math.min(3,Number(index)||0)' in html,
         "player avatar cards must use one of the four selected colors")
 # Multiplayer v102: two-stage profile setup, disabled second step and backend-gated room actions.
