@@ -129,3 +129,10 @@ assert.ok(html.includes('if(rrMp.startPending)return') && html.includes('Spiel w
 console.log('Multiplayer polling, retry handling, start locking and viewport flash: PASS');
 
 assert.ok(html.includes('rrMp.questionError);rrMpRender()') && html.includes('if(rrMp.roundFailures>=3)rrMpRender()'), 'Local preparation failures must re-render even when server room state is unchanged');
+
+assert.ok(html.includes('id="rrMpStepOne"')&&html.includes('id="rrMpStepTwo"')&&html.includes('id="rrMpContinue"'),"Multiplayer setup must use two gated steps");
+assert.ok(html.includes('rrMp.avatar===null')&&html.includes('rrMpUpdateSetup()'),"Name and avatar must both be completed before step two unlocks");
+assert.ok(html.includes('class="rr-mp-lobby-footer"')&&html.includes('Spiel starten'),"Lobby must place player count next to the start action after artist selection");
+assert.ok(html.indexOf('const activeGuess=document.activeElement?.id==="rrMpGuess"')<html.indexOf('if(!activeGuess)area.innerHTML'),"Stream Duel must define activeGuess before reading it");
+assert.ok(html.includes('rrMpScoreFlash(mine.points)'),"Stream Duel must animate the revealed point result");
+console.log("Multiplayer guided setup, lobby footer, duel render guard and point reveal animation: PASS");
