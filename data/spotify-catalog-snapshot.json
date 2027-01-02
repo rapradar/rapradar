@@ -36493,8 +36493,37 @@
           "spotify_url": "https://open.spotify.com/artist/0IVTMmy722V3uUa9dqIHnY"
         },
         "checked_tracks": 5,
-        "found_tracks": 2,
+        "found_tracks": 25,
         "albums": [
+          {
+            "id": "4kef8DZLl1B8LB9wU0dry1",
+            "name": "Real is Rare",
+            "release_date": "2026-12-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c662f14ccb69d63a908c9613",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4kef8DZLl1B8LB9wU0dry1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2Zm4YJm3zBJNMt39c8eh6K",
+                "name": "fine as shit",
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2026-12-11",
+                "spotify_url": "https://open.spotify.com/track/2Zm4YJm3zBJNMt39c8eh6K"
+              }
+            ]
+          },
           {
             "id": "2B2YVw06ugz7f2xhvkLtm1",
             "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
@@ -36503,6 +36532,8 @@
             "album_type": "single",
             "total_tracks": 2,
             "spotify_url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "1xXpeVwibBSTzs8RpVdPEH",
@@ -36547,10 +36578,67 @@
                   {
                     "id": "46RrxZVxLkgEbraenPAmbz",
                     "name": "Boondawg"
+                  },
+                  {
+                    "id": "1NZBERHHFyWbPiwATjEukC",
+                    "name": "Seso"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "2iReGc3ItZlbaaSWymMJve",
+                    "name": "Manuellsen"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
                   }
                 ],
                 "release_date": "2026-12-10",
                 "spotify_url": "https://open.spotify.com/track/1xXpeVwibBSTzs8RpVdPEH"
+              }
+            ]
+          },
+          {
+            "id": "7gEbWJb3H7ewa0CIu4EZKW",
+            "name": "Fiiiiiilm!",
+            "release_date": "2026-12-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731aa13734015fc134940ec357",
+            "album_type": "compilation",
+            "total_tracks": 21,
+            "spotify_url": "https://open.spotify.com/album/7gEbWJb3H7ewa0CIu4EZKW",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0UyOsD4msB6ke7jj5wnAgt",
+                "name": "Marseille",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "3bP6x2ndfUmXxuC2wyKh6D",
+                    "name": "Malik Cruz"
+                  }
+                ],
+                "release_date": "2026-12-05",
+                "spotify_url": "https://open.spotify.com/track/0UyOsD4msB6ke7jj5wnAgt"
               }
             ]
           },
@@ -36562,6 +36650,8 @@
             "album_type": "album",
             "total_tracks": 16,
             "spotify_url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "1H8GIgcssUSchArTiOMxXI",
@@ -36584,16 +36674,1007 @@
                 "spotify_url": "https://open.spotify.com/track/1H8GIgcssUSchArTiOMxXI"
               }
             ]
+          },
+          {
+            "id": "15BM4PUzVrPGF11NaQt3dM",
+            "name": "shot!",
+            "release_date": "2026-11-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c103943e5083f0615e61585",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/15BM4PUzVrPGF11NaQt3dM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1CT7HEkKse0v2twqhKvgzn",
+                "name": "fine as shit",
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2026-11-20",
+                "spotify_url": "https://open.spotify.com/track/1CT7HEkKse0v2twqhKvgzn"
+              }
+            ]
+          },
+          {
+            "id": "4TrFNu02UOt6B9tgpxy8OQ",
+            "name": "Throw That Thang",
+            "release_date": "2026-11-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f3db1f577b459503113760c",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/4TrFNu02UOt6B9tgpxy8OQ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2BplGPqIfJOhhujOrdlNcc",
+                "name": "YMM",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "release_date": "2026-11-19",
+                "spotify_url": "https://open.spotify.com/track/2BplGPqIfJOhhujOrdlNcc"
+              }
+            ]
+          },
+          {
+            "id": "1gcGLRoDyfEwXMEizOIFnR",
+            "name": "Top 50 Deutschrap 2026",
+            "release_date": "2026-11-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b27376cfbbfc7502de6e4aad066f",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/1gcGLRoDyfEwXMEizOIFnR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6LT3x3px9vpY2Uqr2QNirp",
+                "name": "YMM",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/6LT3x3px9vpY2Uqr2QNirp"
+              }
+            ]
+          },
+          {
+            "id": "1sFIPREfFLv0Da64pxNBoh",
+            "name": "blocklist",
+            "release_date": "2026-10-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f778ca073662b358e248c6e",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/1sFIPREfFLv0Da64pxNBoh",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0JMDKJEtJ1Y6Bp2zXopW6J",
+            "name": "1von1",
+            "release_date": "2026-10-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735113ca124e65840902d9eead",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/0JMDKJEtJ1Y6Bp2zXopW6J",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5ppoT5iQ4zw7bM51nq8r1R",
+                "name": "YMM",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "release_date": "2026-10-22",
+                "spotify_url": "https://open.spotify.com/track/5ppoT5iQ4zw7bM51nq8r1R"
+              }
+            ]
+          },
+          {
+            "id": "6pNNnQcYSdjlPBa0EaIlh1",
+            "name": "High Again",
+            "release_date": "2026-09-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273acc56b346e1167b2499821df",
+            "album_type": "single",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/6pNNnQcYSdjlPBa0EaIlh1",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "39jXfuo9OPScsf9E6JPgib",
+            "name": "Hinter den Kulissen",
+            "release_date": "2026-09-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273269104422a6626361152946f",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/39jXfuo9OPScsf9E6JPgib",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2R6KO1wLLq5cMgn3UmoK4v",
+                "name": "YMM",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "release_date": "2026-09-03",
+                "spotify_url": "https://open.spotify.com/track/2R6KO1wLLq5cMgn3UmoK4v"
+              }
+            ]
+          },
+          {
+            "id": "1ghZqJz2gjmn8xba5bvyyF",
+            "name": "YEA!",
+            "release_date": "2026-07-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273716317f383584676cab19705",
+            "album_type": "single",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/1ghZqJz2gjmn8xba5bvyyF",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3ssSDhgCw9oc2H0bZrbHTk",
+            "name": "Hands Up",
+            "release_date": "2026-06-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273477cfccd84e09c382464faac",
+            "album_type": "single",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/3ssSDhgCw9oc2H0bZrbHTk",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1fbj4FPOe1mOksWJti6SW8",
+            "name": "Maybach",
+            "release_date": "2026-05-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735e1140f53175c43e45def0a7",
+            "album_type": "single",
+            "total_tracks": 9,
+            "spotify_url": "https://open.spotify.com/album/1fbj4FPOe1mOksWJti6SW8",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3AEXWPwakWoaA5GoO00v6A",
+            "name": "Best of Deutschrap 2025 by STOKED",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b27341f4f1eaaa72c59b5b52c39e",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/3AEXWPwakWoaA5GoO00v6A",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7yb8Uhm6wyat7iqL0XT0WJ",
+            "name": "Deutsche Rap Tracks",
+            "release_date": "2025-11-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b273084f14cd2e97ad3fffa5a8dd",
+            "album_type": "compilation",
+            "total_tracks": 25,
+            "spotify_url": "https://open.spotify.com/album/7yb8Uhm6wyat7iqL0XT0WJ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0wqQ5avF8r5DKkQKSYb5bm",
+            "name": "CATCH ME IF YOU CAN",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b27377a00910cc4ccdd828d606d3",
+            "album_type": "album",
+            "total_tracks": 26,
+            "spotify_url": "https://open.spotify.com/album/0wqQ5avF8r5DKkQKSYb5bm",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0JBogWkAiP0li3UchFVO4C",
+                "name": "Shabba",
+                "artists": [
+                  {
+                    "id": "3pjq2pDV9RR6VY55wBjVnp",
+                    "name": "Dardan"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/0JBogWkAiP0li3UchFVO4C"
+              }
+            ]
+          },
+          {
+            "id": "5vDmdrYj9v0jyIXaIqXtFY",
+            "name": "Tranquille",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f241a33efc6abe357f657350",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/5vDmdrYj9v0jyIXaIqXtFY",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "35NuBA6HD9Gk9165JwnD2W",
+            "name": "Workout Songs - Get Active",
+            "release_date": "2025-08-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fc90db029bfd5aacda93d364",
+            "album_type": "compilation",
+            "total_tracks": 43,
+            "spotify_url": "https://open.spotify.com/album/35NuBA6HD9Gk9165JwnD2W",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "442fZ9my22Gq5fd9XqRt9F",
+            "name": "Deutschrap Sommer 2025",
+            "release_date": "2025-07-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733056882f14fefcb59cbc49f8",
+            "album_type": "compilation",
+            "total_tracks": 24,
+            "spotify_url": "https://open.spotify.com/album/442fZ9my22Gq5fd9XqRt9F",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2cnUlsgluM1owfnD2TRC5p",
+            "name": "Rap & Hip Hop Summer 2025",
+            "release_date": "2025-07-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273953dc54518ce858e3a66914b",
+            "album_type": "compilation",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/2cnUlsgluM1owfnD2TRC5p",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "40SCflfpg4tH7urrPc6vKX",
+            "name": "Rap Rotation",
+            "release_date": "2025-05-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273024e01ce03bec79a8279857b",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/40SCflfpg4tH7urrPc6vKX",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5TZNi7feGdyse7qVcJraWy",
+            "name": "Standort",
+            "release_date": "2025-04-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c9ac8e1b34b49156e7383127",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/5TZNi7feGdyse7qVcJraWy",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1QsNFGsyAsJ7jBx5inCQ4F",
+            "name": "bissu dumm ¿ MEGALODON REMIX",
+            "release_date": "2025-04-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735e61fce2d6ebbfcc58958a82",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/1QsNFGsyAsJ7jBx5inCQ4F",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3bDmRl9TfCKYqF3ReIqGCz",
+            "name": "Tropical Vibes - Party",
+            "release_date": "2025-04-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b273be4d1a26a0315f9ae659d709",
+            "album_type": "compilation",
+            "total_tracks": 38,
+            "spotify_url": "https://open.spotify.com/album/3bDmRl9TfCKYqF3ReIqGCz",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7dg4GikY1vZAto0uFjFgYO",
+            "name": "Trending Rap & Hip-Hop 2025",
+            "release_date": "2025-03-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee81b4c315661030acc62169",
+            "album_type": "compilation",
+            "total_tracks": 35,
+            "spotify_url": "https://open.spotify.com/album/7dg4GikY1vZAto0uFjFgYO",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1UDbrATwAbwYIx7eqW8Mbn",
+            "name": "New Rap and Hip Hop 2025",
+            "release_date": "2025-03-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733a5a845036d5379bf8d472bb",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/1UDbrATwAbwYIx7eqW8Mbn",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1fP9Z4E6MoSumYZaRJjAft",
+            "name": "Rap - Deutsch & Englisch",
+            "release_date": "2025-02-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e84d828929fb3a1c47aaa6e5",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/1fP9Z4E6MoSumYZaRJjAft",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2N5j3oY6SkUfUYy7p6msiP",
+                "name": "Ting",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2025-02-28",
+                "spotify_url": "https://open.spotify.com/track/2N5j3oY6SkUfUYy7p6msiP"
+              },
+              {
+                "id": "10VOc4jqn7favwPcOeFKYm",
+                "name": "Did You See (feat. Jazeek)",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-02-28",
+                "spotify_url": "https://open.spotify.com/track/10VOc4jqn7favwPcOeFKYm"
+              },
+              {
+                "id": "6NyxJTRHPuHaNWi69RM7OV",
+                "name": "Batmobil",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2025-02-28",
+                "spotify_url": "https://open.spotify.com/track/6NyxJTRHPuHaNWi69RM7OV"
+              }
+            ]
+          },
+          {
+            "id": "4He7rMh5nw309bC5Blw4e7",
+            "name": "Straße",
+            "release_date": "2025-01-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b27336a9385897a705dd2285590a",
+            "album_type": "compilation",
+            "total_tracks": 30,
+            "spotify_url": "https://open.spotify.com/album/4He7rMh5nw309bC5Blw4e7",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0VwKGGeZoDXiiOO2200joE",
+            "name": "Rap 2025",
+            "release_date": "2025-01-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273cccb9e6f39701da4c30caea5",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/0VwKGGeZoDXiiOO2200joE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "031WVFK10abfO3dQBZ9jsB",
+                "name": "Did You See (feat. Jazeek)",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-01-10",
+                "spotify_url": "https://open.spotify.com/track/031WVFK10abfO3dQBZ9jsB"
+              },
+              {
+                "id": "5xWis3DzMMygTPvqr4pwqk",
+                "name": "Baby Mama",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                    "name": "Jamule"
+                  }
+                ],
+                "release_date": "2025-01-10",
+                "spotify_url": "https://open.spotify.com/track/5xWis3DzMMygTPvqr4pwqk"
+              }
+            ]
+          },
+          {
+            "id": "0CTOWB0DcufIMLkN1qBS8T",
+            "name": "Deutschrap Winter 2024",
+            "release_date": "2024-11-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736d536607e8462947d2fd51df",
+            "album_type": "compilation",
+            "total_tracks": 24,
+            "spotify_url": "https://open.spotify.com/album/0CTOWB0DcufIMLkN1qBS8T",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1t8giB7eHb4n18w2RK2gBd",
+                "name": "I Get Money",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-11-02",
+                "spotify_url": "https://open.spotify.com/track/1t8giB7eHb4n18w2RK2gBd"
+              },
+              {
+                "id": "1BRhaxBTUeaxICYHnHsFVD",
+                "name": "Black Justin Bieber",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-11-02",
+                "spotify_url": "https://open.spotify.com/track/1BRhaxBTUeaxICYHnHsFVD"
+              },
+              {
+                "id": "6roPCXB8asuMxX3jpqT5oF",
+                "name": "Wie ich fühl",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "6S3UmlbpJiY5rmDKNKlFQp",
+                    "name": "BANE"
+                  }
+                ],
+                "release_date": "2024-11-02",
+                "spotify_url": "https://open.spotify.com/track/6roPCXB8asuMxX3jpqT5oF"
+              }
+            ]
+          },
+          {
+            "id": "6lhb9rFsBiV8w5ecfWg5qd",
+            "name": "Hot New Rap Drops",
+            "release_date": "2024-10-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730baa9c73b3c50d170cf60299",
+            "album_type": "compilation",
+            "total_tracks": 40,
+            "spotify_url": "https://open.spotify.com/album/6lhb9rFsBiV8w5ecfWg5qd",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4lgirPbiHy9dbXUsph7OnD",
+            "name": "Deutschrap Hits 2024",
+            "release_date": "2024-08-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730b4249b058f29e721e610736",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/4lgirPbiHy9dbXUsph7OnD",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6l7JL87IUHTJWhEJNdcIHU",
+            "name": "Deutschrap - #Beste",
+            "release_date": "2024-08-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739135fec9a1779e3da4550ec2",
+            "album_type": "compilation",
+            "total_tracks": 24,
+            "spotify_url": "https://open.spotify.com/album/6l7JL87IUHTJWhEJNdcIHU",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "32YObV2TYZiqd7o38CaKQ3",
+            "name": "PartyRap",
+            "release_date": "2024-07-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b273278f9ef8a91fffd14981de02",
+            "album_type": "compilation",
+            "total_tracks": 32,
+            "spotify_url": "https://open.spotify.com/album/32YObV2TYZiqd7o38CaKQ3",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1jXB3FQQQE6dqdiJCW7SBZ",
+            "name": "Modus Money - Rap Hits",
+            "release_date": "2024-06-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739ed7e85fded05d8e0e55f6e6",
+            "album_type": "compilation",
+            "total_tracks": 31,
+            "spotify_url": "https://open.spotify.com/album/1jXB3FQQQE6dqdiJCW7SBZ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5a4CAYuZTCYKBIsFDwX3EG",
+            "name": "Grillen - Rap und R&B",
+            "release_date": "2024-06-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738615746bde243cb857545035",
+            "album_type": "compilation",
+            "total_tracks": 37,
+            "spotify_url": "https://open.spotify.com/album/5a4CAYuZTCYKBIsFDwX3EG",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1XcCmqBnua5EREONWc1cok",
+            "name": "European Pop Hits",
+            "release_date": "2024-06-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f5ecd492e49a8b05a11b8c10",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/1XcCmqBnua5EREONWc1cok",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0iLsZzuT2z8FXp7tF0lbGl",
+            "name": "Neue Deutsche Hits 2024",
+            "release_date": "2024-06-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736b1cd03a83ae700db188f56d",
+            "album_type": "compilation",
+            "total_tracks": 29,
+            "spotify_url": "https://open.spotify.com/album/0iLsZzuT2z8FXp7tF0lbGl",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7D9ZG6zKZK0Flp0w96MMoF",
+            "name": "Deutschrap News - 2024",
+            "release_date": "2024-05-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b273942319ef20585623df82cd2a",
+            "album_type": "compilation",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/7D9ZG6zKZK0Flp0w96MMoF",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6ojXsyUGETFzR815i98Tql",
+            "name": "Viral Deutschland",
+            "release_date": "2024-05-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d6a8065e9b3e80df6e7880d5",
+            "album_type": "compilation",
+            "total_tracks": 29,
+            "spotify_url": "https://open.spotify.com/album/6ojXsyUGETFzR815i98Tql",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1kqOxs7j4lKnCGWMyseZFh",
+            "name": "Liebeslieder - Euphorie",
+            "release_date": "2024-05-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b27332c79e9816a7efe23b5fe787",
+            "album_type": "compilation",
+            "total_tracks": 21,
+            "spotify_url": "https://open.spotify.com/album/1kqOxs7j4lKnCGWMyseZFh",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3UiuA1ws9hEu8dSsfTp23s",
+            "name": "Liebeslieder - Sexy Time",
+            "release_date": "2024-04-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733adca545b0aaae6abe7a6c17",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/3UiuA1ws9hEu8dSsfTp23s",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3XIwa8pYKendhZsNWVjg3J",
+            "name": "2024 - Rap Hits & Newcomers",
+            "release_date": "2024-04-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735b8fb2ee5d8b029d81a72077",
+            "album_type": "compilation",
+            "total_tracks": 37,
+            "spotify_url": "https://open.spotify.com/album/3XIwa8pYKendhZsNWVjg3J",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0eKepd4hbajm44B8vR9yjl",
+            "name": "Best Rap Songs",
+            "release_date": "2024-04-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b27328131f1839b08216ac603528",
+            "album_type": "compilation",
+            "total_tracks": 81,
+            "spotify_url": "https://open.spotify.com/album/0eKepd4hbajm44B8vR9yjl",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6tecBNizbjeoOIM12nVGWz",
+            "name": "Deutscher Rap - 2024",
+            "release_date": "2024-04-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273401ba4121c5f55026f112079",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/6tecBNizbjeoOIM12nVGWz",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7aQ2iXE9inPdNKwahqEmOw",
+            "name": "Liebeslieder - R&B und Rap",
+            "release_date": "2024-04-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ef159252e5bbd4d30bf51d62",
+            "album_type": "compilation",
+            "total_tracks": 22,
+            "spotify_url": "https://open.spotify.com/album/7aQ2iXE9inPdNKwahqEmOw",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0E95uMGVwbCV1iBg3CBiMG",
+            "name": "Deutschrap - 100% - 2024",
+            "release_date": "2024-03-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736856f28e46f07a8addeaa6ef",
+            "album_type": "compilation",
+            "total_tracks": 21,
+            "spotify_url": "https://open.spotify.com/album/0E95uMGVwbCV1iBg3CBiMG",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4TEfAGbiMDkoWPb6khEobZ",
+            "name": "POP IN THE MOMENT",
+            "release_date": "2024-03-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f1bc39fb511e607688a76466",
+            "album_type": "compilation",
+            "total_tracks": 44,
+            "spotify_url": "https://open.spotify.com/album/4TEfAGbiMDkoWPb6khEobZ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2VuC5w4WnJLsvCT8qU92bU",
+            "name": "what’s new?",
+            "release_date": "2024-03-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732d4c84712df772c4d864d7d9",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/2VuC5w4WnJLsvCT8qU92bU",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "73ndWLIjSSwDCpxB8bKNTG",
+            "name": "Deutsche Rap Stars",
+            "release_date": "2024-03-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739de9bbc389c2e6a0cc021e84",
+            "album_type": "compilation",
+            "total_tracks": 25,
+            "spotify_url": "https://open.spotify.com/album/73ndWLIjSSwDCpxB8bKNTG",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "23xWqbg2ja5x1nGUHgd57Z",
+                "name": "Tiana",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-03-12",
+                "spotify_url": "https://open.spotify.com/track/23xWqbg2ja5x1nGUHgd57Z"
+              },
+              {
+                "id": "6zY6pvOp5HDG0iaEMVLd8A",
+                "name": "Frozen",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  }
+                ],
+                "release_date": "2024-03-12",
+                "spotify_url": "https://open.spotify.com/track/6zY6pvOp5HDG0iaEMVLd8A"
+              },
+              {
+                "id": "6dH3tpPbZNv1xDVLDdX0ir",
+                "name": "I Get Money",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-03-12",
+                "spotify_url": "https://open.spotify.com/track/6dH3tpPbZNv1xDVLDdX0ir"
+              }
+            ]
+          },
+          {
+            "id": "75xHktf0gGDVH3jj3zIhz3",
+            "name": "Deutschrap FYP",
+            "release_date": "2024-03-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b27319386cdccefabb218f9b0f47",
+            "album_type": "compilation",
+            "total_tracks": 32,
+            "spotify_url": "https://open.spotify.com/album/75xHktf0gGDVH3jj3zIhz3",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4uUZcRAlOfi6XzQ8gfAVuD",
+                "name": "Tiana",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-03-05",
+                "spotify_url": "https://open.spotify.com/track/4uUZcRAlOfi6XzQ8gfAVuD"
+              },
+              {
+                "id": "72hz4D7svvXVUhd0loW5P7",
+                "name": "I Get Money",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-03-05",
+                "spotify_url": "https://open.spotify.com/track/72hz4D7svvXVUhd0loW5P7"
+              },
+              {
+                "id": "3UOeYUWwjoQw1ysokYfNjp",
+                "name": "Frozen",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "7oIvDwKGV2SuH4HJl0CKPp",
+                    "name": "Dante YN"
+                  }
+                ],
+                "release_date": "2024-03-05",
+                "spotify_url": "https://open.spotify.com/track/3UOeYUWwjoQw1ysokYfNjp"
+              }
+            ]
+          },
+          {
+            "id": "60U4HpiRCpOe85rQ48jRCM",
+            "name": "Just Dropped Pop",
+            "release_date": "2024-02-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739bfcf7ac8a9338c0b3af40e8",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/60U4HpiRCpOe85rQ48jRCM",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "75L3bI0nJNyWptZUNvThUW",
+            "name": "Deutsche Pop Hits 2024",
+            "release_date": "2024-02-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734f8509d78c9fd154bdc802a5",
+            "album_type": "compilation",
+            "total_tracks": 34,
+            "spotify_url": "https://open.spotify.com/album/75L3bI0nJNyWptZUNvThUW",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2A4DOIwE5oZ7vjIvHI4Fjs",
+            "name": "DEUTSCHRAP HITS 2024 - Hip Hop - Rap",
+            "release_date": "2024-02-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b273431a7761be56d7da1ef72bfa",
+            "album_type": "compilation",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/2A4DOIwE5oZ7vjIvHI4Fjs",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7gyTqs3ET5Z6VbtSm3DMBP",
+            "name": "Deutschrap Sommer - 2024",
+            "release_date": "2024-02-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ed800af0bd4959229bc6a311",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/7gyTqs3ET5Z6VbtSm3DMBP",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6j4H7Z52aDxJMjaog31UDE",
+            "name": "NINETYNINE",
+            "release_date": "2024-01-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d0d9cb06513819a6a697894e",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/6j4H7Z52aDxJMjaog31UDE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "08tNshwclDmSbH6I8EVY6r",
+                "name": "Ok Ok",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  }
+                ],
+                "release_date": "2024-01-12",
+                "spotify_url": "https://open.spotify.com/track/08tNshwclDmSbH6I8EVY6r"
+              }
+            ]
+          },
+          {
+            "id": "3p3amL1kXOet51n0kShI8B",
+            "name": "NYE - Deutsche Hits - Party - Silvester",
+            "release_date": "2023-12-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736ed627859af49c7c173ad9e9",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/3p3amL1kXOet51n0kShI8B",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2oF23Css9py4iyJn73sY0B",
+            "name": "Drugs & Roses",
+            "release_date": "2023-03-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732b37fa35f234be0f4fa27db2",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/2oF23Css9py4iyJn73sY0B",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
           }
         ],
         "collaboration_albums": [],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148648821,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 59,
+        "appears_on_pages": 6,
+        "appears_on_complete": true,
+        "tracklists_checked": 16,
+        "tracklists_incomplete": 43,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
@@ -36611,7 +37692,7 @@
       "catalogPages": 4,
       "featuresStatus": "partial",
       "primaryRetrievedAt": "2026-12-25T14:53:33.019Z",
-      "retrievedAt": "2026-12-25T16:10:13.042Z"
+      "retrievedAt": "2027-01-02T19:25:49.928Z"
     },
     {
       "name": "Shindy",
@@ -190156,7 +191237,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:40.733Z",
+  "updatedAt": "2027-01-02T19:25:49.928Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
