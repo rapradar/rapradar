@@ -824,7 +824,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
   <p class="game-status" id="rrMpIntroStatus" aria-live="polite"></p><p class="game-status" id="rrMpLobbyStatus" aria-live="polite"></p>
  </div>
  <div id="rrMpRoom" class="rr-mp-section" hidden>
-  <div class="rr-mp-room-top rr-mp-code-card"><div><span class="rr-mp-kicker">DEIN SPIELRAUM</span><div class="rr-mp-code-line"><strong id="rrMpRoomCode">000000</strong><button type="button" id="rrMpCopy" class="rr-mp-copy">Code kopieren</button></div><small id="rrMpRoomExpiry" class="rr-mp-expiry"></small></div><span id="rrMpConnection" class="rr-mp-connection">Verbunden</span></div>
+  <div class="rr-mp-room-top rr-mp-code-card" id="rrMpCodeCard" hidden><div><span class="rr-mp-kicker">DEIN SPIELRAUM</span><div class="rr-mp-code-line"><strong id="rrMpRoomCode"></strong><button type="button" id="rrMpCopy" class="rr-mp-copy">Code kopieren</button></div><small id="rrMpRoomExpiry" class="rr-mp-expiry"></small></div><span id="rrMpConnection" class="rr-mp-connection">Verbunden</span></div>
   <div class="rr-mp-players" id="rrMpPlayers"></div>
   <div class="rr-mp-player-count" id="rrMpPlayerCount" aria-live="polite"></div>
   <div id="rrMpArtistSetup" class="rr-mp-artist-setup"></div>
@@ -3149,7 +3149,7 @@ function rrMpEnterRoom(){
  rrMpStopPoll();rrMp.pollInFlight=false;rrMp.lastRenderSignature="";
  document.body.classList.remove("rr-mp-intro-page");document.body.classList.add("rr-mp-room-page");
  $("rrMpIntro").hidden=true;$("rrMpIntro").style.display="none";$("rrMpRoom").hidden=false;$("rrMpRoom").style.display="flex";
- const roomCodeCard=$("rrMpRoomCode")?.closest(".rr-mp-code-card");if(roomCodeCard)requestAnimationFrame(()=>window.scrollTo({top:Math.max(0,window.scrollY+roomCodeCard.getBoundingClientRect().top-18),behavior:"smooth"}));$("rrMpRoomCode").textContent=rrMp.code;rrMpRender();rrMpPoll();rrMp.poll=setInterval(rrMpPoll,900);rrMp.expiryInterval=setInterval(rrMpCountdown,1000);rrMp.turnInterval=setInterval(rrMpTick,100);
+ const roomCodeCard=$("rrMpCodeCard");if(roomCodeCard){roomCodeCard.hidden=false;roomCodeCard.style.display="";} $("rrMpRoomCode").textContent=rrMp.code;if(roomCodeCard)requestAnimationFrame(()=>window.scrollTo({top:Math.max(0,window.scrollY+roomCodeCard.getBoundingClientRect().top-18),behavior:"smooth"}));rrMpRender();rrMpPoll();rrMp.poll=setInterval(rrMpPoll,900);rrMp.expiryInterval=setInterval(rrMpCountdown,1000);rrMp.turnInterval=setInterval(rrMpTick,100);
 }
 async function rrMpPoll(){
  if(!rrMp.code||document.hidden||rrMp.pollInFlight)return;
@@ -3173,7 +3173,7 @@ async function rrMpPoll(){
 }
 $("rrMpCopy").onclick=async()=>{try{await navigator.clipboard.writeText(rrMp.code);$("rrMpCopy").textContent="Kopiert ✓";}catch(_){$("rrMpCopy").textContent="Code: "+rrMp.code;}};
 $("rrMpBack").onclick=async()=>{await rrMpLeaveCurrent();document.body.classList.remove("rr-mp-open","rr-mp-intro-page","rr-mp-room-page");rrBackToGames();};
-async function rrMpLeaveCurrent(){const code=rrMp.code;rrMp.session++;rrMpStopPoll();rrMp.pollInFlight=false;rrMp.pendingDraft=null;rrMp.localDraftDirty=false;rrMp.lastRenderSignature="";if(code){try{await rrMpCall("/api/games/rooms/"+code,{action:"leave",playerId:rrMp.playerId});}catch(_){}}rrMp.room=null;rrMp.code="";rrMp.selectedCell=null;rrMp.questionPool=[];rrMp.questionPoolReady=false;rrMp.questionPoolLoading=false;rrMp.questionPoolProgress=0;rrMp.questionPoolError="";rrMp.questionCatalogPromise=null;rrMp.roundLoading=false;rrMp.roundRetryAt=0;rrMp.roundFailures=0;rrMp.roundError="";rrMp.questionRetryAt=0;rrMp.questionError="";document.body.classList.remove("rr-mp-room-page");document.body.classList.add("rr-mp-intro-page");$("rrMpRoom").hidden=true;$("rrMpRoom").style.display="none";$("rrMpIntro").hidden=false;$("rrMpIntro").style.display="grid";}
+async function rrMpLeaveCurrent(){const code=rrMp.code;rrMp.session++;rrMpStopPoll();rrMp.pollInFlight=false;rrMp.pendingDraft=null;rrMp.localDraftDirty=false;rrMp.lastRenderSignature="";if(code){try{await rrMpCall("/api/games/rooms/"+code,{action:"leave",playerId:rrMp.playerId});}catch(_){}}rrMp.room=null;rrMp.code="";rrMp.selectedCell=null;rrMp.questionPool=[];rrMp.questionPoolReady=false;rrMp.questionPoolLoading=false;rrMp.questionPoolProgress=0;rrMp.questionPoolError="";rrMp.questionCatalogPromise=null;rrMp.roundLoading=false;rrMp.roundRetryAt=0;rrMp.roundFailures=0;rrMp.roundError="";rrMp.questionRetryAt=0;rrMp.questionError="";document.body.classList.remove("rr-mp-room-page");document.body.classList.add("rr-mp-intro-page");$("rrMpRoom").hidden=true;$("rrMpRoom").style.display="none";$("rrMpCodeCard").hidden=true;$("rrMpRoomCode").textContent="";$("rrMpIntro").hidden=false;$("rrMpIntro").style.display="grid";}
 $("rrMpLeave").onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpIntro").hidden=false;$("rrMpName").value="";rrMp.name="";rrMp.avatar=null;rrMp.setupStep=1;rrMpRenderAvatarPicker();rrMpUpdateSetup();rrMpStatus("rrMpLobbyStatus","Du hast den Raum verlassen. Richte dein Profil erneut ein, um weiterzumachen.");$("rrMpRoom").hidden=true;};
 function rrMpRender(){
  const room=rrMp.room;if(!room)return;
