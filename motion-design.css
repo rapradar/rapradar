@@ -2128,3 +2128,9 @@ body.rr-mp-open .rr-mp-avatar-option.selected{
 @media(prefers-reduced-motion:reduce){
  .rr-mp-ttt-preparing .rr-mp-preparing-bar>i{transition:none!important}
 }
+
+body.rr-mp-open:has(#rrMpGameArea.rr-mp-ttt-win) #multiplayerGamePanel{
+  background:linear-gradient(145deg,rgba(169,199,151,.18),rgba(28,39,29,.97) 42%,rgba(12,17,14,.98))!important;
+  border-color:rgba(195,223,174,.34)!important;
+  box-shadow:0 0 0 1px rgba(169,199,151,.08),0 18px 48px rgba(0,0,0,.32)!important;
+}
