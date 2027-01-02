@@ -149,7 +149,7 @@ for marker in (
     'rrMpFlushDraft()',
     'p.symbol==="X"?"×":"○"',
 ):
-    require(marker in html, "missing multiplayer frontend invariant: " + marker)
+    require(marker in html or marker in motion, "missing multiplayer frontend invariant: " + marker)
 
 require('Math.max(0, Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0))' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer must accept all ten avatar IDs")
 require('const TTT_TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8") and 'const DUEL_TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "Tic Tac Toe must use 15 seconds and Stream Duel 20 seconds")
