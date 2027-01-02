@@ -1777,7 +1777,7 @@ body.game-feedback-correct:after,body.game-feedback-wrong:after{content:none}
 body.game-feedback-correct:after{content:none}
 body.game-feedback-wrong:after{content:none}
 @keyframes rr-hl-screen-flash{0%{opacity:1}100%{opacity:0}}
-@media(prefers-reduced-motion:reduce){.rr-mp-preparing-bar>i{animation:none;width:70%;margin:auto}body.game-feedback-correct:after,body.game-feedback-wrong:after{animation:none;opacity:.15}}
+@media(prefers-reduced-motion:reduce){.rr-mp-preparing-bar>i{animation:none;width:70%;margin:auto}html.game-feedback-correct:after,html.game-feedback-wrong:after{animation:none;opacity:.15}body.game-feedback-correct:after,body.game-feedback-wrong:after{animation:none;opacity:.15}}
 
 
 /* v101: render multiplayer only on changed room state; keep full-screen flash above the game UI. */
