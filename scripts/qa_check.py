@@ -145,7 +145,7 @@ for marker in (
 ):
     require(marker in html, "missing multiplayer frontend invariant: " + marker)
 
-require('const TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer rounds must use a shared 20-second deadline")
+require('const TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer rounds must use a shared 12-second deadline")
 require('Gib deinen Spielernamen ein' in html and '$("rrMpName").value="";' in html and 'localStorage.setItem("rr-mp-name"' not in html, "multiplayer entry must request a fresh, private player name every time")
 for marker in ('rr-mp-open','rr-mp-duel-song','rr-mp-duel-clock','rr-mp-guess-grid','rr-mp-start-screen','toLocaleString("de-DE")','100 - 120 * Math.log10'):
     require(marker in (html if marker != '100 - 120 * Math.log10' else Path("worker/src/game-room.js").read_text(encoding="utf-8")) or marker in motion, "missing multiplayer redesign invariant: " + marker)
