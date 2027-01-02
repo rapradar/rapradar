@@ -109,6 +109,8 @@ try{
   const small=r.data.room.roundResult;assert.equal(small.actual,700000);
   const zeroPoints=small.distances.find(x=>x.id===A).points,hugePoints=small.distances.find(x=>x.id===B).points;
   assert.ok(zeroPoints>hugePoints,"A zero estimate must score better than an 8-million estimate for a 700-thousand-stream song");
+  assert.equal(zeroPoints,40,"Zero is one hundred percent off and should receive the defined +40 score");
+  assert.equal(hugePoints,-19,"An 8-million estimate for 700 thousand streams should receive -19, not a harsher score than zero");
   assert.ok(zeroPoints>=0&&hugePoints>=-40,"The scoring curve must remain bounded and distinguish extreme overestimates");
 
   console.log("Multiplayer room simulation: PASS (2–4 players, host permissions, avatars, 15-second Tic Tac Toe and 20-second Stream Duel deadlines, private auto-locked guesses, server-verified Kworb values, scoring, win/reset and duplicate protection).");
