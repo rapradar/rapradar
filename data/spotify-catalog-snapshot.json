@@ -3,7 +3,7 @@
   "source": "RAP RADAR Cloudflare Worker / Spotify Web API",
   "scope": "Eigene Alben, EP-/Single-Veröffentlichungen, vollständige Tracklisten und Gastauftritte; Playlists und Compilation-Sammlungen ausgeschlossen.",
   "retrievedAt": "2026-12-25T14:51:56.386Z",
-  "phase": "features",
+  "phase": "paused_quota",
   "artists": [
     {
       "name": "CAVE",
@@ -197060,19 +197060,19 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:27:24.587Z",
+  "updatedAt": "2027-01-02T19:27:26.573Z",
   "summary": {
     "artistsTotal": 39,
-    "primaryComplete": 30,
+    "primaryComplete": 35,
     "primaryPartial": 0,
-    "primaryFailed": 3,
-    "primaryPaused": 6,
-    "featuresComplete": 0,
-    "featuresPartial": 8,
+    "primaryFailed": 4,
+    "primaryPaused": 0,
+    "featuresComplete": 8,
+    "featuresPartial": 9,
     "featuresFailed": 0,
-    "ownReleases": 1572,
-    "completeTracklists": 1572,
+    "ownReleases": 2038,
+    "completeTracklists": 2038,
     "incompleteTracklists": 0,
-    "verifiedFeatureTracks": 8
+    "verifiedFeatureTracks": 431
   }
 }
