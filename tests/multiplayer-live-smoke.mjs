@@ -33,12 +33,12 @@ const A="qa_player_A",B="qa_player_B",C="qa_player_C",D="qa_player_D";
 try{
   // Room lifecycle, player avatars, host permissions and two-player Tic Tac Toe.
   const ttt=makeRoom();
-  let r=await post(ttt,"create",A,{code:"123456",game:"ttt",name:"QA X",avatar:4});
-  assert.equal(r.status,200);assert.equal(r.data.room.players[0].avatar,4);
+  let r=await post(ttt,"create",A,{code:"123456",game:"ttt",name:"QA X",avatar:3});
+  assert.equal(r.status,200);assert.equal(r.data.room.players[0].avatar,3);
   r=await post(ttt,"join",B,{game:"duel",name:"Wrong game"});
   assert.equal(r.status,409);
-  r=await post(ttt,"join",B,{game:"ttt",name:"QA O",avatar:8});
-  assert.equal(r.status,200);assert.equal(r.data.room.players[1].avatar,8);
+  r=await post(ttt,"join",B,{game:"ttt",name:"QA O",avatar:2});
+  assert.equal(r.status,200);assert.equal(r.data.room.players[1].avatar,2);
   r=await post(ttt,"set-artists",B,{artists:["Dorian"]});assert.equal(r.status,403,"Only the host may set the artist pool");
   r=await post(ttt,"set-artists",A,{artists:["Jazeek","Reezy"]});assert.equal(r.status,200);assert.deepEqual(r.data.room.selectedArtists,["Jazeek","Reezy"]);
   r=await post(ttt,"set-artists",A,{artists:["A","B","C","D","E","F"]});assert.equal(r.status,400,"Artist pool is capped at five");
