@@ -2206,3 +2206,16 @@ body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]) .rr-mp-
   background-size:500% 200%!important;
   background-repeat:no-repeat!important;
 }
+
+/* The sprite is painted on the inner span, while avatar-art-N is on its button.
+   Explicitly transfer each tile position to that inner span. */
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-0 .rr-mp-avatar-art{background-position:0% 0%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-1 .rr-mp-avatar-art{background-position:25% 0%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-2 .rr-mp-avatar-art{background-position:50% 0%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-3 .rr-mp-avatar-art{background-position:75% 0%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-4 .rr-mp-avatar-art{background-position:100% 0%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-5 .rr-mp-avatar-art{background-position:0% 100%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-6 .rr-mp-avatar-art{background-position:25% 100%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-7 .rr-mp-avatar-art{background-position:50% 100%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-8 .rr-mp-avatar-art{background-position:75% 100%!important}
+#rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-9 .rr-mp-avatar-art{background-position:100% 100%!important}
