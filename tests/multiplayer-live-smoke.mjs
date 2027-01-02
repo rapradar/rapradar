@@ -61,9 +61,9 @@ try{
   r=await post(ttt,"reset-ttt",B);assert.equal(r.status,409,"Only host may restart");
   r=await post(ttt,"reset-ttt",A);assert.equal(r.status,200);assert.equal(r.data.room.board.every(x=>x===null),true);
 
-  // The twelve-second server deadline expires a Tic Tac Toe question and passes the turn.
+  // The fifteen-second server deadline expires a Tic Tac Toe question and passes the turn.
   r=await post(ttt,"set-question",A,{cell:0,question:{category:"Albumwissen",prompt:"Timeout QA",options:["A","B","C","D"],correctIndex:0}});
-  assert.equal(r.status,200);now+=12001;
+  assert.equal(r.status,200);now+=15001;
   r=await get(ttt,A);assert.equal(r.status,200);assert.equal(r.data.room.currentQuestion,null);
   assert.equal(r.data.room.turnPlayerId,B);assert.equal(r.data.room.lastMove.timeout,true);
 
@@ -86,7 +86,7 @@ try{
   assert.equal(before.data.room.roundResult,null,"All guesses stay hidden until the shared deadline");
   assert.equal(before.data.room.drafts[A].own,undefined,"Other players cannot read a private guess");
   assert.equal(before.data.room.drafts[A].hasDraft,true);
-  now+=12001;
+  now+=15001;
   r=await get(duel,A);
   assert.equal(r.status,200);
   const result=r.data.room.roundResult;
@@ -102,7 +102,7 @@ try{
   // Duplicate tracks and unverified client-provided stream counts are rejected.
   r=await post(duel,"set-round",A,{round:{trackId,artistId,title:"Duplicate",artist:"QA",streams:123,kworbUpdated:"2027/01/01"}});
   assert.equal(r.status,400);
-  console.log("Multiplayer room simulation: PASS (2–4 players, host permissions, avatars, shared 12-second deadlines, private auto-locked guesses, server-verified Kworb values, scoring, win/reset and duplicate protection).");
+  console.log("Multiplayer room simulation: PASS (2–4 players, host permissions, avatars, shared 15-second deadlines, private auto-locked guesses, server-verified Kworb values, scoring, win/reset and duplicate protection).");
 }finally{
   Date.now=realNow;
 }
