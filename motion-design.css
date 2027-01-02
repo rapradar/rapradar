@@ -1629,3 +1629,132 @@ body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{
  }
  body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+
+/* v99: real document scrolling for all game screens; never trap content in a viewport box. */
+body.rr-solo-game-open,
+body.rr-mp-open{
+ overflow-x:hidden!important;overflow-y:auto!important;
+ height:auto!important;min-height:100%!important;
+ overscroll-behavior-y:auto!important;
+}
+body.rr-solo-game-open .wrap,
+body.rr-mp-open .wrap,
+body.rr-solo-game-open #games,
+body.rr-mp-open #games{
+ height:auto!important;min-height:0!important;max-height:none!important;
+ overflow:visible!important;
+}
+body.rr-solo-game-open #higherLowerSetup:not([hidden]),
+body.rr-solo-game-open #higherLowerPlay:not([hidden]),
+body.rr-solo-game-open #tracklistSetup:not([hidden]),
+body.rr-solo-game-open #tracklistPlay:not([hidden]),
+body.rr-solo-game-open #songTournamentSetup:not([hidden]),
+body.rr-solo-game-open #songTournamentPlay:not([hidden]){
+ display:block!important;position:relative!important;inset:auto!important;
+ width:100%!important;max-width:100%!important;
+ height:auto!important;min-height:100dvh!important;max-height:none!important;
+ margin:0!important;padding:18px 16px calc(36px + env(safe-area-inset-bottom))!important;
+ overflow:visible!important;overscroll-behavior:unset!important;
+}
+body.rr-solo-game-open .game-panel-head{
+ position:static!important;top:auto!important;z-index:auto!important;
+}
+/* Multiplayer is one long page. The intro, room, artist list and game content all
+   participate in the same document flow and none owns a separate scroll viewport. */
+body.rr-mp-open #multiplayerGamePanel:not([hidden]){
+ display:block!important;position:relative!important;inset:auto!important;
+ width:100%!important;max-width:100%!important;
+ height:auto!important;min-height:100dvh!important;max-height:none!important;
+ margin:0!important;padding:14px 14px calc(36px + env(safe-area-inset-bottom))!important;
+ overflow:visible!important;overscroll-behavior:unset!important;
+ border:0!important;border-radius:0!important;
+}
+body.rr-mp-open #multiplayerGamePanel>.game-panel-head{
+ position:static!important;display:flex!important;margin:0 0 16px!important;
+}
+body.rr-mp-open #rrMpIntro:not([hidden]),
+body.rr-mp-open #rrMpRoom:not([hidden]){
+ display:flex!important;position:relative!important;
+ flex:0 0 auto!important;flex-direction:column!important;
+ width:100%!important;max-width:760px!important;
+ height:auto!important;min-height:0!important;max-height:none!important;
+ margin:0 auto!important;padding:0 2px 18px!important;
+ overflow:visible!important;overscroll-behavior:unset!important;
+}
+body.rr-mp-open #rrMpIntro{gap:12px!important}
+body.rr-mp-open #rrMpIntro>.rr-mp-label[for="rrMpName"]{order:0!important}
+body.rr-mp-open #rrMpIntro>#rrMpName{order:1!important}
+body.rr-mp-open #rrMpIntro>.rr-mp-avatar-section{
+ order:2!important;display:flex!important;flex-direction:column!important;
+ align-items:center!important;justify-content:flex-start!important;
+ width:100%!important;height:auto!important;min-height:0!important;
+ overflow:visible!important;
+}
+body.rr-mp-open #rrMpIntro .rr-mp-avatar-picker{
+ display:grid!important;position:static!important;flex:0 0 auto!important;
+ grid-template-columns:repeat(4,64px)!important;grid-template-rows:64px!important;
+ grid-auto-rows:64px!important;justify-content:center!important;justify-items:center!important;
+ align-items:center!important;align-content:start!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ margin:0 auto!important;padding:2px 0!important;gap:12px!important;overflow:visible!important;
+}
+body.rr-mp-open #rrMpIntro .rr-mp-avatar-option{
+ display:grid!important;place-items:center!important;box-sizing:border-box!important;
+ width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important;
+ max-width:64px!important;max-height:64px!important;margin:0!important;padding:0!important;
+}
+body.rr-mp-open #rrMpIntro .rr-mp-avatar-art{
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ place-self:center!important;box-sizing:border-box!important;
+ width:100%!important;height:100%!important;margin:0!important;padding:0!important;
+ text-align:center!important;line-height:1!important;transform:none!important;
+}
+body.rr-mp-open #rrMpIntro>.rr-mp-lobby-actions{
+ order:3!important;display:grid!important;position:static!important;
+ flex:0 0 auto!important;width:100%!important;height:auto!important;
+ margin:4px 0 0!important;overflow:visible!important;
+}
+body.rr-mp-open #rrMpIntro>.game-status{order:4!important;position:static!important}
+body.rr-mp-open #rrMpRoom{gap:12px!important}
+body.rr-mp-open #rrMpRoom>.rr-mp-room-top{order:0!important;flex:0 0 auto!important}
+body.rr-mp-open #rrMpRoom>.rr-mp-players{order:1!important;flex:0 0 auto!important}
+body.rr-mp-open #rrMpRoom>.rr-mp-player-count{order:2!important;flex:0 0 auto!important}
+body.rr-mp-open #rrMpRoom>#rrMpArtistSetup{
+ order:3!important;display:flex!important;position:static!important;
+ flex:0 0 auto!important;flex-direction:column!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ margin:0!important;padding:12px 0!important;overflow:visible!important;
+}
+body.rr-mp-open #rrMpRoom #rrMpArtistSetup>.rr-mp-artist-head,
+body.rr-mp-open #rrMpRoom #rrMpArtistSetup>p,
+body.rr-mp-open #rrMpRoom #rrMpArtistSetup>.rr-mp-artist-note{
+ flex:0 0 auto!important;position:static!important;
+}
+body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{
+ display:grid!important;position:static!important;flex:0 0 auto!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ margin:0!important;padding:4px 0 12px!important;overflow:visible!important;
+ align-content:start!important;overscroll-behavior:unset!important;
+ touch-action:pan-y!important;
+}
+body.rr-mp-open #rrMpRoom>.rr-mp-room-status,
+body.rr-mp-open #rrMpRoom>#rrMpGameArea,
+body.rr-mp-open #rrMpRoom>.rr-mp-abort,
+body.rr-mp-open #rrMpRoom>.rr-mp-leave{
+ position:static!important;flex:0 0 auto!important;
+ width:100%!important;height:auto!important;max-height:none!important;
+ overflow:visible!important;
+}
+@media(max-width:430px){
+ body.rr-mp-open #rrMpIntro .rr-mp-avatar-picker{
+  grid-template-columns:repeat(4,58px)!important;grid-template-rows:58px!important;
+  grid-auto-rows:58px!important;gap:8px!important
+ }
+ body.rr-mp-open #rrMpIntro .rr-mp-avatar-option{
+  width:58px!important;height:58px!important;min-width:58px!important;min-height:58px!important;
+  max-width:58px!important;max-height:58px!important
+ }
+ body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
