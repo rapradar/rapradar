@@ -588,7 +588,7 @@ require('rap-radar-shell-v108' in sw, "final multiplayer layout fix must invalid
 # Multiplayer photo avatars: ten unique image positions in a five-by-two picker.
 require(html.count('class="rr-mp-avatar-option avatar-art-') == 10,
         "avatar picker must contain exactly ten photo options")
-require('function rrMpAvatarIndex(index)' in html and 'Math.min(9,Number(index)||0)' in html.replaceAll(" ",""),
+require('function rrMpAvatarIndex(index)' in html and 'Math.min(9,Number(index)||0)' in html.replace(" ",""),
         "player avatar IDs must be clamped to the ten available photos")
 for i in range(10):
     require(f'avatar-art-{i}' in motion and f'data-avatar="{i}"' in html,
