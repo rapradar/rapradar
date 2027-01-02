@@ -7775,8 +7775,230 @@
           "spotify_url": "https://open.spotify.com/artist/6WOkXoxrbPnZXLHVcNqJCT"
         },
         "checked_tracks": 5,
-        "found_tracks": 2,
+        "found_tracks": 30,
         "albums": [
+          {
+            "id": "1um7QvBqDWunTyV8moXcio",
+            "name": "SSJ2",
+            "release_date": "2026-09-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b27333b6781d47970f7397e3030b",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/1um7QvBqDWunTyV8moXcio",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5MS6JWUDW66ZaDy4mxfaoN",
+                "name": "Kalash",
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "release_date": "2026-09-30",
+                "spotify_url": "https://open.spotify.com/track/5MS6JWUDW66ZaDy4mxfaoN"
+              }
+            ]
+          },
+          {
+            "id": "4kfQeTQrxjlqjBcMIKmBQ5",
+            "name": "GOLDJUNGE",
+            "release_date": "2026-09-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d7fa85ae2b904951d50519f2",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4kfQeTQrxjlqjBcMIKmBQ5",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4AZ7c23KdqpJI5R0cX5NeZ",
+                "name": "Project X",
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "2gRcuby898lRpJlaFVNTos",
+                    "name": "KIARABABA"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  }
+                ],
+                "release_date": "2026-09-18",
+                "spotify_url": "https://open.spotify.com/track/4AZ7c23KdqpJI5R0cX5NeZ"
+              }
+            ]
+          },
+          {
+            "id": "0EbJH9NR1GekR0trQHOpmq",
+            "name": "Ypsilon",
+            "release_date": "2026-09-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a9abd92b847d6bc63637d44",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/0EbJH9NR1GekR0trQHOpmq",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1YPCRJSZPc1uuYxllhGvxc",
+                "name": "Suicide Squad",
+                "artists": [
+                  {
+                    "id": "40WWqXzcwuV71MIXADs7Tp",
+                    "name": "Yeko"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "6UJX7tcmt1HUKgOayJmXb5",
+                    "name": "Azo"
+                  }
+                ],
+                "release_date": "2026-09-04",
+                "spotify_url": "https://open.spotify.com/track/1YPCRJSZPc1uuYxllhGvxc"
+              }
+            ]
+          },
+          {
+            "id": "4LQ5ixaCrXeoA6MpGpGIv0",
+            "name": "Augen Husky 3",
+            "release_date": "2026-08-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a1c696b95d29cf7b348eb689",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/4LQ5ixaCrXeoA6MpGpGIv0",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5l6W9aH5M8jwdVksfZWokI",
+                "name": "Calma",
+                "artists": [
+                  {
+                    "id": "2Z9KL8Zmqx5Sg3cd7Fldhl",
+                    "name": "Olexesh"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-08-27",
+                "spotify_url": "https://open.spotify.com/track/5l6W9aH5M8jwdVksfZWokI"
+              }
+            ]
+          },
+          {
+            "id": "1TV5HYgjVX2y1BVmvvWq9c",
+            "name": "Malaria",
+            "release_date": "2026-08-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e43100dc978753c04b430e9e",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/1TV5HYgjVX2y1BVmvvWq9c",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1ZvrFg1e8fbExYQipNNk56",
+                "name": "911 Spyder",
+                "artists": [
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-08-21",
+                "spotify_url": "https://open.spotify.com/track/1ZvrFg1e8fbExYQipNNk56"
+              }
+            ]
+          },
+          {
+            "id": "6Oa97IbgNLgDwp5nbfHTYt",
+            "name": "Chaba",
+            "release_date": "2026-08-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735078c883c70a1e4e7174bece",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/6Oa97IbgNLgDwp5nbfHTYt",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2WujQqgujqgLQLdY4ByaNu",
+                "name": "Project X",
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "2gRcuby898lRpJlaFVNTos",
+                    "name": "KIARABABA"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "1m1Z3TrGetTWWB8CiQN4S8",
+                    "name": "Ego"
+                  }
+                ],
+                "release_date": "2026-08-14",
+                "spotify_url": "https://open.spotify.com/track/2WujQqgujqgLQLdY4ByaNu"
+              }
+            ]
+          },
           {
             "id": "71cKh8V6yIIdt1LPA5uoZ7",
             "name": "Project X",
@@ -7785,6 +8007,8 @@
             "album_type": "single",
             "total_tracks": 1,
             "spotify_url": "https://open.spotify.com/album/71cKh8V6yIIdt1LPA5uoZ7",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "4d4hrC5lURaTgBiQJBQYAC",
@@ -7821,6 +8045,353 @@
             ]
           },
           {
+            "id": "6jxFsReLZbhFC0bsoeRYgZ",
+            "name": "WHY ALWAYS ME",
+            "release_date": "2026-07-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c9ae629d3613417e04e4b752",
+            "album_type": "album",
+            "total_tracks": 17,
+            "spotify_url": "https://open.spotify.com/album/6jxFsReLZbhFC0bsoeRYgZ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0oxsUxW7Jy05TGfWXxRMiO",
+                "name": "So geworden",
+                "artists": [
+                  {
+                    "id": "5QZJttrSLq4WJL9Vb1MgFq",
+                    "name": "O.G."
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-07-24",
+                "spotify_url": "https://open.spotify.com/track/0oxsUxW7Jy05TGfWXxRMiO"
+              }
+            ]
+          },
+          {
+            "id": "44Ss11dJV6PtiXfq8fNXzV",
+            "name": "Oriental",
+            "release_date": "2026-06-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733dc8712bd04960a7552f4de2",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/44Ss11dJV6PtiXfq8fNXzV",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7wioQl9OUsdFJwpq5wZDdH",
+                "name": "911 Spyder",
+                "artists": [
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-06-19",
+                "spotify_url": "https://open.spotify.com/track/7wioQl9OUsdFJwpq5wZDdH"
+              }
+            ]
+          },
+          {
+            "id": "724IuOwVQB5mIec86bb1cJ",
+            "name": "VS Codex",
+            "release_date": "2026-05-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b27305bc912757215fa231d1783f",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/724IuOwVQB5mIec86bb1cJ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2VAbdAujxahI5IAC2MJs24",
+                "name": "911 Spyder",
+                "artists": [
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-05-29",
+                "spotify_url": "https://open.spotify.com/track/2VAbdAujxahI5IAC2MJs24"
+              }
+            ]
+          },
+          {
+            "id": "6jPhgGg4tZiuopFF6hFPMz",
+            "name": "Hotline Bling",
+            "release_date": "2026-05-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b27312d3a6e0a9ec80903dab72ea",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/6jPhgGg4tZiuopFF6hFPMz",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "71ns97F9kXMMYYyCFYtyJ8",
+                "name": "911 Spyder",
+                "artists": [
+                  {
+                    "id": "74ENgHSkG8XtMbCALnwQU5",
+                    "name": "VS Mosquito"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-05-15",
+                "spotify_url": "https://open.spotify.com/track/71ns97F9kXMMYYyCFYtyJ8"
+              }
+            ]
+          },
+          {
+            "id": "0xWcT4LMS16Dk4hiZJSbXV",
+            "name": "GLOBALPLAYER",
+            "release_date": "2026-04-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273db14674abae1d59903889686",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/0xWcT4LMS16Dk4hiZJSbXV",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6HFBajz4GbUiEr6s2fEPQA",
+                "name": "YANI",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/6HFBajz4GbUiEr6s2fEPQA"
+              }
+            ]
+          },
+          {
+            "id": "4PBr17mAKAhym3QcKiipjc",
+            "name": "Kontrast",
+            "release_date": "2026-04-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fa19de33c0c28bafd06e54ba",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/4PBr17mAKAhym3QcKiipjc",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7oXuiLba1vWzHm3gAReBun",
+                "name": "Farbenblind",
+                "artists": [
+                  {
+                    "id": "6doXiwnEk5F9MToIeEy2uS",
+                    "name": "Vokuz"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "release_date": "2026-04-09",
+                "spotify_url": "https://open.spotify.com/track/7oXuiLba1vWzHm3gAReBun"
+              }
+            ]
+          },
+          {
+            "id": "2ZbAfcYrz1BbUngHn3tYPC",
+            "name": "Kalter Rauch",
+            "release_date": "2026-02-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733efd498a618aa4c2388e29e7",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/2ZbAfcYrz1BbUngHn3tYPC",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2aqBILxq7ZI5nkyBlk7wc1",
+                "name": "Farbenblind",
+                "artists": [
+                  {
+                    "id": "6doXiwnEk5F9MToIeEy2uS",
+                    "name": "Vokuz"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  }
+                ],
+                "release_date": "2026-02-12",
+                "spotify_url": "https://open.spotify.com/track/2aqBILxq7ZI5nkyBlk7wc1"
+              }
+            ]
+          },
+          {
+            "id": "77lC6e7OHx3EjIIT7ZGPma",
+            "name": "GOTTES PLAN",
+            "release_date": "2026-01-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b27303e3c5b37148a765cd2db3f8",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/77lC6e7OHx3EjIIT7ZGPma",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6v7vHOpIIzG31UWdLEWgpm",
+                "name": "YANI",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2026-01-23",
+                "spotify_url": "https://open.spotify.com/track/6v7vHOpIIzG31UWdLEWgpm"
+              }
+            ]
+          },
+          {
+            "id": "21M5e9ecP8SYF0AgdHVK3m",
+            "name": "30unter30",
+            "release_date": "2025-12-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e5bf2306c0b9f76e7c256998",
+            "album_type": "album",
+            "total_tracks": 30,
+            "spotify_url": "https://open.spotify.com/album/21M5e9ecP8SYF0AgdHVK3m",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "70mNWFxhN54TW80iLfVzSx",
+                "name": "Knistern",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "5QZJttrSLq4WJL9Vb1MgFq",
+                    "name": "O.G."
+                  }
+                ],
+                "release_date": "2025-12-25",
+                "spotify_url": "https://open.spotify.com/track/70mNWFxhN54TW80iLfVzSx"
+              },
+              {
+                "id": "4e8NENE4GNkZeFkcGezoZZ",
+                "name": "Zeit zu ficken",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-12-25",
+                "spotify_url": "https://open.spotify.com/track/4e8NENE4GNkZeFkcGezoZZ"
+              }
+            ]
+          },
+          {
+            "id": "0VD2v3aYOU0HdhvViSkduc",
+            "name": "DUNYA",
+            "release_date": "2025-12-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273683fb0749d49ec967ad6d855",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/0VD2v3aYOU0HdhvViSkduc",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0hUNWUtqoMISLiZJrGd3vp",
+                "name": "YANI",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-12-19",
+                "spotify_url": "https://open.spotify.com/track/0hUNWUtqoMISLiZJrGd3vp"
+              }
+            ]
+          },
+          {
+            "id": "6VHDY4zu1XZ9THRfdEKVES",
+            "name": "I Hit You",
+            "release_date": "2025-09-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734125cd43525a1b4aae3f8080",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/6VHDY4zu1XZ9THRfdEKVES",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3k1YsZaPE8B4lxEfRvpEfz",
+                "name": "La Vida Loca",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-09-25",
+                "spotify_url": "https://open.spotify.com/track/3k1YsZaPE8B4lxEfRvpEfz"
+              }
+            ]
+          },
+          {
             "id": "64i90MATD7eZu6yTlkVOHS",
             "name": "SSJ",
             "release_date": "2025-07-30",
@@ -7828,6 +8399,8 @@
             "album_type": "album",
             "total_tracks": 20,
             "spotify_url": "https://open.spotify.com/album/64i90MATD7eZu6yTlkVOHS",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "0i4eZ6GsFKQcOJLCVypgYU",
@@ -7846,20 +8419,341 @@
                 "spotify_url": "https://open.spotify.com/track/0i4eZ6GsFKQcOJLCVypgYU"
               }
             ]
+          },
+          {
+            "id": "5AJ9eYWrmaGXZ11jhAfWk5",
+            "name": "Aymen",
+            "release_date": "2025-07-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732ca9524fd16cfa4553e540af",
+            "album_type": "album",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/5AJ9eYWrmaGXZ11jhAfWk5",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6FeeCcKg2Pr5zoGttrWhhQ",
+                "name": "7 Mann System",
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-07-25",
+                "spotify_url": "https://open.spotify.com/track/6FeeCcKg2Pr5zoGttrWhhQ"
+              }
+            ]
+          },
+          {
+            "id": "7hspIFuqKv3lSODsHn7f59",
+            "name": "Labyrinth EP",
+            "release_date": "2025-05-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734080d9543eec3a41f7961b37",
+            "album_type": "single",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/7hspIFuqKv3lSODsHn7f59",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2s3plB0Aj4JER4qUYNvGkg",
+                "name": "GTA",
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-05-02",
+                "spotify_url": "https://open.spotify.com/track/2s3plB0Aj4JER4qUYNvGkg"
+              }
+            ]
+          },
+          {
+            "id": "4eqYTofACi3K975kUdjetL",
+            "name": "Tamally Maak",
+            "release_date": "2025-04-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737960877d541860f7fed1b29f",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/4eqYTofACi3K975kUdjetL",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4YPetCjaqdUgLr45Utb7xL",
+                "name": "GTA",
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-04-18",
+                "spotify_url": "https://open.spotify.com/track/4YPetCjaqdUgLr45Utb7xL"
+              }
+            ]
+          },
+          {
+            "id": "0JJkDnJUk7KIZExS9WJZtu",
+            "name": "Criminale",
+            "release_date": "2025-02-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739fd9736ee2ece7cb2d20a448",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/0JJkDnJUk7KIZExS9WJZtu",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2gscD6g8CacRSuFRGSbaOH",
+                "name": "TirTak",
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-02-21",
+                "spotify_url": "https://open.spotify.com/track/2gscD6g8CacRSuFRGSbaOH"
+              }
+            ]
+          },
+          {
+            "id": "6KK5Mb9F2FKKobYwSOOBoM",
+            "name": "Carrera",
+            "release_date": "2025-02-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731c58c44af9c723150533fb6e",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/6KK5Mb9F2FKKobYwSOOBoM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2NmKPbvp0aVt2dHVR9CvmX",
+                "name": "GTA",
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-02-14",
+                "spotify_url": "https://open.spotify.com/track/2NmKPbvp0aVt2dHVR9CvmX"
+              }
+            ]
+          },
+          {
+            "id": "7KWdJbywMgQKrRiMq4YCAm",
+            "name": "Jasmin",
+            "release_date": "2025-01-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b273115d127cdcc0cc3709a10b67",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/7KWdJbywMgQKrRiMq4YCAm",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4NpF7bcEHMxWZEWWYqpp6n",
+                "name": "TirTak",
+                "artists": [
+                  {
+                    "id": "28TqrmNSPiKo5w3WVb3A3N",
+                    "name": "Aymen"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-01-31",
+                "spotify_url": "https://open.spotify.com/track/4NpF7bcEHMxWZEWWYqpp6n"
+              }
+            ]
+          },
+          {
+            "id": "3rNcid3dW2vTsekiyNKq5t",
+            "name": "Keine Farben",
+            "release_date": "2025-01-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736191837abe38c8a0030540fc",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/3rNcid3dW2vTsekiyNKq5t",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1m8tU2W3i7rrMUtmshtDL0",
+                "name": "Labyrinth",
+                "artists": [
+                  {
+                    "id": "6doXiwnEk5F9MToIeEy2uS",
+                    "name": "Vokuz"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-01-16",
+                "spotify_url": "https://open.spotify.com/track/1m8tU2W3i7rrMUtmshtDL0"
+              }
+            ]
+          },
+          {
+            "id": "1dXzH0KrfmqJFA1CluMXtl",
+            "name": "1TP",
+            "release_date": "2025-01-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273dfc0e1324a48a2c097c22ed6",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/1dXzH0KrfmqJFA1CluMXtl",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0IYLH4s3rHtA38zI3VeEjn",
+                "name": "GTA",
+                "artists": [
+                  {
+                    "id": "0i9OWm62ob5N5f6NTqhSts",
+                    "name": "Jiyo"
+                  },
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  }
+                ],
+                "release_date": "2025-01-10",
+                "spotify_url": "https://open.spotify.com/track/0IYLH4s3rHtA38zI3VeEjn"
+              }
+            ]
+          },
+          {
+            "id": "65hxxHs6vhOoQnzQe2eefr",
+            "name": "Amo aller Amos",
+            "release_date": "2024-11-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d4b3a520502e4ec160e6c422",
+            "album_type": "album",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/65hxxHs6vhOoQnzQe2eefr",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4kVLSww7cVF4AYjRhsFqz6",
+                "name": "Veronika",
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "release_date": "2024-11-06",
+                "spotify_url": "https://open.spotify.com/track/4kVLSww7cVF4AYjRhsFqz6"
+              }
+            ]
+          },
+          {
+            "id": "1pU8sBz1Mzv8rpKcVWp6vS",
+            "name": "Blue Lights",
+            "release_date": "2024-10-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c98926b5e93b2d9d3525b75e",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/1pU8sBz1Mzv8rpKcVWp6vS",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "07k2qPqJrKcqcxB1WAmCV6",
+                "name": "Veronika",
+                "artists": [
+                  {
+                    "id": "3F2BUPEkX9IDaRYAeJN0Gh",
+                    "name": "Amo"
+                  },
+                  {
+                    "id": "6WOkXoxrbPnZXLHVcNqJCT",
+                    "name": "Ché Salah"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "release_date": "2024-10-23",
+                "spotify_url": "https://open.spotify.com/track/07k2qPqJrKcqcxB1WAmCV6"
+              }
+            ]
           }
         ],
         "collaboration_albums": [],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148623909,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 29,
+        "appears_on_pages": 3,
+        "appears_on_complete": true,
+        "tracklists_checked": 29,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "partial",
+      "status": "retrieved",
       "artist": {
         "id": "6WOkXoxrbPnZXLHVcNqJCT",
         "name": "Ché Salah",
@@ -7873,9 +8767,9 @@
       "catalogPages": 4,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "partial",
+      "featuresStatus": "complete",
       "primaryRetrievedAt": "2026-12-25T14:52:18.031Z",
-      "retrievedAt": "2026-12-25T16:10:04.569Z"
+      "retrievedAt": "2027-01-02T19:25:00.790Z"
     },
     {
       "name": "Dorian",
@@ -184641,7 +185535,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:24:50.364Z",
+  "updatedAt": "2027-01-02T19:25:00.790Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
