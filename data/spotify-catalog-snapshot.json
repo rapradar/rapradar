@@ -52461,7 +52461,2314 @@
           "source": "Spotify Artist-Release-Index"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "2NJWI8byqTSqDaJRnqJY2z",
+          "name": "KALIM",
+          "spotify_url": "https://open.spotify.com/artist/2NJWI8byqTSqDaJRnqJY2z"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 79,
+        "albums": [
+          {
+            "id": "0p8ffjfUhti3FSuXSMKmyb",
+            "name": "Blüte 2",
+            "release_date": "2026-12-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea831b16012125fa864ee2eb",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7n3nYxakm32m9pYPIhPTLm",
+                "name": "Good Luv",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2026-12-03",
+                "spotify_url": "https://open.spotify.com/track/7n3nYxakm32m9pYPIhPTLm"
+              }
+            ]
+          },
+          {
+            "id": "62cOQGK43njV8YdsjzUrKt",
+            "name": "H*****",
+            "release_date": "2026-09-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733328c008f50310931165e473",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/62cOQGK43njV8YdsjzUrKt",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "19SeX2OVXyHqTh5IjEVaN3",
+                "name": "Strapped",
+                "artists": [
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2026-09-25",
+                "spotify_url": "https://open.spotify.com/track/19SeX2OVXyHqTh5IjEVaN3"
+              }
+            ]
+          },
+          {
+            "id": "2QGx7yp5xyNfShXOyOsKmM",
+            "name": "Deutschrap Chill Vibes",
+            "release_date": "2026-08-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b27307bade8f0ccb968e00e32103",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/2QGx7yp5xyNfShXOyOsKmM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0oElkq2YxvUyacmFE6pYTW",
+                "name": "SAGROTAN",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/0oElkq2YxvUyacmFE6pYTW"
+              }
+            ]
+          },
+          {
+            "id": "7wJ6TagwnmyRHQtnxWXv4E",
+            "name": "HÄMND OCH KÄRLEK",
+            "release_date": "2026-07-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273060fedd517a727bbfa7f6e71",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/7wJ6TagwnmyRHQtnxWXv4E",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4AiUaGnookCI15skbXFIen",
+                "name": "SHOOT 2 KILL",
+                "artists": [
+                  {
+                    "id": "6Xln2zf2OkGDhFKUQcw1yB",
+                    "name": "JB"
+                  },
+                  {
+                    "id": "6rYEqmajzlhGVaayOJ2bpJ",
+                    "name": "Yasin"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2026-07-24",
+                "spotify_url": "https://open.spotify.com/track/4AiUaGnookCI15skbXFIen"
+              }
+            ]
+          },
+          {
+            "id": "1sd8azEQIna4e16Msf9vPP",
+            "name": "Baltic Café EP",
+            "release_date": "2026-07-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273cd3884106c5cb9a04de9cb5f",
+            "album_type": "single",
+            "total_tracks": 9,
+            "spotify_url": "https://open.spotify.com/album/1sd8azEQIna4e16Msf9vPP",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3MrmybwWb9iecXWhoBQE4N",
+                "name": "FIAI",
+                "artists": [
+                  {
+                    "id": "3rZxAl7fnH4NDynhJm3MUm",
+                    "name": "Kolja Goldstein"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2026-07-16",
+                "spotify_url": "https://open.spotify.com/track/3MrmybwWb9iecXWhoBQE4N"
+              }
+            ]
+          },
+          {
+            "id": "4TsJ2n04bOqeu56rbJkSt1",
+            "name": "Baller & Fußball Rap - WM 2026",
+            "release_date": "2026-05-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273707dbf9f1cd64376f01dcbf2",
+            "album_type": "compilation",
+            "total_tracks": 56,
+            "spotify_url": "https://open.spotify.com/album/4TsJ2n04bOqeu56rbJkSt1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6rblhk25u10s0gHkxPL3gR",
+                "name": "OZEAN",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/6rblhk25u10s0gHkxPL3gR"
+              },
+              {
+                "id": "1cMgxIZZvzKw1bWvohdZmi",
+                "name": "SAGROTAN",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/1cMgxIZZvzKw1bWvohdZmi"
+              }
+            ]
+          },
+          {
+            "id": "5ydGRSMGpAhr1II4mzkXRX",
+            "name": "Motorrad Saison",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b27354e4dddd73993105d40f31de",
+            "album_type": "compilation",
+            "total_tracks": 80,
+            "spotify_url": "https://open.spotify.com/album/5ydGRSMGpAhr1II4mzkXRX",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "55C2zElbGrLZDsc1R9yma9",
+                "name": "SAVAGE",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4GJrFqexwHiTMZWjaPEkTy",
+                    "name": "LAYLA"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/55C2zElbGrLZDsc1R9yma9"
+              }
+            ]
+          },
+          {
+            "id": "68EE5eqghemwwKXfemXaAB",
+            "name": "Risiken & Nebenwirkungen",
+            "release_date": "2026-01-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b27359a2c68a4b2fefd398cbcfa3",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/68EE5eqghemwwKXfemXaAB",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7FFRppdOLT4KMCGm45Pzz7",
+                "name": "Poker Face",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "release_date": "2026-01-30",
+                "spotify_url": "https://open.spotify.com/track/7FFRppdOLT4KMCGm45Pzz7"
+              }
+            ]
+          },
+          {
+            "id": "7mZBSZP0SsGUwMtyRRZUQy",
+            "name": "KILL BILLS",
+            "release_date": "2026-01-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fec6b8f46f1a9d74332fc09b",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/7mZBSZP0SsGUwMtyRRZUQy",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "69dC0E4sJ44dKNFvSW90sq",
+                "name": "DANGEROUS",
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2026-01-30",
+                "spotify_url": "https://open.spotify.com/track/69dC0E4sJ44dKNFvSW90sq"
+              }
+            ]
+          },
+          {
+            "id": "2EKMe6Z5ePku0C7nF0abax",
+            "name": "THREESHOTS",
+            "release_date": "2025-12-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738b04c3ecd71d948ae3f4c9b7",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/2EKMe6Z5ePku0C7nF0abax",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1ocBQw4BqNPRofrWUSsEeP",
+                "name": "Dumm",
+                "artists": [
+                  {
+                    "id": "2rvWk3JxE7hO34AvHdz4BE",
+                    "name": "THREESHOTS"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-12-04",
+                "spotify_url": "https://open.spotify.com/track/1ocBQw4BqNPRofrWUSsEeP"
+              },
+              {
+                "id": "4nMoWyWtwgf9d9f1YngydY",
+                "name": "Endboss",
+                "artists": [
+                  {
+                    "id": "2rvWk3JxE7hO34AvHdz4BE",
+                    "name": "THREESHOTS"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "3Vnl7pKDxagUgRJ3NMtEcE",
+                    "name": "Soufian"
+                  }
+                ],
+                "release_date": "2025-12-04",
+                "spotify_url": "https://open.spotify.com/track/4nMoWyWtwgf9d9f1YngydY"
+              },
+              {
+                "id": "5FIoNSwV9RKNxEmN6UgtrE",
+                "name": "Suicide",
+                "artists": [
+                  {
+                    "id": "2rvWk3JxE7hO34AvHdz4BE",
+                    "name": "THREESHOTS"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  }
+                ],
+                "release_date": "2025-12-04",
+                "spotify_url": "https://open.spotify.com/track/5FIoNSwV9RKNxEmN6UgtrE"
+              }
+            ]
+          },
+          {
+            "id": "2cggSEmFKg90j03SUCx4KT",
+            "name": "Deutschrap Vibes by STOKED",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a811efe32918bb7e1f1f961",
+            "album_type": "compilation",
+            "total_tracks": 54,
+            "spotify_url": "https://open.spotify.com/album/2cggSEmFKg90j03SUCx4KT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5cozMKLNsxrVDOdulsdK5y",
+                "name": "Airbnb",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/5cozMKLNsxrVDOdulsdK5y"
+              }
+            ]
+          },
+          {
+            "id": "07OZ9tGzoY8uCPx31cPI1l",
+            "name": "Lost Files 3",
+            "release_date": "2025-10-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738e6fb7e2bde51f91270e9c19",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/07OZ9tGzoY8uCPx31cPI1l",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1gdUlrFtja3WTPC6fQxmer",
+                "name": "Nachtaktiv Freestyle",
+                "artists": [
+                  {
+                    "id": "3r82jUxl7ThSdOhB90Qn6u",
+                    "name": "1019"
+                  },
+                  {
+                    "id": "4LwRgSkj7AJJTKLnEaHjMv",
+                    "name": "Lucio101"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "2NKelK5LrcVeYoDdEBVhmm",
+                    "name": "Karamel19"
+                  },
+                  {
+                    "id": "3OSeYeKlvOhNfcLVQNadmB",
+                    "name": "Omar101"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-10-31",
+                "spotify_url": "https://open.spotify.com/track/1gdUlrFtja3WTPC6fQxmer"
+              }
+            ]
+          },
+          {
+            "id": "1BkQ4K6xyfPt4kSfNJ6wpJ",
+            "name": "BABO – DIE HAFTBEFEHL STORY (Official Soundtrack)",
+            "release_date": "2025-10-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b27387d053e540dca386cd90b07b",
+            "album_type": "album",
+            "total_tracks": 30,
+            "spotify_url": "https://open.spotify.com/album/1BkQ4K6xyfPt4kSfNJ6wpJ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "56dhBm6KqAtFo26r3JdyEC",
+                "name": "OZEAN",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  }
+                ],
+                "release_date": "2025-10-28",
+                "spotify_url": "https://open.spotify.com/track/56dhBm6KqAtFo26r3JdyEC"
+              }
+            ]
+          },
+          {
+            "id": "4J5oxlt9WpejlPQRCUMNP8",
+            "name": "Akh & Krach",
+            "release_date": "2025-10-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b16598eabd8e16a2ce935464",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4J5oxlt9WpejlPQRCUMNP8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6YTmQdxApcLnFRDea1xn9t",
+                "name": "100 Schuss",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "release_date": "2025-10-10",
+                "spotify_url": "https://open.spotify.com/track/6YTmQdxApcLnFRDea1xn9t"
+              }
+            ]
+          },
+          {
+            "id": "6qSbf50rBqpkUaSxm2wI0S",
+            "name": "GHW",
+            "release_date": "2025-09-26",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731d8ece21d069c1e545fc4201",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/6qSbf50rBqpkUaSxm2wI0S",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6CxUTgUXSNkJM0c3JCIbY5",
+                "name": "100 Schuss",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "release_date": "2025-09-26",
+                "spotify_url": "https://open.spotify.com/track/6CxUTgUXSNkJM0c3JCIbY5"
+              }
+            ]
+          },
+          {
+            "id": "6VHDY4zu1XZ9THRfdEKVES",
+            "name": "I Hit You",
+            "release_date": "2025-09-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734125cd43525a1b4aae3f8080",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/6VHDY4zu1XZ9THRfdEKVES",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4anZvqxEDxXdJ9YKYOV9IN",
+                "name": "Von vorn",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-09-25",
+                "spotify_url": "https://open.spotify.com/track/4anZvqxEDxXdJ9YKYOV9IN"
+              }
+            ]
+          },
+          {
+            "id": "5Kzaw2TkU513xCtQKeAdkk",
+            "name": "DM",
+            "release_date": "2025-09-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735fb19fa9d979e8d71210a0b1",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/5Kzaw2TkU513xCtQKeAdkk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4pJxc6MlsCxIF72wf7Cr0R",
+                "name": "100 Schuss",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  }
+                ],
+                "release_date": "2025-09-12",
+                "spotify_url": "https://open.spotify.com/track/4pJxc6MlsCxIF72wf7Cr0R"
+              }
+            ]
+          },
+          {
+            "id": "4qgCdsO3IplVDjgVYjAhHx",
+            "name": "<3 MY PEOPLE",
+            "release_date": "2025-07-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273305146cff8e76e84d2c10700",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4qgCdsO3IplVDjgVYjAhHx",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1Sz5839eyaj4hrJfnQBfxf",
+                "name": "Skims Hoes",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-07-17",
+                "spotify_url": "https://open.spotify.com/track/1Sz5839eyaj4hrJfnQBfxf"
+              }
+            ]
+          },
+          {
+            "id": "5ujGhwBkmGYlnpOMvuqiP4",
+            "name": "SPIELER & HÄNDLER VOL. 3",
+            "release_date": "2025-05-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a9a9f8b290d76e847004b3b4",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/5ujGhwBkmGYlnpOMvuqiP4",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0YNKrTnj6PZKMLWZDEa8CC",
+                "name": "BIN VON",
+                "artists": [
+                  {
+                    "id": "70rIdgZhMnSVoN1lggY75g",
+                    "name": "Al Majeed"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  }
+                ],
+                "release_date": "2025-05-15",
+                "spotify_url": "https://open.spotify.com/track/0YNKrTnj6PZKMLWZDEa8CC"
+              }
+            ]
+          },
+          {
+            "id": "2GdBzu9LA7dWeBGV4o1eqI",
+            "name": "Radio Hot Rotation - 2025",
+            "release_date": "2025-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ce0b72218d9a3da3ca8f1ba9",
+            "album_type": "compilation",
+            "total_tracks": 43,
+            "spotify_url": "https://open.spotify.com/album/2GdBzu9LA7dWeBGV4o1eqI",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1bCYzS6lkV3aKmJ8P2qqeD",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-03-06",
+                "spotify_url": "https://open.spotify.com/track/1bCYzS6lkV3aKmJ8P2qqeD"
+              }
+            ]
+          },
+          {
+            "id": "1fP9Z4E6MoSumYZaRJjAft",
+            "name": "Rap - Deutsch & Englisch",
+            "release_date": "2025-02-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e84d828929fb3a1c47aaa6e5",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/1fP9Z4E6MoSumYZaRJjAft",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4VTzePTk3YGz8QzueEUV6Z",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-02-28",
+                "spotify_url": "https://open.spotify.com/track/4VTzePTk3YGz8QzueEUV6Z"
+              }
+            ]
+          },
+          {
+            "id": "5QtqiA95jfoh11isO2wsUI",
+            "name": "MUSIC MUSIC MUSIC MUSIC - 2025",
+            "release_date": "2025-02-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738e0d38a51b0e5714951c66f4",
+            "album_type": "compilation",
+            "total_tracks": 42,
+            "spotify_url": "https://open.spotify.com/album/5QtqiA95jfoh11isO2wsUI",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "45rhR45lT34VqNZBY35DiF",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-02-25",
+                "spotify_url": "https://open.spotify.com/track/45rhR45lT34VqNZBY35DiF"
+              }
+            ]
+          },
+          {
+            "id": "2E9DMow8T61FcQAJk9CfLM",
+            "name": "Bedroom Pop Hits",
+            "release_date": "2025-02-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273712ca808a676d587b7aaf1c7",
+            "album_type": "compilation",
+            "total_tracks": 36,
+            "spotify_url": "https://open.spotify.com/album/2E9DMow8T61FcQAJk9CfLM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3n3k50IQDHDnRWvBroJf1v",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-02-21",
+                "spotify_url": "https://open.spotify.com/track/3n3k50IQDHDnRWvBroJf1v"
+              }
+            ]
+          },
+          {
+            "id": "1fw4ytyrm3s1yWc01O98zE",
+            "name": "Pumpen auf Rap 2025 by STOKED",
+            "release_date": "2025-01-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1321471bb7b8e5d320eafe1",
+            "album_type": "compilation",
+            "total_tracks": 49,
+            "spotify_url": "https://open.spotify.com/album/1fw4ytyrm3s1yWc01O98zE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0SvuPkHWPAlC1GQCuN5V41",
+                "name": "dass du weißt",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-01-24",
+                "spotify_url": "https://open.spotify.com/track/0SvuPkHWPAlC1GQCuN5V41"
+              }
+            ]
+          },
+          {
+            "id": "3Poc30zD1dYySrMJ6gI66u",
+            "name": "Auto Fahren - Pop Hits",
+            "release_date": "2025-01-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b27312244a9dac8df9a3cd9b1d42",
+            "album_type": "compilation",
+            "total_tracks": 38,
+            "spotify_url": "https://open.spotify.com/album/3Poc30zD1dYySrMJ6gI66u",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6NCRTjPcndAu7aAiuccgdE",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-01-16",
+                "spotify_url": "https://open.spotify.com/track/6NCRTjPcndAu7aAiuccgdE"
+              }
+            ]
+          },
+          {
+            "id": "2ZCj3Jz5sj0deZCQmXg3ia",
+            "name": "2024/2025 Hits",
+            "release_date": "2025-01-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273799a4a8e03979f7ee9f31d9e",
+            "album_type": "compilation",
+            "total_tracks": 59,
+            "spotify_url": "https://open.spotify.com/album/2ZCj3Jz5sj0deZCQmXg3ia",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "57wjLQOeX9Bct3mHti8Ezb",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-01-16",
+                "spotify_url": "https://open.spotify.com/track/57wjLQOeX9Bct3mHti8Ezb"
+              }
+            ]
+          },
+          {
+            "id": "0VwKGGeZoDXiiOO2200joE",
+            "name": "Rap 2025",
+            "release_date": "2025-01-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273cccb9e6f39701da4c30caea5",
+            "album_type": "compilation",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/0VwKGGeZoDXiiOO2200joE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6ewHbhvBa2r4xskpK70SDe",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2025-01-10",
+                "spotify_url": "https://open.spotify.com/track/6ewHbhvBa2r4xskpK70SDe"
+              }
+            ]
+          },
+          {
+            "id": "4UI1z8iVaW9PXTIwuWn9qk",
+            "name": "Deutschrap Zocken by STOKED",
+            "release_date": "2024-12-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738af5f49b8313b55fc501b533",
+            "album_type": "compilation",
+            "total_tracks": 60,
+            "spotify_url": "https://open.spotify.com/album/4UI1z8iVaW9PXTIwuWn9qk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1UO0otpaGHDZV1l7NtfG4Q",
+                "name": "5IVE ON IT",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0hL2YMWhS1RHJxrPDyilMg",
+                    "name": "Bawer"
+                  }
+                ],
+                "release_date": "2024-12-27",
+                "spotify_url": "https://open.spotify.com/track/1UO0otpaGHDZV1l7NtfG4Q"
+              },
+              {
+                "id": "1yJ2yUO5ShWoNo7gwqF4un",
+                "name": "OZEAN",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  }
+                ],
+                "release_date": "2024-12-27",
+                "spotify_url": "https://open.spotify.com/track/1yJ2yUO5ShWoNo7gwqF4un"
+              }
+            ]
+          },
+          {
+            "id": "598hh8tiAjXRbaASwtAe9o",
+            "name": "Deutschrap Winter by STOKED",
+            "release_date": "2024-12-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c99a2a32a488a564d989b0f3",
+            "album_type": "compilation",
+            "total_tracks": 46,
+            "spotify_url": "https://open.spotify.com/album/598hh8tiAjXRbaASwtAe9o",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5rATeb4HymJ263ZACaoL2v",
+                "name": "Kodex",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-12-13",
+                "spotify_url": "https://open.spotify.com/track/5rATeb4HymJ263ZACaoL2v"
+              }
+            ]
+          },
+          {
+            "id": "4mFMhIFiC5UYweY2gqXCzx",
+            "name": "Hater werden Fans",
+            "release_date": "2024-11-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b27349ee7acc9552b4c3e06e5cd4",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/4mFMhIFiC5UYweY2gqXCzx",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1x2XT7YydvvBKZmYGJgaby",
+                "name": "$$",
+                "artists": [
+                  {
+                    "id": "4LwRgSkj7AJJTKLnEaHjMv",
+                    "name": "Lucio101"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-11-29",
+                "spotify_url": "https://open.spotify.com/track/1x2XT7YydvvBKZmYGJgaby"
+              }
+            ]
+          },
+          {
+            "id": "4bicwEUAx4KJTgxSZ1qRLf",
+            "name": "CHEB ATAY (Deluxe Version)",
+            "release_date": "2024-10-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730205bfeb0c52706eaa354720",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4bicwEUAx4KJTgxSZ1qRLf",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5200qwwFttxV6xvuTehsMV",
+                "name": "TOPG",
+                "artists": [
+                  {
+                    "id": "6vRKWcwC6OphUNy3Ds5O0U",
+                    "name": "Atay"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-10-25",
+                "spotify_url": "https://open.spotify.com/track/5200qwwFttxV6xvuTehsMV"
+              }
+            ]
+          },
+          {
+            "id": "3avQQSmmC0w55iYwHfcp3O",
+            "name": "Doktor",
+            "release_date": "2024-10-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d50c999ecaa4b588c2695e8",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/3avQQSmmC0w55iYwHfcp3O",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0aiCMbQqpQU0lesFdDaMzb",
+                "name": "A-Team",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-10-18",
+                "spotify_url": "https://open.spotify.com/track/0aiCMbQqpQU0lesFdDaMzb"
+              }
+            ]
+          },
+          {
+            "id": "7jAfGQz0fCaEmQxeUe64GH",
+            "name": "Shisha Bar by STOKED",
+            "release_date": "2024-10-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730480ffe114bc47cbfafe6118",
+            "album_type": "compilation",
+            "total_tracks": 57,
+            "spotify_url": "https://open.spotify.com/album/7jAfGQz0fCaEmQxeUe64GH",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2yMv3JBnTXwU46YCcDXaiZ",
+                "name": "SKRR",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+                    "name": "Ufo361"
+                  }
+                ],
+                "release_date": "2024-10-11",
+                "spotify_url": "https://open.spotify.com/track/2yMv3JBnTXwU46YCcDXaiZ"
+              }
+            ]
+          },
+          {
+            "id": "7bZm9GzQihW4SgTi7MZsK6",
+            "name": "Deutschrap Liebe 2024 by STOKED",
+            "release_date": "2024-09-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ede48bde8ec4348ebd9c0c1b",
+            "album_type": "compilation",
+            "total_tracks": 51,
+            "spotify_url": "https://open.spotify.com/album/7bZm9GzQihW4SgTi7MZsK6",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3q4f1ycVUde7JHBjfxHHBo",
+                "name": "KEIN MENSCH",
+                "artists": [
+                  {
+                    "id": "5yNlFmp5vESd61p6Ob3Qzo",
+                    "name": "Lary"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-09-12",
+                "spotify_url": "https://open.spotify.com/track/3q4f1ycVUde7JHBjfxHHBo"
+              }
+            ]
+          },
+          {
+            "id": "6YlYWpdHncc20kFO8K5YHO",
+            "name": "Deutschrap Party 2024 by STOKED",
+            "release_date": "2024-09-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d4fb323382f892ffabacefe5",
+            "album_type": "compilation",
+            "total_tracks": 68,
+            "spotify_url": "https://open.spotify.com/album/6YlYWpdHncc20kFO8K5YHO",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "668BNaACMwhIDlvdwLZMfI",
+                "name": "5IVE ON IT",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "0hL2YMWhS1RHJxrPDyilMg",
+                    "name": "Bawer"
+                  }
+                ],
+                "release_date": "2024-09-06",
+                "spotify_url": "https://open.spotify.com/track/668BNaACMwhIDlvdwLZMfI"
+              },
+              {
+                "id": "4wFv2p0xAWwfrbUdfOcOob",
+                "name": "hustler",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-09-06",
+                "spotify_url": "https://open.spotify.com/track/4wFv2p0xAWwfrbUdfOcOob"
+              },
+              {
+                "id": "2zfKEmmGxsKjnyr2ttTmB6",
+                "name": "Airbnb",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-09-06",
+                "spotify_url": "https://open.spotify.com/track/2zfKEmmGxsKjnyr2ttTmB6"
+              },
+              {
+                "id": "5J8Apn2TNfp5BYPeZmNQBQ",
+                "name": "WRAITH",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-09-06",
+                "spotify_url": "https://open.spotify.com/track/5J8Apn2TNfp5BYPeZmNQBQ"
+              }
+            ]
+          },
+          {
+            "id": "53SfXz9pvG24o0GYh1oNpk",
+            "name": "Deutschrap Workout by STOKED",
+            "release_date": "2024-07-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273936d408968b11b498a71763f",
+            "album_type": "compilation",
+            "total_tracks": 60,
+            "spotify_url": "https://open.spotify.com/album/53SfXz9pvG24o0GYh1oNpk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2HrO6VY9Gx0g6iiUckonqo",
+                "name": "FUFFIES",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "7oWrEQO1d3klp0Qrfh7a5h",
+                    "name": "badmómzjay"
+                  }
+                ],
+                "release_date": "2024-07-25",
+                "spotify_url": "https://open.spotify.com/track/2HrO6VY9Gx0g6iiUckonqo"
+              }
+            ]
+          },
+          {
+            "id": "7y9i0IuHhpm2hJrx3t2CF8",
+            "name": "Musik zum Zocken 2024 by STOKED",
+            "release_date": "2024-07-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fbd43d1c88aa78edcd763cd1",
+            "album_type": "compilation",
+            "total_tracks": 66,
+            "spotify_url": "https://open.spotify.com/album/7y9i0IuHhpm2hJrx3t2CF8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7pTPXQJSduNGGC0LoptjCm",
+                "name": "SAGROTAN",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2024-07-17",
+                "spotify_url": "https://open.spotify.com/track/7pTPXQJSduNGGC0LoptjCm"
+              }
+            ]
+          },
+          {
+            "id": "4sKG7ywcDpd6lGrY6W9yuV",
+            "name": "BUTTERFLY",
+            "release_date": "2024-05-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732c4b672848b229995ab68114",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/4sKG7ywcDpd6lGrY6W9yuV",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3R9tMNW32FRhXSUZOQT0dd",
+                "name": "dass du weißt",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-05-30",
+                "spotify_url": "https://open.spotify.com/track/3R9tMNW32FRhXSUZOQT0dd"
+              }
+            ]
+          },
+          {
+            "id": "0KxrASBz3X7wAOgBrQKb1N",
+            "name": "STEREO NOIR",
+            "release_date": "2024-05-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734e6d72235ade3506173554d2",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/0KxrASBz3X7wAOgBrQKb1N",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0CC3LJIDwkpRf1xzJXfYHP",
+                "name": "KEIN MENSCH",
+                "artists": [
+                  {
+                    "id": "5yNlFmp5vESd61p6Ob3Qzo",
+                    "name": "Lary"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-05-09",
+                "spotify_url": "https://open.spotify.com/track/0CC3LJIDwkpRf1xzJXfYHP"
+              }
+            ]
+          },
+          {
+            "id": "25blx0pACFbUiSpwxNH5nB",
+            "name": "Hood Exclusive",
+            "release_date": "2024-04-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b0824cfe0bfe8643b69741fb",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/25blx0pACFbUiSpwxNH5nB",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5Y9J7KSVS8RTX3rWAEdDgs",
+                "name": "Seit Wann",
+                "artists": [
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-04-05",
+                "spotify_url": "https://open.spotify.com/track/5Y9J7KSVS8RTX3rWAEdDgs"
+              }
+            ]
+          },
+          {
+            "id": "7uKAE11wurqxCQRm5Trvxb",
+            "name": "Doppel H",
+            "release_date": "2024-02-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735dc6b6cdea6bedb57c6426f8",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/7uKAE11wurqxCQRm5Trvxb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "57FAwLquZkcI43bXyS6GVR",
+                "name": "Seit Wann",
+                "artists": [
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-02-23",
+                "spotify_url": "https://open.spotify.com/track/57FAwLquZkcI43bXyS6GVR"
+              }
+            ]
+          },
+          {
+            "id": "3JMYUwzOlOCr6pM6zbDI4Q",
+            "name": "KOMBOZ",
+            "release_date": "2024-01-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b27396e368dc8c19cdedd86ead6a",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/3JMYUwzOlOCr6pM6zbDI4Q",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3ZVsF0bX4PZ1wukJPcJsSZ",
+                "name": "15 SCHUSS",
+                "artists": [
+                  {
+                    "id": "7LQLsKs1Qulq0BxYdhRnBU",
+                    "name": "AZAD"
+                  },
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2024-01-19",
+                "spotify_url": "https://open.spotify.com/track/3ZVsF0bX4PZ1wukJPcJsSZ"
+              }
+            ]
+          },
+          {
+            "id": "2N0eOBOgoH4PpNvEFudpOL",
+            "name": "KURT COBAIN",
+            "release_date": "2023-07-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273656560785c7c73f5c8de5da1",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/2N0eOBOgoH4PpNvEFudpOL",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2R5zMgiS12nFqBb3ClblTH",
+                "name": "GEISTER IN MEIN TRAPHOUSE",
+                "artists": [
+                  {
+                    "id": "01oS5Y7hWFLIZMk1pmugdT",
+                    "name": "YY"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "70K2T1XaPolANoZ2YjcoVW",
+                    "name": "UNTER OBSI"
+                  }
+                ],
+                "release_date": "2023-07-13",
+                "spotify_url": "https://open.spotify.com/track/2R5zMgiS12nFqBb3ClblTH"
+              }
+            ]
+          },
+          {
+            "id": "5APRJ8RfN9MWcRWfkG3xqQ",
+            "name": "Westend",
+            "release_date": "2023-07-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734961edce4175111ca08d921c",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/5APRJ8RfN9MWcRWfkG3xqQ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7xwNViBhM8mIXDh1hLixgb",
+                "name": "Big Opp",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2023-07-07",
+                "spotify_url": "https://open.spotify.com/track/7xwNViBhM8mIXDh1hLixgb"
+              }
+            ]
+          },
+          {
+            "id": "5et71o5ZZzTfc9x4b48VG3",
+            "name": "KUGELSICHER",
+            "release_date": "2023-06-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273865c7f3a0106474fe758c3d9",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/5et71o5ZZzTfc9x4b48VG3",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6IguFG927epeGV3HVy1Iqt",
+                "name": "GEISTER IN MEIN TRAPHOUSE",
+                "artists": [
+                  {
+                    "id": "01oS5Y7hWFLIZMk1pmugdT",
+                    "name": "YY"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "70K2T1XaPolANoZ2YjcoVW",
+                    "name": "UNTER OBSI"
+                  }
+                ],
+                "release_date": "2023-06-29",
+                "spotify_url": "https://open.spotify.com/track/6IguFG927epeGV3HVy1Iqt"
+              }
+            ]
+          },
+          {
+            "id": "5VyZeiCigptv96ABpf7OsG",
+            "name": "Purple Past",
+            "release_date": "2023-03-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273779e10c0ef06033a18bca118",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/5VyZeiCigptv96ABpf7OsG",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7ixqW82vqFuNBpjfe2Movq",
+                "name": "16",
+                "artists": [
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2023-03-17",
+                "spotify_url": "https://open.spotify.com/track/7ixqW82vqFuNBpjfe2Movq"
+              }
+            ]
+          },
+          {
+            "id": "6INZd880dSmrgJN9hCJCRY",
+            "name": "CDD",
+            "release_date": "2023-01-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b273725adae26d75b29f5237f280",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/6INZd880dSmrgJN9hCJCRY",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6HyUNF6G8nnnl7NuxLVMpE",
+                "name": "TOM BRADY (feat. KALIM)",
+                "artists": [
+                  {
+                    "id": "7HOA5ZSnWgm6AmVrSpu2al",
+                    "name": "DIZZY"
+                  },
+                  {
+                    "id": "70K2T1XaPolANoZ2YjcoVW",
+                    "name": "UNTER OBSI"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2023-01-12",
+                "spotify_url": "https://open.spotify.com/track/6HyUNF6G8nnnl7NuxLVMpE"
+              }
+            ]
+          },
+          {
+            "id": "0Rd8QNxJA1CNaCYg5hP501",
+            "name": "TRAPLORD",
+            "release_date": "2022-12-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273236bf3925889ee085483e929",
+            "album_type": "album",
+            "total_tracks": 25,
+            "spotify_url": "https://open.spotify.com/album/0Rd8QNxJA1CNaCYg5hP501",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6ZpgvdGibHUMddQ6abiatr",
+                "name": "Drug City",
+                "artists": [
+                  {
+                    "id": "50wzqHjRYfCJ6vvSm0sVlL",
+                    "name": "FGUN $HAKI"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2022-12-09",
+                "spotify_url": "https://open.spotify.com/track/6ZpgvdGibHUMddQ6abiatr"
+              }
+            ]
+          },
+          {
+            "id": "2mLGeHnFL0oDwDHyoCmyTp",
+            "name": "Mainpark Baby",
+            "release_date": "2022-12-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f76a72359a05cd24b1d1f576",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/2mLGeHnFL0oDwDHyoCmyTp",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0LPFjQaT2xu5KigumO1Qg5",
+                "name": "PIMP (feat. KALIM & Nimo)",
+                "artists": [
+                  {
+                    "id": "6ynopZPMBXcIGBI9M02Un5",
+                    "name": "Haftbefehl"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "4iusgX5y3xsAn824nywHVI",
+                    "name": "SOTT"
+                  }
+                ],
+                "release_date": "2022-12-01",
+                "spotify_url": "https://open.spotify.com/track/0LPFjQaT2xu5KigumO1Qg5"
+              }
+            ]
+          },
+          {
+            "id": "3RE7S9ZwbNH3dPGY8rJdVP",
+            "name": "No Borders: European Compilation Project",
+            "release_date": "2022-11-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b27347083a4aec1aac7886f80eee",
+            "album_type": "compilation",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/3RE7S9ZwbNH3dPGY8rJdVP",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7pZs09gb7TjGt3NBggUgbp",
+                "name": "Shxtgun",
+                "artists": [
+                  {
+                    "id": "6UCQYrcJ6wab6gnQ89OJFh",
+                    "name": "Headie One"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2022-11-11",
+                "spotify_url": "https://open.spotify.com/track/7pZs09gb7TjGt3NBggUgbp"
+              }
+            ]
+          },
+          {
+            "id": "7qNuJ1DoCy9au1vdip0f7o",
+            "name": "Majestic",
+            "release_date": "2022-09-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b27348064ef6df8fad8a52219c32",
+            "album_type": "album",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/7qNuJ1DoCy9au1vdip0f7o",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7BaLRoaLSmnOgmMnQzonGq",
+                "name": "Blue Cheese (feat. KALIM)",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2022-09-29",
+                "spotify_url": "https://open.spotify.com/track/7BaLRoaLSmnOgmMnQzonGq"
+              }
+            ]
+          },
+          {
+            "id": "5eE20c5QjxjBN5w8MR1Olp",
+            "name": "Weekend (feat. Faroon, BILLA JOE & OGT)",
+            "release_date": "2022-06-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732d16ba68c1de0266eac5a837",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/5eE20c5QjxjBN5w8MR1Olp",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "45jt6IDBkusg8n2hLYkg8t",
+                "name": "Andale (feat. badmómzjay, Bausa & KALIM)",
+                "artists": [
+                  {
+                    "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                    "name": "DJ JEEZY"
+                  },
+                  {
+                    "id": "7oWrEQO1d3klp0Qrfh7a5h",
+                    "name": "badmómzjay"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2022-06-24",
+                "spotify_url": "https://open.spotify.com/track/45jt6IDBkusg8n2hLYkg8t"
+              }
+            ]
+          },
+          {
+            "id": "0VEuh3ku5EpMHrMYuGTSTR",
+            "name": "LOYALTY OVER LOVE",
+            "release_date": "2022-04-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b50f6ec6033e21f196af12cb",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/0VEuh3ku5EpMHrMYuGTSTR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0HA1tuLjIqzDfOAmlqcO4o",
+                "name": "STICKS & SEEDS",
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2022-04-29",
+                "spotify_url": "https://open.spotify.com/track/0HA1tuLjIqzDfOAmlqcO4o"
+              }
+            ]
+          },
+          {
+            "id": "2aRCjIf2c7pHrUq3rIcEwE",
+            "name": "Deutschrap Hits 2020",
+            "release_date": "2022-03-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e9eae5ffa585e5f9d25e782d",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/2aRCjIf2c7pHrUq3rIcEwE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1dRC5P94uMmDYhQMD9HadD",
+                "name": "63",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "4sVieJlKgpZ2k9ESNS5IdN",
+                    "name": "Jamule"
+                  }
+                ],
+                "release_date": "2022-03-25",
+                "spotify_url": "https://open.spotify.com/track/1dRC5P94uMmDYhQMD9HadD"
+              },
+              {
+                "id": "7dPfUBVCZ5pYTfuiWbNRT9",
+                "name": "SKRR",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+                    "name": "Ufo361"
+                  }
+                ],
+                "release_date": "2022-03-25",
+                "spotify_url": "https://open.spotify.com/track/7dPfUBVCZ5pYTfuiWbNRT9"
+              }
+            ]
+          },
+          {
+            "id": "1mxzm1P8VC6tYve9tJvwZJ",
+            "name": "Andale (feat. badmómzjay, Bausa & KALIM)",
+            "release_date": "2022-01-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d639fa75678e6cd5d39caddc",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/1mxzm1P8VC6tYve9tJvwZJ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7fusuAmE8bSTQIppkWpzMa",
+                "name": "Andale (feat. badmómzjay, Bausa & KALIM)",
+                "artists": [
+                  {
+                    "id": "6Ql5ZUhTCAn62skkbRJWCq",
+                    "name": "DJ JEEZY"
+                  },
+                  {
+                    "id": "7oWrEQO1d3klp0Qrfh7a5h",
+                    "name": "badmómzjay"
+                  },
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2022-01-14",
+                "spotify_url": "https://open.spotify.com/track/7fusuAmE8bSTQIppkWpzMa"
+              }
+            ]
+          },
+          {
+            "id": "6srOBQAFFvpQgU74hv4lE4",
+            "name": "MIXTAPE VOL. 2",
+            "release_date": "2021-12-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733b63cfb50ebfa02abc253388",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/6srOBQAFFvpQgU74hv4lE4",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7lGVVgaTC88IZHHTEjT8hd",
+                "name": "IN DER HOOD (feat. KALIM)",
+                "artists": [
+                  {
+                    "id": "70K2T1XaPolANoZ2YjcoVW",
+                    "name": "UNTER OBSI"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "01oS5Y7hWFLIZMk1pmugdT",
+                    "name": "YY"
+                  },
+                  {
+                    "id": "7HOA5ZSnWgm6AmVrSpu2al",
+                    "name": "DIZZY"
+                  }
+                ],
+                "release_date": "2021-12-09",
+                "spotify_url": "https://open.spotify.com/track/7lGVVgaTC88IZHHTEjT8hd"
+              }
+            ]
+          },
+          {
+            "id": "1EOHCAqQjeA1hNXsJTlzFF",
+            "name": "Zwanni",
+            "release_date": "2021-09-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739f3ab2de35db2e4d04613e2b",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/1EOHCAqQjeA1hNXsJTlzFF",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4q3SqWvlI6T3otWlmclU43",
+                "name": "Moncler",
+                "artists": [
+                  {
+                    "id": "3IrUyDPQlQFcB5lMWhPml2",
+                    "name": "SSIO"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2021-09-30",
+                "spotify_url": "https://open.spotify.com/track/4q3SqWvlI6T3otWlmclU43"
+              }
+            ]
+          },
+          {
+            "id": "76SEnBrRcbEnBYx3jKVTeR",
+            "name": "Das neue Album",
+            "release_date": "2021-09-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730c472d658a384e6cc313d6bc",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/76SEnBrRcbEnBYx3jKVTeR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6ekW1oiSgYxhXUwomHQzW0",
+                "name": "Moncler",
+                "artists": [
+                  {
+                    "id": "3IrUyDPQlQFcB5lMWhPml2",
+                    "name": "SSIO"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2021-09-08",
+                "spotify_url": "https://open.spotify.com/track/6ekW1oiSgYxhXUwomHQzW0"
+              }
+            ]
+          },
+          {
+            "id": "5F98AKKJf6xc9cpVQhyU8G",
+            "name": "AQUA",
+            "release_date": "2021-07-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739f04dab055abfe4f1efdae0c",
+            "album_type": "album",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/5F98AKKJf6xc9cpVQhyU8G",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3Rhr4yTmGItlWqkMVbeM8a",
+                "name": "B.A.E.",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2021-07-01",
+                "spotify_url": "https://open.spotify.com/track/3Rhr4yTmGItlWqkMVbeM8a"
+              }
+            ]
+          },
+          {
+            "id": "3Mqu6AiWCitdC3XrSYz4Lb",
+            "name": "STAY HIGH",
+            "release_date": "2021-04-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b4a5e76c0f325922a5017b31",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/3Mqu6AiWCitdC3XrSYz4Lb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4tEsjTDAflmwKtWA4UVD7w",
+                "name": "KEIN RENTAL",
+                "artists": [
+                  {
+                    "id": "5pVRwX5ZQR7hfJ18w8ZYkl",
+                    "name": "Ufo361"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2021-04-30",
+                "spotify_url": "https://open.spotify.com/track/4tEsjTDAflmwKtWA4UVD7w"
+              }
+            ]
+          },
+          {
+            "id": "7wV9dSb2uP4vyAh5680Vfu",
+            "name": "Gelato",
+            "release_date": "2020-10-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b27397cbdea7a958651732dcd53c",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/7wV9dSb2uP4vyAh5680Vfu",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4dnHmWEAu8TJSizbmJB4ay",
+                "name": "Traphouse freestyle",
+                "artists": [
+                  {
+                    "id": "477D3WI5iTnEmCOe7QFU5G",
+                    "name": "Azzi Memo"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2020-10-23",
+                "spotify_url": "https://open.spotify.com/track/4dnHmWEAu8TJSizbmJB4ay"
+              }
+            ]
+          },
+          {
+            "id": "1FXcgxh5L2krh7TXxCnkeL",
+            "name": "NIMORIGINAL",
+            "release_date": "2019-12-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731395f0666abf66cd16d3c817",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/1FXcgxh5L2krh7TXxCnkeL",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "53aoMzjGtw1W6efSLygJWY",
+                "name": "CASH DA",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2019-12-19",
+                "spotify_url": "https://open.spotify.com/track/53aoMzjGtw1W6efSLygJWY"
+              }
+            ]
+          },
+          {
+            "id": "1vb7b2AGw1Ko98yX0gJaN1",
+            "name": "MILLIES",
+            "release_date": "2019-08-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b27332c2808dfe7f9a59a2fcbedc",
+            "album_type": "album",
+            "total_tracks": 17,
+            "spotify_url": "https://open.spotify.com/album/1vb7b2AGw1Ko98yX0gJaN1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7FpMKHQtl1CHqssSwIUWhx",
+                "name": "Cuban Links",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2019-08-29",
+                "spotify_url": "https://open.spotify.com/track/7FpMKHQtl1CHqssSwIUWhx"
+              }
+            ]
+          },
+          {
+            "id": "0JBOzsIzrlq7ZHsj1NCZfq",
+            "name": "L.O.C.O.",
+            "release_date": "2018-11-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b27363abbce173d88db0e2841782",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/0JBOzsIzrlq7ZHsj1NCZfq",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0DhRFJSeCojgMAkHjHvES2",
+                "name": "Durch die City",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "477D3WI5iTnEmCOe7QFU5G",
+                    "name": "Azzi Memo"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2018-11-23",
+                "spotify_url": "https://open.spotify.com/track/0DhRFJSeCojgMAkHjHvES2"
+              }
+            ]
+          },
+          {
+            "id": "1hJSJ3jEB1OOG6A2yuJW5V",
+            "name": "Surf 'N' Turf",
+            "release_date": "2018-09-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d593225611f71830ce903213",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/1hJSJ3jEB1OOG6A2yuJW5V",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4SpZEjpuNR4ZOWItLmpiyh",
+                "name": "Gib mir mehr",
+                "artists": [
+                  {
+                    "id": "477D3WI5iTnEmCOe7QFU5G",
+                    "name": "Azzi Memo"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2018-09-21",
+                "spotify_url": "https://open.spotify.com/track/4SpZEjpuNR4ZOWItLmpiyh"
+              }
+            ]
+          },
+          {
+            "id": "1GzVnZijfWPQOJARd2ombD",
+            "name": "Gauna",
+            "release_date": "2016-03-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b27357343dc4d31eafa1a4031e3c",
+            "album_type": "album",
+            "total_tracks": 17,
+            "spotify_url": "https://open.spotify.com/album/1GzVnZijfWPQOJARd2ombD",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "59TWFztSGFi3Y86BR3WQ4r",
+                "name": "Mische für Mische (feat. Kalim)",
+                "artists": [
+                  {
+                    "id": "5PIdjtNMwJgYituTP77U3X",
+                    "name": "Nate57"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2016-03-25",
+                "spotify_url": "https://open.spotify.com/track/59TWFztSGFi3Y86BR3WQ4r"
+              }
+            ]
+          },
+          {
+            "id": "6tXpsYFPFHpbKXWpovbtFs",
+            "name": "0,9 (Deluxe Version)",
+            "release_date": "2016-01-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a0bd113bf296b83276d1372d",
+            "album_type": "album",
+            "total_tracks": 28,
+            "spotify_url": "https://open.spotify.com/album/6tXpsYFPFHpbKXWpovbtFs",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4guoIQ3FZa3KCZspM4W096",
+                "name": "Kein Bock",
+                "artists": [
+                  {
+                    "id": "3IrUyDPQlQFcB5lMWhPml2",
+                    "name": "SSIO"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2016-01-29",
+                "spotify_url": "https://open.spotify.com/track/4guoIQ3FZa3KCZspM4W096"
+              }
+            ]
+          },
+          {
+            "id": "31gn729ax0kRu9KcUr8Lg3",
+            "name": "Baba aller Babas",
+            "release_date": "2015-05-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b27396dd3ae56c39c1244763ad7f",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/31gn729ax0kRu9KcUr8Lg3",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5fMdICCkXIUJ6znUtP3Hlb",
+                "name": "Justizia",
+                "artists": [
+                  {
+                    "id": "6XFQvBHGEr3mRfOHcqPXv8",
+                    "name": "XATAR"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2015-05-01",
+                "spotify_url": "https://open.spotify.com/track/5fMdICCkXIUJ6znUtP3Hlb"
+              }
+            ]
+          },
+          {
+            "id": "2eHd6xRjxedhHV81eAs4N0",
+            "name": "BB.U.M.SS.N. (Spezial Edition)",
+            "release_date": "2013-09-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b27357d7641872655e70777d22ab",
+            "album_type": "album",
+            "total_tracks": 46,
+            "spotify_url": "https://open.spotify.com/album/2eHd6xRjxedhHV81eAs4N0",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1HJXoSyFwpVn3G6lP1EnIM",
+                "name": "Einbürgerungstest für schwererziehbare Migrantenkinder",
+                "artists": [
+                  {
+                    "id": "3IrUyDPQlQFcB5lMWhPml2",
+                    "name": "SSIO"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  }
+                ],
+                "release_date": "2013-09-13",
+                "spotify_url": "https://open.spotify.com/track/1HJXoSyFwpVn3G6lP1EnIM"
+              },
+              {
+                "id": "0hgcL6gt8Kt3w5s9CvGZ9I",
+                "name": "Schwarzer Afghane",
+                "artists": [
+                  {
+                    "id": "3IrUyDPQlQFcB5lMWhPml2",
+                    "name": "SSIO"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "7EsFN0xR8KZgJCTWTf4eoe",
+                    "name": "Obacha"
+                  }
+                ],
+                "release_date": "2013-09-13",
+                "spotify_url": "https://open.spotify.com/track/0hgcL6gt8Kt3w5s9CvGZ9I"
+              }
+            ]
+          },
+          {
+            "id": "52eyXvdfq5Lazvjg5tLaNh",
+            "name": "Nr. 415 (Premium Edition)",
+            "release_date": "2012-04-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b273af50263187379dd65d01d4fc",
+            "album_type": "album",
+            "total_tracks": 22,
+            "spotify_url": "https://open.spotify.com/album/52eyXvdfq5Lazvjg5tLaNh",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7d9tVPtIIi4bDvAFZEIdJE",
+                "name": "Wieder erreichbar",
+                "artists": [
+                  {
+                    "id": "6XFQvBHGEr3mRfOHcqPXv8",
+                    "name": "XATAR"
+                  },
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "3IrUyDPQlQFcB5lMWhPml2",
+                    "name": "SSIO"
+                  }
+                ],
+                "release_date": "2012-04-27",
+                "spotify_url": "https://open.spotify.com/track/7d9tVPtIIi4bDvAFZEIdJE"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 70,
+        "appears_on_pages": 7,
+        "appears_on_complete": true,
+        "tracklists_checked": 70,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Tracklist 100 Schuss: Kalim / 100 Schuss: HTTP 429",
         "Tracklist Von vorn: Kalim / Von vorn: HTTP 429",
@@ -52599,7 +54906,7 @@
         "Tracklist Sechs Kronen: Kalim / Sechs Kronen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "retrieved",
       "artist": {
         "id": "2NJWI8byqTSqDaJRnqJY2z",
         "name": "KALIM",
@@ -52611,10 +54918,11 @@
       },
       "catalogComplete": true,
       "catalogPages": 10,
-      "featuresStatus": "pending",
+      "featuresStatus": "complete",
       "primaryRetrievedAt": "2026-12-27T10:57:38.517Z",
       "supplementaryTracksChecked": 5,
-      "supplementaryReleasesAdded": 0
+      "supplementaryReleasesAdded": 0,
+      "retrievedAt": "2027-01-02T19:26:41.887Z"
     },
     {
       "name": "Lolito",
@@ -192417,7 +194725,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:58.961Z",
+  "updatedAt": "2027-01-02T19:26:41.887Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
