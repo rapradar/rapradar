@@ -808,10 +808,19 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:pan-x
 <div id="multiplayerGamePanel" class="game-panel rr-mp-panel" hidden>
  <div class="game-panel-head"><div><h2 id="rrMpTitle">Multiplayer</h2><p>Spielt gemeinsam in einem privaten Raum.</p></div><button class="game-text-btn" id="rrMpBack">Spielauswahl</button></div>
  <div id="rrMpIntro" class="rr-mp-section">
-  <label class="rr-mp-label" for="rrMpName">Dein Spielername</label>
-  <input id="rrMpName" class="rr-mp-input" maxlength="18" autocomplete="off" placeholder="Gib deinen Spielernamen ein">
-  <div class="rr-mp-avatar-section"><label class="rr-mp-label">Profil auswählen</label><div class="rr-mp-avatar-picker" id="rrMpAvatarPicker" role="group" aria-label="Profilbild auswählen"><button type="button" class="rr-mp-avatar-option avatar-art-0" data-avatar="0" aria-label="Profilbild 1" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">RR</span></button><button type="button" class="rr-mp-avatar-option avatar-art-1" data-avatar="1" aria-label="Profilbild 2" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">808</span></button><button type="button" class="rr-mp-avatar-option avatar-art-2" data-avatar="2" aria-label="Profilbild 3" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">⚡</span></button><button type="button" class="rr-mp-avatar-option avatar-art-3" data-avatar="3" aria-label="Profilbild 4" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">♛</span></button></div></div>
-  <div class="rr-mp-lobby-actions"><button type="button" class="rr-mp-choice rr-mp-create-choice" id="rrMpCreate"><b>Raum erstellen</b><small>Erstelle einen neuen Raum und teile den sechsstelligen Code.</small></button><div class="rr-mp-join"><label class="rr-mp-label" for="rrMpCode">Oder mit Code beitreten</label><input id="rrMpCode" class="rr-mp-input" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="Sechsstelligen Code"><button type="button" class="game-primary rr-mp-primary" id="rrMpJoin">Raum beitreten</button></div></div>
+  <section class="rr-mp-setup-step" id="rrMpStepOne" aria-labelledby="rrMpStepOneTitle">
+   <div class="rr-mp-step-heading"><span>1</span><div><b id="rrMpStepOneTitle">Spielerprofil</b><small>Gib deinen Namen ein und wähle ein Profilbild.</small></div></div>
+   <label class="rr-mp-label" for="rrMpName">Spielername</label>
+   <input id="rrMpName" class="rr-mp-input" maxlength="18" autocomplete="off" placeholder="Dein Spielername">
+   <div class="rr-mp-avatar-section"><label class="rr-mp-label">Profilbild auswählen</label><div class="rr-mp-avatar-picker" id="rrMpAvatarPicker" role="group" aria-label="Profilbild auswählen"><button type="button" class="rr-mp-avatar-option avatar-art-0" data-avatar="0" aria-label="Profilbild 1" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">RR</span></button><button type="button" class="rr-mp-avatar-option avatar-art-1" data-avatar="1" aria-label="Profilbild 2" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">808</span></button><button type="button" class="rr-mp-avatar-option avatar-art-2" data-avatar="2" aria-label="Profilbild 3" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">⚡</span></button><button type="button" class="rr-mp-avatar-option avatar-art-3" data-avatar="3" aria-label="Profilbild 4" aria-pressed="false"><span class="rr-mp-avatar-art" aria-hidden="true">♛</span></button></div></div>
+   <p class="rr-mp-step-error" id="rrMpStepOneError" aria-live="polite">Fülle zuerst deinen Namen aus und wähle ein Profilbild.</p>
+   <button type="button" class="game-primary rr-mp-primary" id="rrMpContinue" disabled>Weiter</button>
+  </section>
+  <section class="rr-mp-setup-step is-locked" id="rrMpStepTwo" aria-labelledby="rrMpStepTwoTitle" aria-disabled="true">
+   <div class="rr-mp-step-heading"><span>2</span><div><b id="rrMpStepTwoTitle">Spielraum</b><small>Erstelle einen neuen Raum oder tritt mit einem Code bei.</small></div></div>
+   <div class="rr-mp-identity-preview" id="rrMpIdentityPreview"><span class="rr-mp-avatar rr-mp-avatar-tone-0">RR</span><b>Dein Spielername</b></div>
+   <div class="rr-mp-lobby-actions"><button type="button" class="rr-mp-choice rr-mp-create-choice" id="rrMpCreate" disabled><b>Raum erstellen</b><small>Erstelle einen Raum und teile den sechsstelligen Code.</small></button><div class="rr-mp-join"><label class="rr-mp-label" for="rrMpCode">Raum beitreten</label><input id="rrMpCode" class="rr-mp-input" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="Sechsstelligen Code" disabled><button type="button" class="game-primary rr-mp-primary" id="rrMpJoin" disabled>Raum beitreten</button></div></div>
+  </section>
   <p class="game-status" id="rrMpIntroStatus" aria-live="polite"></p><p class="game-status" id="rrMpLobbyStatus" aria-live="polite"></p>
  </div>
  <div id="rrMpRoom" class="rr-mp-section" hidden>
@@ -3068,7 +3077,7 @@ document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el
 });
 
 /* RAP RADAR Multiplayer – shared room flow and two playable MVPs. */
-const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,expiryInterval:null,catalog:null,selectedCell:null,busy:false,lastResultKey:"",avatar:0,questionPending:false,questionRetryAt:0,questionError:"",lastTimerPoll:0,draftTimer:null,scoreCache:{},localDraft:null,localDraftRound:0,localDraftDirty:false,artistBusy:false,roundLoading:false,roundRetryAt:0,roundFailures:0,roundError:"",pollInFlight:false,lastRenderSignature:"",startPending:false};
+const rrMp={game:"ttt",name:"",playerId:"",code:"",room:null,poll:null,expiryInterval:null,catalog:null,selectedCell:null,busy:false,lastResultKey:"",avatar:null,setupStep:1,questionPending:false,questionRetryAt:0,questionError:"",lastTimerPoll:0,draftTimer:null,scoreCache:{},localDraft:null,localDraftRound:0,localDraftDirty:false,artistBusy:false,roundLoading:false,roundRetryAt:0,roundFailures:0,roundError:"",pollInFlight:false,lastRenderSignature:"",startPending:false};
 async function rrMpCheckBackend(){
  try{const health=await api("/api/health");if(health.multiplayerConfigured===true&&health.multiplayerVersion===3){$("rrMpCreate").disabled=false;$("rrMpJoin").disabled=false;rrMpStatus("rrMpIntroStatus","");}
  else{$("rrMpCreate").disabled=true;$("rrMpJoin").disabled=true;rrMpStatus("rrMpIntroStatus","Der Multiplayer-Server ist noch nicht auf die aktuelle Spielversion aktualisiert.");}}
@@ -3079,20 +3088,30 @@ function rrMpStopPoll(){if(rrMp.poll){clearInterval(rrMp.poll);rrMp.poll=null;}i
 function rrMpStatus(id,msg){const el=$(id);if(el)el.textContent=msg||"";}
 async function rrMpCall(path,body){return await api(path,body?{method:"POST",body:JSON.stringify(body)}:{});}
 function rrMpOpen(game){
- document.body.classList.add("rr-mp-open","rr-mp-intro-page");document.body.classList.remove("rr-mp-room-page");rrMpStopPoll();rrMp.roundLoading=false;rrMp.roundRetryAt=0;rrMp.roundFailures=0;rrMp.roundError="";rrMp.questionPending=false;rrMp.questionRetryAt=0;rrMp.questionError="";rrMp.pollInFlight=false;rrMp.lastRenderSignature="";rrMp.startPending=false;rrMp.game=game;rrMp.name="";rrMp.code="";rrMp.room=null;rrMp.selectedCell=null;rrMp.lastResultKey="";rrMp.questionPending=false;rrMp.scoreCache={};rrMp.playerId=rrMpPlayerId();rrMp.avatar=0;rrMp.artistBusy=false;
+ document.body.classList.add("rr-mp-open","rr-mp-intro-page");document.body.classList.remove("rr-mp-room-page");rrMpStopPoll();rrMp.roundLoading=false;rrMp.roundRetryAt=0;rrMp.roundFailures=0;rrMp.roundError="";rrMp.questionPending=false;rrMp.questionRetryAt=0;rrMp.questionError="";rrMp.pollInFlight=false;rrMp.lastRenderSignature="";rrMp.startPending=false;rrMp.game=game;rrMp.name="";rrMp.avatar=null;rrMp.setupStep=1;rrMp.code="";rrMp.room=null;rrMp.selectedCell=null;rrMp.lastResultKey="";rrMp.questionPending=false;rrMp.scoreCache={};rrMp.playerId=rrMpPlayerId();rrMp.avatar=0;rrMp.artistBusy=false;
  $("rrMpTitle").textContent=game==="ttt"?"Rap Tic Tac Toe":"Schätzduell";
  $("rrMpIntro").hidden=false;$("rrMpRoom").hidden=true;
- $("rrMpName").value="";$("rrMpCode").value="";rrMp.avatar=0;rrMpRenderAvatarPicker();
+ $("rrMpName").value="";$("rrMpCode").value="";rrMp.avatar=null;rrMp.setupStep=1;rrMpRenderAvatarPicker();rrMpUpdateSetup();
  $("rrMpCreate").disabled=true;$("rrMpJoin").disabled=true;rrMpStatus("rrMpIntroStatus","Prüfe die Verbindung zum Multiplayer-Server …");
  rrMpStatus("rrMpLobbyStatus","");
  rrShowNewGame("multiplayerGamePanel",true);rrMpCheckBackend();
 }
 $("openRapTicTacToe").onclick=()=>rrMpOpen("ttt");
 $("openStreamDuel").onclick=()=>rrMpOpen("duel");
-function rrMpCaptureName(){const name=$("rrMpName").value.trim().replace(/[<>]/g,"").slice(0,18);if(name.length<2){rrMpStatus("rrMpIntroStatus","Bitte gib mindestens zwei Zeichen ein.");return false;}rrMp.name=name;rrMpStatus("rrMpIntroStatus","");return true;}
+function rrMpCaptureName(){const name=$("rrMpName").value.trim().replace(/[<>]/g,"").slice(0,18);if(name.length<2||rrMp.avatar===null){rrMpStatus("rrMpIntroStatus","Bitte gib einen Namen ein und wähle ein Profilbild.");return false;}rrMp.name=name;rrMpStatus("rrMpIntroStatus","");return true;}
+function rrMpUpdateSetup(){
+ const name=$("rrMpName").value.trim().replace(/[<>]/g,"").slice(0,18),valid=name.length>=2&&rrMp.avatar!==null,continueButton=$("rrMpContinue"),stepTwo=$("rrMpStepTwo");
+ if(continueButton)continueButton.disabled=!valid;
+ const error=$("rrMpStepOneError");if(error)error.textContent=valid?"Profil vollständig – du kannst weitergehen.":"Fülle zuerst deinen Namen aus und wähle ein Profilbild.";
+ if(stepTwo){stepTwo.classList.toggle("is-locked",rrMp.setupStep<2);stepTwo.setAttribute("aria-disabled",String(rrMp.setupStep<2));}
+ const preview=$("rrMpIdentityPreview");if(preview)preview.innerHTML='<span class="'+rrMpAvatarClass(rrMp.avatar??0)+'">'+rrMpAvatarGlyph(rrMp.avatar??0)+'</span><b>'+esc(name||"Dein Spielername")+'</b>';
+ ["rrMpCreate","rrMpJoin","rrMpCode"].forEach(id=>{const el=$(id);if(el)el.disabled=rrMp.setupStep<2||(id!=="rrMpCode"&&id!=="rrMpJoin"&&id!=="rrMpCreate"&&el.disabled);});
+}
+$("rrMpName").addEventListener("input",rrMpUpdateSetup);
+$("rrMpContinue").onclick=()=>{if(!rrMpCaptureName())return;rrMp.setupStep=2;rrMpUpdateSetup();$("rrMpStepTwo").scrollIntoView({behavior:"smooth",block:"start"});};
 
 async function rrMpCreate(){
- if(rrMp.busy||!rrMpCaptureName())return;rrMp.busy=true;$("rrMpCreate").disabled=true;rrMpStatus("rrMpLobbyStatus","Raum wird erstellt …");
+ if(rrMp.busy||rrMp.setupStep!==2||!rrMpCaptureName())return;rrMp.busy=true;$("rrMpCreate").disabled=true;rrMpStatus("rrMpLobbyStatus","Raum wird erstellt …");
  try{const data=await rrMpCall("/api/games/rooms",{action:"create",game:rrMp.game,name:rrMp.name,avatar:rrMp.avatar,playerId:rrMp.playerId});rrMp.code=data.room.code;rrMp.room=data.room;rrMpEnterRoom();}
  catch(e){rrMpStatus("rrMpLobbyStatus",e.message||"Raum konnte nicht erstellt werden.");}
  finally{rrMp.busy=false;$("rrMpCreate").disabled=false;}
@@ -3107,7 +3126,7 @@ async function rrMpJoin(){
 }
 $("rrMpCreate").onclick=rrMpCreate;$("rrMpJoin").onclick=rrMpJoin;
 $("rrMpCode").addEventListener("input",e=>{e.target.value=e.target.value.replace(/\D/g,"").slice(0,6);});
-function rrMpRenderAvatarPicker(){const picker=$("rrMpAvatarPicker");if(!picker)return;picker.querySelectorAll("[data-avatar]").forEach(btn=>{const selected=Number(btn.dataset.avatar)===rrMp.avatar;btn.classList.toggle("selected",selected);btn.setAttribute("aria-pressed",String(selected));btn.onclick=()=>{rrMp.avatar=Number(btn.dataset.avatar);rrMpRenderAvatarPicker();};});}
+function rrMpRenderAvatarPicker(){const picker=$("rrMpAvatarPicker");if(!picker)return;picker.querySelectorAll("[data-avatar]").forEach(btn=>{const selected=Number(btn.dataset.avatar)===rrMp.avatar;btn.classList.toggle("selected",selected);btn.setAttribute("aria-pressed",String(selected));btn.onclick=()=>{rrMp.avatar=Number(btn.dataset.avatar);rrMpRenderAvatarPicker();rrMpUpdateSetup();};});}
 async function rrMpSetArtists(names){if(rrMp.artistBusy||rrMp.room?.hostPlayerId!==rrMp.playerId)return;rrMp.artistBusy=true;try{const data=await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-artists",playerId:rrMp.playerId,artists:names});rrMp.room=data.room;rrMpRender();}catch(e){rrMpStatus("rrMpRoomStatus",e.message||"Künstlerauswahl konnte nicht gespeichert werden.");}finally{rrMp.artistBusy=false;}}
 function rrMpRenderArtistSetup(room){
  const el=$("rrMpArtistSetup");if(!el)return;
@@ -3164,7 +3183,7 @@ function rrMpRender(){
  if(room.status==="waiting"){
   const host=room.hostPlayerId===rrMp.playerId,canStart=host&&room.players.length>=2&&(room.selectedArtists||[]).length>0;
   rrMpStatus("rrMpRoomStatus",host?"":"Warte, bis der Ersteller das Spiel startet.");
-  area.innerHTML='<div class="rr-mp-wait"><b>Warte auf weitere Spieler</b><small>'+(room.game==="duel"?"Bis zu vier Spieler können mitspielen.":"Tic Tac Toe startet mit zwei Spielern.")+'</small>'+(host?'<small class="rr-mp-host-note">Du bist der Spielleiter. Du bestimmst die Künstlerauswahl und den Spielstart.</small>':'<small>Der Spielleiter startet, sobald alle bereit sind.</small>')+(canStart?'<button type="button" class="game-primary" id="rrMpStart">Spiel starten</button>':'<small>Der Spielstart wird freigeschaltet, sobald mindestens zwei Spieler da sind und ein Künstler ausgewählt ist.</small>')+'<button type="button" class="game-text-btn rr-mp-leave" id="rrMpRenew" hidden>Gültigkeit verlängern</button></div>';
+  area.innerHTML='<div class="rr-mp-wait"><b>Warte auf weitere Spieler</b><small>'+(room.game==="duel"?"Bis zu vier Spieler können mitspielen.":"Tic Tac Toe startet mit zwei Spielern.")+'</small>'+(host?'<small class="rr-mp-host-note">Du bist der Spielleiter und kannst das Spiel starten.</small>':'<small>Der Spielleiter startet, sobald alle bereit sind.</small>')+'<div class="rr-mp-lobby-footer"><span>'+room.players.length+' / '+room.maxPlayers+' Spieler</span>'+(host?'<button type="button" class="game-primary" id="rrMpStart" '+(!canStart||rrMp.startPending?'disabled':'')+'>Spiel starten</button>':'<b>Warte auf Spielstart</b>')+'</div>'+'<small>Der Start wird ab zwei Spielern und mindestens einem ausgewählten Künstler freigeschaltet.</small><button type="button" class="game-text-btn rr-mp-leave" id="rrMpRenew" hidden>Gültigkeit verlängern</button></div>';
   const start=$("rrMpStart");if(start)start.onclick=rrMpStart;
   const renew=$("rrMpRenew");if(renew)renew.onclick=rrMpRenewCode;
   rrMpCountdown();return;
@@ -3334,8 +3353,9 @@ function rrMpRenderDuel(room,area){
  }).join("");
  const state=room.status==="finished"?'<div class="rr-mp-duel-next-state"><b>'+(room.winner==="aborted"?"Partie abgebrochen":room.winner==="draw"?"Unentschieden":esc(winner?.name||"Sieger")+" gewinnt!")+'</b><span>Endstand · '+room.players.map(p=>esc(p.name)+" "+fmt(p.score)+" P.").join(" · ")+'</span></div>':result?'<div class="rr-mp-duel-next-state"><b>'+(room.round>=10?"Alle 10 Runden abgeschlossen":"Runde "+room.round+" von 10 abgeschlossen")+'</b><span>'+(room.hostPlayerId===rrMp.playerId?"Du bist Admin – starte die nächste Runde unten.":"Der Admin startet die nächste Runde.")+'</span></div>':'<div class="rr-mp-duel-next-state"><b>'+(round?"Deine Schätzung":"Runde wird vorbereitet")+'</b><span>'+(round?"20 Sekunden · ganze Zahlen · automatische Auflösung":"Bitte kurz warten")+'</span></div>';
  const action=result&&room.status!=="finished"?(room.hostPlayerId===rrMp.playerId?'<button type="button" class="rr-mp-next-round" id="rrMpNextRound">'+(room.round>=10?"Endergebnis anzeigen":"NÄCHSTE RUNDE")+'</button>':'<div class="rr-mp-next-wait">DER ADMIN STARTET DIE NÄCHSTE RUNDE</div>'):room.status==="finished"?'<button type="button" class="game-primary" id="rrMpBackToLobby">Raum verlassen</button>':'<div class="rr-mp-next-wait">RUNDE LÄUFT · AUTOMATISCHE AUFLÖSUNG</div>';
- if(!activeGuess)area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL</span><span>10 RUNDEN</span></div><div class="rr-mp-duel-shell"><div class="rr-mp-duel-center">'+song+'<div class="rr-mp-duel-clock-wrap">'+timer+'</div></div>'+actual+'<div class="rr-mp-guess-grid">'+cards+'</div>'+state+action+'</div>';
  const activeGuess=document.activeElement?.id==="rrMpGuess"&&rrMp.room?.round===room.round&&!result&&!!round;
+ if(!activeGuess)area.innerHTML='<div class="rr-mp-game-head"><span>SCHÄTZDUELL</span><span>10 RUNDEN</span></div><div class="rr-mp-duel-shell"><div class="rr-mp-duel-center">'+song+'<div class="rr-mp-duel-clock-wrap">'+timer+'</div></div>'+actual+'<div class="rr-mp-guess-grid">'+cards+'</div>'+state+action+'</div>';
+ if(result){const resultKey=room.round+"|"+result.distances.map(x=>x.id+":"+x.points).join("|");if(rrMp.lastResultKey!==resultKey){rrMp.lastResultKey=resultKey;const mine=result.distances.find(x=>x.id===rrMp.playerId);if(mine)setTimeout(()=>rrMpScoreFlash(mine.points),120);}}
  const guessInput=$("rrMpGuess");if(guessInput&&!activeGuess)guessInput.oninput=()=>{const raw=guessInput.value.replace(/\D/g,"").slice(0,10),formatted=raw?Number(raw).toLocaleString("de-DE"):"";guessInput.value=formatted;const pos=formatted.length;guessInput.setSelectionRange(pos,pos);rrMp.localDraft=raw===""?null:Number(raw);rrMp.localDraftRound=room.round;rrMp.localDraftDirty=true;rrMp.pendingDraft={round:room.round,raw};clearTimeout(rrMp.draftTimer);rrMp.draftTimer=setTimeout(()=>rrMpFlushDraft(),100);};
  const back=$("rrMpBackToLobby");if(back)back.onclick=async()=>{await rrMpLeaveCurrent();$("rrMpRoom").hidden=true;$("rrMpIntro").hidden=false;$("rrMpName").value="";rrMp.name="";};
  const next=$("rrMpNextRound");if(next)next.onclick=async()=>{next.disabled=true;try{await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"next-round",playerId:rrMp.playerId});await rrMpPoll();}catch(e){next.disabled=false;rrMpStatus("rrMpRoomStatus",e.message);}};
