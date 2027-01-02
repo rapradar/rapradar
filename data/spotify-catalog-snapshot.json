@@ -132343,10 +132343,11 @@
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
+        "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
+      "primaryStatus": "error",
+      "status": "error",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -132422,7 +132423,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-02T19:05:26.869Z",
+  "updatedAt": "2027-01-02T19:06:59.414Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
