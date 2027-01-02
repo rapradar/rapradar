@@ -11,7 +11,8 @@ const kvData={
     updated:"01.01.2027",
     songs:[
       {url:"https://kworb.net/spotify/track/"+trackId+".html",streams:68000000},
-      {url:"https://kworb.net/spotify/track/1123456789012345678901.html",streams:1200000}
+      {url:"https://kworb.net/spotify/track/1123456789012345678901.html",streams:1200000},
+      {url:"https://kworb.net/spotify/track/2123456789012345678901.html",streams:700000}
     ]
   }
 };
@@ -86,7 +87,7 @@ try{
   assert.equal(before.data.room.roundResult,null,"All guesses stay hidden until the shared deadline");
   assert.equal(before.data.room.drafts[A].own,undefined,"Other players cannot read a private guess");
   assert.equal(before.data.room.drafts[A].hasDraft,true);
-  now+=15001;
+  now+=20001;
   r=await get(duel,A);
   assert.equal(r.status,200);
   const result=r.data.room.roundResult;
@@ -94,15 +95,23 @@ try{
   const pA=result.distances.find(x=>x.id===A).points,pB=result.distances.find(x=>x.id===B).points,pC=result.distances.find(x=>x.id===C).points;
   assert.ok(pA>pB&&pB>pC,"Closer estimates receive more points");
   assert.ok(pA>0,"A reasonable estimate stays positive even when another estimate is closer");
-  assert.ok(pC<0,"No estimate is scored as zero and receives negative points");
+  assert.equal(pC,0,"An empty guess must not be scored as an explicit zero");
+  assert.equal(result.distances.find(x=>x.id===D).points,0,"A player who did not submit must receive no points");
   r=await post(duel,"draft",D,{guess:"100"});assert.equal(r.status,409,"Drafts are locked after the deadline");
   r=await post(duel,"next-round",B);assert.equal(r.status,409,"Only host may advance the game");
   r=await post(duel,"next-round",A);assert.equal(r.status,200);assert.equal(r.data.room.round,2);
+  r=await post(duel,"set-round",A,{round:{trackId:"2123456789012345678901",artistId,title:"Small Stream QA",artist:"QA Artist",streams:999,image:"",kworbUpdated:"2020/01/01"}});
+  assert.equal(r.status,200);await post(duel,"draft",A,{guess:"0"});await post(duel,"draft",B,{guess:"8000000"});
+  now+=20001;r=await get(duel,A);assert.equal(r.status,200);
+  const small=r.data.room.roundResult;assert.equal(small.actual,700000);
+  const zeroPoints=small.distances.find(x=>x.id===A).points,hugePoints=small.distances.find(x=>x.id===B).points;
+  assert.ok(zeroPoints>hugePoints,"A zero estimate must score better than an 8-million estimate for a 700-thousand-stream song");
+  assert.ok(zeroPoints>=0&&hugePoints>=-40,"The scoring curve must remain bounded and distinguish extreme overestimates");
 
   // Duplicate tracks and unverified client-provided stream counts are rejected.
   r=await post(duel,"set-round",A,{round:{trackId,artistId,title:"Duplicate",artist:"QA",streams:123,kworbUpdated:"2027/01/01"}});
   assert.equal(r.status,400);
-  console.log("Multiplayer room simulation: PASS (2–4 players, host permissions, avatars, shared 15-second deadlines, private auto-locked guesses, server-verified Kworb values, scoring, win/reset and duplicate protection).");
+  console.log("Multiplayer room simulation: PASS (2–4 players, host permissions, avatars, 15-second Tic Tac Toe and 20-second Stream Duel deadlines, private auto-locked guesses, server-verified Kworb values, scoring, win/reset and duplicate protection).");
 }finally{
   Date.now=realNow;
 }
