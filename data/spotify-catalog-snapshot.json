@@ -28264,17 +28264,16 @@
         "found_tracks": 0,
         "albums": [],
         "collaboration_albums": [],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148639071,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 0,
+        "appears_on_pages": 1,
+        "appears_on_complete": true,
+        "tracklists_checked": 0,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "partial",
+      "status": "retrieved",
       "artist": {
         "id": "7g8mQetiw4nzFyy0i9RTvf",
         "name": "Kane",
@@ -28286,9 +28285,9 @@
       },
       "catalogComplete": true,
       "catalogPages": 3,
-      "featuresStatus": "partial",
+      "featuresStatus": "complete",
       "primaryRetrievedAt": "2026-12-25T14:53:08.595Z",
-      "retrievedAt": "2026-12-25T16:10:09.745Z"
+      "retrievedAt": "2027-01-02T19:25:34.958Z"
     },
     {
       "name": "Milano",
@@ -189966,7 +189965,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:30.849Z",
+  "updatedAt": "2027-01-02T19:25:34.958Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
