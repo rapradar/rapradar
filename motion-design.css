@@ -1784,3 +1784,54 @@ body.game-feedback-wrong:after{content:none}
 html.game-feedback-correct:after,html.game-feedback-wrong:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2147483000;animation:rr-hl-screen-flash .62s cubic-bezier(.2,.7,.25,1) forwards}
 html.game-feedback-correct:after{background:rgba(38,205,111,.34)}
 html.game-feedback-wrong:after{background:rgba(238,53,64,.25)}
+
+/* v102: guided multiplayer setup, clear lobby footer and Stream Duel composition. */
+body.rr-mp-open #rrMpIntro{display:flex!important;flex-direction:column!important;gap:16px!important;max-width:620px!important}
+body.rr-mp-open .rr-mp-setup-step{display:flex;flex-direction:column;gap:12px;padding:15px;border:1px solid rgba(190,211,180,.2);border-radius:16px;background:#141b16}
+body.rr-mp-open .rr-mp-step-heading{display:flex;align-items:center;gap:11px;margin-bottom:2px}
+body.rr-mp-open .rr-mp-step-heading>span{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:50%;background:#dce8d3;color:#172017;font-weight:950}
+body.rr-mp-open .rr-mp-step-heading b,body.rr-mp-open .rr-mp-step-heading small{display:block}
+body.rr-mp-open .rr-mp-step-heading b{color:#f4f6f1;font-size:14px}
+body.rr-mp-open .rr-mp-step-heading small{color:#aab5a8;font-size:10px;margin-top:2px}
+body.rr-mp-open .rr-mp-step-error{margin:0;color:#e5a19b;font-size:10px}
+body.rr-mp-open #rrMpStepOneError{color:#aab5a8}
+body.rr-mp-open #rrMpContinue:disabled{opacity:.45!important;filter:grayscale(.7)}
+body.rr-mp-open .rr-mp-setup-step.is-locked{opacity:.42;filter:saturate(.35)}
+body.rr-mp-open .rr-mp-setup-step.is-locked:after{content:"Bitte zuerst Schritt 1 vollständig ausfüllen.";display:block;color:#e2a19a;font-size:11px;font-weight:800;text-align:center;padding:4px 0}
+body.rr-mp-open .rr-mp-setup-step.is-locked .rr-mp-lobby-actions{pointer-events:none}
+body.rr-mp-open .rr-mp-identity-preview{display:flex;align-items:center;gap:10px;padding:9px 11px;border-radius:12px;background:#0d120f;color:#f4f6f1}
+body.rr-mp-open .rr-mp-identity-preview .rr-mp-avatar{width:36px;height:36px;flex-basis:36px;font-size:17px}
+body.rr-mp-open .rr-mp-lobby-actions{grid-template-columns:1fr 1fr;align-items:stretch}
+body.rr-mp-open .rr-mp-choice,body.rr-mp-open .rr-mp-join{min-width:0}
+body.rr-mp-open #rrMpStepTwo[aria-disabled="true"] button,body.rr-mp-open #rrMpStepTwo[aria-disabled="true"] input{pointer-events:none}
+body.rr-mp-open #rrMpRoom>.rr-mp-player-count{display:none!important}
+body.rr-mp-open #rrMpRoom>#rrMpArtistSetup{order:2!important}
+body.rr-mp-open #rrMpRoom>.rr-mp-room-status{order:3!important}
+body.rr-mp-open #rrMpRoom>#rrMpGameArea{order:4!important}
+.rr-mp-lobby-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-top:5px;padding:13px;border:1px solid rgba(190,211,180,.2);border-radius:14px;background:#1a241c}
+.rr-mp-lobby-footer>span{color:#dce8d3;font-size:13px;font-weight:850;white-space:nowrap}
+.rr-mp-lobby-footer>.game-primary{width:auto;min-width:150px;flex:1}
+.rr-mp-lobby-footer>b{color:#aab5a8;font-size:11px}
+.rr-mp-duel-center{display:flex;align-items:center;justify-content:center;gap:clamp(12px,4vw,30px);width:100%;padding:12px;border:1px solid rgba(190,211,180,.2);border-radius:18px;background:#141b16}
+.rr-mp-duel-song{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+.rr-mp-duel-cover{width:clamp(104px,30vw,190px);height:clamp(104px,30vw,190px);flex:0 0 clamp(104px,30vw,190px);overflow:hidden;border-radius:13px;background:#253128;display:grid;place-items:center;color:#dce8d3;font-size:32px}
+.rr-mp-duel-cover img{display:block;width:100%;height:100%;object-fit:cover}
+.rr-mp-duel-meta{display:grid;gap:5px;min-width:0}
+.rr-mp-duel-meta>b{color:#f5f7f2;font-size:clamp(16px,4vw,23px);line-height:1.15;overflow-wrap:anywhere}
+.rr-mp-duel-meta>span{color:#c6d0c2;font-size:13px}
+.rr-mp-duel-meta>small{color:#aab5a8;font-size:10px}
+.rr-mp-duel-clock-wrap{flex:0 0 auto;display:grid;place-items:center}
+.rr-mp-duel-clock-wrap .rr-mp-timer{width:clamp(58px,15vw,82px);height:clamp(58px,15vw,82px);margin:0}
+.rr-mp-guess-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%}
+.rr-mp-guess-card{display:grid;gap:10px;min-width:0;padding:13px;border:1px solid rgba(190,211,180,.2);border-radius:15px;background:#141b16}
+.rr-mp-guess-player{display:flex;align-items:center;gap:8px;min-width:0}
+.rr-mp-guess-player b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#f4f6f1;font-size:12px}
+.rr-mp-guess-card .rr-mp-input,.rr-mp-hidden-guess{min-height:48px;display:grid;align-items:center;text-align:center;font-size:19px;font-weight:850;font-variant-numeric:tabular-nums}
+.rr-mp-hidden-guess{border:1px solid rgba(190,211,180,.14);border-radius:12px;background:#0d120f;color:#dce8d3;letter-spacing:.14em}
+.rr-mp-player-hint,.rr-mp-distance{color:#aab5a8;font-size:10px;line-height:1.4}
+.rr-mp-player-points{font-size:17px;font-weight:900;animation:rr-mp-points-pop .48s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rr-mp-points-pop{0%{opacity:0;transform:translateY(8px) scale(.8)}70%{opacity:1;transform:translateY(-2px) scale(1.08)}100%{opacity:1;transform:none}}
+.rr-mp-duel-actual{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:9px;color:#dce8d3;text-align:center}
+.rr-mp-duel-actual b{font-size:17px;font-variant-numeric:tabular-nums}
+.rr-mp-duel-actual small,.rr-mp-duel-actual span{font-size:10px;color:#aab5a8}
+@media(max-width:520px){body.rr-mp-open .rr-mp-lobby-actions{grid-template-columns:1fr!important}.rr-mp-duel-center{gap:9px;padding:9px}.rr-mp-duel-song{gap:9px}.rr-mp-duel-cover{width:clamp(96px,28vw,126px);height:clamp(96px,28vw,126px);flex-basis:clamp(96px,28vw,126px)}.rr-mp-duel-meta>b{font-size:16px}.rr-mp-duel-meta>span{font-size:11px}.rr-mp-duel-meta>small{font-size:9px}.rr-mp-duel-clock-wrap .rr-mp-timer{width:52px;height:52px}.rr-mp-guess-grid{gap:8px}.rr-mp-guess-card{padding:9px}.rr-mp-lobby-footer{gap:8px;padding:10px}.rr-mp-lobby-footer>.game-primary{min-width:0}}
