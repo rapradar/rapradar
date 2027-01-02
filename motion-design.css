@@ -2161,3 +2161,48 @@ body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]){
 body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]) .rr-mp-code-line strong{
   min-width:0!important;
 }
+
+
+/* Multiplayer avatar picker: final authoritative layout and photo sprite mapping.
+   Keep this after every legacy responsive rule so the ten uploaded portraits stay visible. */
+.rr-mp-panel #rrMpIntro .rr-mp-avatar-picker{
+  display:grid!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  grid-template-rows:repeat(2,minmax(0,1fr))!important;
+  grid-auto-flow:row!important;
+  grid-auto-rows:auto!important;
+  gap:7px!important;
+  width:100%!important;
+  max-width:440px!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  justify-content:stretch!important;
+  align-content:start!important;
+  overflow:visible!important;
+}
+.rr-mp-panel #rrMpIntro .rr-mp-avatar-option{
+  display:grid!important;
+  place-items:stretch!important;
+  position:relative!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:none!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:1/1!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#101510!important;
+}
+.rr-mp-panel #rrMpIntro .rr-mp-avatar-option .rr-mp-avatar-art{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  background-image:url("./assets/multiplayer-avatars.webp")!important;
+  background-size:500% 200%!important;
+  background-repeat:no-repeat!important;
+}
