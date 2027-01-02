@@ -183,3 +183,8 @@ assert.ok(quizLogic.includes('singleLeadRows.push')&&!quizLogic.includes('image:
 assert.ok(quizLogic.includes('category:"Song-Reihenfolge"')&&quizLogic.includes('Welcher dieser vier Songs'), 'Tic Tac Toe must ask which of four songs was released first');
 
 assert.ok(!html.includes('room.currentQuestion.image')&&!html.includes('rr-mp-question-cover'), 'Tic Tac Toe must never show answer-revealing artwork');
+
+// Multiplayer profile picker: ten real image avatars in two rows of five.
+assert.ok(html.includes("grid-template-rows:repeat(2,1fr)"), "multiplayer avatars must render as two rows");
+assert.ok(html.includes("avatar-art-9") && html.includes("rrMpAvatarIndex(index)"), "all ten photo avatars must be selectable and renderable");
+assert.ok(worker.includes("Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0)"), "Worker must preserve avatar IDs 0–9");
