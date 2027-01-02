@@ -4,6 +4,7 @@ import fs from "node:fs";
 const html=fs.readFileSync("index.html","utf8");
 const css=fs.readFileSync("motion-design.css","utf8");
 const worker=fs.readFileSync("worker/src/index.js","utf8");
+const gameRoom=fs.readFileSync("worker/src/game-room.js","utf8");
 const tournament=fs.readFileSync("song-tournament.js","utf8");
 
 assert.match(html,/id="openHigherLower"/);
@@ -187,4 +188,4 @@ assert.ok(!html.includes('room.currentQuestion.image')&&!html.includes('rr-mp-qu
 // Multiplayer profile picker: ten real image avatars in two rows of five.
 assert.ok(css.includes("grid-template-rows:repeat(2,1fr)"), "multiplayer avatars must render as two rows");
 assert.ok(html.includes("avatar-art-9") && html.includes("rrMpAvatarIndex(index)"), "all ten photo avatars must be selectable and renderable");
-assert.ok(worker.includes("Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0)"), "Worker must preserve avatar IDs 0–9");
+assert.ok(gameRoom.includes("Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0)"), "Worker must preserve avatar IDs 0–9");
