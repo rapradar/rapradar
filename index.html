@@ -3277,12 +3277,12 @@ async function rrMpMakeQuestion(avoidCategory){
  projects.filter(r=>r.release_date_precision==="day").forEach(r=>{const kind=r.rr_type==="Album"||r.album_type==="album"?"Album":"EP",key=r.artist+"::"+kind;if(!releaseGroups.has(key))releaseGroups.set(key,[]);releaseGroups.get(key).push(r);});
  const orderGroups=[...releaseGroups.entries()].filter(([key,rows])=>new Set(rows.map(r=>r.release_date)).size>=4);
  if(orderGroups.length){
-  const group=orderGroups[Math.floor(Math.random()*orderGroups.length)],artist=group[0].slice(0,group[0].lastIndexOf("::")),kind=group[0].endsWith("::Album")?"Alben":"EPs";
+  const group=orderGroups[Math.floor(Math.random()*orderGroups.length)],artist=group[0].slice(0,group[0].lastIndexOf("::")),kind=group[0].endsWith("::Album")?"Alben":"EPs",questionWord=kind==="Alben"?"Welches dieser Alben":"Welche dieser EPs";
   const chosen=rrMpShuffle(group[1]).slice(0,4);
   if(chosen.length===4&&new Set(chosen.map(r=>r.release_date)).size===4){
    const earliest=chosen.slice().sort((x,y)=>x.release_date.localeCompare(y.release_date))[0];
    const options=rrMpShuffle(chosen.map(r=>r.name));
-   questions.push({category:"Release-Reihenfolge",prompt:"Welches dieser "+kind+" von "+artist+" erschien zuerst?",options,correctIndex:options.indexOf(earliest.name)});
+   questions.push({category:"Release-Reihenfolge",prompt:questionWord+" von "+artist+" erschien zuerst?",options,correctIndex:options.indexOf(earliest.name)});
   }
  }
  // 5. Release year: ask only for the year, never the month.
