@@ -1773,8 +1773,14 @@ body.rr-mp-open #rrMpIntro[hidden],body.rr-mp-open #rrMpRoom[hidden]{display:non
 .rr-mp-preparing-bar{width:min(280px,82%);height:7px;overflow:hidden;border-radius:99px;background:#303b31;box-shadow:inset 0 0 0 1px #ffffff12}
 .rr-mp-preparing-bar>i{display:block;width:38%;height:100%;border-radius:inherit;background:linear-gradient(90deg,#78936b,#c6e4ad);animation:rr-mp-bar-travel 1.15s cubic-bezier(.45,.05,.55,.95) infinite}
 @keyframes rr-mp-bar-travel{0%{transform:translateX(-110%)}100%{transform:translateX(300%)}}
-body.game-feedback-correct:after,body.game-feedback-wrong:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2147483000;animation:rr-hl-screen-flash .62s cubic-bezier(.2,.7,.25,1) forwards}
-body.game-feedback-correct:after{background:rgba(38,205,111,.34)}
-body.game-feedback-wrong:after{background:rgba(238,53,64,.25)}
+body.game-feedback-correct:after,body.game-feedback-wrong:after{content:none}
+body.game-feedback-correct:after{content:none}
+body.game-feedback-wrong:after{content:none}
 @keyframes rr-hl-screen-flash{0%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.rr-mp-preparing-bar>i{animation:none;width:70%;margin:auto}body.game-feedback-correct:after,body.game-feedback-wrong:after{animation:none;opacity:.15}}
+
+
+/* v101: render multiplayer only on changed room state; keep full-screen flash above the game UI. */
+html.game-feedback-correct:after,html.game-feedback-wrong:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2147483000;animation:rr-hl-screen-flash .62s cubic-bezier(.2,.7,.25,1) forwards}
+html.game-feedback-correct:after{background:rgba(38,205,111,.34)}
+html.game-feedback-wrong:after{background:rgba(238,53,64,.25)}
