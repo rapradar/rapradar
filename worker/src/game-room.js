@@ -2,7 +2,7 @@ const ROOM_TTL_SECONDS = 60 * 60 * 6;
 const JOIN_WINDOW_MS = 10 * 60 * 1000;
 const TURN_MS = 20 * 1000;
 const cleanName = value => String(value || "").trim().replace(/[<>]/g, "").slice(0, 18);
-const cleanAvatar = value => Math.max(0, Math.min(9, Number.isInteger(Number(value)) ? Number(value) : 0));
+const cleanAvatar = value => Math.max(0, Math.min(3, Number.isInteger(Number(value)) ? Number(value) : 0));
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
 const json = (data, status=200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
