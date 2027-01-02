@@ -1990,3 +1990,13 @@ body.rr-mp-open #rrMpIntro>.game-status{margin:0!important;padding:0 3px!importa
  body.rr-mp-open .rr-mp-join{grid-template-columns:minmax(0,1fr)!important}
  body.rr-mp-open .rr-mp-join>.rr-mp-primary{width:100%!important}
 }
+
+
+/* v104: keep the room code at the top and use one continuous page scroll. */
+.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:0!important;margin-top:0!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-players{order:1!important}
+.rr-mp-panel #rrMpRoom>#rrMpArtistSetup{order:2!important;flex:0 0 auto!important;max-height:none!important;overflow:visible!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-room-status{order:3!important}
+.rr-mp-panel #rrMpRoom>#rrMpGameArea{order:4!important;flex:0 0 auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;overscroll-behavior:auto!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-abort{order:5!important}
+.rr-mp-panel #rrMpRoom>.rr-mp-leave{order:6!important}
