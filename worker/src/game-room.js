@@ -1,6 +1,6 @@
 const ROOM_TTL_SECONDS = 60 * 60 * 6;
 const JOIN_WINDOW_MS = 10 * 60 * 1000;
-const TURN_MS = 12 * 1000;
+const TURN_MS = 15 * 1000;
 const cleanName = value => String(value || "").trim().replace(/[<>]/g, "").slice(0, 18);
 const cleanAvatar = value => Math.max(0, Math.min(3, Number.isInteger(Number(value)) ? Number(value) : 0));
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
@@ -156,7 +156,7 @@ export class GameRoom {
         if(action==="answer"){
           if(room.game!=="ttt"||room.status!=="playing"||room.turnPlayerId!==playerId||!room.currentQuestion)return {response:json({error:"Du bist gerade nicht am Zug."},409)};
           const cell=Number(body.cell),answerIndex=Number(body.answerIndex);
-          if(Date.now()>room.currentQuestion.deadlineAt)return {response:json({error:"Die zwölf Sekunden sind abgelaufen."},409)};
+          if(Date.now()>room.currentQuestion.deadlineAt)return {response:json({error:"Die 15 Sekunden sind abgelaufen."},409)};
           if(cell!==room.currentQuestion.cell||!Number.isInteger(answerIndex)||answerIndex<0||answerIndex>3)return {response:json({error:"Bitte beantworte die angezeigte Frage."},400)};
           const correct=answerIndex===room.currentQuestion.correctIndex,correctAnswer=room.currentQuestion.options[room.currentQuestion.correctIndex],category=room.currentQuestion.category,board=room.board.slice();
           if(correct)board[cell]=player.symbol;
