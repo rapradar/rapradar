@@ -588,21 +588,16 @@ require('const RR_MP_AVATARS=["RR","808","⚡","♛"];' in html,
         "player cards must use the same four avatar marks as the picker")
 require('function rrMpAvatarClass(index)' in html and 'Math.min(3,Number(index)||0)' in html,
         "player avatar cards must use one of the four selected colors")
-# Multiplayer setup layout v95: profile selection is a self-contained component in a vertical flex flow.
-require('<div class="rr-mp-avatar-section"><label class="rr-mp-label">Profil auswählen</label><div class="rr-mp-avatar-picker"' in html,
-        "profile label and avatar picker must be grouped in one dedicated layout section")
-require('</span></button></div></div>\n  <div class="rr-mp-lobby-actions">' in html,
-        "avatar section must close before room actions begin")
-layout_v95 = motion[motion.rfind("/* Multiplayer layout v95:"):]
-require('display:flex!important;flex:1 1 auto!important;flex-direction:column!important' in layout_v95,
-        "multiplayer setup must use normal vertical flow, not conflicting fixed grid rows")
-require('grid-template-rows:none!important' in layout_v95 and 'grid-template-columns:none!important' in layout_v95,
-        "old intro grid tracks must be explicitly disabled")
-require('grid-template-columns:repeat(2,58px)!important' in layout_v95 and 'grid-template-rows:repeat(5,58px)!important' in layout_v95,
-        "avatar grid must be exactly two columns by five rows")
-require('contain:layout paint!important' in layout_v95 and 'transform:none!important' in layout_v95,
-        "avatar buttons must stay inside their own fixed hit targets")
-require('rap-radar-shell-v102' in sw, "multiplayer setup layout must invalidate the old app shell")
+# Multiplayer v102: two-stage profile setup, disabled second step and backend-gated room actions.
+require('id="rrMpStepOne"' in html and 'id="rrMpStepTwo"' in html and 'id="rrMpContinue"' in html,
+        "multiplayer setup must use two clearly separated steps")
+require('rrMp.avatar===null' in html and 'rrMp.setupStep<2||!rrMp.backendReady' in html,
+        "step two and room actions must stay locked until profile and backend are ready")
+require('id="rrMpIdentityPreview"' in html and 'id="rrMpAvatarPicker"' in html,
+        "step two must preview the selected player profile")
+require('grid-template-columns:repeat(4,64px)!important' in motion and 'justify-content:center!important' in motion,
+        "four avatar choices must stay centered in one row")
+require('rap-radar-shell-v102' in sw, "multiplayer setup must invalidate the previous app shell")
 
 
 # v96: multiplayer profile selection is stacked above room actions; solo games are true full-screen screens.
