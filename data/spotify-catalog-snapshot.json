@@ -60510,13 +60510,29 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "1bsrTaW6CckCpXMVCVRD2y",
+          "name": "Sean Ok",
+          "spotify_url": "https://open.spotify.com/artist/1bsrTaW6CckCpXMVCVRD2y"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 0,
+        "albums": [],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 0,
+        "appears_on_pages": 1,
+        "appears_on_complete": true,
+        "tracklists_checked": 0,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Katalog: Sean OK releases: HTTP 429",
         "Katalog: Sean OK releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "retrieved",
       "pauseReason": "Spotify quota; retry when available",
       "artist": {
         "id": "1bsrTaW6CckCpXMVCVRD2y",
@@ -60531,8 +60547,9 @@
       "catalogPages": 1,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-27T10:59:03.389Z"
+      "featuresStatus": "complete",
+      "primaryRetrievedAt": "2026-12-27T10:59:03.389Z",
+      "retrievedAt": "2027-01-02T19:26:52.069Z"
     },
     {
       "name": "Pashanim",
@@ -195415,7 +195432,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:26:48.048Z",
+  "updatedAt": "2027-01-02T19:26:52.069Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
