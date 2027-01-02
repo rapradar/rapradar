@@ -2219,3 +2219,19 @@ body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]) .rr-mp-
 #rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-7 .rr-mp-avatar-art{background-position:50% 100%!important}
 #rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-8 .rr-mp-avatar-art{background-position:75% 100%!important}
 #rrMpAvatarPicker .rr-mp-avatar-option.avatar-art-9 .rr-mp-avatar-art{background-position:100% 100%!important}
+
+
+/* Multiplayer avatar photos v116: use all ten real crops in the picker,
+   identity preview, room player cards and Stream Duel guess cards. */
+.rr-mp-panel .rr-mp-avatar{position:relative!important;display:grid!important;place-items:stretch!important;overflow:hidden!important;isolation:isolate!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;background-image:url("/rapradar/assets/multiplayer-avatars.webp")!important;background-size:500% 200%!important;background-repeat:no-repeat!important;border-radius:inherit!important;z-index:2!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-0{background-position:0% 0%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-1{background-position:25% 0%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-2{background-position:50% 0%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-3{background-position:75% 0%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-4{background-position:100% 0%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-5{background-position:0% 100%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-6{background-position:25% 100%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-7{background-position:50% 100%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-8{background-position:75% 100%!important}
+.rr-mp-panel .rr-mp-avatar .rr-mp-avatar-art.avatar-art-9{background-position:100% 100%!important}
