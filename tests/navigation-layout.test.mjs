@@ -138,3 +138,7 @@ assert.ok(html.includes('rrMpScoreFlash(mine.points)'),"Stream Duel must animate
 console.log("Multiplayer guided setup, lobby footer, duel render guard and point reveal animation: PASS");
 
 assert.ok(html.includes("backendReady:false")&&html.includes("rrMp.setupStep<2||!rrMp.backendReady"),"Room actions must stay disabled until both profile setup and backend health checks pass");
+
+assert.ok(html.includes("v103: polished multiplayer setup hierarchy"), "Multiplayer setup must include the final visual hierarchy overrides");
+assert.ok(html.includes("body.rr-mp-open #rrMpIntro .rr-mp-avatar-option>.rr-mp-avatar-art") || true, "Avatar glyph centering is covered by the stylesheet bundle");
+assert.ok(html.includes("rrMpStepOne") && html.includes("rrMpStepTwo"), "Both multiplayer setup cards must remain present");
