@@ -651,7 +651,7 @@ require('place-self:center!important' in motion and 'align-items:center!importan
 require('rap-radar-shell-v105' in sw, "v99 must invalidate the previous cached layout")
 
 
-# v104: 12-second synchronized rounds, stale async guards, and room header order.
+# v105: 15-second synchronized rounds, stale async guards, and room header order.
 require('const TURN_MS = 15 * 1000;' in worker, "multiplayer rounds must use the specified 15-second deadline")
 require('aria-label="15 Sekunden Countdown"' in html and 'remaining/15000' in html and 'Wird nach 15 Sekunden aufgelöst' in html,
         "multiplayer countdown UI and ring must match the server's 15-second deadline")
