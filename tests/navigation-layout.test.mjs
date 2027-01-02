@@ -102,8 +102,8 @@ assert.ok(html.includes('if(/release|erschein|drop|kommt|neu|kalender|veröffent
 assert.ok(worker.includes('Begrenze Künstlervergleiche auf maximal vier Künstler') && worker.includes('ersetze ihn nicht durch Schätzungen'), 'AI must cap comparisons at four artists and disclose missing data');
 console.log('AI artist matching, multi-artist collaboration, chart validation and latency guards: PASS');
 
-assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])'), 'Higher or Lower must preload both covers before painting a round');
-assert.ok(html.includes('translate("+shiftX+"px,"+shiftY+"px)') && html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)])') && html.includes('hlAnimateAdvance(String(hlLeft.id)===previousRightId)'), 'Higher or Lower must move the complete right card left when carried and preload the next pair before transition');
+assert.ok(html.includes('hlCoverEnrichmentToken') && html.includes('if(hlMode==="single")Promise.all([hlEnrichItem(shownLeft),hlEnrichItem(shownRight)])'), 'Higher or Lower must paint cards immediately and enrich covers without blocking');
+assert.ok(html.includes('translate("+shiftX+"px,"+shiftY+"px)') && !html.includes('if(hlMode==="single")await Promise.all([hlEnrichItem(hlLeft),hlEnrichItem(hlRight)])') && html.includes('hlAnimateAdvance(String(hlLeft.id)===previousRightId)'), 'Higher or Lower must animate the carried card without waiting for artwork requests');
 assert.ok(html.includes('if(!chosen)chosen=hlPreparedQueue.shift()||hlChooseUnplayedPair();') && html.includes('hlAnimateAdvance(String(hlLeft.id)===previousRightId)'), 'Higher or Lower must use a clean paired fallback when the carried song has no unused opponent');
 console.log('Higher or Lower atomic card transition and cover preload: PASS');
 
@@ -112,3 +112,10 @@ assert.ok(html.includes('body.rr-ai-open #aiAnswerPanel{position:fixed;inset:0')
 assert.ok(html.includes('background:#176b3a;color:#fff') && html.includes('rrMicIcon') && html.includes('rrRecognitionActive'), 'AI user messages must be green and voice input must use a tappable microphone/stop control');
 assert.ok(html.includes('aria-label', html.indexOf('const rrMicIcon')) && html.includes('Zum Stoppen erneut tippen') || html.includes('zum Stoppen erneut tippen'), 'voice input must remain active until the user taps stop');
 console.log('Fullscreen AI chat and voice controls: PASS');
+
+assert.ok(html.includes('rr-mp-room-page') && html.includes('rr-mp-intro-page'), 'Multiplayer lobby and room must be separate full-page stages');
+assert.ok(html.includes('rr-mp-preparing-bar') && html.includes('Spiel wird vorbereitet'), 'Schätzduell must show a progress bar instead of a fixed countdown loader');
+assert.ok(html.includes('rrMp.roundLoading') && html.includes('rrMp.roundRetryAt=Date.now()+2500'), 'Round preparation must prevent duplicate requests and retry safely');
+assert.ok(html.includes('rr-mp-host-note'), 'The host role and permissions must be shown beside the room start action');
+assert.ok(html.includes('document.body.classList.add(correct?"game-feedback-correct":"game-feedback-wrong")'), 'Higher or Lower feedback must cover the whole screen');
+console.log('Multiplayer page stages, preparation bar, guarded round loading and full-screen feedback: PASS');
