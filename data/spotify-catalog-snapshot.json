@@ -132308,6 +132308,7 @@
         "Katalog: Faroon releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Faroon releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Faroon releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
+        "Katalog: Faroon releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Faroon releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
       "primaryStatus": "error",
@@ -132326,8 +132327,8 @@
         "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "error",
-      "status": "error",
+      "primaryStatus": "pending",
+      "status": "pending",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -132342,8 +132343,8 @@
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Sampagne releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "error",
-      "status": "error",
+      "primaryStatus": "pending",
+      "status": "pending",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -132419,7 +132420,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-02T13:12:34.571Z",
+  "updatedAt": "2027-01-02T14:40:16.409Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
