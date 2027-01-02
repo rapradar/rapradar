@@ -558,7 +558,7 @@ require('rrMpRenderArtistSetup(room)' in html and 'rrMpSetArtists(names)' in htm
 require('action==="set-artists"' in game_room and 'selectedArtists:[]' in game_room and 'room.selectedArtists.length<1' in game_room, "Worker must persist and validate the admin's one-to-five artist selection")
 require('room.selectedArtists.includes(x.artist)' in html and 'selected.includes(a.name)' in html, "Both multiplayer games must be filtered to the selected artist pool")
 require('rr-mp-duel-actual' in html and 'rr-mp-next-round' in html and 'DER ADMIN STARTET DIE NÄCHSTE RUNDE' in html, "Duel resolution must keep the stable board and make the host next-round action explicit")
-require('Math.round(100 - 120 * Math.log10' in game_room and 'Math.round(p.score+' in game_room, "Duel points and totals must be whole integers")
+require('Math.round(100 - 60 * Math.log10' in game_room and 'Math.round(p.score+' in game_room, "Duel points and totals must be whole integers")
 require('grid-template-columns:repeat(2,minmax(0,56px))' in motion and 'rr-mp-avatar-art' in html and 'grid-template-rows:repeat(5,56px)' in motion, "Avatar picker must be a compact two-column five-row illustrated grid")
 require('rap-radar-shell-v106' in sw, "Multiplayer v89 interface must invalidate the app shell cache")
 
