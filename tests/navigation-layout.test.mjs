@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 
 const html=fs.readFileSync("index.html","utf8");
+const css=fs.readFileSync("motion-design.css","utf8");
 const worker=fs.readFileSync("worker/src/index.js","utf8");
 const tournament=fs.readFileSync("song-tournament.js","utf8");
 
@@ -139,6 +140,7 @@ console.log("Multiplayer guided setup, lobby footer, duel render guard and point
 
 assert.ok(html.includes("backendReady:false")&&html.includes("rrMp.setupStep<2||!rrMp.backendReady"),"Room actions must stay disabled until both profile setup and backend health checks pass");
 
-assert.ok(html.includes("v103: polished multiplayer setup hierarchy"), "Multiplayer setup must include the final visual hierarchy overrides");
-assert.ok(html.includes("body.rr-mp-open #rrMpIntro .rr-mp-avatar-option>.rr-mp-avatar-art") || true, "Avatar glyph centering is covered by the stylesheet bundle");
-assert.ok(html.includes("rrMpStepOne") && html.includes("rrMpStepTwo"), "Both multiplayer setup cards must remain present");
+assert.ok(css.includes("v103: polished multiplayer setup hierarchy"), "Multiplayer setup must include the final visual hierarchy overrides");
+assert.ok(css.includes("body.rr-mp-open #rrMpIntro .rr-mp-avatar-option>.rr-mp-avatar-art") && css.includes("place-items:center!important"), "Avatar glyphs must be centered inside their tiles");
+assert.ok(css.includes("rr-mp-create-choice") && css.includes("background:#18231b!important"), "Room creation must use a restrained dark action card, not a large green panel");
+assert.ok(css.includes("rr-mp-identity-preview>b") && css.includes("rr-mp-step-heading>div"), "Profile names and step descriptions must have clear spacing and hierarchy");
