@@ -579,15 +579,14 @@ require('rap-radar-shell-v97' in sw, "final multiplayer layout fix must invalida
 
 
 # Multiplayer avatar cleanup: exactly four profile options with contained targets.
-require((html.match(/class="rr-mp-avatar-option avatar-art-/g)||[]).length === 4,
+require(html.count('class="rr-mp-avatar-option avatar-art-') == 4,
         "avatar picker must contain exactly four profile options")
-for (const mark of ["RR","808","⚡","♛"]) {
-    require(html.includes('aria-hidden="true">'+mark+'</span>'),
+for mark in ["RR", "808", "⚡", "♛"]:
+    require('aria-hidden="true">' + mark + '</span>' in html,
             "missing one of the four multiplayer avatar marks: " + mark)
-}
 require('const RR_MP_AVATARS=["RR","808","⚡","♛"];' in html,
         "player cards must use the same four avatar marks as the picker")
-require('function rrMpAvatarClass(index)' in html && 'Math.min(3,Number(index)||0)' in html,
+require('function rrMpAvatarClass(index)' in html and 'Math.min(3,Number(index)||0)' in html,
         "player avatar cards must use one of the four selected colors")
 # Multiplayer setup layout v95: profile selection is a self-contained component in a vertical flex flow.
 require('<div class="rr-mp-avatar-section"><label class="rr-mp-label">Profil auswählen</label><div class="rr-mp-avatar-picker"' in html,
