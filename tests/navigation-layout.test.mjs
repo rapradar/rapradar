@@ -127,6 +127,8 @@ assert.ok(html.includes('rrMp.pollInFlight') && html.includes('signature!==rrMp.
 assert.ok(html.includes('rrMp.roundFailures>=3') && html.includes('id="rrMpRetryRound"'), 'Schätzduell must offer a visible retry after repeated preparation failures');
 assert.ok(html.includes('rrMp.questionRetryAt') && html.includes('Frage konnte nicht geladen werden. Neuer Versuch folgt'), 'Tic Tac Toe question preparation must back off after a failed request');
 assert.ok(html.includes('if(rrMp.startPending)return') && html.includes('Spiel wird gestartet …'), 'Room start must be protected against repeated taps');
+assert.ok(html.includes("session:0,game:\"ttt\"") && html.includes("const session=rrMp.session,code=rrMp.code,playerId=rrMp.playerId") && html.includes("if(session===rrMp.session)rrMp.pollInFlight=false"), "Stale room poll responses must not overwrite a newly opened room");
+assert.ok(html.includes("const session=rrMp.session,code=rrMp.code;rrMp.startPending=true") && html.includes("current.disabled=!canStart"), "Room start must preserve eligibility after request failures");
 console.log('Multiplayer polling, retry handling, start locking and viewport flash: PASS');
 
 assert.ok(html.includes('rrMp.questionError);rrMpRender()') && html.includes('if(rrMp.roundFailures>=3)rrMpRender()'), 'Local preparation failures must re-render even when server room state is unchanged');
