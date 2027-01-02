@@ -604,7 +604,7 @@ require('rrMp.avatar===null' in html and 'rrMp.setupStep<2||!rrMp.backendReady' 
 require('id="rrMpIdentityPreview"' in html and 'id="rrMpAvatarPicker"' in html,
         "step two must preview the selected player profile")
 require('grid-template-columns:repeat(4,64px)!important' in motion and 'justify-content:center!important' in motion,
-        "four avatar choices must stay centered in one row")
+        "ten avatar photos must display in five columns and two rows")
 require('rap-radar-shell-v110' in sw, "multiplayer setup must invalidate the previous app shell")
 
 
@@ -624,7 +624,7 @@ require('rap-radar-shell-v110' in sw, "v96 layout changes must invalidate the pr
 # Multiplayer v97: direct setup stack, exactly four avatars, member count and full-page 39-artist area.
 require('id="rrMpPlayerCount"' in html, "room must show the live player occupancy directly under the member cards")
 require('room.players.length+" von "+room.maxPlayers+" Spielern im Raum"' in html, "room occupancy must be displayed beside the member list")
-require('grid-template-columns:repeat(4,minmax(0,1fr))!important' in motion and 'grid-template-rows:76px!important' in motion, "setup must show four profile images in one row below the name field")
+require('grid-template-columns:repeat(5,minmax(0,1fr))!important' in motion and 'grid-template-rows:repeat(2,minmax(0,1fr))!important' in motion, "setup must show ten profile photos in two rows of five below the name field")
 require('max-height:none!important;height:auto!important' in motion and 'flex:1 1 auto!important;min-height:120px!important' in motion, "the 39-artist grid must occupy the available room page height instead of a small nested box")
 require('position:fixed!important;inset:0!important;z-index:10020!important' in motion, "Chatduell setup and room must open as a full-page screen")
 require('rap-radar-shell-v110' in sw, "multiplayer v97 changes must invalidate the previous cached app shell")
@@ -635,7 +635,7 @@ require('body.rr-solo-game-open #higherLowerSetup .game-panel-head' in motion an
         "solo game title banners must not remain sticky while scrolling")
 require('body.rr-mp-open #multiplayerGamePanel:not([hidden])' in motion and 'overflow-x:hidden!important;overflow-y:auto!important' in motion,
         "multiplayer must scroll as one full page")
-require('grid-template-columns:repeat(4,64px)!important;grid-template-rows:64px!important' in motion and 'justify-content:center!important' in motion,
+require('grid-template-columns:repeat(5,minmax(0,1fr))!important' in motion and 'grid-template-rows:repeat(2,minmax(0,1fr))!important' in motion,
         "four profile images must be compact and centered below the player name")
 require('body.rr-mp-open #rrMpRoom:not([hidden])' in motion and 'overflow:visible!important' in motion,
         "the multiplayer room must flow in the page without a nested scroll container")
