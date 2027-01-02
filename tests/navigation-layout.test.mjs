@@ -117,5 +117,5 @@ assert.ok(html.includes('rr-mp-room-page') && html.includes('rr-mp-intro-page'),
 assert.ok(html.includes('rr-mp-preparing-bar') && html.includes('Spiel wird vorbereitet'), 'Schätzduell must show a progress bar instead of a fixed countdown loader');
 assert.ok(html.includes('rrMp.roundLoading') && html.includes('rrMp.roundRetryAt=Date.now()+2500'), 'Round preparation must prevent duplicate requests and retry safely');
 assert.ok(html.includes('rr-mp-host-note'), 'The host role and permissions must be shown beside the room start action');
-assert.ok(html.includes('document.body.classList.add(correct?"game-feedback-correct":"game-feedback-wrong")'), 'Higher or Lower feedback must cover the whole screen');
+assert.ok(html.includes('const root=document.body') && html.includes('root.classList.add(correct?"game-feedback-correct":"game-feedback-wrong")'), 'Higher or Lower feedback must cover the whole screen');
 console.log('Multiplayer page stages, preparation bar, guarded round loading and full-screen feedback: PASS');
