@@ -11375,8 +11375,477 @@
           "spotify_url": "https://open.spotify.com/artist/3Wxidvy1joh0HaRNyvpIdb"
         },
         "checked_tracks": 5,
-        "found_tracks": 1,
+        "found_tracks": 31,
         "albums": [
+          {
+            "id": "7jubzh4ceTZ5nS71sGy8Cn",
+            "name": "Ein letztes Mal Marbella",
+            "release_date": "2026-02-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273420227014b62209a95e7b4e9",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/7jubzh4ceTZ5nS71sGy8Cn",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4mkHBo6Gur4Fg9tBUaqUNW",
+                "name": "Liebe & Beton",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "3lXz8nwBGa8sY893p3AnO2",
+                    "name": "Mufasa069"
+                  }
+                ],
+                "release_date": "2026-02-19",
+                "spotify_url": "https://open.spotify.com/track/4mkHBo6Gur4Fg9tBUaqUNW"
+              }
+            ]
+          },
+          {
+            "id": "6N9JiAVFg6Ia3xvwRzrikY",
+            "name": "Ghetto",
+            "release_date": "2026-01-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735d10a5ed7f631ba836567917",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/6N9JiAVFg6Ia3xvwRzrikY",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0Ly2ZjLyjpnzuXLJ1D4mzk",
+            "name": "Spiegelbild",
+            "release_date": "2025-12-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d87718a6aae3997a7f1b48f0",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/0Ly2ZjLyjpnzuXLJ1D4mzk",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0AEgAC0AMMzBaDNo3Emycy",
+            "name": "FDF",
+            "release_date": "2025-10-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273efb72b560dd80c94ff00f70c",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/0AEgAC0AMMzBaDNo3Emycy",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5zQyWjSmBpWgjlUlcGYgMm",
+            "name": "Yquem",
+            "release_date": "2025-10-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738f653af48a236108589f2f41",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/5zQyWjSmBpWgjlUlcGYgMm",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7dFiYCgWIFcQlZI3i9gev2",
+            "name": "Vision",
+            "release_date": "2025-09-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b27388a7df5d3a62ba05446ba9b3",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/7dFiYCgWIFcQlZI3i9gev2",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7A57z3PzdoJLzFncx8yVGx",
+            "name": "ICON 6 - Runde 3",
+            "release_date": "2025-05-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739427397f578c0ad497123ce6",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/7A57z3PzdoJLzFncx8yVGx",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1MUUHjXuGCKT8db9L7fb8f",
+                "name": "Ghetto",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/1MUUHjXuGCKT8db9L7fb8f"
+              },
+              {
+                "id": "4lLK0bS6FeLSOc7IHrWhME",
+                "name": "Vorbei",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "76Q0JmDKLtP19IwAHbKMC7",
+                    "name": "Kavo"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/4lLK0bS6FeLSOc7IHrWhME"
+              },
+              {
+                "id": "633eiuAbRknMPP0v3U73Np",
+                "name": "Azizam",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/633eiuAbRknMPP0v3U73Np"
+              },
+              {
+                "id": "52mHaUtb05CEnVfeLHFYg3",
+                "name": "Scusa",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/52mHaUtb05CEnVfeLHFYg3"
+              },
+              {
+                "id": "03Yawr6h6B5Bq7NicomTTO",
+                "name": "Heimweh",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "0H1pP8C4zaVSilRjiRa2Wy",
+                    "name": "D1NO"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/03Yawr6h6B5Bq7NicomTTO"
+              },
+              {
+                "id": "3y56TF7uH2TBK5R14hXVCF",
+                "name": "Cypher",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  },
+                  {
+                    "id": "3lXz8nwBGa8sY893p3AnO2",
+                    "name": "Mufasa069"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "4UXV9jTkL3Iqg1n5kJf4p3",
+                    "name": "CALI"
+                  },
+                  {
+                    "id": "2oOZnan3LTQbqc0uGajGY1",
+                    "name": "Biggie68"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/3y56TF7uH2TBK5R14hXVCF"
+              }
+            ]
+          },
+          {
+            "id": "7czydJDdt99fhbdOXn98V6",
+            "name": "ICON 6 - Sampler",
+            "release_date": "2025-05-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733d8e48306d7c5f9792836bc0",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/7czydJDdt99fhbdOXn98V6",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6W0JPrvNGQcGutDEYULVv8",
+                "name": "Azizam",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/6W0JPrvNGQcGutDEYULVv8"
+              },
+              {
+                "id": "1R95XhfXVyZUGLOpinuzU0",
+                "name": "Heimweh",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "0H1pP8C4zaVSilRjiRa2Wy",
+                    "name": "D1NO"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/1R95XhfXVyZUGLOpinuzU0"
+              },
+              {
+                "id": "2ENm9thTj6wJQy0s5dvRxU",
+                "name": "Vorbei",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "76Q0JmDKLtP19IwAHbKMC7",
+                    "name": "Kavo"
+                  }
+                ],
+                "release_date": "2025-05-23",
+                "spotify_url": "https://open.spotify.com/track/2ENm9thTj6wJQy0s5dvRxU"
+              }
+            ]
+          },
+          {
+            "id": "1GnfeH2ow280wfuiOO9rOX",
+            "name": "ICON 6 - Runde 2",
+            "release_date": "2025-05-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273dbc46e5deacbb870f6a0023c",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/1GnfeH2ow280wfuiOO9rOX",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0bJ4zfwRoCs06O0w9EIU0o",
+            "name": "ICON 6 - Runde 1",
+            "release_date": "2025-05-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b27312698434b00e37106e666c22",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/0bJ4zfwRoCs06O0w9EIU0o",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "57hAy6fVoXRjFYiecFbVKp",
+            "name": "Cypher",
+            "release_date": "2025-05-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a71a8cd9c332ebf683488100",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/57hAy6fVoXRjFYiecFbVKp",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2rikTvds9s0qYOdpXBVvJN",
+            "name": "ICON 6 - EP 24 - Finale - Duos",
+            "release_date": "2025-05-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e7c324963fc9567b8f5a3f54",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/2rikTvds9s0qYOdpXBVvJN",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0Ma5p6kFYYpjjhOHmBHPvb",
+            "name": "ICON 6 - EP23 - FINALE - TRIOS",
+            "release_date": "2025-05-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273643d40ae855c8ff409dba331",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/0Ma5p6kFYYpjjhOHmBHPvb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3UM313R5tiAul5D1bbGDEL",
+                "name": "Vorbei",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "76Q0JmDKLtP19IwAHbKMC7",
+                    "name": "Kavo"
+                  }
+                ],
+                "release_date": "2025-05-09",
+                "spotify_url": "https://open.spotify.com/track/3UM313R5tiAul5D1bbGDEL"
+              },
+              {
+                "id": "0Td4XKAqUK0XTt51VYe49Z",
+                "name": "Scusa",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-05-09",
+                "spotify_url": "https://open.spotify.com/track/0Td4XKAqUK0XTt51VYe49Z"
+              },
+              {
+                "id": "1SfV9kDCLqmM9f1U8FruBC",
+                "name": "Heimweh",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "0H1pP8C4zaVSilRjiRa2Wy",
+                    "name": "D1NO"
+                  }
+                ],
+                "release_date": "2025-05-09",
+                "spotify_url": "https://open.spotify.com/track/1SfV9kDCLqmM9f1U8FruBC"
+              }
+            ]
+          },
+          {
+            "id": "0bumOMRqOOXsPNphADCpRT",
+            "name": "ICON 6 - EP 22 - Kopfgeldjäger",
+            "release_date": "2025-05-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b27341234dad8e9937916d6b7472",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/0bumOMRqOOXsPNphADCpRT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2bwcsYEUQIIlYW6DxMO5s0",
+                "name": "Heimweh",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "0H1pP8C4zaVSilRjiRa2Wy",
+                    "name": "D1NO"
+                  }
+                ],
+                "release_date": "2025-05-02",
+                "spotify_url": "https://open.spotify.com/track/2bwcsYEUQIIlYW6DxMO5s0"
+              }
+            ]
+          },
           {
             "id": "22slJwWE4RkTmJXz8LIJNA",
             "name": "ICON 6 - EP 21 - Duetti",
@@ -11385,6 +11854,8 @@
             "album_type": "album",
             "total_tracks": 8,
             "spotify_url": "https://open.spotify.com/album/22slJwWE4RkTmJXz8LIJNA",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "1fcHxYGjq7l6C8ugKHgJa8",
@@ -11407,16 +11878,677 @@
                 "spotify_url": "https://open.spotify.com/track/1fcHxYGjq7l6C8ugKHgJa8"
               }
             ]
+          },
+          {
+            "id": "6OHvXKotbyihpCMyusUa6e",
+            "name": "ICON 6 - EP20 - Nachzügler-Battle",
+            "release_date": "2025-04-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a23e06351553b20acebcf340",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/6OHvXKotbyihpCMyusUa6e",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0YHtePezJqKNPsTLJNbEVf",
+                "name": "Azizam",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-04-18",
+                "spotify_url": "https://open.spotify.com/track/0YHtePezJqKNPsTLJNbEVf"
+              }
+            ]
+          },
+          {
+            "id": "3hsQvzJsGemXeG53D2NPiE",
+            "name": "ICON 6 - EP19 - Benvenuto",
+            "release_date": "2025-04-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ef7a33d13ef91ae568a222f1",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/3hsQvzJsGemXeG53D2NPiE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "76JjIi22Y0VGzVcgdc6cUx",
+                "name": "Tirana",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6DGJCqeSYkItszdXCTR4dP",
+                    "name": "ILO"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  }
+                ],
+                "release_date": "2025-04-11",
+                "spotify_url": "https://open.spotify.com/track/76JjIi22Y0VGzVcgdc6cUx"
+              }
+            ]
+          },
+          {
+            "id": "2FdbFHPXvrq1etOY59f3vE",
+            "name": "ICON 6 - EP18 - Trios",
+            "release_date": "2025-03-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b27386888bf753199d7b99d3316c",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/2FdbFHPXvrq1etOY59f3vE",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5yHeKuYnsmn9SaE7qDxR3b",
+            "name": "Du nicht",
+            "release_date": "2025-03-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d2ec90aefff7fca3da665cc3",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/5yHeKuYnsmn9SaE7qDxR3b",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "785JSdw9NtOUjrxhhgM71q",
+            "name": "ICON BARS - Türkei - Vol. 2",
+            "release_date": "2025-03-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a6742056f958553b5ee60eca",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/785JSdw9NtOUjrxhhgM71q",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6Jibh1qczkt7UdZGDnk3rw",
+                "name": "Nightlife",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "1SZGRKKfKBRRX9qjZkZlsa",
+                    "name": "Moel030"
+                  }
+                ],
+                "release_date": "2025-03-14",
+                "spotify_url": "https://open.spotify.com/track/6Jibh1qczkt7UdZGDnk3rw"
+              }
+            ]
+          },
+          {
+            "id": "79jHqfs2ReY1kmpbGIpSyS",
+            "name": "ICON 6 - EP 17 - Squad Challenge",
+            "release_date": "2025-03-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730ca3c872771ae2f9cae187d0",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/79jHqfs2ReY1kmpbGIpSyS",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6tvBhPCwP9TfgR19ErO8Jt",
+                "name": "Für Dich",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "5o4B0Ol5pNYmlATJdJC7yB",
+                    "name": "Lezzart"
+                  },
+                  {
+                    "id": "4HGWh27Y5FCikdgXWic0hQ",
+                    "name": "Neysii"
+                  },
+                  {
+                    "id": "0ycqYtKEVKcGllrwM9uITa",
+                    "name": "Pano"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-03-14",
+                "spotify_url": "https://open.spotify.com/track/6tvBhPCwP9TfgR19ErO8Jt"
+              }
+            ]
+          },
+          {
+            "id": "1krZO88NjBCXBkYCGMBhgj",
+            "name": "Für Dich",
+            "release_date": "2025-03-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fb0b7f401a2f77f6eb026672",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/1krZO88NjBCXBkYCGMBhgj",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1NzAaVHjtNulDuyksmor4R",
+            "name": "ICON 6 - EP 16 - Vogelfrei",
+            "release_date": "2025-03-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730948d27e72490f96e15ef8d5",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/1NzAaVHjtNulDuyksmor4R",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6NUK5ULz7gAoE2uzy9Nkic",
+                "name": "Tirana",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "6DGJCqeSYkItszdXCTR4dP",
+                    "name": "ILO"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "6TqHWporEvKAPW4jtZXBCH",
+                    "name": "Albozz"
+                  }
+                ],
+                "release_date": "2025-03-07",
+                "spotify_url": "https://open.spotify.com/track/6NUK5ULz7gAoE2uzy9Nkic"
+              }
+            ]
+          },
+          {
+            "id": "3BpnhImfZG4mTGm7oBPmZG",
+            "name": "ICON 6 - EP 12 - International Hit",
+            "release_date": "2025-02-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d351028b56dc143cf6e0f075",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/3BpnhImfZG4mTGm7oBPmZG",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2owiliaT4oN9Ij6wZQn2ja",
+                "name": "Inte Shaytana",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "0ZH9vErkeklBVpizfUWo6M",
+                    "name": "Accaoui"
+                  },
+                  {
+                    "id": "0ycqYtKEVKcGllrwM9uITa",
+                    "name": "Pano"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2025-02-07",
+                "spotify_url": "https://open.spotify.com/track/2owiliaT4oN9Ij6wZQn2ja"
+              }
+            ]
+          },
+          {
+            "id": "4WsXUUPgXzqwYSIVShr27F",
+            "name": "Inte Shaytana",
+            "release_date": "2025-02-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b273430c6db3ab5a67ae606bf7c7",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/4WsXUUPgXzqwYSIVShr27F",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4mkrf7tmad7r5dG25scxWt",
+            "name": "ICON 6 - EP10 - Flughafen Challenge",
+            "release_date": "2024-12-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f04d8277a70da5d29d9f6eaa",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/4mkrf7tmad7r5dG25scxWt",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3hbbvqkACwBDT1SbkAmV5c",
+                "name": "All In",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "0ycqYtKEVKcGllrwM9uITa",
+                    "name": "Pano"
+                  },
+                  {
+                    "id": "0ZH9vErkeklBVpizfUWo6M",
+                    "name": "Accaoui"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "4HGWh27Y5FCikdgXWic0hQ",
+                    "name": "Neysii"
+                  },
+                  {
+                    "id": "1SZGRKKfKBRRX9qjZkZlsa",
+                    "name": "Moel030"
+                  },
+                  {
+                    "id": "03yMPz7wEIn6nk7ZzRKBff",
+                    "name": "Jascha"
+                  }
+                ],
+                "release_date": "2024-12-27",
+                "spotify_url": "https://open.spotify.com/track/3hbbvqkACwBDT1SbkAmV5c"
+              }
+            ]
+          },
+          {
+            "id": "1kyJ2sdO8LwcQD5AkoFoaH",
+            "name": "All In",
+            "release_date": "2024-12-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b27325e9825659c9b069f2a6bc6e",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/1kyJ2sdO8LwcQD5AkoFoaH",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3pI4lsB8Z7uiXSjazAwAyh",
+            "name": "ICON 6 - EP 7 & 8 - Hitmaker Challenge",
+            "release_date": "2024-12-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f3b471d49a9340643b1f1a16",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/3pI4lsB8Z7uiXSjazAwAyh",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3PGlmcwxCRKpUz7VlvvlFn",
+                "name": "Hayabusa",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3k5fmZ4mSIJM5NP93dEt3L",
+                    "name": "Eazim"
+                  },
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2024-12-13",
+                "spotify_url": "https://open.spotify.com/track/3PGlmcwxCRKpUz7VlvvlFn"
+              },
+              {
+                "id": "6MZDj1YYWo7e1iG6FirtS4",
+                "name": "Hayabusa II",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "7mqvHkHL59doScEPt7mo6Q",
+                    "name": "Kubik"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  }
+                ],
+                "release_date": "2024-12-13",
+                "spotify_url": "https://open.spotify.com/track/6MZDj1YYWo7e1iG6FirtS4"
+              }
+            ]
+          },
+          {
+            "id": "4UAZYfNsKD95TVbDPYVgQw",
+            "name": "Hayabusa",
+            "release_date": "2024-12-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b305b38fc03a4e46e675db10",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/4UAZYfNsKD95TVbDPYVgQw",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6ub5BkmTqU3tDfXZYU7UMp",
+            "name": "ICON 6 - EP5 - Written Battle",
+            "release_date": "2024-11-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a086a2c566d62608e0f12ae",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/6ub5BkmTqU3tDfXZYU7UMp",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1crKTcF24wKdaHvq2LGaN8",
+            "name": "ICON 6 - EP 2 & 3 - Cypher Challenge",
+            "release_date": "2024-11-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b273755b3fb654312553fda18847",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/1crKTcF24wKdaHvq2LGaN8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2lOEJ7nrGXINcaO0eG9Bcl",
+                "name": "Pistolé",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "7DRXTzoyqCSaiQCL1RHUPB",
+                    "name": "Abdel"
+                  },
+                  {
+                    "id": "3k5fmZ4mSIJM5NP93dEt3L",
+                    "name": "Eazim"
+                  },
+                  {
+                    "id": "1pBccbv3v7UcYXaqvfMl59",
+                    "name": "Obby"
+                  },
+                  {
+                    "id": "7mqvHkHL59doScEPt7mo6Q",
+                    "name": "Kubik"
+                  },
+                  {
+                    "id": "2SSMKpG9gJLqvXS8mZqlHn",
+                    "name": "Arlinda"
+                  },
+                  {
+                    "id": "2INm4LtQ2hL7qsmmnSFk8D",
+                    "name": "RAQI"
+                  },
+                  {
+                    "id": "4bHlhQEG86ZD8Rq9vkZxoU",
+                    "name": "Big Cemo"
+                  },
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  }
+                ],
+                "release_date": "2024-11-08",
+                "spotify_url": "https://open.spotify.com/track/2lOEJ7nrGXINcaO0eG9Bcl"
+              }
+            ]
+          },
+          {
+            "id": "6LDMUoY9YfBI8MbdKnoPRb",
+            "name": "Fremde 🎭",
+            "release_date": "2023-08-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a0d4328b4cb199c93f50f1fd",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/6LDMUoY9YfBI8MbdKnoPRb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7jLyVACKkjP97QQqcsWDC1",
+                "name": "Es tut weh",
+                "artists": [
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2023-08-18",
+                "spotify_url": "https://open.spotify.com/track/7jLyVACKkjP97QQqcsWDC1"
+              }
+            ]
+          },
+          {
+            "id": "1gpQMppm3G0P6VjJVGE93G",
+            "name": "808 & Çay (Mixtape)",
+            "release_date": "2023-03-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739ca49d3ff2e402569ebc1591",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/1gpQMppm3G0P6VjJVGE93G",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2yNLlCHovfbqNeulwyWfFY",
+                "name": "Aus Versehen",
+                "artists": [
+                  {
+                    "id": "2hH16roqnQFy0PdSmgZRSJ",
+                    "name": "Ali471"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2023-03-17",
+                "spotify_url": "https://open.spotify.com/track/2yNLlCHovfbqNeulwyWfFY"
+              }
+            ]
+          },
+          {
+            "id": "6RR4StF7YAaqeLS6nT5JZY",
+            "name": "Oh Bella",
+            "release_date": "2022-10-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273359b6c527bc46ce6610d79be",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/6RR4StF7YAaqeLS6nT5JZY",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2BNC10SfEOgqvCT8CHLfFj",
+                "name": "Oh Bella",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "054k3bx4tpjx1tfypvq3eq",
+                    "name": "Bobby Vandamme"
+                  },
+                  {
+                    "id": "0AjFYni6swooDHXrTCfJYr",
+                    "name": "Hamdi52"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2022-10-14",
+                "spotify_url": "https://open.spotify.com/track/2BNC10SfEOgqvCT8CHLfFj"
+              }
+            ]
+          },
+          {
+            "id": "6aoRAJ9Bscz5qsulZwmsGn",
+            "name": "Icon 4: Runde 1",
+            "release_date": "2022-06-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273350d5c8e5563c0d3f0c32a17",
+            "album_type": "album",
+            "total_tracks": 42,
+            "spotify_url": "https://open.spotify.com/album/6aoRAJ9Bscz5qsulZwmsGn",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2s6lRMamN9d2JS3zJ5GekV",
+                "name": "Keine Zuflucht",
+                "artists": [
+                  {
+                    "id": "2EahEAOUPPXAcncTr8laCj",
+                    "name": "MADE"
+                  },
+                  {
+                    "id": "7cuo0m2sTg2Pc65nc6vZTb",
+                    "name": "IBRA"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2022-06-25",
+                "spotify_url": "https://open.spotify.com/track/2s6lRMamN9d2JS3zJ5GekV"
+              }
+            ]
+          },
+          {
+            "id": "7laNZzZXmKu1qBQoQzVOq3",
+            "name": "MMIS",
+            "release_date": "2021-12-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732211951c4c4544d423bd28af",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/7laNZzZXmKu1qBQoQzVOq3",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2HrztC0uXCuWaod4nhkdmh",
+            "name": "Mami, podívej",
+            "release_date": "2021-04-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea0376ebb4c39a4d8fc12b23",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/2HrztC0uXCuWaod4nhkdmh",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0E3JW7hdII9aHAVTj9snsV",
+                "name": "Brand New",
+                "artists": [
+                  {
+                    "id": "4esOzxPLunJ597xOtRt0A1",
+                    "name": "Totally Nothin"
+                  },
+                  {
+                    "id": "0PeNfoMsjTMbI3y7fW1ssr",
+                    "name": "NoXlie"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  }
+                ],
+                "release_date": "2021-04-16",
+                "spotify_url": "https://open.spotify.com/track/0E3JW7hdII9aHAVTj9snsV"
+              },
+              {
+                "id": "29gWT8R51eNRFGNsG4ogyS",
+                "name": "Pompeje",
+                "artists": [
+                  {
+                    "id": "4esOzxPLunJ597xOtRt0A1",
+                    "name": "Totally Nothin"
+                  },
+                  {
+                    "id": "3Wxidvy1joh0HaRNyvpIdb",
+                    "name": "Dorian"
+                  },
+                  {
+                    "id": "42Z2IHFfkfXnoEhX3sXj3v",
+                    "name": "Skelly"
+                  }
+                ],
+                "release_date": "2021-04-16",
+                "spotify_url": "https://open.spotify.com/track/29gWT8R51eNRFGNsG4ogyS"
+              }
+            ]
           }
         ],
         "collaboration_albums": [],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148633505,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 37,
+        "appears_on_pages": 4,
+        "appears_on_complete": true,
+        "tracklists_checked": 20,
+        "tracklists_incomplete": 17,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
@@ -11434,7 +12566,7 @@
       "catalogPages": 4,
       "featuresStatus": "partial",
       "primaryRetrievedAt": "2026-12-25T14:52:27.050Z",
-      "retrievedAt": "2026-12-25T16:10:06.241Z"
+      "retrievedAt": "2027-01-02T19:25:10.687Z"
     },
     {
       "name": "Jamin",
@@ -185535,7 +186667,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:00.790Z",
+  "updatedAt": "2027-01-02T19:25:10.687Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
