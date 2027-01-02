@@ -132326,10 +132326,11 @@
         "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
+        "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen.",
         "Katalog: Summer Cem releases: HTTP 502 – Das gespeicherte Spotify-Profil passt nicht zum Künstlernamen. Bitte Profil neu auswählen."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
+      "primaryStatus": "error",
+      "status": "error",
       "pauseReason": "Spotify quota; retry when available"
     },
     {
@@ -132421,7 +132422,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-02T19:03:54.202Z",
+  "updatedAt": "2027-01-02T19:05:26.869Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
