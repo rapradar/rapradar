@@ -121,7 +121,8 @@ require(40 * 39 // 2 == 780, "40-song unordered duel count sanity check failed")
 
 # Multiplayer: shared server deadlines, private drafts, verified Kworb and player identity.
 for marker in (
-    'deadlineAt:Date.now()+TURN_MS',
+    'deadlineAt:Date.now()+TTT_TURN_MS',
+    'deadlineAt:Date.now()+DUEL_TURN_MS',
     'action==="draft"',
     'this.verifiedKworbTrack(artistId,trackId)',
     'scoreForDistance = (distance, actual)',
@@ -137,7 +138,7 @@ for marker in (
     'action:"draft"',
     'rrMpEnsureQuestion(cell)',
     'rrMpTimerMarkup(room.currentQuestion.deadlineAt)',
-    'rrMpTimerMarkup(round.deadlineAt)',
+    'rrMpTimerMarkup(round.deadlineAt,20)',
     'rrMpAvatarGlyph(p.avatar)',
     'rrMpAnimateScores()',
     'rrMpFlushDraft()',
@@ -145,9 +146,9 @@ for marker in (
 ):
     require(marker in html, "missing multiplayer frontend invariant: " + marker)
 
-require('const TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer rounds must use a shared 15-second deadline")
+require('const TTT_TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8") and 'const DUEL_TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "Tic Tac Toe must use 15 seconds and Stream Duel 20 seconds")
 require('Gib deinen Spielernamen ein' in html and '$("rrMpName").value="";' in html and 'localStorage.setItem("rr-mp-name"' not in html, "multiplayer entry must request a fresh, private player name every time")
-for marker in ('rr-mp-open','rr-mp-duel-song','rr-mp-duel-clock','rr-mp-guess-grid','rr-mp-start-screen','toLocaleString("de-DE")','100 - 120 * Math.log10'):
+for marker in ('rr-mp-open','rr-mp-duel-song','rr-mp-duel-clock','rr-mp-guess-grid','rr-mp-start-screen','toLocaleString("de-DE")','100 - 60 * Math.log10'):
     require(marker in (html if marker != '100 - 120 * Math.log10' else Path("worker/src/game-room.js").read_text(encoding="utf-8")) or marker in motion, "missing multiplayer redesign invariant: " + marker)
 
 # Current game selection: Higher or Lower + Missing Track + Song Battle.
@@ -517,7 +518,7 @@ require('room.maxPlayers' in game_room and 'body.game==="duel"?4:2' in game_room
         "Stream Duel must support up to four players and host-controlled start")
 require('scoreForDistance' in game_room and 'points' in game_room and 'kworbUpdated' in game_room,
         "stream scoring must award distance-based plus/minus points and preserve Kworb date")
-for category in ["Song erkennen", "Albumwissen", "Features", "Release-Reihenfolge", "Release-Jahr"]:
+for category in ["Song erkennen", "Albumwissen", "Features", "Release-Reihenfolge", "Release-Jahr", "Song-Reihenfolge"]:
     require(category in html and category in game_room, f"missing Tic Tac Toe question category: {category}")
 require('rrMpCountdown' in html and 'rrMpRenewCode' in html and 'rrMpLeaveCurrent' in html,
         "room countdown, renewal and leave actions must be available")
@@ -651,10 +652,13 @@ require('place-self:center!important' in motion and 'align-items:center!importan
 require('rap-radar-shell-v106' in sw, "v99 must invalidate the previous cached layout")
 
 
-# v105: 15-second synchronized rounds, stale async guards, and room header order.
-require('const TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer rounds must use the specified 15-second deadline")
-require('aria-label="15 Sekunden Countdown"' in html and 'remaining/15000' in html and 'Wird nach 15 Sekunden aufgelöst' in html,
-        "multiplayer countdown UI and ring must match the server's 15-second deadline")
+# v107: distinct 15-second quiz and 20-second Stream Duel clocks.
+require('const TTT_TURN_MS = 15 * 1000;' in game_room and 'const DUEL_TURN_MS = 20 * 1000;' in game_room,
+        "Tic Tac Toe must use 15 seconds and Stream Duel 20 seconds")
+require('aria-label="20 Sekunden Countdown"' in html and 'data-duration="' in html and 'Wird nach 20 Sekunden aufgelöst' in html and 'remaining/(Math.max(1,Number(el.dataset.duration)||15)*1000)' in html,
+        "Stream Duel countdown UI and ring must match the 20-second server deadline")
+require('Math.max(-40, Math.min(100, Math.round(100 - 60 * Math.log10' in game_room and 'points:submitted?scoreForDistance(distance,actual):0' in game_room,
+        "stream scoring must be bounded and empty guesses must not be scored as zero")
 require('const session=rrMp.session,code=rrMp.code,playerId=rrMp.playerId' in html and 'if(session!==rrMp.session||code!==rrMp.code||playerId!==rrMp.playerId)return' in html,
         "multiplayer async room actions must ignore stale responses after leaving or switching rooms")
 require('.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:0!important;margin-top:0!important}' in motion,
@@ -683,3 +687,12 @@ require('roomCodeCard.hidden=false' in html and '$("rrMpCodeCard").hidden=true' 
         "room code must appear only after entering a real room and hide on leave")
 require('body.rr-mp-intro-page #rrMpCodeCard' in motion and 'order:0!important' in motion,
         "room code must be hidden in setup and appear once at the top of an active room")
+
+require('function rrMpReleaseKind(release)' in html and 'if(release.album_type==="album"||label==="album")return "Album"' in html and 'return "Single"' in html,
+        "Tic Tac Toe must distinguish real albums from Spotify single releases")
+require('if(rrMpNormTitle(lead.name)===rrMpNormTitle(release.name))singleLeadRows.push' in html and 'const trackRows=[]'=== 'never',
+        "only a single release's matching lead track may contribute a first-release date")
+require('category:"Song-Reihenfolge"' in html and 'Welcher dieser vier Songs' in html,
+        "Tic Tac Toe must include first-released-song chronology questions")
+require('const names=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensitivity:"base"}))' in html,
+        "multiplayer artist choices must be alphabetically sorted")
