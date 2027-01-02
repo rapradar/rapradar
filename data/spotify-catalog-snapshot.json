@@ -64609,13 +64609,29 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "0hCPrQ4xXYlfnTMfOkzgXk",
+          "name": "Noé jr",
+          "spotify_url": "https://open.spotify.com/artist/0hCPrQ4xXYlfnTMfOkzgXk"
+        },
+        "checked_tracks": 7,
+        "found_tracks": 0,
+        "albums": [],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 0,
+        "appears_on_pages": 1,
+        "appears_on_complete": true,
+        "tracklists_checked": 0,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Katalog: Noe Jr releases: HTTP 429",
         "Katalog: Noe Jr releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "retrieved",
       "pauseReason": "Spotify quota; retry when available",
       "artist": {
         "id": "0hCPrQ4xXYlfnTMfOkzgXk",
@@ -64630,8 +64646,9 @@
       "catalogPages": 1,
       "supplementaryTracksChecked": 7,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-27T11:00:04.150Z"
+      "featuresStatus": "complete",
+      "primaryRetrievedAt": "2026-12-27T11:00:04.150Z",
+      "retrievedAt": "2027-01-02T19:27:02.767Z"
     },
     {
       "name": "Sosa La M",
@@ -196164,7 +196181,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:26:58.624Z",
+  "updatedAt": "2027-01-02T19:27:02.767Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
