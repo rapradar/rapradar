@@ -3147,7 +3147,7 @@ function rrMpRender(){
  if(room.status==="waiting"){
   const host=room.hostPlayerId===rrMp.playerId,canStart=host&&room.players.length>=2&&(room.selectedArtists||[]).length>0;
   rrMpStatus("rrMpRoomStatus",host?"Du bist der Raumersteller. Starte, sobald alle da sind.":"Warte, bis der Ersteller das Spiel startet.");
-  area.innerHTML='<div class="rr-mp-wait"><div class="rr-mp-wait-orb">'+room.players.length+'/'+room.maxPlayers+'</div><b>'+room.players.length+' von '+room.maxPlayers+' Spielern im Raum</b><small>'+(room.game==="duel"?"Bis zu vier Spieler können mitspielen.":"Tic Tac Toe startet mit zwei Spielern.")+'</small>'+(canStart?'<button type="button" class="game-primary" id="rrMpStart">Spiel starten</button>':'<small>Der Ersteller kann starten, sobald mindestens zwei Spieler da sind.</small>')+'<button type="button" class="game-text-btn rr-mp-leave" id="rrMpRenew" hidden>Gültigkeit verlängern</button></div>';
+  area.innerHTML='<div class="rr-mp-wait"><b>Warte auf weitere Spieler</b><small>'+(room.game==="duel"?"Bis zu vier Spieler können mitspielen.":"Tic Tac Toe startet mit zwei Spielern.")+'</small>'+(canStart?'<button type="button" class="game-primary" id="rrMpStart">Spiel starten</button>':'<small>Der Ersteller kann starten, sobald mindestens zwei Spieler da sind.</small>')+'<button type="button" class="game-text-btn rr-mp-leave" id="rrMpRenew" hidden>Gültigkeit verlängern</button></div>';
   const start=$("rrMpStart");if(start)start.onclick=rrMpStart;
   const renew=$("rrMpRenew");if(renew)renew.onclick=rrMpRenewCode;
   rrMpCountdown();return;
