@@ -33117,8 +33117,68 @@
           "spotify_url": "https://open.spotify.com/artist/4Jd9XCHzRXTB7ZPPVzJoUm"
         },
         "checked_tracks": 5,
-        "found_tracks": 1,
+        "found_tracks": 3,
         "albums": [
+          {
+            "id": "2gNvMa42jelW4lX6FIoJjA",
+            "name": "Football Time",
+            "release_date": "2026-05-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731f44e22c3d5e558c04619d1d",
+            "album_type": "compilation",
+            "total_tracks": 30,
+            "spotify_url": "https://open.spotify.com/album/2gNvMa42jelW4lX6FIoJjA",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1ByHcDp8XP4924mNwGeBdY",
+            "name": "Freigeistin (Special Deluxe Edition)",
+            "release_date": "2026-03-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273614b7d6572966285c98a92bd",
+            "album_type": "album",
+            "total_tracks": 24,
+            "spotify_url": "https://open.spotify.com/album/1ByHcDp8XP4924mNwGeBdY",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5FQNtfGcy1W9UIYVdCe4ut",
+            "name": "NICHT VERDIENT",
+            "release_date": "2025-07-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730aa27a756dcc74bdd61121c0",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/5FQNtfGcy1W9UIYVdCe4ut",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4DAMnfaMED3O9ONckr3Czb",
+            "name": "DUMM SEIN",
+            "release_date": "2025-06-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b27307ec5c43fe13052b52f3bbbe",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/4DAMnfaMED3O9ONckr3Czb",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0D8Yr9fC016vE0FIXdQ1c6",
+            "name": "MANN IM HAUS",
+            "release_date": "2025-05-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f29303b18127a415f392a12e",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/0D8Yr9fC016vE0FIXdQ1c6",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
           {
             "id": "0zgrSUOZl6OdK4pwGBrY8v",
             "name": "MOST VALUABLE PLAYA",
@@ -33127,6 +33187,8 @@
             "album_type": "album",
             "total_tracks": 19,
             "spotify_url": "https://open.spotify.com/album/0zgrSUOZl6OdK4pwGBrY8v",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
             "tracks": [
               {
                 "id": "5gGSJ7wAmXfAUGBNCMp0Na",
@@ -33145,16 +33207,145 @@
                 "spotify_url": "https://open.spotify.com/track/5gGSJ7wAmXfAUGBNCMp0Na"
               }
             ]
+          },
+          {
+            "id": "5NI4GsDHOVx7LIcrIi4E6k",
+            "name": "Tell me",
+            "release_date": "2024-11-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734f8b2571d3717d274dced9e1",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/5NI4GsDHOVx7LIcrIi4E6k",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7LYSxlQMf1rtxT6Nbl3xSB",
+                "name": "Do you lie",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "release_date": "2024-11-29",
+                "spotify_url": "https://open.spotify.com/track/7LYSxlQMf1rtxT6Nbl3xSB"
+              }
+            ]
+          },
+          {
+            "id": "2PVmM7DEreQWwwIPPVwe1N",
+            "name": "Megahits 2024 - Die Zweite",
+            "release_date": "2024-07-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0bdc639494383e0daf874d4",
+            "album_type": "compilation",
+            "total_tracks": 34,
+            "spotify_url": "https://open.spotify.com/album/2PVmM7DEreQWwwIPPVwe1N",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4aM7Vsa3PIsMm2qarPJ4Is",
+            "name": "Meine Augen",
+            "release_date": "2024-05-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b273746df329dbf776b7e6f41ef2",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/4aM7Vsa3PIsMm2qarPJ4Is",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6mXkK96BJAnhsBT5rvl49p",
+                "name": "Do you lie",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  }
+                ],
+                "release_date": "2024-05-31",
+                "spotify_url": "https://open.spotify.com/track/6mXkK96BJAnhsBT5rvl49p"
+              }
+            ]
+          },
+          {
+            "id": "1aimJ3vyasz1ZlCnaKAhhN",
+            "name": "FENDI (Jawedsway, BXT Remix)",
+            "release_date": "2023-05-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735e8928405db0df8f8f7db145",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/1aimJ3vyasz1ZlCnaKAhhN",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "110in5Qcb8ry1bmvFNA2yl",
+            "name": "LUNE",
+            "release_date": "2023-01-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738608c587fbbf50fec2e37d9c",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/110in5Qcb8ry1bmvFNA2yl",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "65W3vmdUen4JbN9nItTJ9y",
+            "name": "JAM FM Exclusive",
+            "release_date": "2021-09-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273da3d2b956ecaef469483d6ef",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/65W3vmdUen4JbN9nItTJ9y",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1DyuwFpX5qqKSewkMncpcB",
+            "name": "Gitano",
+            "release_date": "2020-09-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735d1125228ad3e039dabb5087",
+            "album_type": "album",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/1DyuwFpX5qqKSewkMncpcB",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3pZF5eVTviCPtm5Tz33ley",
+            "name": "Old Pictures",
+            "release_date": "2017-11-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732642e8b48afdad0294510606",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/3pZF5eVTviCPtm5Tz33ley",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
           }
         ],
         "collaboration_albums": [],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148654047,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 14,
+        "appears_on_pages": 2,
+        "appears_on_complete": true,
+        "tracklists_checked": 3,
+        "tracklists_incomplete": 11,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
@@ -33172,7 +33363,7 @@
       "catalogPages": 7,
       "featuresStatus": "partial",
       "primaryRetrievedAt": "2026-12-25T14:53:23.426Z",
-      "retrievedAt": "2026-12-25T16:10:11.383Z"
+      "retrievedAt": "2027-01-02T19:25:40.733Z"
     },
     {
       "name": "Saliou",
@@ -189965,7 +190156,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:34.958Z",
+  "updatedAt": "2027-01-02T19:25:40.733Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
