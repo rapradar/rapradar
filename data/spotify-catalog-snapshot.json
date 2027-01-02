@@ -67944,10 +67944,365 @@
           "source": "Spotify Artist-Release-Index"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+          "name": "Yc",
+          "spotify_url": "https://open.spotify.com/artist/2F0M1eZ2BZFNFPCq3eKCtA"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 7,
+        "albums": [
+          {
+            "id": "2B2YVw06ugz7f2xhvkLtm1",
+            "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+            "release_date": "2026-12-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d67a227d5e08bb4deb708590",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1xXpeVwibBSTzs8RpVdPEH",
+                "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "5j3YjOV8eusoDutC6yPjhS",
+                    "name": "Blumengarten"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "4Gu3HeiC8HudZsnYp52Wg0",
+                    "name": "Teven"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1NZBERHHFyWbPiwATjEukC",
+                    "name": "Seso"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "2iReGc3ItZlbaaSWymMJve",
+                    "name": "Manuellsen"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  }
+                ],
+                "release_date": "2026-12-10",
+                "spotify_url": "https://open.spotify.com/track/1xXpeVwibBSTzs8RpVdPEH"
+              }
+            ]
+          },
+          {
+            "id": "2OC3y7B6VOVNuu0XPlowiF",
+            "name": "PRESIDENT",
+            "release_date": "2026-11-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735d3b2496d68c3dda88aeb1fc",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/2OC3y7B6VOVNuu0XPlowiF",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1gcGLRoDyfEwXMEizOIFnR",
+            "name": "Top 50 Deutschrap 2026",
+            "release_date": "2026-11-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b27376cfbbfc7502de6e4aad066f",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/1gcGLRoDyfEwXMEizOIFnR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6zGfK55auYCoWr0ceEbuBL",
+                "name": "GT",
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/6zGfK55auYCoWr0ceEbuBL"
+              },
+              {
+                "id": "3qMUYchruosphtFvIejVC1",
+                "name": "Cut it",
+                "artists": [
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/3qMUYchruosphtFvIejVC1"
+              }
+            ]
+          },
+          {
+            "id": "3AXsJriSInji6DhiulHDzg",
+            "name": "NUR DAMIT DU WEISST 3",
+            "release_date": "2026-10-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732e9dde12199050c58718ae1f",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/3AXsJriSInji6DhiulHDzg",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2QRMZirS3csQz0tekU5wJi",
+                "name": "MAÑAN",
+                "artists": [
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "release_date": "2026-10-16",
+                "spotify_url": "https://open.spotify.com/track/2QRMZirS3csQz0tekU5wJi"
+              }
+            ]
+          },
+          {
+            "id": "34Px3Z7ut9gBJhCsDsasJE",
+            "name": "DONT TRY THIS AT HOME",
+            "release_date": "2025-08-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273acae005da8aac13155196696",
+            "album_type": "album",
+            "total_tracks": 9,
+            "spotify_url": "https://open.spotify.com/album/34Px3Z7ut9gBJhCsDsasJE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "57BT3KQYw0kS68QFkSuQ9k",
+                "name": "JUST DO IT",
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "release_date": "2025-08-29",
+                "spotify_url": "https://open.spotify.com/track/57BT3KQYw0kS68QFkSuQ9k"
+              }
+            ]
+          },
+          {
+            "id": "1MRdWNh2d1HGfayGvHdaip",
+            "name": "Banditorinho 2",
+            "release_date": "2025-08-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee2b5b19ea4873b5c9a26834",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1MRdWNh2d1HGfayGvHdaip",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "01zBgMYMVYWIJTNnmDHHgx",
+                "name": "Fancy Shit",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  }
+                ],
+                "release_date": "2025-08-14",
+                "spotify_url": "https://open.spotify.com/track/01zBgMYMVYWIJTNnmDHHgx"
+              }
+            ]
+          },
+          {
+            "id": "0DAxE9iMBE8hFO4USX7iIA",
+            "name": "GANGSIGNS RMX",
+            "release_date": "2024-04-26",
+            "image": "https://i.scdn.co/image/ab67616d0000b273760d83f621579445c957b9b8",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/0DAxE9iMBE8hFO4USX7iIA",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4cN8tKCE7AvzuTbTmioUim",
+                "name": "GANGSIGNS RMX",
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "0RHTQm9f0cO7uay999YTiW",
+                    "name": "Lelosa"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "3TOydtHug7dBEddnhGvsJt",
+                    "name": "Yungpalo"
+                  },
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  }
+                ],
+                "release_date": "2024-04-26",
+                "spotify_url": "https://open.spotify.com/track/4cN8tKCE7AvzuTbTmioUim"
+              }
+            ]
+          },
+          {
+            "id": "0kmvegUtTZzF8eJQ5bVPcq",
+            "name": "RAYN 4",
+            "release_date": "2024-02-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ceae84ecdacba442cea0eebf",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/0kmvegUtTZzF8eJQ5bVPcq",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2v50i2uxL20zNAxKFJateV",
+            "name": "Moneydance",
+            "release_date": "2023-05-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a003baa4e8dbbfdd13d0c5bb",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/2v50i2uxL20zNAxKFJateV",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3TTdaz2Dxbh40bFwAFssCj",
+            "name": "Im Really Heeeem 2",
+            "release_date": "2021-10-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b273356c6ef11311bde1d868239e",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/3TTdaz2Dxbh40bFwAFssCj",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5MJUobFmWJ8een6nAzX4zk",
+            "name": "Splurge On Em",
+            "release_date": "2015-07-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737f49150e702192247119cd80",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/5MJUobFmWJ8een6nAzX4zk",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6SmxXEEhxGELUcrM28uULq",
+            "name": "Everytime (feat. YC)",
+            "release_date": "2014-02-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b27320f24a36e15f337e692aab7a",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/6SmxXEEhxGELUcrM28uULq",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1n1m1pE9EZgwOREZGw55SY",
+            "name": "Live From Capitol Homes",
+            "release_date": "2011-12-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c9e6e775cc8ee9da92f1756",
+            "album_type": "album",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/1n1m1pE9EZgwOREZGw55SY",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          }
+        ],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 13,
+        "appears_on_pages": 2,
+        "appears_on_complete": true,
+        "tracklists_checked": 6,
+        "tracklists_incomplete": 7,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "artist": {
         "id": "2F0M1eZ2BZFNFPCq3eKCtA",
         "name": "Yc",
@@ -67958,11 +68313,12 @@
         "genres": []
       },
       "catalogComplete": true,
-      "featuresStatus": "pending",
+      "featuresStatus": "partial",
       "primaryRetrievedAt": "2026-12-27T11:01:00.730Z",
       "catalogPages": 3,
       "supplementaryTracksChecked": 5,
-      "supplementaryReleasesAdded": 0
+      "supplementaryReleasesAdded": 0,
+      "retrievedAt": "2027-01-02T19:27:14.092Z"
     },
     {
       "name": "Thizzy52",
@@ -196479,7 +196835,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:27:08.250Z",
+  "updatedAt": "2027-01-02T19:27:14.092Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
