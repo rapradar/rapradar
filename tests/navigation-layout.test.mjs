@@ -119,3 +119,11 @@ assert.ok(html.includes('rrMp.roundLoading') && html.includes('rrMp.roundRetryAt
 assert.ok(html.includes('rr-mp-host-note'), 'The host role and permissions must be shown beside the room start action');
 assert.ok(html.includes('const root=document.body') && html.includes('root.classList.add(correct?"game-feedback-correct":"game-feedback-wrong")'), 'Higher or Lower feedback must cover the whole screen');
 console.log('Multiplayer page stages, preparation bar, guarded round loading and full-screen feedback: PASS');
+
+
+assert.ok(html.includes('document.documentElement') && html.includes('root.classList.add(correct?"game-feedback-correct":"game-feedback-wrong")'), 'Higher or Lower success feedback must be rendered on the top-level viewport');
+assert.ok(html.includes('rrMp.pollInFlight') && html.includes('signature!==rrMp.lastRenderSignature'), 'Multiplayer polling must avoid overlapping requests and redundant full DOM renders');
+assert.ok(html.includes('rrMp.roundFailures>=3') && html.includes('id="rrMpRetryRound"'), 'Schätzduell must offer a visible retry after repeated preparation failures');
+assert.ok(html.includes('rrMp.questionRetryAt') && html.includes('Frage konnte nicht geladen werden. Neuer Versuch folgt'), 'Tic Tac Toe question preparation must back off after a failed request');
+assert.ok(html.includes('if(rrMp.startPending)return') && html.includes('Spiel wird gestartet …'), 'Room start must be protected against repeated taps');
+console.log('Multiplayer polling, retry handling, start locking and viewport flash: PASS');
