@@ -70915,13 +70915,235 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "1dVKBw8iMPpS1almxwIVI3",
+          "name": "THIZZY52",
+          "spotify_url": "https://open.spotify.com/artist/1dVKBw8iMPpS1almxwIVI3"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 4,
+        "albums": [
+          {
+            "id": "7JOnRbicWygdV0HiiZNEWi",
+            "name": "MUND KÄMPFT NICHT EP",
+            "release_date": "2026-12-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a8bae9eb7bec98d35c5024d9",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/7JOnRbicWygdV0HiiZNEWi",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "11fs8ZqUlF0u1VG9wHIfwX",
+            "name": "Luciano – Best of 10 Years",
+            "release_date": "2026-11-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730d94a057853878e02762ca58",
+            "album_type": "compilation",
+            "total_tracks": 31,
+            "spotify_url": "https://open.spotify.com/album/11fs8ZqUlF0u1VG9wHIfwX",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1MRdWNh2d1HGfayGvHdaip",
+            "name": "Banditorinho 2",
+            "release_date": "2025-08-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee2b5b19ea4873b5c9a26834",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1MRdWNh2d1HGfayGvHdaip",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2rus6RzlKwTYPod5pFBcUU",
+                "name": "Sure Shots",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "release_date": "2025-08-14",
+                "spotify_url": "https://open.spotify.com/track/2rus6RzlKwTYPod5pFBcUU"
+              },
+              {
+                "id": "5XVWGPw4D58umTJASfbGFL",
+                "name": "Haaland",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "release_date": "2025-08-14",
+                "spotify_url": "https://open.spotify.com/track/5XVWGPw4D58umTJASfbGFL"
+              }
+            ]
+          },
+          {
+            "id": "4fvreqshfSDXNw4EYmSBhw",
+            "name": "G-CODE",
+            "release_date": "2025-03-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a2fc020a630c558c16198b2",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4fvreqshfSDXNw4EYmSBhw",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "46LOTA01bhGyoEksOjQa2v",
+            "name": "Umoja, Vol. 2",
+            "release_date": "2025-02-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b27325a9c565442da5bf08efb51d",
+            "album_type": "album",
+            "total_tracks": 10,
+            "spotify_url": "https://open.spotify.com/album/46LOTA01bhGyoEksOjQa2v",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1fw4ytyrm3s1yWc01O98zE",
+            "name": "Pumpen auf Rap 2025 by STOKED",
+            "release_date": "2025-01-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1321471bb7b8e5d320eafe1",
+            "album_type": "compilation",
+            "total_tracks": 49,
+            "spotify_url": "https://open.spotify.com/album/1fw4ytyrm3s1yWc01O98zE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3bsLH8o8MmJJyV10HEPYpw",
+                "name": "100 Push Ups",
+                "artists": [
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "release_date": "2025-01-24",
+                "spotify_url": "https://open.spotify.com/track/3bsLH8o8MmJJyV10HEPYpw"
+              }
+            ]
+          },
+          {
+            "id": "7CIFDR37hKi31m5jfratbz",
+            "name": "KULT",
+            "release_date": "2024-10-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732cb293c67ed05c8b12530122",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/7CIFDR37hKi31m5jfratbz",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5nMDsxrWNZsJ61qdTzm7OG",
+                "name": "GHETTO GOSPEL",
+                "artists": [
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  }
+                ],
+                "release_date": "2024-10-18",
+                "spotify_url": "https://open.spotify.com/track/5nMDsxrWNZsJ61qdTzm7OG"
+              }
+            ]
+          },
+          {
+            "id": "7c9Bv0DQlOY4t4UoJFINSC",
+            "name": "(Tal)Iban",
+            "release_date": "2024-09-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733358260eb8e10d49657bd315",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/7c9Bv0DQlOY4t4UoJFINSC",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5E4YFDW1NpoPbrWLntKU9E",
+            "name": "Vie d'Artiste",
+            "release_date": "2022-12-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f143213a49f704b9ed471651",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/5E4YFDW1NpoPbrWLntKU9E",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4qxlqCGssYKH4HoUROHtsT",
+            "name": "Zu Mies",
+            "release_date": "2022-02-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736e7c17a09c3cb82ace52b4e5",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/4qxlqCGssYKH4HoUROHtsT",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          }
+        ],
+        "collaboration_albums": [
+          {
+            "id": "2z7uWSDG0qRGxCUnQ0qmnQ",
+            "name": "Rebell",
+            "album_type": "album",
+            "rr_type": "Kollabo-Album",
+            "release_date": "2023-09-22",
+            "release_date_precision": "day",
+            "total_tracks": 7,
+            "artists": [
+              {
+                "id": "5S0eS0yOwm5h8mp6m62YqL",
+                "name": "STRM.Offiziell"
+              },
+              {
+                "id": "1dVKBw8iMPpS1almxwIVI3",
+                "name": "THIZZY52"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732dbff659c849c34e30379553",
+            "spotify_url": "https://open.spotify.com/album/2z7uWSDG0qRGxCUnQ0qmnQ"
+          }
+        ],
+        "appears_on_releases_checked": 10,
+        "appears_on_pages": 1,
+        "appears_on_complete": true,
+        "tracklists_checked": 3,
+        "tracklists_incomplete": 7,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Katalog: Thizzy52 releases: HTTP 429",
         "Katalog: Thizzy52 releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "pauseReason": "Spotify quota; retry when available",
       "artist": {
         "id": "1dVKBw8iMPpS1almxwIVI3",
@@ -70936,8 +71158,9 @@
       "catalogPages": 4,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-27T11:02:17.561Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-27T11:02:17.561Z",
+      "retrievedAt": "2027-01-02T19:27:18.972Z"
     },
     {
       "name": "Luciano",
@@ -196835,7 +197058,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:27:14.092Z",
+  "updatedAt": "2027-01-02T19:27:18.972Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
