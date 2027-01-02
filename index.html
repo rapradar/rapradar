@@ -3272,7 +3272,7 @@ async function rrMpMakeQuestion(avoidCategory){
  if(albumCandidates.length){
   const row=albumCandidates[Math.floor(Math.random()*albumCandidates.length)][0],kind=row.release.rrQuestionKind;
   const distractors=rrMpShuffle([...new Set(trackRows.filter(x=>x.artist===row.artist&&x.release.name!==row.release.name).map(x=>x.release.name))]).slice(0,3);
-  if(distractors.length===3){const options=rrMpShuffle([row.release.name,...distractors]);questions.push({category:"Albumwissen",prompt:"Auf welchem "+(kind==="EP"?"EP":"Album")+" von "+row.artist+" ist „"+row.track.name+"“?",options,correctIndex:options.indexOf(row.release.name)});}
+  if(distractors.length===3){const options=rrMpShuffle([row.release.name,...distractors]);questions.push({category:"Albumwissen",prompt:"Auf welchem "+(kind==="EP"?"Album oder welcher EP":"Album")+" von "+row.artist+" ist „"+row.track.name+"“?",options,correctIndex:options.indexOf(row.release.name)});}
  }
  const featureRows=trackRows.filter(x=>Array.isArray(x.track.artists)&&x.track.artists.some(a=>a.name&&a.name.toLowerCase()!==x.artist.toLowerCase()));
  if(featureRows.length){
