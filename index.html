@@ -3277,7 +3277,7 @@ async function rrMpEnsureQuestion(cell){
   const question=await rrMpMakeQuestion(room.lastQuestionCategory);
   await rrMpCall("/api/games/rooms/"+rrMp.code,{action:"set-question",playerId:rrMp.playerId,cell,question});
   rrMp.selectedCell=cell;rrMp.questionRetryAt=0;rrMp.questionError="";await rrMpPoll();
- }catch(e){rrMp.questionRetryAt=Date.now()+2500;rrMp.questionError=e.message||"Frage konnte nicht geladen werden.";rrMpStatus("rrMpRoomStatus",rrMp.questionError);}
+ }catch(e){rrMp.questionRetryAt=Date.now()+2500;rrMp.questionError=e.message||"Frage konnte nicht geladen werden.";rrMpStatus("rrMpRoomStatus",rrMp.questionError);rrMpRender();}
  finally{rrMp.questionPending=false;}
 }
 function rrMpRenderTtt(room,area){
@@ -3316,6 +3316,7 @@ async function rrMpEnsureRound(){
   if(!/nicht bereit|schon gespielt/i.test(message)){rrMp.roundFailures++;rrMp.roundError=message;}
   rrMp.roundRetryAt=Date.now()+2500;
  }finally{rrMp.roundLoading=false;}
+ if(rrMp.roundFailures>=3)rrMpRender();
  if(rrMp.room?.status==="playing"&&rrMp.room.game==="duel")await rrMpPoll();
 }
 function rrMpRenderDuel(room,area){
