@@ -1,3 +1,4 @@
+import json
 import re
 from pathlib import Path
 
@@ -700,3 +701,15 @@ require('const names=ARTISTS.slice().sort((a,b)=>a.localeCompare(b,"de",{sensiti
 
 require('room.currentQuestion.image' not in html and 'rr-mp-question-cover' not in html,
         "Tic Tac Toe must never display answer-revealing artwork")
+
+catalog = json.loads(Path("data/published-spotify-catalog.json").read_text(encoding="utf-8"))
+jazeek = next(a for a in catalog["artists"] if a["name"] == "Jazeek")
+tell_me = next(r for r in jazeek["releases"] if r["name"].casefold() == "tell me")
+one_v_one = next(r for r in jazeek["releases"] if r["name"].casefold() == "1von1")
+require(tell_me["album_type"] == "single" and tell_me["rr_type"] == "EP / Single",
+        "Jazeek Tell me must remain a Spotify single, not an album or EP quiz source")
+one_v_one_tracks = one_v_one.get("tracklist", {}).get("tracks", [])
+require(one_v_one["album_type"] == "single" and one_v_one_tracks and one_v_one_tracks[0]["name"] == "1von1" and any(t["name"] == "Hinter den Kulissen" for t in one_v_one_tracks[1:]),
+        "Jazeek 1von1 must keep Hinter den Kulissen as a bundled extra, not a primary single track")
+require('if((kind==="Album"||kind==="EP")&&release.release_date' in html and 'tracks.forEach(track=>trackRows.push' in html,
+        "quiz questions must build their track pool only from verified albums or explicitly identified EPs")
