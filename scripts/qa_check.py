@@ -149,7 +149,7 @@ for marker in (
 require('const TTT_TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8") and 'const DUEL_TURN_MS = 20 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "Tic Tac Toe must use 15 seconds and Stream Duel 20 seconds")
 require('Gib deinen Spielernamen ein' in html and '$("rrMpName").value="";' in html and 'localStorage.setItem("rr-mp-name"' not in html, "multiplayer entry must request a fresh, private player name every time")
 for marker in ('rr-mp-open','rr-mp-duel-song','rr-mp-duel-clock','rr-mp-guess-grid','rr-mp-start-screen','toLocaleString("de-DE")','100 - 60 * Math.log10'):
-    require(marker in (html if marker != '100 - 120 * Math.log10' else Path("worker/src/game-room.js").read_text(encoding="utf-8")) or marker in motion, "missing multiplayer redesign invariant: " + marker)
+    require(marker in (html if marker != '100 - 60 * Math.log10' else Path("worker/src/game-room.js").read_text(encoding="utf-8")) or marker in motion, "missing multiplayer redesign invariant: " + marker)
 
 # Current game selection: Higher or Lower + Missing Track + Song Battle.
 for marker in (
