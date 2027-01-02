@@ -1,12 +1,13 @@
 const ROOM_TTL_SECONDS = 60 * 60 * 6;
 const JOIN_WINDOW_MS = 10 * 60 * 1000;
-const TURN_MS = 15 * 1000;
+const TTT_TURN_MS = 15 * 1000;
+const DUEL_TURN_MS = 20 * 1000;
 const cleanName = value => String(value || "").trim().replace(/[<>]/g, "").slice(0, 18);
 const cleanAvatar = value => Math.max(0, Math.min(3, Number.isInteger(Number(value)) ? Number(value) : 0));
 const validPlayerId = value => /^[a-zA-Z0-9_-]{8,80}$/.test(String(value || ""));
 const json = (data, status=200) => new Response(JSON.stringify(data), {status, headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store"}});
 const wins = board => [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].find(line=>line.every(i=>board[i]&&board[i]===board[line[0]]));
-const scoreForDistance = (distance, actual) => Math.max(-100, Math.min(100, Math.round(100 - 120 * Math.log10(1 + 9 * (distance / Math.max(1, actual))))));
+const scoreForDistance = (distance, actual) => Math.max(-40, Math.min(100, Math.round(100 - 60 * Math.log10(1 + 9 * (distance / Math.max(1, actual))))));
 function scoreDuel(room) {
   const actual=Number(room.currentRound.streams);
   const distances=room.players.map(p=>{
@@ -14,7 +15,7 @@ function scoreDuel(room) {
     const submitted=Number.isSafeInteger(guess);
     const effectiveGuess=submitted?guess:0;
     const distance=Math.abs(effectiveGuess-actual);
-    return {id:p.id,guess:effectiveGuess,distance,points:scoreForDistance(distance,actual),submitted};
+    return {id:p.id,guess:effectiveGuess,distance:submitted?distance:null,points:submitted?scoreForDistance(distance,actual):0,submitted};
   });
   const eligible=distances.filter(x=>x.submitted);
   const best=eligible.length?Math.min(...eligible.map(x=>x.distance)):null;
@@ -150,7 +151,7 @@ export class GameRoom {
           const q=body.question,cell=Number(body.cell),categories=["Song erkennen","Albumwissen","Features","Release-Reihenfolge","Release-Jahr"];
           const questionKey=String(q?.category||"")+"|"+String(q?.prompt||"").trim().toLowerCase();
           if(!Number.isInteger(cell)||cell<0||cell>8||room.board[cell]||!q||!Array.isArray(q.options)||q.options.length!==4||new Set(q.options.map(x=>String(x).trim().toLowerCase())).size!==4||!Number.isInteger(q.correctIndex)||q.correctIndex<0||q.correctIndex>3||!q.prompt||!categories.includes(q.category)||q.category===room.lastQuestionCategory||(room.usedQuestionKeys||[]).includes(questionKey))return {response:json({error:"Die Frage ist ungültig oder wurde bereits gestellt."},409)};
-          const next={...room,usedQuestionKeys:[...(room.usedQuestionKeys||[]),questionKey],currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,image:String(q.image||"").slice(0,500),cell,deadlineAt:Date.now()+TURN_MS}};
+          const next={...room,usedQuestionKeys:[...(room.usedQuestionKeys||[]),questionKey],currentQuestion:{prompt:String(q.prompt).slice(0,240),category:q.category,options:q.options.map(x=>String(x).slice(0,100)),correctIndex:q.correctIndex,image:String(q.image||"").slice(0,500),cell,deadlineAt:Date.now()+TTT_TURN_MS}};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }
         if(action==="answer"){
@@ -170,7 +171,7 @@ export class GameRoom {
           if(!r||!trackId||room.usedTrackIds.includes(trackId)||!r.title||!r.artist)return {response:json({error:"Songdaten sind ungültig oder wurden schon gespielt."},400)};
           const verified=await this.verifiedKworbTrack(artistId,trackId);
           if(!verified)return {response:json({error:"Für diesen Song liegt kein überprüfbarer Kworb-Datensatz vor."},409)};
-          const next={...room,currentRound:{trackId,artistId,title:String(r.title).slice(0,120),artist:String(r.artist).slice(0,100),image:String(r.image||"").slice(0,500),spotifyUrl:String(r.spotifyUrl||"").slice(0,300),streams:verified.streams,kworbUpdated:verified.updated,deadlineAt:Date.now()+TURN_MS},usedTrackIds:[...room.usedTrackIds,trackId],guesses:{},drafts:{},roundResult:null};
+          const next={...room,currentRound:{trackId,artistId,title:String(r.title).slice(0,120),artist:String(r.artist).slice(0,100),image:String(r.image||"").slice(0,500),spotifyUrl:String(r.spotifyUrl||"").slice(0,300),streams:verified.streams,kworbUpdated:verified.updated,deadlineAt:Date.now()+DUEL_TURN_MS},usedTrackIds:[...room.usedTrackIds,trackId],guesses:{},drafts:{},roundResult:null};
           return {room:next,response:json({room:this.publicRoom(next,playerId)})};
         }
         if(action==="draft"){
