@@ -112,6 +112,7 @@ require("function rrShowTyping()" in html and "rrShowTyping();" in html and ".rr
 require('rrPersistChat();' in html and 'id="aiChatList"' in html, "AI chats must autosave and expose saved chat list")
 require(style_block is not None and r"\n" not in style_block.group(1), "inline CSS contains literal escaped newlines")
 require('CACHE_NAME = "rap-radar-shell-v109"' in sw, "service-worker cache was not bumped")
+require('background-image:url("./assets/multiplayer-avatars.webp")' in motion and Path("assets/multiplayer-avatars.webp").is_file(), "ten real multiplayer avatar images are missing")
 require('href="./motion-design.css"' in html and 'new URL("motion-design.css", BASE).href' in sw, "motion stylesheet must load and be included in the offline app shell")
 require("rr-radar-turn" in motion and "rr-view-enter" in motion and "prefers-reduced-motion:no-preference" in motion and "prefers-reduced-motion:reduce" in motion, "motion design must include atmosphere, view transitions, and reduced-motion support")
 ids = re.findall(r'\bid=["\']([^"\']+)["\']', html)
