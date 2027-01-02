@@ -181,3 +181,5 @@ assert.ok(html.includes('function rrMpReleaseKind(release)')&&html.includes('ret
 const quizLogic=html.slice(html.indexOf('function rrMpReleaseKind'),html.indexOf('async function rrMpPrepareQuestionPool'));
 assert.ok(quizLogic.includes('singleLeadRows.push')&&!quizLogic.includes('image:'), 'Tic Tac Toe must ignore bonus tracks from multi-track singles and avoid cover clues');
 assert.ok(quizLogic.includes('category:"Song-Reihenfolge"')&&quizLogic.includes('Welcher dieser vier Songs'), 'Tic Tac Toe must ask which of four songs was released first');
+
+assert.ok(!html.includes('room.currentQuestion.image')&&!html.includes('rr-mp-question-cover'), 'Tic Tac Toe must never show answer-revealing artwork');
