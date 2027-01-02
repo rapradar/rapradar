@@ -2134,3 +2134,16 @@ body.rr-mp-open:has(#rrMpGameArea.rr-mp-ttt-win) #multiplayerGamePanel{
   border-color:rgba(195,223,174,.34)!important;
   box-shadow:0 0 0 1px rgba(169,199,151,.08),0 18px 48px rgba(0,0,0,.32)!important;
 }
+
+
+/* Multiplayer v106: show exactly one room-code card, only inside an active room. */
+body.rr-mp-intro-page #rrMpCodeCard,
+body.rr-mp-open #rrMpCodeCard[hidden],
+.rr-mp-panel #rrMpRoom #rrMpCodeCard[hidden]{display:none!important}
+body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]){
+  display:flex!important;order:0!important;flex:0 0 auto!important;
+  margin:0 0 8px!important;align-self:stretch!important;
+}
+body.rr-mp-room-page #rrMpRoom:not([hidden]) #rrMpCodeCard:not([hidden]) .rr-mp-code-line strong{
+  min-width:0!important;
+}
