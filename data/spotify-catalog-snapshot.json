@@ -63174,13 +63174,744 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "34LetYSjEuG2fBb4Z8PwPg",
+          "name": "Pashanim",
+          "spotify_url": "https://open.spotify.com/artist/34LetYSjEuG2fBb4Z8PwPg"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 24,
+        "albums": [
+          {
+            "id": "3vnpDY0TvK9476QFA8E918",
+            "name": "BABY",
+            "release_date": "2026-11-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273814fc72fb74d3a4312859734",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/3vnpDY0TvK9476QFA8E918",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5xZIYI4rNtiVjBMnqovzM4",
+                "name": "gangster & efendi",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "release_date": "2026-11-19",
+                "spotify_url": "https://open.spotify.com/track/5xZIYI4rNtiVjBMnqovzM4"
+              }
+            ]
+          },
+          {
+            "id": "62cOQGK43njV8YdsjzUrKt",
+            "name": "H*****",
+            "release_date": "2026-09-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733328c008f50310931165e473",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/62cOQGK43njV8YdsjzUrKt",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1LbhmgRTckgra2d1bpm8H5",
+                "name": "Powerade",
+                "artists": [
+                  {
+                    "id": "3wuA3QZh6k6Vz9XQmVes4B",
+                    "name": "Yuyu19"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2026-09-25",
+                "spotify_url": "https://open.spotify.com/track/1LbhmgRTckgra2d1bpm8H5"
+              }
+            ]
+          },
+          {
+            "id": "6hVFoXp7FZ99tQRGsgknm3",
+            "name": "GRAEFE SCHRANKE",
+            "release_date": "2026-09-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e74b9b9d9aff8b10ddec5592",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/6hVFoXp7FZ99tQRGsgknm3",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "63tE0sFljPsp1QFTx96HoY",
+                "name": "gangster & efendi",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "release_date": "2026-09-17",
+                "spotify_url": "https://open.spotify.com/track/63tE0sFljPsp1QFTx96HoY"
+              }
+            ]
+          },
+          {
+            "id": "5ucpnJp5ZzMuwqlizbqg77",
+            "name": "GALLARDO",
+            "release_date": "2026-08-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734f298d1bbe67fb719361caa0",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/5ucpnJp5ZzMuwqlizbqg77",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0ieU0iVAss4SHBzrqNlQB7",
+                "name": "gangster & efendi",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "release_date": "2026-08-27",
+                "spotify_url": "https://open.spotify.com/track/0ieU0iVAss4SHBzrqNlQB7"
+              }
+            ]
+          },
+          {
+            "id": "0qH4jwehlxPZ1iujCmcBaX",
+            "name": "BANGBANGBANG",
+            "release_date": "2026-06-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737c4a52c01a003b931d439d72",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/0qH4jwehlxPZ1iujCmcBaX",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6K2f9rRGk20xn6JoVoBduD",
+                "name": "gangster & efendi",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "release_date": "2026-06-04",
+                "spotify_url": "https://open.spotify.com/track/6K2f9rRGk20xn6JoVoBduD"
+              }
+            ]
+          },
+          {
+            "id": "12EG6ZEbrKNm7db6K1CWAk",
+            "name": "M-PAKET",
+            "release_date": "2026-04-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d4340cebd2791faf853cc2e",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/12EG6ZEbrKNm7db6K1CWAk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5oKo4Yzc6INZgXDchOxvVK",
+                "name": "gangster & efendi",
+                "artists": [
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  },
+                  {
+                    "id": "1u2sYra3g7wawqCHEkmwP6",
+                    "name": "Selim61"
+                  }
+                ],
+                "release_date": "2026-04-16",
+                "spotify_url": "https://open.spotify.com/track/5oKo4Yzc6INZgXDchOxvVK"
+              }
+            ]
+          },
+          {
+            "id": "56ZeQl1Ip1xt1JPPoVR3fL",
+            "name": "Soldat",
+            "release_date": "2026-03-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b27391bd0b4cac81526a92cab87b",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/56ZeQl1Ip1xt1JPPoVR3fL",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "443d5dsDQ2u9HM3ZuHhCtq",
+                "name": "BLN",
+                "artists": [
+                  {
+                    "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                    "name": "AK AUSSERKONTROLLE"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2026-03-19",
+                "spotify_url": "https://open.spotify.com/track/443d5dsDQ2u9HM3ZuHhCtq"
+              }
+            ]
+          },
+          {
+            "id": "68EE5eqghemwwKXfemXaAB",
+            "name": "Risiken & Nebenwirkungen",
+            "release_date": "2026-01-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b27359a2c68a4b2fefd398cbcfa3",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/68EE5eqghemwwKXfemXaAB",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4oQhTxACHJcHC7mu6176x6",
+                "name": "MMA (feat. Pashanim)",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2026-01-30",
+                "spotify_url": "https://open.spotify.com/track/4oQhTxACHJcHC7mu6176x6"
+              }
+            ]
+          },
+          {
+            "id": "5ujGhwBkmGYlnpOMvuqiP4",
+            "name": "SPIELER & HÄNDLER VOL. 3",
+            "release_date": "2025-05-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a9a9f8b290d76e847004b3b4",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/5ujGhwBkmGYlnpOMvuqiP4",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3y0RRNOlq0VFjmOR312irM",
+                "name": "STATIC",
+                "artists": [
+                  {
+                    "id": "70rIdgZhMnSVoN1lggY75g",
+                    "name": "Al Majeed"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2025-05-15",
+                "spotify_url": "https://open.spotify.com/track/3y0RRNOlq0VFjmOR312irM"
+              }
+            ]
+          },
+          {
+            "id": "2QPSuW12XLEhpGbpX8auW4",
+            "name": "sebo & friends",
+            "release_date": "2025-01-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b273aea55c1cabfbd4f94c49833c",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/2QPSuW12XLEhpGbpX8auW4",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1miUvxUZfqDAXtA4vR2MIW",
+                "name": "Fidicin",
+                "artists": [
+                  {
+                    "id": "3CW9E4zbWJaS4xVUb0KPeW",
+                    "name": "sebo"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2025-01-31",
+                "spotify_url": "https://open.spotify.com/track/1miUvxUZfqDAXtA4vR2MIW"
+              }
+            ]
+          },
+          {
+            "id": "3avQQSmmC0w55iYwHfcp3O",
+            "name": "Doktor",
+            "release_date": "2024-10-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d50c999ecaa4b588c2695e8",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/3avQQSmmC0w55iYwHfcp3O",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0BA9YjmzPBp2z4WYMmQInl",
+                "name": "Nur Berliner (feat. CANEY030 & Pashanim)",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-10-18",
+                "spotify_url": "https://open.spotify.com/track/0BA9YjmzPBp2z4WYMmQInl"
+              }
+            ]
+          },
+          {
+            "id": "7M1aYJwIIXINI9e8tmh8eY",
+            "name": "Nur Berliner (feat. CANEY030 & Pashanim)",
+            "release_date": "2024-10-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738341d1d2930c987f271aa027",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/7M1aYJwIIXINI9e8tmh8eY",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5WhYR0gihjb3NzUgk1x22x",
+                "name": "Nur Berliner (feat. CANEY030 & Pashanim)",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "0ZqNAlpzFTJI4tyK4UwJE2",
+                    "name": "CANEY030"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-10-17",
+                "spotify_url": "https://open.spotify.com/track/5WhYR0gihjb3NzUgk1x22x"
+              }
+            ]
+          },
+          {
+            "id": "6lPrIDfR2zbVm1vgEHEVWl",
+            "name": "Liebe & Hass",
+            "release_date": "2024-10-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273634c6167d092867c90b10ace",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/6lPrIDfR2zbVm1vgEHEVWl",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7l5cSLnL3BDdaS2GuJ7Ydh",
+                "name": "Irgendwas Irgendwann (feat. Pashanim)",
+                "artists": [
+                  {
+                    "id": "1VmIfQToGVtxmv2w3QtyVY",
+                    "name": "Symba"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-10-04",
+                "spotify_url": "https://open.spotify.com/track/7l5cSLnL3BDdaS2GuJ7Ydh"
+              }
+            ]
+          },
+          {
+            "id": "6z9GO5WHFW9H8Of9DqPwvs",
+            "name": "ZIZOU'06",
+            "release_date": "2024-07-26",
+            "image": "https://i.scdn.co/image/ab67616d0000b27339864d439fa50744ec3daf4b",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/6z9GO5WHFW9H8Of9DqPwvs",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1jA4O0W4jFXjzL5AZwp3a9",
+                "name": "ZIZOU'06",
+                "artists": [
+                  {
+                    "id": "0dK1wy5v9DDEnhndvlX8Il",
+                    "name": "HK"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-07-26",
+                "spotify_url": "https://open.spotify.com/track/1jA4O0W4jFXjzL5AZwp3a9"
+              }
+            ]
+          },
+          {
+            "id": "1ZicDOtaA3S8ynSD1NoW1s",
+            "name": "Überleben",
+            "release_date": "2024-04-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b4a1faaac855fcf464822635",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/1ZicDOtaA3S8ynSD1NoW1s",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "06omRdAYdjt870ggBAPHRe",
+                "name": "Überleben",
+                "artists": [
+                  {
+                    "id": "0VhPkEtUabZSNqhrd1ujf2",
+                    "name": "O.G. Pezo"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-04-25",
+                "spotify_url": "https://open.spotify.com/track/06omRdAYdjt870ggBAPHRe"
+              }
+            ]
+          },
+          {
+            "id": "3tCTn8hLIjSm9usz6xU1Fv",
+            "name": "2017",
+            "release_date": "2024-01-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b12035d02532078a52d0e52d",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/3tCTn8hLIjSm9usz6xU1Fv",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3QqmIpctjnpRcG7ONpOGgZ",
+                "name": "2017",
+                "artists": [
+                  {
+                    "id": "1TpwY0Va7av6SWGFCAUogu",
+                    "name": "Lauin"
+                  },
+                  {
+                    "id": "2Yz5jPFrXGk1HSA6sOnKnN",
+                    "name": "B.E.K."
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-01-18",
+                "spotify_url": "https://open.spotify.com/track/3QqmIpctjnpRcG7ONpOGgZ"
+              },
+              {
+                "id": "2lGzZxQy6DrqvhFTaF8zfd",
+                "name": "Lassen Laufen 2017",
+                "artists": [
+                  {
+                    "id": "1TpwY0Va7av6SWGFCAUogu",
+                    "name": "Lauin"
+                  },
+                  {
+                    "id": "2Yz5jPFrXGk1HSA6sOnKnN",
+                    "name": "B.E.K."
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-01-18",
+                "spotify_url": "https://open.spotify.com/track/2lGzZxQy6DrqvhFTaF8zfd"
+              },
+              {
+                "id": "6cKeMh8DweKeMbPnlynmje",
+                "name": "Reden 2017",
+                "artists": [
+                  {
+                    "id": "1TpwY0Va7av6SWGFCAUogu",
+                    "name": "Lauin"
+                  },
+                  {
+                    "id": "2Yz5jPFrXGk1HSA6sOnKnN",
+                    "name": "B.E.K."
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2024-01-18",
+                "spotify_url": "https://open.spotify.com/track/6cKeMh8DweKeMbPnlynmje"
+              }
+            ]
+          },
+          {
+            "id": "0izLyRX2ye3sCkp37rybuY",
+            "name": "House Party",
+            "release_date": "2023-06-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ac2b5dc51a429abbfa1339f7",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/0izLyRX2ye3sCkp37rybuY",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3ztYfdbtFl59xoWsKJQlOQ",
+                "name": "Tiergarten",
+                "artists": [
+                  {
+                    "id": "2WZCpsGLdNU1xENRwETylI",
+                    "name": "Kev Koko"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2023-06-30",
+                "spotify_url": "https://open.spotify.com/track/3ztYfdbtFl59xoWsKJQlOQ"
+              }
+            ]
+          },
+          {
+            "id": "2mm9MvJe7UhHpDZBvdM0R8",
+            "name": "BLACKOUT",
+            "release_date": "2023-03-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273acd372a89d552d03be725774",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/2mm9MvJe7UhHpDZBvdM0R8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6JwfEl8XPa1OVwshpTTwyw",
+                "name": "6561",
+                "artists": [
+                  {
+                    "id": "07SFzTMeYf5P8Rd32a9Zzw",
+                    "name": "AK AUSSERKONTROLLE"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2023-03-30",
+                "spotify_url": "https://open.spotify.com/track/6JwfEl8XPa1OVwshpTTwyw"
+              }
+            ]
+          },
+          {
+            "id": "1RTQLmrupXVeoHAsTdCA7e",
+            "name": "Maka Knacker",
+            "release_date": "2022-04-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273bdd03cef2e485ccc0613f805",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1RTQLmrupXVeoHAsTdCA7e",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0EsbOkROZEauEJL3En3y25",
+                "name": "2wasser2sprite (feat. Pashanim)",
+                "artists": [
+                  {
+                    "id": "2IVvZIe3P9BMuCI6h48Bjg",
+                    "name": "Nizi19"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2022-04-29",
+                "spotify_url": "https://open.spotify.com/track/0EsbOkROZEauEJL3En3y25"
+              }
+            ]
+          },
+          {
+            "id": "01SvUHnNiyYtA0ohWQLpej",
+            "name": "amore çok",
+            "release_date": "2021-10-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737ae7f8d38f176ca508e63db5",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/01SvUHnNiyYtA0ohWQLpej",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7xp8x6Ln0mUvx5BEjDQEYO",
+                "name": "amore çok",
+                "artists": [
+                  {
+                    "id": "1HLQrKy2EhoJdADW105gfR",
+                    "name": "ALCATRAZ"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2021-10-01",
+                "spotify_url": "https://open.spotify.com/track/7xp8x6Ln0mUvx5BEjDQEYO"
+              }
+            ]
+          },
+          {
+            "id": "5BZIIQEupIru3huKeMGjZa",
+            "name": "Pushe Packs",
+            "release_date": "2021-07-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b27362960a3d10b8d719d885b8b5",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/5BZIIQEupIru3huKeMGjZa",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "54f2IdWSfeTb1LxmpvVb0K",
+                "name": "Pushe Packs",
+                "artists": [
+                  {
+                    "id": "2WZCpsGLdNU1xENRwETylI",
+                    "name": "Kev Koko"
+                  },
+                  {
+                    "id": "0h154IoHceoxecVBZSopbt",
+                    "name": "Bauernfeind"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2021-07-02",
+                "spotify_url": "https://open.spotify.com/track/54f2IdWSfeTb1LxmpvVb0K"
+              }
+            ]
+          },
+          {
+            "id": "4mcNa6ThC5ZEs5Y5hNDeE8",
+            "name": "KICKDOWN EP",
+            "release_date": "2020-06-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f134679195780f46a6c7dd30",
+            "album_type": "single",
+            "total_tracks": 7,
+            "spotify_url": "https://open.spotify.com/album/4mcNa6ThC5ZEs5Y5hNDeE8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3hjw1GrRADgmfEjuQfOUqq",
+                "name": "HENTAI",
+                "artists": [
+                  {
+                    "id": "7ADRm1oT7VmhRRZrZqycV6",
+                    "name": "KASIMIR1441"
+                  },
+                  {
+                    "id": "34LetYSjEuG2fBb4Z8PwPg",
+                    "name": "Pashanim"
+                  }
+                ],
+                "release_date": "2020-06-11",
+                "spotify_url": "https://open.spotify.com/track/3hjw1GrRADgmfEjuQfOUqq"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 22,
+        "appears_on_pages": 3,
+        "appears_on_complete": true,
+        "tracklists_checked": 22,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Katalog: Pashanim releases: HTTP 429",
         "Katalog: Pashanim releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "retrieved",
       "pauseReason": "Spotify quota; retry when available",
       "artist": {
         "id": "34LetYSjEuG2fBb4Z8PwPg",
@@ -63195,8 +63926,9 @@
       "catalogPages": 3,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-27T10:59:47.705Z"
+      "featuresStatus": "complete",
+      "primaryRetrievedAt": "2026-12-27T10:59:47.705Z",
+      "retrievedAt": "2027-01-02T19:26:58.624Z"
     },
     {
       "name": "Noe Jr",
@@ -195432,7 +196164,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:26:52.069Z",
+  "updatedAt": "2027-01-02T19:26:58.624Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
