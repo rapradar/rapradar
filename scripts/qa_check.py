@@ -652,7 +652,7 @@ require('rap-radar-shell-v105' in sw, "v99 must invalidate the previous cached l
 
 
 # v105: 15-second synchronized rounds, stale async guards, and room header order.
-require('const TURN_MS = 15 * 1000;' in worker, "multiplayer rounds must use the specified 15-second deadline")
+require('const TURN_MS = 15 * 1000;' in Path("worker/src/game-room.js").read_text(encoding="utf-8"), "multiplayer rounds must use the specified 15-second deadline")
 require('aria-label="15 Sekunden Countdown"' in html and 'remaining/15000' in html and 'Wird nach 15 Sekunden aufgelöst' in html,
         "multiplayer countdown UI and ring must match the server's 15-second deadline")
 require('const session=rrMp.session,code=rrMp.code,playerId=rrMp.playerId' in html and 'if(session!==rrMp.session||code!==rrMp.code||playerId!==rrMp.playerId)return' in html,
