@@ -1430,3 +1430,62 @@ body.rr-mp-open #rrMpRoom:has(.rr-mp-duel-shell){
   max-width:54px!important;max-height:54px!important
  }
 }
+
+
+/* Multiplayer v96: deterministic vertical stack; avatar tiles can never overlap room actions. */
+.rr-mp-panel #rrMpIntro:not([hidden]){
+ display:flex!important;position:relative!important;flex:0 0 auto!important;
+ flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;
+ gap:12px!important;width:100%!important;height:auto!important;min-height:0!important;
+ max-height:none!important;margin:0!important;padding:8px 8px 20px!important;
+ overflow:visible!important;grid-template:none!important;align-content:normal!important;
+}
+.rr-mp-panel #rrMpIntro>.rr-mp-step{order:0!important;position:static!important;flex:0 0 auto!important}
+.rr-mp-panel #rrMpIntro>label.rr-mp-label[for="rrMpName"]{order:1!important;position:static!important;flex:0 0 auto!important}
+.rr-mp-panel #rrMpIntro>#rrMpName{order:2!important;position:static!important;flex:0 0 auto!important}
+.rr-mp-panel #rrMpIntro>.rr-mp-avatar-section{
+ order:3!important;position:static!important;display:flex!important;flex:0 0 auto!important;
+ flex-direction:column!important;align-items:stretch!important;gap:8px!important;
+ width:100%!important;height:auto!important;min-height:0!important;margin:0!important;padding:0!important;
+ overflow:visible!important;z-index:0!important
+}
+.rr-mp-panel #rrMpIntro .rr-mp-avatar-picker{
+ position:static!important;display:grid!important;flex:0 0 auto!important;
+ grid-template-columns:repeat(2,58px)!important;grid-template-rows:repeat(5,58px)!important;
+ grid-auto-flow:row!important;grid-auto-rows:58px!important;justify-content:center!important;
+ align-content:start!important;align-items:stretch!important;justify-items:stretch!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ margin:0!important;padding:2px 0 4px!important;gap:9px!important;overflow:visible!important;
+}
+.rr-mp-panel #rrMpIntro>.rr-mp-lobby-actions{
+ order:4!important;position:relative!important;z-index:1!important;
+ display:grid!important;flex:0 0 auto!important;grid-template-columns:minmax(0,1fr)!important;
+ width:100%!important;height:auto!important;min-height:0!important;margin:4px 0 0!important;
+ padding:0!important;gap:10px!important;transform:none!important
+}
+.rr-mp-panel #rrMpIntro>.game-status{order:5!important;position:static!important;flex:0 0 auto!important}
+@media(max-width:380px){
+ .rr-mp-panel #rrMpIntro .rr-mp-avatar-picker{grid-template-columns:repeat(2,54px)!important;grid-template-rows:repeat(5,54px)!important;grid-auto-rows:54px!important;gap:8px!important}
+}
+
+/* Solo games open as independent full-screen screens, not expanding inline below the games list. */
+body.rr-solo-game-open{overflow:hidden!important}
+body.rr-solo-game-open #higherLowerSetup:not([hidden]),
+body.rr-solo-game-open #higherLowerPlay:not([hidden]),
+body.rr-solo-game-open #tracklistSetup:not([hidden]),
+body.rr-solo-game-open #tracklistPlay:not([hidden]),
+body.rr-solo-game-open #songTournamentSetup:not([hidden]),
+body.rr-solo-game-open #songTournamentPlay:not([hidden]){
+ display:block!important;position:fixed!important;inset:0!important;z-index:10020!important;
+ box-sizing:border-box!important;width:100vw!important;max-width:100vw!important;
+ height:100vh!important;height:100dvh!important;max-height:100dvh!important;
+ margin:0!important;padding:calc(18px + env(safe-area-inset-top)) 16px calc(22px + env(safe-area-inset-bottom))!important;
+ border:0!important;border-radius:0!important;overflow-x:hidden!important;overflow-y:auto!important;
+ overscroll-behavior:contain!important;-webkit-overflow-scrolling:touch!important;
+}
+body.rr-solo-game-open #higherLowerSetup:not([hidden]),
+body.rr-solo-game-open #tracklistSetup:not([hidden]),
+body.rr-solo-game-open #songTournamentSetup:not([hidden]){
+ background:var(--card,#f8f7f2)!important
+}
+body.rr-solo-game-open .game-panel-head{position:sticky;top:0;z-index:3;padding:4px 0 12px;background:inherit}
