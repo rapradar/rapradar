@@ -655,7 +655,7 @@ require('rap-radar-shell-v106' in sw, "v99 must invalidate the previous cached l
 # v107: distinct 15-second quiz and 20-second Stream Duel clocks.
 require('const TTT_TURN_MS = 15 * 1000;' in game_room and 'const DUEL_TURN_MS = 20 * 1000;' in game_room,
         "Tic Tac Toe must use 15 seconds and Stream Duel 20 seconds")
-require('aria-label="20 Sekunden Countdown"' in html and 'data-duration="' in html and 'Wird nach 20 Sekunden aufgelöst' in html and 'remaining/(Math.max(1,Number(el.dataset.duration)||15)*1000)' in html,
+require('function rrMpTimerMarkup(deadline,seconds=15)' in html and 'rrMpTimerMarkup(round.deadlineAt,20)' in html and 'data-duration="' in html and 'Wird nach 20 Sekunden aufgelöst' in html and 'remaining/(Math.max(1,Number(el.dataset.duration)||15)*1000)' in html,
         "Stream Duel countdown UI and ring must match the 20-second server deadline")
 require('Math.max(-40, Math.min(100, Math.round(100 - 60 * Math.log10' in game_room and 'points:submitted?scoreForDistance(distance,actual):0' in game_room,
         "stream scoring must be bounded and empty guesses must not be scored as zero")
