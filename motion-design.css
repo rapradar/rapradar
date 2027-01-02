@@ -1560,3 +1560,72 @@ body.rr-mp-open #rrMpRoom>.rr-mp-leave{order:7!important;flex:0 0 auto!important
  body.rr-mp-open #rrMpIntro .rr-mp-avatar-option{height:68px!important;min-height:68px!important;max-height:68px!important}
  body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
+
+
+/* v98: use one page scroll; no sticky game banner or nested multiplayer scroll boxes. */
+/* Solo games: the title/header scrolls away with the game content. */
+body.rr-solo-game-open #higherLowerSetup .game-panel-head,
+body.rr-solo-game-open #higherLowerPlay .game-panel-head,
+body.rr-solo-game-open #tracklistSetup .game-panel-head,
+body.rr-solo-game-open #tracklistPlay .game-panel-head,
+body.rr-solo-game-open #songTournamentSetup .game-panel-head,
+body.rr-solo-game-open #songTournamentPlay .game-panel-head{
+ position:static!important;top:auto!important;z-index:auto!important;
+}
+/* Multiplayer setup: centered compact avatar tiles, followed immediately by room actions. */
+body.rr-mp-open #multiplayerGamePanel:not([hidden]){
+ overflow-x:hidden!important;overflow-y:auto!important;
+ overscroll-behavior-y:contain!important;-webkit-overflow-scrolling:touch!important;
+ touch-action:pan-y!important;
+}
+body.rr-mp-open #rrMpIntro:not([hidden]){
+ flex:0 0 auto!important;min-height:0!important;height:auto!important;max-height:none!important;
+ overflow:visible!important;overscroll-behavior: auto!important;
+}
+body.rr-mp-open #rrMpIntro .rr-mp-avatar-picker{
+ display:grid!important;
+ grid-template-columns:repeat(4,64px)!important;grid-template-rows:64px!important;
+ grid-auto-rows:64px!important;justify-content:center!important;justify-items:center!important;
+ align-content:start!important;align-items:center!important;
+ width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+ gap:12px!important;margin:0 auto!important;padding:2px 0!important;overflow:visible!important;
+}
+body.rr-mp-open #rrMpIntro .rr-mp-avatar-option{
+ width:64px!important;height:64px!important;min-width:64px!important;min-height:64px!important;
+ max-width:64px!important;max-height:64px!important;flex:0 0 64px!important;
+}
+body.rr-mp-open #rrMpIntro>.rr-mp-avatar-section{
+ width:100%!important;align-items:center!important;text-align:center!important;
+}
+body.rr-mp-open #rrMpIntro>.rr-mp-avatar-section>.rr-mp-label{
+ width:100%!important;text-align:center!important;
+}
+body.rr-mp-open #rrMpIntro>.rr-mp-lobby-actions{
+ width:100%!important;flex:0 0 auto!important;margin:4px 0 0!important;
+}
+body.rr-mp-open #rrMpRoom:not([hidden]){
+ flex:0 0 auto!important;min-height:0!important;height:auto!important;max-height:none!important;
+ overflow:visible!important;overscroll-behavior:unset!important;
+}
+body.rr-mp-open #rrMpRoom>#rrMpArtistSetup{
+ display:flex!important;flex:0 0 auto!important;min-height:0!important;height:auto!important;
+ max-height:none!important;overflow:visible!important;
+}
+body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{
+ display:grid!important;flex:0 0 auto!important;
+ min-height:0!important;height:auto!important;max-height:none!important;
+ overflow:visible!important;overscroll-behavior:unset!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ align-content:start!important;touch-action:pan-y!important;
+}
+@media(max-width:430px){
+ body.rr-mp-open #rrMpIntro .rr-mp-avatar-picker{
+  grid-template-columns:repeat(4,58px)!important;grid-template-rows:58px!important;
+  grid-auto-rows:58px!important;gap:8px!important
+ }
+ body.rr-mp-open #rrMpIntro .rr-mp-avatar-option{
+  width:58px!important;height:58px!important;min-width:58px!important;min-height:58px!important;
+  max-width:58px!important;max-height:58px!important;flex-basis:58px!important
+ }
+ body.rr-mp-open #rrMpRoom .rr-mp-artist-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
