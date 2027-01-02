@@ -593,8 +593,8 @@ require('function rrMpAvatarIndex(index)' in html and 'Math.min(9,Number(index)|
 for i in range(10):
     require(f'avatar-art-{i}' in motion and f'data-avatar="{i}"' in html,
             "missing multiplayer photo avatar " + str(i))
-require('function rrMpAvatarClass(index)' in html and 'Math.min(3,Number(index)||0)' in html,
-        "player avatar cards must use one of the four selected colors")
+require('function rrMpAvatarClass(index)' in html and 'Math.min(9,Number(index)||0)' in html,
+        "player avatar cards must use one of the ten selected photos")
 # Multiplayer v102: two-stage profile setup, disabled second step and backend-gated room actions.
 require('id="rrMpStepOne"' in html and 'id="rrMpStepTwo"' in html and 'id="rrMpContinue"' in html,
         "multiplayer setup must use two clearly separated steps")
