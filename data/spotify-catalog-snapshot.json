@@ -43258,7 +43258,7 @@
           "spotify_url": "https://open.spotify.com/artist/5j21TGkrNEAJe3gG9VlS34"
         },
         "checked_tracks": 5,
-        "found_tracks": 1,
+        "found_tracks": 33,
         "albums": [
           {
             "id": "6K8nnPXddVSTdHMsktYopP",
@@ -43268,6 +43268,8 @@
             "album_type": "album",
             "total_tracks": 15,
             "spotify_url": "https://open.spotify.com/album/6K8nnPXddVSTdHMsktYopP",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
             "tracks": [
               {
                 "id": "1TMMOR6zWVWkj0cuzC4ymW",
@@ -43286,6 +43288,1185 @@
                 "spotify_url": "https://open.spotify.com/track/1TMMOR6zWVWkj0cuzC4ymW"
               }
             ]
+          },
+          {
+            "id": "1gcGLRoDyfEwXMEizOIFnR",
+            "name": "Top 50 Deutschrap 2026",
+            "release_date": "2026-11-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b27376cfbbfc7502de6e4aad066f",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/1gcGLRoDyfEwXMEizOIFnR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "52D9wIACqXDWHot6SWz27K",
+                "name": "His & Hers",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/52D9wIACqXDWHot6SWz27K"
+              },
+              {
+                "id": "6LT3x3px9vpY2Uqr2QNirp",
+                "name": "YMM",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "38LdoxnKXV3OQl0hgpuZVv",
+                    "name": "Toujour"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/6LT3x3px9vpY2Uqr2QNirp"
+              }
+            ]
+          },
+          {
+            "id": "2QGx7yp5xyNfShXOyOsKmM",
+            "name": "Deutschrap Chill Vibes",
+            "release_date": "2026-08-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b27307bade8f0ccb968e00e32103",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/2QGx7yp5xyNfShXOyOsKmM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "59glZLmwJz6K0VPZC7uft4",
+                "name": "Was bisher geschah",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/59glZLmwJz6K0VPZC7uft4"
+              },
+              {
+                "id": "24lElsuqUQqZ505LnqxLBb",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/24lElsuqUQqZ505LnqxLBb"
+              },
+              {
+                "id": "5PvjkcvZlp3YUA8YgTCUwP",
+                "name": "40 Tage",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/5PvjkcvZlp3YUA8YgTCUwP"
+              }
+            ]
+          },
+          {
+            "id": "3SMi96ORnqSUBg6rgZ23Vk",
+            "name": "Deutschrap Festival Sommer",
+            "release_date": "2026-06-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fedb4b6eb58f45ce5e7ae991",
+            "album_type": "compilation",
+            "total_tracks": 65,
+            "spotify_url": "https://open.spotify.com/album/3SMi96ORnqSUBg6rgZ23Vk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6BDMBwrQDurAfvmZaGhyoQ",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-06-19",
+                "spotify_url": "https://open.spotify.com/track/6BDMBwrQDurAfvmZaGhyoQ"
+              }
+            ]
+          },
+          {
+            "id": "1lGqXSVPtXxS9S144Hh5vg",
+            "name": "Deutschrap Sommer",
+            "release_date": "2026-05-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b27327369260c8c16b898b117386",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/1lGqXSVPtXxS9S144Hh5vg",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4Hdjv3wsAzPh26dYZ6kGYc",
+                "name": "Habemus Papam",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-05-22",
+                "spotify_url": "https://open.spotify.com/track/4Hdjv3wsAzPh26dYZ6kGYc"
+              }
+            ]
+          },
+          {
+            "id": "70wVZEB9vmrSVAQg450J5V",
+            "name": "4LAP",
+            "release_date": "2026-04-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273623ca6b8096c7e9b1aa8f135",
+            "album_type": "album",
+            "total_tracks": 26,
+            "spotify_url": "https://open.spotify.com/album/70wVZEB9vmrSVAQg450J5V",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0BO31e11ptEVjCYt0IpF9O",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-04-09",
+                "spotify_url": "https://open.spotify.com/track/0BO31e11ptEVjCYt0IpF9O"
+              }
+            ]
+          },
+          {
+            "id": "3CYiKDissdoe1tFn180muy",
+            "name": "Deutschrap Sommer 2026 by STOKED",
+            "release_date": "2026-03-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b27356e9ecdf65bde7275cc38a97",
+            "album_type": "compilation",
+            "total_tracks": 74,
+            "spotify_url": "https://open.spotify.com/album/3CYiKDissdoe1tFn180muy",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2bgE2pq2tCvACcJoqiMukH",
+                "name": "Habemus Papam",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/2bgE2pq2tCvACcJoqiMukH"
+              }
+            ]
+          },
+          {
+            "id": "7HM5JPAI7Qpl7GlRaqEqs9",
+            "name": "Pumpen auf Deutschrap by STOKED",
+            "release_date": "2026-03-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731928e5935f1d9ea522556f4b",
+            "album_type": "compilation",
+            "total_tracks": 137,
+            "spotify_url": "https://open.spotify.com/album/7HM5JPAI7Qpl7GlRaqEqs9",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3NaNM59Okb6zfVMQKBxv6T",
+                "name": "Habemus Papam",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/3NaNM59Okb6zfVMQKBxv6T"
+              },
+              {
+                "id": "7hJUVLoRXvy4QpHvAUNSKQ",
+                "name": "Prototyp",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "33Dtwad3snCG92mhmi17WM",
+                    "name": "Massiv"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/7hJUVLoRXvy4QpHvAUNSKQ"
+              },
+              {
+                "id": "1H4MTTPq6sW5JSq6OZoofJ",
+                "name": "Sport & Diät",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/1H4MTTPq6sW5JSq6OZoofJ"
+              },
+              {
+                "id": "3uRUNkORNF5N6AxbJwA3d2",
+                "name": "Was ich mach",
+                "artists": [
+                  {
+                    "id": "6F9QTYrJgiLY80BZGzWIHO",
+                    "name": "Vega"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/3uRUNkORNF5N6AxbJwA3d2"
+              }
+            ]
+          },
+          {
+            "id": "3DmDerkzEhlwl1ShJHBeLV",
+            "name": "Barbara – Becoming Shirin David (Soundtrack)",
+            "release_date": "2026-03-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b27397317755bbbc56def8a43142",
+            "album_type": "album",
+            "total_tracks": 26,
+            "spotify_url": "https://open.spotify.com/album/3DmDerkzEhlwl1ShJHBeLV",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1Y7SLL5xvxZM8PiHrS0d3M",
+                "name": "NDA's",
+                "artists": [
+                  {
+                    "id": "0JBdTCGs111JKKYfLqOEBa",
+                    "name": "Shirin David"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/1Y7SLL5xvxZM8PiHrS0d3M"
+              }
+            ]
+          },
+          {
+            "id": "6rMDdj2zXbLptg67wDi09C",
+            "name": "Pumpen auf Rap 2026 by STOKED",
+            "release_date": "2026-03-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273db9a28057fdbac0b392ba165",
+            "album_type": "compilation",
+            "total_tracks": 65,
+            "spotify_url": "https://open.spotify.com/album/6rMDdj2zXbLptg67wDi09C",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0UndjUEYEpfpJCdBmRxOQz",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/0UndjUEYEpfpJCdBmRxOQz"
+              },
+              {
+                "id": "2PG5vagMFFU99PlJa1KJYu",
+                "name": "40 Tage",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/2PG5vagMFFU99PlJa1KJYu"
+              }
+            ]
+          },
+          {
+            "id": "4RM46nngZJaLlQApCIOmyd",
+            "name": "Deutschrap 2026 by STOKED",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a30d4aeb478a941eeba1b00",
+            "album_type": "compilation",
+            "total_tracks": 66,
+            "spotify_url": "https://open.spotify.com/album/4RM46nngZJaLlQApCIOmyd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0KGaXKhdpzsudkjV1rjBBD",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/0KGaXKhdpzsudkjV1rjBBD"
+              },
+              {
+                "id": "3RR1u7LkUz2jiphaVC9PVt",
+                "name": "40 Tage",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/3RR1u7LkUz2jiphaVC9PVt"
+              }
+            ]
+          },
+          {
+            "id": "0BVmp36JzMXkk8NETz2aoJ",
+            "name": "Gym Deutschrap 2026",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273081855a627c82e365824e090",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/0BVmp36JzMXkk8NETz2aoJ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3AEXWPwakWoaA5GoO00v6A",
+            "name": "Best of Deutschrap 2025 by STOKED",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b27341f4f1eaaa72c59b5b52c39e",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/3AEXWPwakWoaA5GoO00v6A",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "06eTXfddxOxGgNb9QQhcwh",
+            "name": "For The Culture II",
+            "release_date": "2026-02-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c3343f5eb4983371f1ef3e9b",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/06eTXfddxOxGgNb9QQhcwh",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6sIFJa5ijPvMOvbTOgTees",
+                "name": "Tommy Lee",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-02-13",
+                "spotify_url": "https://open.spotify.com/track/6sIFJa5ijPvMOvbTOgTees"
+              }
+            ]
+          },
+          {
+            "id": "7mZBSZP0SsGUwMtyRRZUQy",
+            "name": "KILL BILLS",
+            "release_date": "2026-01-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fec6b8f46f1a9d74332fc09b",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/7mZBSZP0SsGUwMtyRRZUQy",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3jIR6JlTG8DkKLftY2tAuG",
+                "name": "DON'T JUDGE",
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-01-30",
+                "spotify_url": "https://open.spotify.com/track/3jIR6JlTG8DkKLftY2tAuG"
+              }
+            ]
+          },
+          {
+            "id": "26LFq67ntFebSvo6x8VM0d",
+            "name": "PERSONAL COACH",
+            "release_date": "2026-01-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733c42f09cfadf08080a454289",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/26LFq67ntFebSvo6x8VM0d",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2s6qdAsvJ63dwQSxVIJgyo",
+                "name": "DON'T JUDGE",
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-01-16",
+                "spotify_url": "https://open.spotify.com/track/2s6qdAsvJ63dwQSxVIJgyo"
+              }
+            ]
+          },
+          {
+            "id": "1Et9AgcPenV4GO3KcNelnp",
+            "name": "Heavyweight",
+            "release_date": "2025-11-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730d521cc4b89bc3b66923f928",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/1Et9AgcPenV4GO3KcNelnp",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4yAwJTyoGDTiTdWPh2kk3P",
+                "name": "Tommy Lee",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-11-28",
+                "spotify_url": "https://open.spotify.com/track/4yAwJTyoGDTiTdWPh2kk3P"
+              }
+            ]
+          },
+          {
+            "id": "2cggSEmFKg90j03SUCx4KT",
+            "name": "Deutschrap Vibes by STOKED",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a811efe32918bb7e1f1f961",
+            "album_type": "compilation",
+            "total_tracks": 54,
+            "spotify_url": "https://open.spotify.com/album/2cggSEmFKg90j03SUCx4KT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1zTZnc9W3q6oKaHKrVlUbU",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/1zTZnc9W3q6oKaHKrVlUbU"
+              }
+            ]
+          },
+          {
+            "id": "7hJsFyludKH0zSJ8vCEM2t",
+            "name": "König ohne Krone",
+            "release_date": "2025-11-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739bd7c928dfc6150e6a4c14bb",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/7hJsFyludKH0zSJ8vCEM2t",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1zKtSM9pxuu65xNaermEOz",
+            "name": "Liebe",
+            "release_date": "2025-10-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fef38192157b65b4555c232c",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/1zKtSM9pxuu65xNaermEOz",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2hoYFXWtuNvXeHywhSsImE",
+            "name": "Pass auf mich auf",
+            "release_date": "2025-10-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b27321dedf2c3578982984923ff7",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/2hoYFXWtuNvXeHywhSsImE",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0ruxa0RhErcT1JO6RCJZQ5",
+            "name": "40/2",
+            "release_date": "2025-09-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a290ad8087fb686eafb3d40",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/0ruxa0RhErcT1JO6RCJZQ5",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7rkOYL5h8F7YwUxK3UR3Zk",
+            "name": "DANGEROUS",
+            "release_date": "2025-09-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737e3fe960add58d96373cea68",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/7rkOYL5h8F7YwUxK3UR3Zk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6IziIXlTyuziHlg4p5QGMB",
+                "name": "DON'T JUDGE",
+                "artists": [
+                  {
+                    "id": "72y6W9pGy97xTM44dwy3F6",
+                    "name": "BILLA JOE"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-09-05",
+                "spotify_url": "https://open.spotify.com/track/6IziIXlTyuziHlg4p5QGMB"
+              }
+            ]
+          },
+          {
+            "id": "0Rtj9Jkphi399L3Za0Cf8Z",
+            "name": "Auf vielfachen Wunsch",
+            "release_date": "2025-08-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b27317b535a506da23c4bfff27d7",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/0Rtj9Jkphi399L3Za0Cf8Z",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3gD7JMw5YiVnB8IZwsKIXB",
+            "name": "Deutschrap Liebe 2025 by STOKED",
+            "release_date": "2025-07-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b27314b9aba386dd6629c502965e",
+            "album_type": "compilation",
+            "total_tracks": 41,
+            "spotify_url": "https://open.spotify.com/album/3gD7JMw5YiVnB8IZwsKIXB",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "12etkHNKopsftp8T4NSI3j",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/12etkHNKopsftp8T4NSI3j"
+              }
+            ]
+          },
+          {
+            "id": "5nxSHSFf7SRDxWnD0y2x40",
+            "name": "Deutschrap Viral 2025 by STOKED",
+            "release_date": "2025-07-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c85bcdc26bb72b133f808d1a",
+            "album_type": "compilation",
+            "total_tracks": 53,
+            "spotify_url": "https://open.spotify.com/album/5nxSHSFf7SRDxWnD0y2x40",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0DAtqDRkPM7lZYj3Z8xxXF",
+                "name": "Physique",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-07-04",
+                "spotify_url": "https://open.spotify.com/track/0DAtqDRkPM7lZYj3Z8xxXF"
+              },
+              {
+                "id": "1Dvky4Ju4MbdHBrVIZCj76",
+                "name": "Prototyp",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "33Dtwad3snCG92mhmi17WM",
+                    "name": "Massiv"
+                  }
+                ],
+                "release_date": "2025-07-04",
+                "spotify_url": "https://open.spotify.com/track/1Dvky4Ju4MbdHBrVIZCj76"
+              }
+            ]
+          },
+          {
+            "id": "0vFSjLZ5wjKjxJTcyOmLaF",
+            "name": "Deutscher R&B",
+            "release_date": "2025-01-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738b0fc9977f1635717dc1bcbd",
+            "album_type": "compilation",
+            "total_tracks": 35,
+            "spotify_url": "https://open.spotify.com/album/0vFSjLZ5wjKjxJTcyOmLaF",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3tBZQenHnOLYtoVX5Y0IAT",
+            "name": "Musik zum Zocken 2025 by STOKED",
+            "release_date": "2025-01-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731e7a2f25acdac95b96ce4ed2",
+            "album_type": "compilation",
+            "total_tracks": 48,
+            "spotify_url": "https://open.spotify.com/album/3tBZQenHnOLYtoVX5Y0IAT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7xEWGCtDue8mafcrhsSKCE",
+                "name": "F**kin' 1",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-01-23",
+                "spotify_url": "https://open.spotify.com/track/7xEWGCtDue8mafcrhsSKCE"
+              }
+            ]
+          },
+          {
+            "id": "6OicQcVRZLBaN59ULOSCVd",
+            "name": "Deutschrap Top 50 by STOKED",
+            "release_date": "2025-01-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273294cbb34f0e9ab3ecaf6b708",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/6OicQcVRZLBaN59ULOSCVd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4rNWxNNpKk6osbR2loLN6F",
+                "name": "40 Tage",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-01-03",
+                "spotify_url": "https://open.spotify.com/track/4rNWxNNpKk6osbR2loLN6F"
+              }
+            ]
+          },
+          {
+            "id": "4UI1z8iVaW9PXTIwuWn9qk",
+            "name": "Deutschrap Zocken by STOKED",
+            "release_date": "2024-12-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738af5f49b8313b55fc501b533",
+            "album_type": "compilation",
+            "total_tracks": 60,
+            "spotify_url": "https://open.spotify.com/album/4UI1z8iVaW9PXTIwuWn9qk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5K40jcCfmM3FaTHGbxr1lh",
+                "name": "40 Tage",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2024-12-27",
+                "spotify_url": "https://open.spotify.com/track/5K40jcCfmM3FaTHGbxr1lh"
+              }
+            ]
+          },
+          {
+            "id": "5mx0BDg0n20Ux6ipYFA6vQ",
+            "name": "Mega Hits des Jahres 2024",
+            "release_date": "2024-12-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d742136aa4a4bbbe7fb7c4a9",
+            "album_type": "compilation",
+            "total_tracks": 60,
+            "spotify_url": "https://open.spotify.com/album/5mx0BDg0n20Ux6ipYFA6vQ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "598hh8tiAjXRbaASwtAe9o",
+            "name": "Deutschrap Winter by STOKED",
+            "release_date": "2024-12-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c99a2a32a488a564d989b0f3",
+            "album_type": "compilation",
+            "total_tracks": 46,
+            "spotify_url": "https://open.spotify.com/album/598hh8tiAjXRbaASwtAe9o",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6IoH61R39akLgzqZzbbBcx",
+                "name": "40 Tage",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2024-12-13",
+                "spotify_url": "https://open.spotify.com/track/6IoH61R39akLgzqZzbbBcx"
+              }
+            ]
+          },
+          {
+            "id": "4Mx61AlX9bQJsTiZro2IhO",
+            "name": "NUR FÜR MEINE AUGEN",
+            "release_date": "2024-11-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e86db279eefccfce96b35947",
+            "album_type": "album",
+            "total_tracks": 13,
+            "spotify_url": "https://open.spotify.com/album/4Mx61AlX9bQJsTiZro2IhO",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1uAopAbokdJSJgvXbgPTet",
+                "name": "BIG STEPPER",
+                "artists": [
+                  {
+                    "id": "2NJWI8byqTSqDaJRnqJY2z",
+                    "name": "KALIM"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2024-11-29",
+                "spotify_url": "https://open.spotify.com/track/1uAopAbokdJSJgvXbgPTet"
+              }
+            ]
+          },
+          {
+            "id": "7dGH4nr5sFVyGJQ2f6D3jl",
+            "name": "Fieber",
+            "release_date": "2024-01-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b27396283603e80fcea04f93e16c",
+            "album_type": "album",
+            "total_tracks": 19,
+            "spotify_url": "https://open.spotify.com/album/7dGH4nr5sFVyGJQ2f6D3jl",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7dP4Wy0JeQLuyXfSaUACtt",
+            "name": "Bitches brauchen Rap",
+            "release_date": "2023-11-17",
+            "image": "https://i.scdn.co/image/ab67616d0000b273328058b60811f2314a4eb58c",
+            "album_type": "album",
+            "total_tracks": 22,
+            "spotify_url": "https://open.spotify.com/album/7dP4Wy0JeQLuyXfSaUACtt",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6lEa6EeDYTZgM2GQvuSk9O",
+            "name": "Deutsch Rap Revolution",
+            "release_date": "2023-06-26",
+            "image": "https://i.scdn.co/image/ab67616d0000b273af1f5401e40a1b7ab63d5b16",
+            "album_type": "compilation",
+            "total_tracks": 39,
+            "spotify_url": "https://open.spotify.com/album/6lEa6EeDYTZgM2GQvuSk9O",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5B76QDHjmGhG96FOdZmNBx",
+            "name": "trip (deluxe)",
+            "release_date": "2021-12-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b27317d267fff795dc4e3925ba83",
+            "album_type": "album",
+            "total_tracks": 25,
+            "spotify_url": "https://open.spotify.com/album/5B76QDHjmGhG96FOdZmNBx",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0vC7eOkhy4vQVm36mPMvkC",
+            "name": "trip",
+            "release_date": "2021-04-29",
+            "image": "https://i.scdn.co/image/ab67616d0000b273eb8a5e7ef526b9dbc7cf5e46",
+            "album_type": "album",
+            "total_tracks": 22,
+            "spotify_url": "https://open.spotify.com/album/0vC7eOkhy4vQVm36mPMvkC",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6YO2oy0EOPdM8VAj9Ecg6K",
+            "name": "SYGL (feat. Shindy)",
+            "release_date": "2021-03-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273708ab2ebb845592cd4e3d943",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/6YO2oy0EOPdM8VAj9Ecg6K",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0F4c9CscW0k8Qi2gE95d1q",
+            "name": "Deutschrap Hits",
+            "release_date": "2021-02-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d479282eada83673419e223a",
+            "album_type": "compilation",
+            "total_tracks": 39,
+            "spotify_url": "https://open.spotify.com/album/0F4c9CscW0k8Qi2gE95d1q",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0hZCcMefozhU3QJVhZ8DfI",
+            "name": "Deutschrap",
+            "release_date": "2021-02-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b748f87e93b2283537f78cee",
+            "album_type": "compilation",
+            "total_tracks": 25,
+            "spotify_url": "https://open.spotify.com/album/0hZCcMefozhU3QJVhZ8DfI",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3a17jUttRFcNPkcQfHcVnP",
+            "name": "A.S.S.N. 2",
+            "release_date": "2020-08-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273446304607a01093fb9dd8701",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/3a17jUttRFcNPkcQfHcVnP",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0PCSHaJqQBJFF2GaJs2fI4",
+            "name": "LAAS MAN STANDING",
+            "release_date": "2020-08-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b273103a3186029cd0d112a04696",
+            "album_type": "album",
+            "total_tracks": 17,
+            "spotify_url": "https://open.spotify.com/album/0PCSHaJqQBJFF2GaJs2fI4",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4dmXzS2GuuS5QbZ1IYIMRo",
+            "name": "Black2",
+            "release_date": "2020-07-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c74f01faa87d8ca9bf502805",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/4dmXzS2GuuS5QbZ1IYIMRo",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1YKG4ksCAHSyxs8EfoYy2p",
+            "name": "Das weisse Album",
+            "release_date": "2020-06-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735f55b85b8a266877a6e1bf64",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1YKG4ksCAHSyxs8EfoYy2p",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6wDUAJx5G3RVkIXtEUZg1H",
+            "name": "Black Friday",
+            "release_date": "2017-06-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273113674eced3fa0d5358c4d3a",
+            "album_type": "album",
+            "total_tracks": 28,
+            "spotify_url": "https://open.spotify.com/album/6wDUAJx5G3RVkIXtEUZg1H",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0nxxMrBjsN3lQ5Nztxw3qh",
+            "name": "Vibe",
+            "release_date": "2016-09-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738f57fc4295c488b2932820c7",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/0nxxMrBjsN3lQ5Nztxw3qh",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1JHcknACxjJf0K8j5vKrn7",
+            "name": "Rumble in the Jungle",
+            "release_date": "2016-06-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731d237f8e1634692d966e842e",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1JHcknACxjJf0K8j5vKrn7",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2uazhobu3K99AtkjBI7Lih",
+            "name": "Der Schöne und die Beats",
+            "release_date": "2016-05-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733e53e6f6a664f365e7cbb7db",
+            "album_type": "album",
+            "total_tracks": 107,
+            "spotify_url": "https://open.spotify.com/album/2uazhobu3K99AtkjBI7Lih",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7mSowDseT7n8Fjd9gGdB8D",
+            "name": "Weil die Straße nicht vergisst (Deluxe Edition)",
+            "release_date": "2015-09-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273499ac8fca1532cd6688f97c2",
+            "album_type": "album",
+            "total_tracks": 32,
+            "spotify_url": "https://open.spotify.com/album/7mSowDseT7n8Fjd9gGdB8D",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3535ytkTnfQdzX8G3I0RoA",
+            "name": "Fette Unterhaltung",
+            "release_date": "2015-06-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735e005c75525b7a255f44dc3c",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/3535ytkTnfQdzX8G3I0RoA",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3SVxcnywXfBRGwt1uyWrcu",
+            "name": "Hallo Monaco",
+            "release_date": "2013-10-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b27336c6c25a1200032b39f5a183",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/3SVxcnywXfBRGwt1uyWrcu",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3ObqRgPiZUm3o2ZVWy7pVh",
+            "name": "Eksodus",
+            "release_date": "2013-08-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b27362c69c7c74ab4099b6277dc7",
+            "album_type": "album",
+            "total_tracks": 31,
+            "spotify_url": "https://open.spotify.com/album/3ObqRgPiZUm3o2ZVWy7pVh",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5QpDt4PqpTscsuSpukee4h",
+            "name": "AMYF (Premium Edition)",
+            "release_date": "2013-03-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ed5e2bcce15e79ef49a90425",
+            "album_type": "album",
+            "total_tracks": 32,
+            "spotify_url": "https://open.spotify.com/album/5QpDt4PqpTscsuSpukee4h",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0UpH32Yne0xq6jyhB4X24C",
+            "name": "Finale wir kommen",
+            "release_date": "2012-06-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732c2cd127580946aa65e02d54",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/0UpH32Yne0xq6jyhB4X24C",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6QsLG7Pe2fGL5gbCaqUI2f",
+            "name": "Prince of Belvedair (Premium Edition)",
+            "release_date": "2012-03-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734196314d5fc67e580fe23421",
+            "album_type": "album",
+            "total_tracks": 23,
+            "spotify_url": "https://open.spotify.com/album/6QsLG7Pe2fGL5gbCaqUI2f",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3an5ctt8Ab9GZRblldxJSj",
+            "name": "Narzischwein",
+            "release_date": "2010-01-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730775ab164e3aa8f91c18628a",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/3an5ctt8Ab9GZRblldxJSj",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3jVQFFcXXX8z8mLqlM3lj3",
+            "name": "Der erste Tag vom Rest meines Lebens",
+            "release_date": "2007-11-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733d7e6069d0779a489a3f70cf",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/3jVQFFcXXX8z8mLqlM3lj3",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "14aaAs8yx9InNVgYmmlk06",
+            "name": "König im Süden",
+            "release_date": "2006-12-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b27350d480cd597e7a2c8c1ee304",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/14aaAs8yx9InNVgYmmlk06",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
           }
         ],
         "collaboration_albums": [
@@ -43311,13 +44492,12 @@
             "spotify_url": "https://open.spotify.com/album/7JXqtxSJvV1QsBkdFtgmsL"
           }
         ],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148655928,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 59,
+        "appears_on_pages": 6,
+        "appears_on_complete": true,
+        "tracklists_checked": 23,
+        "tracklists_incomplete": 36,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
@@ -43335,7 +44515,7 @@
       "catalogPages": 6,
       "featuresStatus": "partial",
       "primaryRetrievedAt": "2026-12-25T14:53:46.031Z",
-      "retrievedAt": "2026-12-25T16:10:14.808Z"
+      "retrievedAt": "2027-01-02T19:25:58.961Z"
     },
     {
       "name": "Kalim",
@@ -191237,7 +192417,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:49.928Z",
+  "updatedAt": "2027-01-02T19:25:58.961Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
