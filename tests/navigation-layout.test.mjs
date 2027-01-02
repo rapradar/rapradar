@@ -136,3 +136,5 @@ assert.ok(html.includes('class="rr-mp-lobby-footer"')&&html.includes('Spiel star
 assert.ok(html.indexOf('const activeGuess=document.activeElement?.id==="rrMpGuess"')<html.indexOf('if(!activeGuess)area.innerHTML'),"Stream Duel must define activeGuess before reading it");
 assert.ok(html.includes('rrMpScoreFlash(mine.points)'),"Stream Duel must animate the revealed point result");
 console.log("Multiplayer guided setup, lobby footer, duel render guard and point reveal animation: PASS");
+
+assert.ok(html.includes("backendReady:false")&&html.includes("rrMp.setupStep<2||!rrMp.backendReady"),"Room actions must stay disabled until both profile setup and backend health checks pass");
