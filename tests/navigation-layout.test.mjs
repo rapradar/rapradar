@@ -146,3 +146,10 @@ assert.ok(css.includes("v103: polished multiplayer setup hierarchy"), "Multiplay
 assert.ok(css.includes("body.rr-mp-open #rrMpIntro .rr-mp-avatar-option>.rr-mp-avatar-art") && css.includes("place-items:center!important"), "Avatar glyphs must be centered inside their tiles");
 assert.ok(css.includes("rr-mp-create-choice") && css.includes("background:#18231b!important"), "Room creation must use a restrained dark action card, not a large green panel");
 assert.ok(css.includes("rr-mp-identity-preview>b") && css.includes("rr-mp-step-heading>div"), "Profile names and step descriptions must have clear spacing and hierarchy");
+
+
+assert.ok(html.includes('const TURN_MS = 12 * 1000;')===false || html.includes('aria-label="12 Sekunden Countdown"'), 'Multiplayer countdown UI must display 12 seconds');
+assert.ok(html.includes('if(session!==rrMp.session||code!==rrMp.code||playerId!==rrMp.playerId)return'), 'Async multiplayer actions must ignore stale room responses');
+assert.ok(css.includes('.rr-mp-panel #rrMpRoom>.rr-mp-room-top{order:0!important;margin-top:0!important}'), 'Room code must be at the top of the lobby');
+assert.ok(css.includes('max-height:none!important;overflow:visible!important;overscroll-behavior:auto!important'), 'Multiplayer room must use the page scroll rather than a nested scroll box');
+console.log('Multiplayer 12-second timer, stale-session guards and lobby order: PASS');
