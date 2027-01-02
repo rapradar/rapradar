@@ -531,8 +531,8 @@ require('rap-radar-shell-v102' in sw, "multiplayer improvements must invalidate 
 # Multiplayer setup and room-code visibility regression checks.
 require('rrMpCaptureName()' in html and 'rrMpCreate").onclick=rrMpCreate' in html,
         "multiplayer room creation must capture the fresh player name directly from the setup screen")
-require('id="rrMpContinue"' not in html and 'id="rrMpLobby"' not in html,
-        "multiplayer setup must not require a separate intermediate swipe/continue screen")
+require('id="rrMpContinue"' in html and 'id="rrMpStepOne"' in html and 'id="rrMpStepTwo"' in html and 'id="rrMpLobby"' not in html,
+        "multiplayer setup must use the requested two-step profile and room flow")
 require('grid-template-columns:repeat(2,minmax(0,56px))!important;grid-template-rows:repeat(5,56px)!important' in motion,
         "avatar choices must use a fixed two-column, five-row illustrated grid")
 require('rr-mp-avatar-art' in html and 'Profilbild auswählen' in html and 'grid-template-columns:repeat(2,minmax(0,56px))' in motion,
