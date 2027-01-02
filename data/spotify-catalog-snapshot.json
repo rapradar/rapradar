@@ -23588,8 +23588,3073 @@
           "spotify_url": "https://open.spotify.com/artist/1E8mXBWN7AXZCOPYbOky4J"
         },
         "checked_tracks": 5,
-        "found_tracks": 0,
-        "albums": [],
+        "found_tracks": 132,
+        "albums": [
+          {
+            "id": "0p8ffjfUhti3FSuXSMKmyb",
+            "name": "Blüte 2",
+            "release_date": "2026-12-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ea831b16012125fa864ee2eb",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/0p8ffjfUhti3FSuXSMKmyb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2H1HVZzTJCHhSf7JsgToLO",
+                "name": "1von1",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-12-03",
+                "spotify_url": "https://open.spotify.com/track/2H1HVZzTJCHhSf7JsgToLO"
+              }
+            ]
+          },
+          {
+            "id": "7JOnRbicWygdV0HiiZNEWi",
+            "name": "MUND KÄMPFT NICHT EP",
+            "release_date": "2026-12-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a8bae9eb7bec98d35c5024d9",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/7JOnRbicWygdV0HiiZNEWi",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2szoXUB9o0cVqw0fyuknJg",
+            "name": "Mega Hits des Jahres 2026",
+            "release_date": "2026-12-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739e2ea03b6e8e121aeda105ef",
+            "album_type": "compilation",
+            "total_tracks": 72,
+            "spotify_url": "https://open.spotify.com/album/2szoXUB9o0cVqw0fyuknJg",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3kiffl5vud5vK5oDTrZ0We",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-12-02",
+                "spotify_url": "https://open.spotify.com/track/3kiffl5vud5vK5oDTrZ0We"
+              },
+              {
+                "id": "3SUlNIY8KSH9RU5xaWM8An",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-12-02",
+                "spotify_url": "https://open.spotify.com/track/3SUlNIY8KSH9RU5xaWM8An"
+              }
+            ]
+          },
+          {
+            "id": "7Fvb1i4rMARJ353PoBxN7i",
+            "name": "BRUCE PAIN",
+            "release_date": "2026-11-26",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735fc21e0883cf3a0e8dc91d96",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/7Fvb1i4rMARJ353PoBxN7i",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7fh5sPo5vHzhaVH4wXpFjo",
+                "name": "HOME",
+                "artists": [
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-11-26",
+                "spotify_url": "https://open.spotify.com/track/7fh5sPo5vHzhaVH4wXpFjo"
+              }
+            ]
+          },
+          {
+            "id": "4TrFNu02UOt6B9tgpxy8OQ",
+            "name": "Throw That Thang",
+            "release_date": "2026-11-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733f3db1f577b459503113760c",
+            "album_type": "single",
+            "total_tracks": 6,
+            "spotify_url": "https://open.spotify.com/album/4TrFNu02UOt6B9tgpxy8OQ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4FRDBg9oUKmxIezn4CTxjv",
+                "name": "1von1",
+                "artists": [
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-11-19",
+                "spotify_url": "https://open.spotify.com/track/4FRDBg9oUKmxIezn4CTxjv"
+              }
+            ]
+          },
+          {
+            "id": "1gcGLRoDyfEwXMEizOIFnR",
+            "name": "Top 50 Deutschrap 2026",
+            "release_date": "2026-11-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b27376cfbbfc7502de6e4aad066f",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/1gcGLRoDyfEwXMEizOIFnR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6BRNqx6HbCtp3ZB34243d1",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/6BRNqx6HbCtp3ZB34243d1"
+              },
+              {
+                "id": "2gez6YrtHRip4hVRsywXzf",
+                "name": "gimme luv <3",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/2gez6YrtHRip4hVRsywXzf"
+              },
+              {
+                "id": "78yBJ6u4crgjlBlxNq76dt",
+                "name": "THUG LIFE",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/78yBJ6u4crgjlBlxNq76dt"
+              },
+              {
+                "id": "5F39256P5SJMDZHtpJBYSX",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/5F39256P5SJMDZHtpJBYSX"
+              },
+              {
+                "id": "45qV10yXynoVUKZzaDYozx",
+                "name": "WER BIST DU DENN?",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "release_date": "2026-11-14",
+                "spotify_url": "https://open.spotify.com/track/45qV10yXynoVUKZzaDYozx"
+              }
+            ]
+          },
+          {
+            "id": "11fs8ZqUlF0u1VG9wHIfwX",
+            "name": "Luciano – Best of 10 Years",
+            "release_date": "2026-11-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730d94a057853878e02762ca58",
+            "album_type": "compilation",
+            "total_tracks": 31,
+            "spotify_url": "https://open.spotify.com/album/11fs8ZqUlF0u1VG9wHIfwX",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5kFhyVLedyzwLj6cUOYXKY",
+            "name": "Techno Deutsch",
+            "release_date": "2026-11-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735debe0df6530f71a8256309f",
+            "album_type": "compilation",
+            "total_tracks": 71,
+            "spotify_url": "https://open.spotify.com/album/5kFhyVLedyzwLj6cUOYXKY",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1Os2CVLfXZVD5JwJXjyYEi",
+            "name": "Hits Österreich 2026",
+            "release_date": "2026-10-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734edc18c6bfbdfb342fd9a17d",
+            "album_type": "compilation",
+            "total_tracks": 75,
+            "spotify_url": "https://open.spotify.com/album/1Os2CVLfXZVD5JwJXjyYEi",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3yItm2PaAGkJCGysmQ4HRk",
+            "name": "Techno Running",
+            "release_date": "2026-10-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b27355bfc0ce15be1a94a09d5027",
+            "album_type": "compilation",
+            "total_tracks": 57,
+            "spotify_url": "https://open.spotify.com/album/3yItm2PaAGkJCGysmQ4HRk",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2QGx7yp5xyNfShXOyOsKmM",
+            "name": "Deutschrap Chill Vibes",
+            "release_date": "2026-08-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b27307bade8f0ccb968e00e32103",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/2QGx7yp5xyNfShXOyOsKmM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1k8nv0cfMHT2wwSnQuhCIF",
+                "name": "gimme luv <3",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/1k8nv0cfMHT2wwSnQuhCIF"
+              },
+              {
+                "id": "24lElsuqUQqZ505LnqxLBb",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/24lElsuqUQqZ505LnqxLBb"
+              },
+              {
+                "id": "11NCDuDVbCpXMDfWIvmjps",
+                "name": "Bend Over",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-08-15",
+                "spotify_url": "https://open.spotify.com/track/11NCDuDVbCpXMDfWIvmjps"
+              }
+            ]
+          },
+          {
+            "id": "1nBmQaFmK2vhOGU9cXm9n5",
+            "name": "MegaHits 2026 - Die Zweite",
+            "release_date": "2026-07-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a6f734cbda2867c369d011c",
+            "album_type": "compilation",
+            "total_tracks": 35,
+            "spotify_url": "https://open.spotify.com/album/1nBmQaFmK2vhOGU9cXm9n5",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3SMi96ORnqSUBg6rgZ23Vk",
+            "name": "Deutschrap Festival Sommer",
+            "release_date": "2026-06-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b273fedb4b6eb58f45ce5e7ae991",
+            "album_type": "compilation",
+            "total_tracks": 65,
+            "spotify_url": "https://open.spotify.com/album/3SMi96ORnqSUBg6rgZ23Vk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4LFGl8w0HhziI0MlEbeeHf",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-06-19",
+                "spotify_url": "https://open.spotify.com/track/4LFGl8w0HhziI0MlEbeeHf"
+              },
+              {
+                "id": "3h50pRyrTPCSNy1mUb0ng0",
+                "name": "Starboy",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-06-19",
+                "spotify_url": "https://open.spotify.com/track/3h50pRyrTPCSNy1mUb0ng0"
+              },
+              {
+                "id": "4nkXHLFIDRZzkTYKSrQcPm",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-06-19",
+                "spotify_url": "https://open.spotify.com/track/4nkXHLFIDRZzkTYKSrQcPm"
+              },
+              {
+                "id": "6BDMBwrQDurAfvmZaGhyoQ",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-06-19",
+                "spotify_url": "https://open.spotify.com/track/6BDMBwrQDurAfvmZaGhyoQ"
+              }
+            ]
+          },
+          {
+            "id": "57rCwkl1pdEXbg7z1GCzIK",
+            "name": "Techno Remixes 2026",
+            "release_date": "2026-06-19",
+            "image": "https://i.scdn.co/image/ab67616d0000b2737347457698a8e16884ce8c5e",
+            "album_type": "compilation",
+            "total_tracks": 41,
+            "spotify_url": "https://open.spotify.com/album/57rCwkl1pdEXbg7z1GCzIK",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0zmW0K3WfMaNXOhAPylGkc",
+            "name": "Mega Hits 2026",
+            "release_date": "2026-06-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273bee174215e1517c210f6ea00",
+            "album_type": "compilation",
+            "total_tracks": 75,
+            "spotify_url": "https://open.spotify.com/album/0zmW0K3WfMaNXOhAPylGkc",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4TsJ2n04bOqeu56rbJkSt1",
+            "name": "Baller & Fußball Rap - WM 2026",
+            "release_date": "2026-05-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273707dbf9f1cd64376f01dcbf2",
+            "album_type": "compilation",
+            "total_tracks": 56,
+            "spotify_url": "https://open.spotify.com/album/4TsJ2n04bOqeu56rbJkSt1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7rVuFvZZjT8xoaYy2UbieM",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/7rVuFvZZjT8xoaYy2UbieM"
+              },
+              {
+                "id": "6wcTnmz909PpoEcW7bk7Nv",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/6wcTnmz909PpoEcW7bk7Nv"
+              },
+              {
+                "id": "36knFbYfdJtDhuLkAzSCYc",
+                "name": "Starboy",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/36knFbYfdJtDhuLkAzSCYc"
+              },
+              {
+                "id": "68Voy0BvBAb1js0EyAAOyY",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/68Voy0BvBAb1js0EyAAOyY"
+              },
+              {
+                "id": "2qsc0fgkZNuHyifbnsmZzS",
+                "name": "Kiyamasa",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6dlzQ6fiPna40trq1Ek6cb",
+                    "name": "1da Banton"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/2qsc0fgkZNuHyifbnsmZzS"
+              },
+              {
+                "id": "0JvWDDVh5ut3DSX9zE4n5O",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/0JvWDDVh5ut3DSX9zE4n5O"
+              }
+            ]
+          },
+          {
+            "id": "3vopQd6ktjbChojU8YNnGz",
+            "name": "Forever Humble",
+            "release_date": "2026-05-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b273564173573f297b71f9cc0aa5",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/3vopQd6ktjbChojU8YNnGz",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0bULdlfCA6ZSn4SnvcUBnJ",
+                "name": "Go Hard",
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-22",
+                "spotify_url": "https://open.spotify.com/track/0bULdlfCA6ZSn4SnvcUBnJ"
+              }
+            ]
+          },
+          {
+            "id": "1lGqXSVPtXxS9S144Hh5vg",
+            "name": "Deutschrap Sommer",
+            "release_date": "2026-05-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b27327369260c8c16b898b117386",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/1lGqXSVPtXxS9S144Hh5vg",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "52vy8Ux68ZsWnJwuuudQF9",
+                "name": "Como Estas",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-22",
+                "spotify_url": "https://open.spotify.com/track/52vy8Ux68ZsWnJwuuudQF9"
+              },
+              {
+                "id": "2ZwHq4BpUL0XFxzXQ37Rl2",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-05-22",
+                "spotify_url": "https://open.spotify.com/track/2ZwHq4BpUL0XFxzXQ37Rl2"
+              }
+            ]
+          },
+          {
+            "id": "6ZXdLmXWulQKfhdmnedPZK",
+            "name": "Sommerhits 2026",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734289b4c8dee13bfbf27d655c",
+            "album_type": "compilation",
+            "total_tracks": 77,
+            "spotify_url": "https://open.spotify.com/album/6ZXdLmXWulQKfhdmnedPZK",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3gOYf0k5JfymePxsdh58XB",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/3gOYf0k5JfymePxsdh58XB"
+              }
+            ]
+          },
+          {
+            "id": "436khdxbZ9K06S8WwXN5f8",
+            "name": "Deutschrap Sommer Vibes",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b27384021e9402d56420435b770f",
+            "album_type": "compilation",
+            "total_tracks": 61,
+            "spotify_url": "https://open.spotify.com/album/436khdxbZ9K06S8WwXN5f8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5QiWouWAtCFYy32flXXoYO",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/5QiWouWAtCFYy32flXXoYO"
+              },
+              {
+                "id": "3KMrdcaYFloUoIQTP3i1FX",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/3KMrdcaYFloUoIQTP3i1FX"
+              },
+              {
+                "id": "1Tpnht2NoiTej7oCmIN7uh",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/1Tpnht2NoiTej7oCmIN7uh"
+              },
+              {
+                "id": "7gY8deIM2Sfju7A9dBUTdw",
+                "name": "Baile Funk im Blut",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/7gY8deIM2Sfju7A9dBUTdw"
+              }
+            ]
+          },
+          {
+            "id": "3OCLIUDcya9T6wgm7dezAs",
+            "name": "Lieder zum Viben",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f1772d34f2645e6d00de8513",
+            "album_type": "compilation",
+            "total_tracks": 75,
+            "spotify_url": "https://open.spotify.com/album/3OCLIUDcya9T6wgm7dezAs",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6UBhVF0VokNZWeHhLRjZNx",
+            "name": "Summer Dance Hits 2026",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b273604a5d326ba6391318a80955",
+            "album_type": "compilation",
+            "total_tracks": 73,
+            "spotify_url": "https://open.spotify.com/album/6UBhVF0VokNZWeHhLRjZNx",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0vasepg3r2eMAqwfvibJWZ",
+            "name": "Deutschrap Top 50 2026",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b273785239608b0548d1dd648ad0",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/0vasepg3r2eMAqwfvibJWZ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2FYevebnFOsXz4BkxxLECf",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/2FYevebnFOsXz4BkxxLECf"
+              },
+              {
+                "id": "1mHBYpFrqxq2wv1qJlBqlp",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/1mHBYpFrqxq2wv1qJlBqlp"
+              }
+            ]
+          },
+          {
+            "id": "7lifxSnRb4uXVMhj0xpcoM",
+            "name": "Best of Deutschrap 2026 by STOKED",
+            "release_date": "2026-04-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b27341dd40e41ce85fe4838ae093",
+            "album_type": "compilation",
+            "total_tracks": 66,
+            "spotify_url": "https://open.spotify.com/album/7lifxSnRb4uXVMhj0xpcoM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5RAwF9Xeg2K7y0PFFKSCMs",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/5RAwF9Xeg2K7y0PFFKSCMs"
+              },
+              {
+                "id": "3ZjVHLnCTWW3LCA9dY1zW8",
+                "name": "F MY EX!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/3ZjVHLnCTWW3LCA9dY1zW8"
+              },
+              {
+                "id": "5AgKQGlX9v8T9Wm4jaVRzg",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/5AgKQGlX9v8T9Wm4jaVRzg"
+              },
+              {
+                "id": "2NSDWgXoldomlTWRCXJlyC",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/2NSDWgXoldomlTWRCXJlyC"
+              },
+              {
+                "id": "1R6sxjWuQueR5sIURqiH4A",
+                "name": "Blessed",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/1R6sxjWuQueR5sIURqiH4A"
+              },
+              {
+                "id": "4aYLxRp7Q7XlBFIx0k4UKG",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/4aYLxRp7Q7XlBFIx0k4UKG"
+              }
+            ]
+          },
+          {
+            "id": "21oZeukOEwP1YPwG7GhXAK",
+            "name": "AURA",
+            "release_date": "2026-04-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730100f3fd091ea8238d91a590",
+            "album_type": "compilation",
+            "total_tracks": 42,
+            "spotify_url": "https://open.spotify.com/album/21oZeukOEwP1YPwG7GhXAK",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4prmNcb4HHxGQnaK1ivjaw",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-14",
+                "spotify_url": "https://open.spotify.com/track/4prmNcb4HHxGQnaK1ivjaw"
+              },
+              {
+                "id": "6rFr05Jm5CD2cpMOmRiMlf",
+                "name": "KLATSCH DAS!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-14",
+                "spotify_url": "https://open.spotify.com/track/6rFr05Jm5CD2cpMOmRiMlf"
+              },
+              {
+                "id": "6QFB4GpsfPYkd0SRAGpjHQ",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-04-14",
+                "spotify_url": "https://open.spotify.com/track/6QFB4GpsfPYkd0SRAGpjHQ"
+              }
+            ]
+          },
+          {
+            "id": "1BUtoxfIF2OyoqsjjtuRx8",
+            "name": "Deutschrap Viral 2026 by STOKED",
+            "release_date": "2026-04-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273893628eb2cf6f1bb0a653956",
+            "album_type": "compilation",
+            "total_tracks": 58,
+            "spotify_url": "https://open.spotify.com/album/1BUtoxfIF2OyoqsjjtuRx8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0BlF94WLl9S6YV9Eh16C55",
+                "name": "Blessed",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/0BlF94WLl9S6YV9Eh16C55"
+              },
+              {
+                "id": "0dO5eosDoQN86i6FsuSpkq",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/0dO5eosDoQN86i6FsuSpkq"
+              },
+              {
+                "id": "4oh4B2gmfE1zsGuVjTiehx",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/4oh4B2gmfE1zsGuVjTiehx"
+              },
+              {
+                "id": "6fqQuYDTTiCOILCeA3Y8cs",
+                "name": "Ma Shawty",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/6fqQuYDTTiCOILCeA3Y8cs"
+              },
+              {
+                "id": "1D0YyUGSkzYH9qdiSQ48fD",
+                "name": "Marbella",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/1D0YyUGSkzYH9qdiSQ48fD"
+              }
+            ]
+          },
+          {
+            "id": "3zt1KJfSZ7hR9pOsSR7R7f",
+            "name": "Deutschrap Party 2026 by STOKED",
+            "release_date": "2026-04-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730ce6ce10406e194d31766e70",
+            "album_type": "compilation",
+            "total_tracks": 80,
+            "spotify_url": "https://open.spotify.com/album/3zt1KJfSZ7hR9pOsSR7R7f",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2BOvkvESmT4TaSnvZLbISl",
+                "name": "OYE!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/2BOvkvESmT4TaSnvZLbISl"
+              },
+              {
+                "id": "1RhsKSfJAGYqLkQUZdeKaP",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/1RhsKSfJAGYqLkQUZdeKaP"
+              },
+              {
+                "id": "6MeYMIrLsdTt3kjmqxbgtM",
+                "name": "PLAYBOYBUNNIES",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/6MeYMIrLsdTt3kjmqxbgtM"
+              },
+              {
+                "id": "2lHMYO0R770sWHznXYn4Gp",
+                "name": "Baddest in Germany",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/2lHMYO0R770sWHznXYn4Gp"
+              },
+              {
+                "id": "6DwwQ1f8xSWb439iX98SR7",
+                "name": "Baile Funk im Blut",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "release_date": "2026-04-10",
+                "spotify_url": "https://open.spotify.com/track/6DwwQ1f8xSWb439iX98SR7"
+              }
+            ]
+          },
+          {
+            "id": "27ABU1YvgJggrAD8B7FXIR",
+            "name": "Deutschrap Liebe by STOKED",
+            "release_date": "2026-03-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b273941586b3c75aa7d1ba07f0d5",
+            "album_type": "compilation",
+            "total_tracks": 80,
+            "spotify_url": "https://open.spotify.com/album/27ABU1YvgJggrAD8B7FXIR",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6TCw1FnNWZdkF7IJdNz1dS",
+                "name": "Marbella",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/6TCw1FnNWZdkF7IJdNz1dS"
+              },
+              {
+                "id": "7ozYXl2JN7M8ZdGcfw4P1b",
+                "name": "Ma Shawty",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/7ozYXl2JN7M8ZdGcfw4P1b"
+              },
+              {
+                "id": "5BJoFxVoQYwfvw1QeuwwwI",
+                "name": "CRAZYYY",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/5BJoFxVoQYwfvw1QeuwwwI"
+              },
+              {
+                "id": "6HRQvYieWfS6w7JGNXFIS0",
+                "name": "Rollercoaster",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/6HRQvYieWfS6w7JGNXFIS0"
+              },
+              {
+                "id": "6byDAIwBCSzooHo44DolBS",
+                "name": "Ma Baby",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/6byDAIwBCSzooHo44DolBS"
+              },
+              {
+                "id": "5UNpMzfS3e3syTCEPK5CLV",
+                "name": "Sexy Lady",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/5UNpMzfS3e3syTCEPK5CLV"
+              }
+            ]
+          },
+          {
+            "id": "3CYiKDissdoe1tFn180muy",
+            "name": "Deutschrap Sommer 2026 by STOKED",
+            "release_date": "2026-03-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b27356e9ecdf65bde7275cc38a97",
+            "album_type": "compilation",
+            "total_tracks": 74,
+            "spotify_url": "https://open.spotify.com/album/3CYiKDissdoe1tFn180muy",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "29WSoc6wS3mFrFTZjS00ZL",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/29WSoc6wS3mFrFTZjS00ZL"
+              },
+              {
+                "id": "0zElWbdBtt7niS5XaPEKgL",
+                "name": "Starboy",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/0zElWbdBtt7niS5XaPEKgL"
+              },
+              {
+                "id": "1R5XrEITTsdEBWbV0YuU1m",
+                "name": "Marbella",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/1R5XrEITTsdEBWbV0YuU1m"
+              },
+              {
+                "id": "0VgqKhiVEgw5X8rqIHgxYg",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/0VgqKhiVEgw5X8rqIHgxYg"
+              },
+              {
+                "id": "0l2L0ZpcCtfh4ST9TMxuuB",
+                "name": "Immer",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1cKyknhftNKXCjMBd2hDrG",
+                    "name": "DYSTINCT"
+                  }
+                ],
+                "release_date": "2026-03-27",
+                "spotify_url": "https://open.spotify.com/track/0l2L0ZpcCtfh4ST9TMxuuB"
+              }
+            ]
+          },
+          {
+            "id": "7HM5JPAI7Qpl7GlRaqEqs9",
+            "name": "Pumpen auf Deutschrap by STOKED",
+            "release_date": "2026-03-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731928e5935f1d9ea522556f4b",
+            "album_type": "compilation",
+            "total_tracks": 137,
+            "spotify_url": "https://open.spotify.com/album/7HM5JPAI7Qpl7GlRaqEqs9",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7voVDuk6gOGK4zreGCzDkT",
+                "name": "LV",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/7voVDuk6gOGK4zreGCzDkT"
+              }
+            ]
+          },
+          {
+            "id": "5iBlUwVU8NCXCpScMhCE8L",
+            "name": "Chart Hits Deutschland 2026",
+            "release_date": "2026-03-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273628ccb7cd21c79f42cf3fc6c",
+            "album_type": "compilation",
+            "total_tracks": 63,
+            "spotify_url": "https://open.spotify.com/album/5iBlUwVU8NCXCpScMhCE8L",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "30QFcDNAchoypcJbLg3kQW",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/30QFcDNAchoypcJbLg3kQW"
+              },
+              {
+                "id": "7IXghOCTaOu0W7W8ptAtRV",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/7IXghOCTaOu0W7W8ptAtRV"
+              }
+            ]
+          },
+          {
+            "id": "6rMDdj2zXbLptg67wDi09C",
+            "name": "Pumpen auf Rap 2026 by STOKED",
+            "release_date": "2026-03-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273db9a28057fdbac0b392ba165",
+            "album_type": "compilation",
+            "total_tracks": 65,
+            "spotify_url": "https://open.spotify.com/album/6rMDdj2zXbLptg67wDi09C",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6ejD8rf8C3M6pX8xvaNCEa",
+                "name": "OYE!",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/6ejD8rf8C3M6pX8xvaNCEa"
+              },
+              {
+                "id": "0UndjUEYEpfpJCdBmRxOQz",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/0UndjUEYEpfpJCdBmRxOQz"
+              },
+              {
+                "id": "2VIrPMuEr9FtrVlRFbRt4V",
+                "name": "WHINE (BADALADA)",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-13",
+                "spotify_url": "https://open.spotify.com/track/2VIrPMuEr9FtrVlRFbRt4V"
+              }
+            ]
+          },
+          {
+            "id": "6PWktvx9878u56CxXiwwMv",
+            "name": "Ostern 2026",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c4a962464eea5dc871afd77b",
+            "album_type": "compilation",
+            "total_tracks": 74,
+            "spotify_url": "https://open.spotify.com/album/6PWktvx9878u56CxXiwwMv",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7fvCLQEdB2joqX0b7OmalD",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/7fvCLQEdB2joqX0b7OmalD"
+              },
+              {
+                "id": "3OyqZLeY1c3hfogULvMRLS",
+                "name": "CRAZYYY",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/3OyqZLeY1c3hfogULvMRLS"
+              },
+              {
+                "id": "3GpX36ibgVYhQrLipt0yan",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/3GpX36ibgVYhQrLipt0yan"
+              },
+              {
+                "id": "4483eQY5PtY02IAqqWd3Pg",
+                "name": "WHINE (BADALADA)",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/4483eQY5PtY02IAqqWd3Pg"
+              }
+            ]
+          },
+          {
+            "id": "4RM46nngZJaLlQApCIOmyd",
+            "name": "Deutschrap 2026 by STOKED",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a30d4aeb478a941eeba1b00",
+            "album_type": "compilation",
+            "total_tracks": 66,
+            "spotify_url": "https://open.spotify.com/album/4RM46nngZJaLlQApCIOmyd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6BaNFoEYrrHfDCA0F5SwHw",
+                "name": "Miami",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/6BaNFoEYrrHfDCA0F5SwHw"
+              },
+              {
+                "id": "3O6ORin8a9wgHPilTxdWES",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/3O6ORin8a9wgHPilTxdWES"
+              },
+              {
+                "id": "1SBJIcYLAjWOFD9g1ilqtV",
+                "name": "Starboy",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/1SBJIcYLAjWOFD9g1ilqtV"
+              },
+              {
+                "id": "0KGaXKhdpzsudkjV1rjBBD",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/0KGaXKhdpzsudkjV1rjBBD"
+              },
+              {
+                "id": "7bYI2ylN8YtkVYJrtWfeLZ",
+                "name": "Baddest in Germany",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/7bYI2ylN8YtkVYJrtWfeLZ"
+              },
+              {
+                "id": "4ym2yK5NtMnFx1WBJrfxSU",
+                "name": "PLAYBOYBUNNIES",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2026-03-06",
+                "spotify_url": "https://open.spotify.com/track/4ym2yK5NtMnFx1WBJrfxSU"
+              }
+            ]
+          },
+          {
+            "id": "15GjNVQOVhkGhk5lO7cMBp",
+            "name": "Frühlings Hits 2026",
+            "release_date": "2026-02-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d822c4b04835b1403bfd3c87",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/15GjNVQOVhkGhk5lO7cMBp",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1kKxJShW5jF0jMop4uMmTc",
+            "name": "Frühstücksmusik 2026",
+            "release_date": "2026-01-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273920e3c2da2b3b74a2318d7be",
+            "album_type": "compilation",
+            "total_tracks": 73,
+            "spotify_url": "https://open.spotify.com/album/1kKxJShW5jF0jMop4uMmTc",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7jem2Ai21f2TCndkX3i2fJ",
+            "name": "Winter Hits 2026",
+            "release_date": "2026-01-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738ed4fd877f7c80d1307e7df6",
+            "album_type": "compilation",
+            "total_tracks": 78,
+            "spotify_url": "https://open.spotify.com/album/7jem2Ai21f2TCndkX3i2fJ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6OGQBkhLHnFVGlrs2FBv3O",
+            "name": "Megahits 2026 - Die Erste",
+            "release_date": "2026-01-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b27326ffd4acceac68c682817883",
+            "album_type": "compilation",
+            "total_tracks": 38,
+            "spotify_url": "https://open.spotify.com/album/6OGQBkhLHnFVGlrs2FBv3O",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7HIAHibOVuTDh0rC7pZ0DO",
+            "name": "Musik zum Zocken 2026 by STOKED",
+            "release_date": "2025-12-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b27323e0015012c82f88b1adfcf6",
+            "album_type": "compilation",
+            "total_tracks": 54,
+            "spotify_url": "https://open.spotify.com/album/7HIAHibOVuTDh0rC7pZ0DO",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3wUvbHpEp3iRnxfyPhNlBj",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-12-12",
+                "spotify_url": "https://open.spotify.com/track/3wUvbHpEp3iRnxfyPhNlBj"
+              },
+              {
+                "id": "1Ck1gi5fWGKID3XJi9hgI0",
+                "name": "Immer",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1cKyknhftNKXCjMBd2hDrG",
+                    "name": "DYSTINCT"
+                  }
+                ],
+                "release_date": "2025-12-12",
+                "spotify_url": "https://open.spotify.com/track/1Ck1gi5fWGKID3XJi9hgI0"
+              },
+              {
+                "id": "38prO9YqkSdQCxHxysmc0J",
+                "name": "BÆD",
+                "artists": [
+                  {
+                    "id": "2vUksNaSYwWudCDXabAwvB",
+                    "name": "Juh-Dee"
+                  },
+                  {
+                    "id": "5YaK0DIsPwmvRYaadmVKys",
+                    "name": "Young Mesh"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "2PJEagPIxaBugeMjIyKVXF",
+                    "name": "Aitch"
+                  }
+                ],
+                "release_date": "2025-12-12",
+                "spotify_url": "https://open.spotify.com/track/38prO9YqkSdQCxHxysmc0J"
+              }
+            ]
+          },
+          {
+            "id": "5kts1vhVOXRraAcVHZ14Aq",
+            "name": "Mega Hits des Jahres 2025",
+            "release_date": "2025-12-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b273474606d4451edfdce9c0757f",
+            "album_type": "compilation",
+            "total_tracks": 63,
+            "spotify_url": "https://open.spotify.com/album/5kts1vhVOXRraAcVHZ14Aq",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "32AdtNsHkF7EOKUdXZrlla",
+            "name": "Unlock",
+            "release_date": "2025-11-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b273420dd296cf3f5d4af4c8d056",
+            "album_type": "album",
+            "total_tracks": 27,
+            "spotify_url": "https://open.spotify.com/album/32AdtNsHkF7EOKUdXZrlla",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7sqY47Gnfqm1CvttBA490C",
+                "name": "Effizient",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-11-27",
+                "spotify_url": "https://open.spotify.com/track/7sqY47Gnfqm1CvttBA490C"
+              }
+            ]
+          },
+          {
+            "id": "5pmEPPFucl2bEuFXDfnDa6",
+            "name": "Herz",
+            "release_date": "2025-11-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736a066a8f1fe35d313b5c0687",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/5pmEPPFucl2bEuFXDfnDa6",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "508NCFlSpIjcx79Smaovkn",
+            "name": "Du hörst mir nicht zu",
+            "release_date": "2025-11-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273320378dd5a7efa4764649148",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/508NCFlSpIjcx79Smaovkn",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5fSFbG5seTj61M37nUSYs9",
+                "name": "Nur Du",
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-11-13",
+                "spotify_url": "https://open.spotify.com/track/5fSFbG5seTj61M37nUSYs9"
+              }
+            ]
+          },
+          {
+            "id": "50g0TbuJEqjmi4Lsr5KXC8",
+            "name": "Studying with Pop",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c6f4086f338e60cc0506b19d",
+            "album_type": "compilation",
+            "total_tracks": 78,
+            "spotify_url": "https://open.spotify.com/album/50g0TbuJEqjmi4Lsr5KXC8",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2cggSEmFKg90j03SUCx4KT",
+            "name": "Deutschrap Vibes by STOKED",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a811efe32918bb7e1f1f961",
+            "album_type": "compilation",
+            "total_tracks": 54,
+            "spotify_url": "https://open.spotify.com/album/2cggSEmFKg90j03SUCx4KT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1zTZnc9W3q6oKaHKrVlUbU",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/1zTZnc9W3q6oKaHKrVlUbU"
+              },
+              {
+                "id": "5ZVm9h4225JpizRtskVtEb",
+                "name": "Ma Baby 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3pMYJHAY5ErzmJQVWb8VX6",
+                    "name": "Lune"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/5ZVm9h4225JpizRtskVtEb"
+              },
+              {
+                "id": "5DjqkKoaPGuaZNGsgx0072",
+                "name": "Mary",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/5DjqkKoaPGuaZNGsgx0072"
+              },
+              {
+                "id": "1cZvYBBDWZP0RwoR65c7gJ",
+                "name": "Bend Over - Remix",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/1cZvYBBDWZP0RwoR65c7gJ"
+              },
+              {
+                "id": "3aUtTGUvQUso2Xw6KXd3DD",
+                "name": "Kiyamasa",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6dlzQ6fiPna40trq1Ek6cb",
+                    "name": "1da Banton"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/3aUtTGUvQUso2Xw6KXd3DD"
+              },
+              {
+                "id": "1hwyAcTayKFRezZHwZNoJp",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/1hwyAcTayKFRezZHwZNoJp"
+              }
+            ]
+          },
+          {
+            "id": "5rgESOYjIK6daFxe4qcbez",
+            "name": "Deutschrap Prime by STOKED",
+            "release_date": "2025-10-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734dd9b8d841ca812b0ece344c",
+            "album_type": "compilation",
+            "total_tracks": 56,
+            "spotify_url": "https://open.spotify.com/album/5rgESOYjIK6daFxe4qcbez",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6fONVycalUOAAotaJVdlWq",
+                "name": "Blunt für dich",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-10-31",
+                "spotify_url": "https://open.spotify.com/track/6fONVycalUOAAotaJVdlWq"
+              }
+            ]
+          },
+          {
+            "id": "340mhMLU57SVVGqZ9SMVUP",
+            "name": "SANTOS",
+            "release_date": "2025-10-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273032ffc15a901a2adecef714f",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/340mhMLU57SVVGqZ9SMVUP",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5qQYo2bfalZ1XkSO1ioota",
+                "name": "Himmel Leer",
+                "artists": [
+                  {
+                    "id": "4hK7sEnm0se5bqoI3Yb5o1",
+                    "name": "SANTOS"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-10-16",
+                "spotify_url": "https://open.spotify.com/track/5qQYo2bfalZ1XkSO1ioota"
+              }
+            ]
+          },
+          {
+            "id": "5r2C0nGm3M9ugm23569I0b",
+            "name": "Mega Hits 2025",
+            "release_date": "2025-09-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0814fd53bfd5b58049c348b",
+            "album_type": "compilation",
+            "total_tracks": 61,
+            "spotify_url": "https://open.spotify.com/album/5r2C0nGm3M9ugm23569I0b",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6zdyf58Jc0xBolxntserj9",
+            "name": "Ljubavi",
+            "release_date": "2025-09-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733fe5c7c9137cc1de135229c3",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/6zdyf58Jc0xBolxntserj9",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3PV53MKPRXlsBx6EyRGd1P",
+                "name": "Nur Du",
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-09-04",
+                "spotify_url": "https://open.spotify.com/track/3PV53MKPRXlsBx6EyRGd1P"
+              }
+            ]
+          },
+          {
+            "id": "3BuLzeohZRTNm8NZKJrRlm",
+            "name": "MegaHits 2025 - Die Zweite",
+            "release_date": "2025-07-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273086fdab564907abfa5f6cd1b",
+            "album_type": "compilation",
+            "total_tracks": 38,
+            "spotify_url": "https://open.spotify.com/album/3BuLzeohZRTNm8NZKJrRlm",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3aUbUcUouVCe9HQahxCJaT",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/3aUbUcUouVCe9HQahxCJaT"
+              }
+            ]
+          },
+          {
+            "id": "3gD7JMw5YiVnB8IZwsKIXB",
+            "name": "Deutschrap Liebe 2025 by STOKED",
+            "release_date": "2025-07-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b27314b9aba386dd6629c502965e",
+            "album_type": "compilation",
+            "total_tracks": 41,
+            "spotify_url": "https://open.spotify.com/album/3gD7JMw5YiVnB8IZwsKIXB",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5UBIpBefmwZojFxzZ4zuWI",
+                "name": "CRAZYYY",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/5UBIpBefmwZojFxzZ4zuWI"
+              },
+              {
+                "id": "12etkHNKopsftp8T4NSI3j",
+                "name": "PARFUM",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5j21TGkrNEAJe3gG9VlS34",
+                    "name": "Shindy"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/12etkHNKopsftp8T4NSI3j"
+              },
+              {
+                "id": "5zD5Mkz8fmvxv8T8ZqYYlC",
+                "name": "Ma Baby",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/5zD5Mkz8fmvxv8T8ZqYYlC"
+              },
+              {
+                "id": "24whSivQrnn4FJl4EuXQLH",
+                "name": "Tell me",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/24whSivQrnn4FJl4EuXQLH"
+              },
+              {
+                "id": "7tnBVxw0IwenG425K55Tx5",
+                "name": "Honey",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-07-11",
+                "spotify_url": "https://open.spotify.com/track/7tnBVxw0IwenG425K55Tx5"
+              }
+            ]
+          },
+          {
+            "id": "7z9baz3rVNE3TsUCPzOYD1",
+            "name": "Der Faktor Mensch",
+            "release_date": "2025-07-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b27364ebb2f7cfd59c976da427f2",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/7z9baz3rVNE3TsUCPzOYD1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0a8jRmYnAVXePUJDL8CzWT",
+                "name": "Wenn der Himmel weint",
+                "artists": [
+                  {
+                    "id": "13bDjug9N0pyv3ZUINjkDV",
+                    "name": "Bausa"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-07-10",
+                "spotify_url": "https://open.spotify.com/track/0a8jRmYnAVXePUJDL8CzWT"
+              }
+            ]
+          },
+          {
+            "id": "5nxSHSFf7SRDxWnD0y2x40",
+            "name": "Deutschrap Viral 2025 by STOKED",
+            "release_date": "2025-07-04",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c85bcdc26bb72b133f808d1a",
+            "album_type": "compilation",
+            "total_tracks": 53,
+            "spotify_url": "https://open.spotify.com/album/5nxSHSFf7SRDxWnD0y2x40",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7sJHAcIoIdwEH1g70T7boI",
+                "name": "AKON",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-07-04",
+                "spotify_url": "https://open.spotify.com/track/7sJHAcIoIdwEH1g70T7boI"
+              },
+              {
+                "id": "6ZRTcS7HcKMtx6b2AVMnwj",
+                "name": "CRAZYYY",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  }
+                ],
+                "release_date": "2025-07-04",
+                "spotify_url": "https://open.spotify.com/track/6ZRTcS7HcKMtx6b2AVMnwj"
+              }
+            ]
+          },
+          {
+            "id": "0x7O2GX8oHS9UPY3s8f1LK",
+            "name": "Sommer Party 2025",
+            "release_date": "2025-06-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736e8b27057dcb9c2645c795da",
+            "album_type": "compilation",
+            "total_tracks": 57,
+            "spotify_url": "https://open.spotify.com/album/0x7O2GX8oHS9UPY3s8f1LK",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1gCpb6P29znhvymToiydUV",
+            "name": "Denkst du an mich",
+            "release_date": "2025-06-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730a74647b9b8f5140d687587c",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/1gCpb6P29znhvymToiydUV",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2u7BhiF3vuPiY0uJi3emAv",
+                "name": "Nur Du",
+                "artists": [
+                  {
+                    "id": "4Jd9XCHzRXTB7ZPPVzJoUm",
+                    "name": "Milano"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-06-05",
+                "spotify_url": "https://open.spotify.com/track/2u7BhiF3vuPiY0uJi3emAv"
+              }
+            ]
+          },
+          {
+            "id": "40SCflfpg4tH7urrPc6vKX",
+            "name": "Rap Rotation",
+            "release_date": "2025-05-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273024e01ce03bec79a8279857b",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/40SCflfpg4tH7urrPc6vKX",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "3cntp7zfKJNKWDhdi7e9xF",
+            "name": "For the Culture",
+            "release_date": "2025-05-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b273840762ce1cdb5114c31ed4f7",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/3cntp7zfKJNKWDhdi7e9xF",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0ZXQSZCJVF0AE6uf91MJyr",
+                "name": "Did You See (feat. Jazeek)",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-05-02",
+                "spotify_url": "https://open.spotify.com/track/0ZXQSZCJVF0AE6uf91MJyr"
+              }
+            ]
+          },
+          {
+            "id": "3m1LT8w1LWCE62lgFUkZ1A",
+            "name": "Frühstücksmusik 2025",
+            "release_date": "2025-05-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b19e414d0889bf6ae5a42459",
+            "album_type": "compilation",
+            "total_tracks": 72,
+            "spotify_url": "https://open.spotify.com/album/3m1LT8w1LWCE62lgFUkZ1A",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "79S2LDKM93jPaBdCJC4qfl",
+            "name": "Chart Hits Deutschland 2025",
+            "release_date": "2025-04-18",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731044360e7932fb83fcfdf787",
+            "album_type": "compilation",
+            "total_tracks": 72,
+            "spotify_url": "https://open.spotify.com/album/79S2LDKM93jPaBdCJC4qfl",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2y2BHR7LEwN7dAm2tm4yyV",
+            "name": "Hand in Hand",
+            "release_date": "2025-04-16",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ab16bfe2b23117e00d689b36",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/2y2BHR7LEwN7dAm2tm4yyV",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6IHcqjEKI5uDULL2KzyLDO",
+            "name": "Frühlings Hits 2025",
+            "release_date": "2025-03-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b27340575ee781ef9f85416f7445",
+            "album_type": "compilation",
+            "total_tracks": 70,
+            "spotify_url": "https://open.spotify.com/album/6IHcqjEKI5uDULL2KzyLDO",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1UDbrATwAbwYIx7eqW8Mbn",
+            "name": "New Rap and Hip Hop 2025",
+            "release_date": "2025-03-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b2733a5a845036d5379bf8d472bb",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/1UDbrATwAbwYIx7eqW8Mbn",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1fP9Z4E6MoSumYZaRJjAft",
+            "name": "Rap - Deutsch & Englisch",
+            "release_date": "2025-02-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e84d828929fb3a1c47aaa6e5",
+            "album_type": "compilation",
+            "total_tracks": 45,
+            "spotify_url": "https://open.spotify.com/album/1fP9Z4E6MoSumYZaRJjAft",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "10VOc4jqn7favwPcOeFKYm",
+                "name": "Did You See (feat. Jazeek)",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-02-28",
+                "spotify_url": "https://open.spotify.com/track/10VOc4jqn7favwPcOeFKYm"
+              }
+            ]
+          },
+          {
+            "id": "0aCmXX2zKcQQ0JY6YBhvlh",
+            "name": "WINTERALBUM",
+            "release_date": "2025-02-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b27398b73f69ac3b9d4831de4479",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/0aCmXX2zKcQQ0JY6YBhvlh",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "6xcw0GtkbekrMTkdGiTscJ",
+            "name": "Alles was bleibt",
+            "release_date": "2025-02-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b27311fde5f044ce49944b4eebf5",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/6xcw0GtkbekrMTkdGiTscJ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7BxsaMn6WcHh5SwID0tIuk",
+                "name": "Allein da - Radio Edit",
+                "artists": [
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-02-21",
+                "spotify_url": "https://open.spotify.com/track/7BxsaMn6WcHh5SwID0tIuk"
+              },
+              {
+                "id": "1ndclOnMYkGRlthohZGblK",
+                "name": "Allein da - Long Version",
+                "artists": [
+                  {
+                    "id": "1ja6rO5jiXnkuG5E8WmmZD",
+                    "name": "SAMIRA"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-02-21",
+                "spotify_url": "https://open.spotify.com/track/1ndclOnMYkGRlthohZGblK"
+              }
+            ]
+          },
+          {
+            "id": "4cc0cSFJvICHXQQedsg98C",
+            "name": "DUA",
+            "release_date": "2025-02-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736fd87fb013251427b9d588d1",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4cc0cSFJvICHXQQedsg98C",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6njO82mOEqVSCwoUGisMmw",
+                "name": "FLY",
+                "artists": [
+                  {
+                    "id": "2y1VzMKAa5nmfXKtJL9jnj",
+                    "name": "Murda"
+                  },
+                  {
+                    "id": "3drqpTL4sQOckmAfF9i1wg",
+                    "name": "Summer Cem"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-02-20",
+                "spotify_url": "https://open.spotify.com/track/6njO82mOEqVSCwoUGisMmw"
+              }
+            ]
+          },
+          {
+            "id": "1LygmdY9uRc930qjoLvPvy",
+            "name": "Ziggy",
+            "release_date": "2025-02-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b2732ec00597495974736c3e321c",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/1LygmdY9uRc930qjoLvPvy",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "56UYK1LO9bANmHI2Rwv7DZ",
+                "name": "Did You See (feat. Jazeek)",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-02-14",
+                "spotify_url": "https://open.spotify.com/track/56UYK1LO9bANmHI2Rwv7DZ"
+              }
+            ]
+          },
+          {
+            "id": "3KPmxYy7fpdfOBkyk1Tb9F",
+            "name": "Hot Bedroom Music",
+            "release_date": "2025-01-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736db19f313402c1493c98bf30",
+            "album_type": "compilation",
+            "total_tracks": 68,
+            "spotify_url": "https://open.spotify.com/album/3KPmxYy7fpdfOBkyk1Tb9F",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0vFSjLZ5wjKjxJTcyOmLaF",
+            "name": "Deutscher R&B",
+            "release_date": "2025-01-31",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738b0fc9977f1635717dc1bcbd",
+            "album_type": "compilation",
+            "total_tracks": 35,
+            "spotify_url": "https://open.spotify.com/album/0vFSjLZ5wjKjxJTcyOmLaF",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1fw4ytyrm3s1yWc01O98zE",
+            "name": "Pumpen auf Rap 2025 by STOKED",
+            "release_date": "2025-01-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b1321471bb7b8e5d320eafe1",
+            "album_type": "compilation",
+            "total_tracks": 49,
+            "spotify_url": "https://open.spotify.com/album/1fw4ytyrm3s1yWc01O98zE",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3pggnIM6kV146NmOssf6gJ",
+                "name": "PLAYBOYBUNNIES",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2025-01-24",
+                "spotify_url": "https://open.spotify.com/track/3pggnIM6kV146NmOssf6gJ"
+              }
+            ]
+          },
+          {
+            "id": "3tBZQenHnOLYtoVX5Y0IAT",
+            "name": "Musik zum Zocken 2025 by STOKED",
+            "release_date": "2025-01-23",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731e7a2f25acdac95b96ce4ed2",
+            "album_type": "compilation",
+            "total_tracks": 48,
+            "spotify_url": "https://open.spotify.com/album/3tBZQenHnOLYtoVX5Y0IAT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1aZG5Hr2tzaoodpIUAWf0W",
+                "name": "Tell me",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-01-23",
+                "spotify_url": "https://open.spotify.com/track/1aZG5Hr2tzaoodpIUAWf0W"
+              }
+            ]
+          },
+          {
+            "id": "7vljVbLGLKZCiIpH16OMZk",
+            "name": "Winter Hits",
+            "release_date": "2025-01-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e8d190960a4312afd7997bcd",
+            "album_type": "compilation",
+            "total_tracks": 65,
+            "spotify_url": "https://open.spotify.com/album/7vljVbLGLKZCiIpH16OMZk",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0oorCUwfdSlNWuyLmhbswg",
+            "name": "Batmobil",
+            "release_date": "2025-01-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b27373aea401bc1962ddf57bc648",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/0oorCUwfdSlNWuyLmhbswg",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7Lua2DWLOrHpEDI37pAwCW",
+                "name": "Did You See (feat. Jazeek)",
+                "artists": [
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-01-10",
+                "spotify_url": "https://open.spotify.com/track/7Lua2DWLOrHpEDI37pAwCW"
+              }
+            ]
+          },
+          {
+            "id": "5tuEP1oRBPT1A3hsrsSkdw",
+            "name": "MegaHits 2025 - Die Erste",
+            "release_date": "2025-01-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b04b03e9ea4cf38802545003",
+            "album_type": "compilation",
+            "total_tracks": 34,
+            "spotify_url": "https://open.spotify.com/album/5tuEP1oRBPT1A3hsrsSkdw",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "61QrywExCUczYuD9dNknRS",
+                "name": "Ma Baby",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-01-10",
+                "spotify_url": "https://open.spotify.com/track/61QrywExCUczYuD9dNknRS"
+              }
+            ]
+          },
+          {
+            "id": "6OicQcVRZLBaN59ULOSCVd",
+            "name": "Deutschrap Top 50 by STOKED",
+            "release_date": "2025-01-03",
+            "image": "https://i.scdn.co/image/ab67616d0000b273294cbb34f0e9ab3ecaf6b708",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/6OicQcVRZLBaN59ULOSCVd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2M435q59HXIMrhYyInWeak",
+                "name": "Ma Baby",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2025-01-03",
+                "spotify_url": "https://open.spotify.com/track/2M435q59HXIMrhYyInWeak"
+              },
+              {
+                "id": "3CnYkmgljxlux2zgtkR252",
+                "name": "PLAYBOYBUNNIES",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2025-01-03",
+                "spotify_url": "https://open.spotify.com/track/3CnYkmgljxlux2zgtkR252"
+              }
+            ]
+          },
+          {
+            "id": "4UI1z8iVaW9PXTIwuWn9qk",
+            "name": "Deutschrap Zocken by STOKED",
+            "release_date": "2024-12-27",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738af5f49b8313b55fc501b533",
+            "album_type": "compilation",
+            "total_tracks": 60,
+            "spotify_url": "https://open.spotify.com/album/4UI1z8iVaW9PXTIwuWn9qk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7uyKQf7pjcZ1ZhxlUdgQTQ",
+                "name": "Kiyamasa",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6dlzQ6fiPna40trq1Ek6cb",
+                    "name": "1da Banton"
+                  }
+                ],
+                "release_date": "2024-12-27",
+                "spotify_url": "https://open.spotify.com/track/7uyKQf7pjcZ1ZhxlUdgQTQ"
+              },
+              {
+                "id": "7tM6mSqxRHZWLoqoT85gbk",
+                "name": "PLAYBOYBUNNIES",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2024-12-27",
+                "spotify_url": "https://open.spotify.com/track/7tM6mSqxRHZWLoqoT85gbk"
+              }
+            ]
+          },
+          {
+            "id": "5mx0BDg0n20Ux6ipYFA6vQ",
+            "name": "Mega Hits des Jahres 2024",
+            "release_date": "2024-12-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d742136aa4a4bbbe7fb7c4a9",
+            "album_type": "compilation",
+            "total_tracks": 60,
+            "spotify_url": "https://open.spotify.com/album/5mx0BDg0n20Ux6ipYFA6vQ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5Ua2eklBUrzzLXTN8m4jfV",
+            "name": "Arbeitsmusik 2025",
+            "release_date": "2024-11-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f304f9e2a3fe46bcd760d988",
+            "album_type": "compilation",
+            "total_tracks": 69,
+            "spotify_url": "https://open.spotify.com/album/5Ua2eklBUrzzLXTN8m4jfV",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7jAfGQz0fCaEmQxeUe64GH",
+            "name": "Shisha Bar by STOKED",
+            "release_date": "2024-10-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b2730480ffe114bc47cbfafe6118",
+            "album_type": "compilation",
+            "total_tracks": 57,
+            "spotify_url": "https://open.spotify.com/album/7jAfGQz0fCaEmQxeUe64GH",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "20ZWDidqq2k1sRYgEwg4uh",
+                "name": "Take it",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2024-10-11",
+                "spotify_url": "https://open.spotify.com/track/20ZWDidqq2k1sRYgEwg4uh"
+              },
+              {
+                "id": "3jFq2SL2xomlASCWbOkiq5",
+                "name": "Baile Funk im Blut",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "release_date": "2024-10-11",
+                "spotify_url": "https://open.spotify.com/track/3jFq2SL2xomlASCWbOkiq5"
+              },
+              {
+                "id": "4necGVj4V1Zmh1zRWzrC2J",
+                "name": "Fühlst du",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2024-10-11",
+                "spotify_url": "https://open.spotify.com/track/4necGVj4V1Zmh1zRWzrC2J"
+              }
+            ]
+          },
+          {
+            "id": "5cSEvN4TBHPfIciw8Ln05p",
+            "name": "Renaissance",
+            "release_date": "2024-10-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731e9fbe94f276ff06b7d1906c",
+            "album_type": "album",
+            "total_tracks": 18,
+            "spotify_url": "https://open.spotify.com/album/5cSEvN4TBHPfIciw8Ln05p",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "7bZm9GzQihW4SgTi7MZsK6",
+            "name": "Deutschrap Liebe 2024 by STOKED",
+            "release_date": "2024-09-12",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ede48bde8ec4348ebd9c0c1b",
+            "album_type": "compilation",
+            "total_tracks": 51,
+            "spotify_url": "https://open.spotify.com/album/7bZm9GzQihW4SgTi7MZsK6",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "43PHbSiwlFfStc57dvOwNB",
+                "name": "Meine Augen",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2024-09-12",
+                "spotify_url": "https://open.spotify.com/track/43PHbSiwlFfStc57dvOwNB"
+              },
+              {
+                "id": "0AD07XqqHjFaBx3y1L0GFi",
+                "name": "Rufe dich an",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2024-09-12",
+                "spotify_url": "https://open.spotify.com/track/0AD07XqqHjFaBx3y1L0GFi"
+              }
+            ]
+          },
+          {
+            "id": "7xhhIPjop39MNhRtSAvl59",
+            "name": "Deutschrap Sommerhits 2024 by STOKED",
+            "release_date": "2024-08-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e20459885cb3c5dda856df33",
+            "album_type": "compilation",
+            "total_tracks": 39,
+            "spotify_url": "https://open.spotify.com/album/7xhhIPjop39MNhRtSAvl59",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3R3rXDMiUra6l9v20Uto9S",
+                "name": "Kiyamasa",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6dlzQ6fiPna40trq1Ek6cb",
+                    "name": "1da Banton"
+                  }
+                ],
+                "release_date": "2024-08-02",
+                "spotify_url": "https://open.spotify.com/track/3R3rXDMiUra6l9v20Uto9S"
+              }
+            ]
+          },
+          {
+            "id": "2PVmM7DEreQWwwIPPVwe1N",
+            "name": "Megahits 2024 - Die Zweite",
+            "release_date": "2024-07-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e0bdc639494383e0daf874d4",
+            "album_type": "compilation",
+            "total_tracks": 34,
+            "spotify_url": "https://open.spotify.com/album/2PVmM7DEreQWwwIPPVwe1N",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "4hM7NQ9SsBzR52C0TrOzwZ",
+            "name": "Deutschrap Sommer Mix by STOKED",
+            "release_date": "2024-06-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f759c8b82448f17872f634f9",
+            "album_type": "compilation",
+            "total_tracks": 65,
+            "spotify_url": "https://open.spotify.com/album/4hM7NQ9SsBzR52C0TrOzwZ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0ll9Ut0ZSgwEiBdcA5jl9n",
+                "name": "Baile Funk im Blut",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "5wyWp867LWGjFmYZXVSFnZ",
+                    "name": "MERO"
+                  }
+                ],
+                "release_date": "2024-06-06",
+                "spotify_url": "https://open.spotify.com/track/0ll9Ut0ZSgwEiBdcA5jl9n"
+              },
+              {
+                "id": "2Qaqaa9PC9D2Qhbtd2LL82",
+                "name": "Lüg mich an",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2024-06-06",
+                "spotify_url": "https://open.spotify.com/track/2Qaqaa9PC9D2Qhbtd2LL82"
+              },
+              {
+                "id": "4eVyL25giQpnXF8qjOWoj8",
+                "name": "Bend Over - Remix",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  }
+                ],
+                "release_date": "2024-06-06",
+                "spotify_url": "https://open.spotify.com/track/4eVyL25giQpnXF8qjOWoj8"
+              },
+              {
+                "id": "56alEmAEORzfiFqHO1Ja4d",
+                "name": "Wo du",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2024-06-06",
+                "spotify_url": "https://open.spotify.com/track/56alEmAEORzfiFqHO1Ja4d"
+              }
+            ]
+          },
+          {
+            "id": "428awZzjyP6BCC8GuRM20K",
+            "name": "MegaHits 2024 - Die Erste",
+            "release_date": "2024-01-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c812269ea8cfb567be05c9f3",
+            "album_type": "compilation",
+            "total_tracks": 35,
+            "spotify_url": "https://open.spotify.com/album/428awZzjyP6BCC8GuRM20K",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "5arNpuwGmkczhRMerGHaWb",
+            "name": "Lonlee",
+            "release_date": "2023-12-15",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d92f3479fd5b8d51b2977229",
+            "album_type": "album",
+            "total_tracks": 16,
+            "spotify_url": "https://open.spotify.com/album/5arNpuwGmkczhRMerGHaWb",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6AUuQdsDyBzF65zw4cjG5M",
+                "name": "Nostalgie",
+                "artists": [
+                  {
+                    "id": "1bpI6QDUqmfKmV0Tlhj0Jm",
+                    "name": "Pajel"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2023-12-15",
+                "spotify_url": "https://open.spotify.com/track/6AUuQdsDyBzF65zw4cjG5M"
+              }
+            ]
+          },
+          {
+            "id": "3Z7Cg2zom0IBsbmfAC16Yk",
+            "name": "2Real4You",
+            "release_date": "2023-09-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273f430611c46958bc992e8d5e5",
+            "album_type": "album",
+            "total_tracks": 19,
+            "spotify_url": "https://open.spotify.com/album/3Z7Cg2zom0IBsbmfAC16Yk",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "79ZVkWOZ6COjHfID59LkaH",
+                "name": "Hier raus",
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2023-09-14",
+                "spotify_url": "https://open.spotify.com/track/79ZVkWOZ6COjHfID59LkaH"
+              }
+            ]
+          },
+          {
+            "id": "1b3Sn9CoFCjfgBdjYdtxQ8",
+            "name": "RETOX",
+            "release_date": "2023-07-28",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e47df9a2eb5dda6961880aab",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/1b3Sn9CoFCjfgBdjYdtxQ8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "0F59H2DIlrDCyMDn0jcrTC",
+                "name": "Nie mehr",
+                "artists": [
+                  {
+                    "id": "1kUZmny2pnhKWNShi6OxPi",
+                    "name": "LEX"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  }
+                ],
+                "release_date": "2023-07-28",
+                "spotify_url": "https://open.spotify.com/track/0F59H2DIlrDCyMDn0jcrTC"
+              }
+            ]
+          },
+          {
+            "id": "7rt0VCq7Mu6H2xKLryMxC1",
+            "name": "Mosaik",
+            "release_date": "2022-11-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273226196969a45160885690832",
+            "album_type": "single",
+            "total_tracks": 4,
+            "spotify_url": "https://open.spotify.com/album/7rt0VCq7Mu6H2xKLryMxC1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1iaaeUYmbxNtZMuO780gm0",
+                "name": "Hustle & Flow",
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "72WC8xxy0d9pz5L1O3BmJg",
+                    "name": "OGT"
+                  }
+                ],
+                "release_date": "2022-11-25",
+                "spotify_url": "https://open.spotify.com/track/1iaaeUYmbxNtZMuO780gm0"
+              }
+            ]
+          },
+          {
+            "id": "5DWCtgsFUIIQnIQ0cyTRXd",
+            "name": "Freeze",
+            "release_date": "2022-10-21",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee523707b24f8bb6d844900b",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/5DWCtgsFUIIQnIQ0cyTRXd",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5P6RlzRJbCZ8V3QDPLxXhg",
+                "name": "Hustle & Flow",
+                "artists": [
+                  {
+                    "id": "742hF8NzfLAfwg7pwSh1x9",
+                    "name": "Jamin"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "72WC8xxy0d9pz5L1O3BmJg",
+                    "name": "OGT"
+                  }
+                ],
+                "release_date": "2022-10-21",
+                "spotify_url": "https://open.spotify.com/track/5P6RlzRJbCZ8V3QDPLxXhg"
+              }
+            ]
+          }
+        ],
         "collaboration_albums": [
           {
             "id": "1GRCiDDDgMNf3jWnM9efjJ",
@@ -23613,13 +26678,12 @@
             "spotify_url": "https://open.spotify.com/album/1GRCiDDDgMNf3jWnM9efjJ"
           }
         ],
-        "note": "Gastauftritte aus Spotify-Suchtreffern und gemeinsam kreditierten Alben aus der Spotify-Diskografie. Suchtreffer sind nicht garantiert vollständig.",
-        "_rr_cache": {
-          "cached": true,
-          "stale": true,
-          "cachedAt": 1798148638536,
-          "reason": "QUOTA_EXCEEDED"
-        }
+        "appears_on_releases_checked": 90,
+        "appears_on_pages": 9,
+        "appears_on_complete": true,
+        "tracklists_checked": 56,
+        "tracklists_incomplete": 34,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
       },
       "errors": [],
       "primaryStatus": "complete",
@@ -23637,7 +26701,7 @@
       "catalogPages": 8,
       "featuresStatus": "partial",
       "primaryRetrievedAt": "2026-12-25T14:53:02.300Z",
-      "retrievedAt": "2026-12-25T16:10:08.036Z"
+      "retrievedAt": "2027-01-02T19:25:30.849Z"
     },
     {
       "name": "Kane",
@@ -186902,7 +189966,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:25:15.745Z",
+  "updatedAt": "2027-01-02T19:25:30.849Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
