@@ -162750,14 +162750,3653 @@
     {
       "name": "PARTYNEXTDOOR",
       "spotifyArtistId": "2HPaUgqeutzr3jx5a9WyDV",
-      "releases": [],
+      "releases": [
+        {
+          "id": "1qrm5X8AbREwNzI9qMPK26",
+          "name": "PARTYNEXTDOOR 3 (P3) [10-YEAR EDITION]",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2026-08-21",
+          "release_date_precision": "day",
+          "total_tracks": 19,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273279b3e89d5c179aeb939f588",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1qrm5X8AbREwNzI9qMPK26",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1qrm5X8AbREwNzI9qMPK26",
+            "name": "PARTYNEXTDOOR 3 (P3) [10-YEAR EDITION]",
+            "release_date": "2026-08-21",
+            "total_tracks": 19,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273279b3e89d5c179aeb939f588",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/1qrm5X8AbREwNzI9qMPK26",
+            "tracks": [
+              {
+                "id": "7gLaaHAGWqbROkotc8vXu1",
+                "name": "High Hopes",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7gLaaHAGWqbROkotc8vXu1"
+              },
+              {
+                "id": "16fbKhMaqmnAXIwFJiLV6s",
+                "name": "Don't Run",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/16fbKhMaqmnAXIwFJiLV6s"
+              },
+              {
+                "id": "5coBBHp44ZumZsgwTLADwW",
+                "name": "Nobody",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5coBBHp44ZumZsgwTLADwW"
+              },
+              {
+                "id": "2W9N3PX5XmbvF5HA7OR1zo",
+                "name": "Not Nice",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2W9N3PX5XmbvF5HA7OR1zo"
+              },
+              {
+                "id": "3NGOL9YK9gIlY1pEvs96rf",
+                "name": "Only U",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3NGOL9YK9gIlY1pEvs96rf"
+              },
+              {
+                "id": "7IRPfVfGH62QSBMo3ydCKu",
+                "name": "Don't Know How",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7IRPfVfGH62QSBMo3ydCKu"
+              },
+              {
+                "id": "4nhUrRxoVUnreXwEiOkXqp",
+                "name": "Problems & Selfless",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4nhUrRxoVUnreXwEiOkXqp"
+              },
+              {
+                "id": "0XKUKR8tMMvv1YfwYV4sE4",
+                "name": "Temptations",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XKUKR8tMMvv1YfwYV4sE4"
+              },
+              {
+                "id": "12tSAg8PVubqeZj4fiuqCe",
+                "name": "Spiteful",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/12tSAg8PVubqeZj4fiuqCe"
+              },
+              {
+                "id": "6xenzY5bs8sB1DYq2WFw1N",
+                "name": "Joy",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6xenzY5bs8sB1DYq2WFw1N"
+              },
+              {
+                "id": "6soTMtop1ikKBmcyrwPhxR",
+                "name": "You've Been Missed",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6soTMtop1ikKBmcyrwPhxR"
+              },
+              {
+                "id": "5Vh1flTN2EdssfHy79CVKt",
+                "name": "Transparency",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5Vh1flTN2EdssfHy79CVKt"
+              },
+              {
+                "id": "3txZq5V44Lcnmva7YCDMe1",
+                "name": "Brown Skin",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3txZq5V44Lcnmva7YCDMe1"
+              },
+              {
+                "id": "7qTcKAYv9tpD68cKAisNcp",
+                "name": "1942",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7qTcKAYv9tpD68cKAisNcp"
+              },
+              {
+                "id": "65YJ7HVr5COPRMhvQStiaR",
+                "name": "Come and See Me (feat. Drake)",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/65YJ7HVr5COPRMhvQStiaR"
+              },
+              {
+                "id": "6PhmDjkjSUJyx5jQMX8NzM",
+                "name": "Nothing Easy to Please",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6PhmDjkjSUJyx5jQMX8NzM"
+              },
+              {
+                "id": "554p4ro2rs7dHqGPwQX67H",
+                "name": "Some of Your Love",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/554p4ro2rs7dHqGPwQX67H"
+              },
+              {
+                "id": "3XE4ONqvAqbyADR17aoGO4",
+                "name": "Routine Rouge",
+                "track_number": 18,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3XE4ONqvAqbyADR17aoGO4"
+              },
+              {
+                "id": "0ltp7EEFhsMeYjoxywDljd",
+                "name": "You Made It",
+                "track_number": 19,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0ltp7EEFhsMeYjoxywDljd"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468352940
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4wEwKRE95Hk3ljcsj8PTOy",
+          "name": "$ome $exy $ongs 4 U",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2025-02-14",
+          "release_date_precision": "day",
+          "total_tracks": 21,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            },
+            {
+              "id": "3TVXtAsR1Inumwj472S9r4",
+              "name": "Drake"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4wEwKRE95Hk3ljcsj8PTOy",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4wEwKRE95Hk3ljcsj8PTOy",
+            "name": "$ome $exy $ongs 4 U",
+            "release_date": "2025-02-14",
+            "total_tracks": 21,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              },
+              {
+                "id": "3TVXtAsR1Inumwj472S9r4",
+                "name": "Drake"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/4wEwKRE95Hk3ljcsj8PTOy",
+            "tracks": [
+              {
+                "id": "0wXjZ7aSrgM2BYZaTNpjdh",
+                "name": "CN TOWER",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0wXjZ7aSrgM2BYZaTNpjdh"
+              },
+              {
+                "id": "4OEzhuZiS1Qy4LsxkrEb9O",
+                "name": "MOTH BALLS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4OEzhuZiS1Qy4LsxkrEb9O"
+              },
+              {
+                "id": "5TO4G4gO1FWPofLe4uoyti",
+                "name": "SOMETHING ABOUT YOU",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5TO4G4gO1FWPofLe4uoyti"
+              },
+              {
+                "id": "0XC2XLg6BxBM5DLLCIhP3C",
+                "name": "CRYING IN CHANEL",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0XC2XLg6BxBM5DLLCIhP3C"
+              },
+              {
+                "id": "6FSfKDj6xMdvoHzmkKNNQx",
+                "name": "SPIDER-MAN SUPERMAN",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6FSfKDj6xMdvoHzmkKNNQx"
+              },
+              {
+                "id": "6uiUu8lf4zPULWU3m5jh6i",
+                "name": "DEEPER",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6uiUu8lf4zPULWU3m5jh6i"
+              },
+              {
+                "id": "7Mff3LXnnfQT8ZNRiCjmE5",
+                "name": "SMALL TOWN FAME",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7Mff3LXnnfQT8ZNRiCjmE5"
+              },
+              {
+                "id": "5gi1EBVnwbT1dxpI5iqmmM",
+                "name": "PIMMIE'S DILEMMA",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "30AbYddXmSkDXhnW6lB0ll",
+                    "name": "Pimmie"
+                  },
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5gi1EBVnwbT1dxpI5iqmmM"
+              },
+              {
+                "id": "1aXDlJI8NdpUM4BOYcpBqB",
+                "name": "BRIAN STEEL",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1aXDlJI8NdpUM4BOYcpBqB"
+              },
+              {
+                "id": "6QOwbaFzauGLVdITOrDwfi",
+                "name": "GIMME A HUG",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6QOwbaFzauGLVdITOrDwfi"
+              },
+              {
+                "id": "5KKIYIad98smTKREVXrp2S",
+                "name": "RAINING IN HOUSTON",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5KKIYIad98smTKREVXrp2S"
+              },
+              {
+                "id": "2MFgWJAh52d7upIJ7kvdca",
+                "name": "LASERS",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2MFgWJAh52d7upIJ7kvdca"
+              },
+              {
+                "id": "5zni7Umcn2qrZvQ2x03OB6",
+                "name": "MEET YOUR PADRE",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  },
+                  {
+                    "id": "2rmkQLzj0k4nZdQehOUByO",
+                    "name": "Chino Pacas"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5zni7Umcn2qrZvQ2x03OB6"
+              },
+              {
+                "id": "14QD03EDD6abanZ655Jx0H",
+                "name": "NOKIA",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/14QD03EDD6abanZ655Jx0H"
+              },
+              {
+                "id": "0gIUyyegjuKZenuZKCRiAL",
+                "name": "DIE TRYING",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  },
+                  {
+                    "id": "1ooV8YZC1KbpEcrmI8WH0F",
+                    "name": "Yebba"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0gIUyyegjuKZenuZKCRiAL"
+              },
+              {
+                "id": "5i7baMcvYkiZ711LSUhwax",
+                "name": "SOMEBODY LOVES ME",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5i7baMcvYkiZ711LSUhwax"
+              },
+              {
+                "id": "7B7okJyYyZYsNAMb9UKL2r",
+                "name": "CELIBACY",
+                "track_number": 17,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7B7okJyYyZYsNAMb9UKL2r"
+              },
+              {
+                "id": "65flV8SJ4ERLJDJACRaHcv",
+                "name": "OMW",
+                "track_number": 18,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/65flV8SJ4ERLJDJACRaHcv"
+              },
+              {
+                "id": "2K8JydQDSqQx6dUh4BsN2n",
+                "name": "GLORIOUS",
+                "track_number": 19,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2K8JydQDSqQx6dUh4BsN2n"
+              },
+              {
+                "id": "1SYzYswZsL0MBFwTNN77B7",
+                "name": "WHEN HE'S GONE",
+                "track_number": 20,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1SYzYswZsL0MBFwTNN77B7"
+              },
+              {
+                "id": "1Hsuosf9ZOZII5KkT5HCGr",
+                "name": "GREEDY",
+                "track_number": 21,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Hsuosf9ZOZII5KkT5HCGr"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468335593
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2xEbSd3eeCLpeauxUlEMup",
+          "name": "PARTYNEXTDOOR 4 (P4)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2024-04-26",
+          "release_date_precision": "day",
+          "total_tracks": 14,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732bfc8a373f805c2979988481",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2xEbSd3eeCLpeauxUlEMup",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2xEbSd3eeCLpeauxUlEMup",
+            "name": "PARTYNEXTDOOR 4 (P4)",
+            "release_date": "2024-04-26",
+            "total_tracks": 14,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732bfc8a373f805c2979988481",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/2xEbSd3eeCLpeauxUlEMup",
+            "tracks": [
+              {
+                "id": "4fuxTABy1dTLNvLyDmb2H7",
+                "name": "C o n t r o l",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4fuxTABy1dTLNvLyDmb2H7"
+              },
+              {
+                "id": "5dW9EWyHC2jeDLoh1v8D8k",
+                "name": "L o s e M y M i n d",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5dW9EWyHC2jeDLoh1v8D8k"
+              },
+              {
+                "id": "2WNl8R67m1Yy0Azwloyzr1",
+                "name": "S t u c k I n M y W a y s",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2WNl8R67m1Yy0Azwloyzr1"
+              },
+              {
+                "id": "4Xj3o8zHa96WqCAiUmptcg",
+                "name": "C h e e r s",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Xj3o8zHa96WqCAiUmptcg"
+              },
+              {
+                "id": "7lG7beXNxiJoW2F9OE3umg",
+                "name": "M a k e I t T o T h e M o r n i n g",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7lG7beXNxiJoW2F9OE3umg"
+              },
+              {
+                "id": "7flHZ4WQ31UiDuga1xze2M",
+                "name": "N o C h i l l",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7flHZ4WQ31UiDuga1xze2M"
+              },
+              {
+                "id": "24B5sqlVmxlW2NJAgrNFkZ",
+                "name": "H e r O l d F r i e n d s",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/24B5sqlVmxlW2NJAgrNFkZ"
+              },
+              {
+                "id": "2UMsqhVDUn9aa3vL9Cswfq",
+                "name": "T h e R e t r e a t",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2UMsqhVDUn9aa3vL9Cswfq"
+              },
+              {
+                "id": "0KQgu4LDjmRA0ZuJvbUXVp",
+                "name": "F o r C e r t a i n",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0KQgu4LDjmRA0ZuJvbUXVp"
+              },
+              {
+                "id": "0T5a5SI9nZWsnvE4Vc6Weg",
+                "name": "S o r r y B u t I’ m O u t s i d e",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0T5a5SI9nZWsnvE4Vc6Weg"
+              },
+              {
+                "id": "4JERcbq5bCzxj7x5mpCzlM",
+                "name": "R e a l W o m a n",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4JERcbq5bCzxj7x5mpCzlM"
+              },
+              {
+                "id": "48ct6tOBSMMdgFz9BZX7An",
+                "name": "A M o t h e r' s P r a y e r",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/48ct6tOBSMMdgFz9BZX7An"
+              },
+              {
+                "id": "7zw0KrlXUqKKthwzjffVhO",
+                "name": "F a m i l y",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zw0KrlXUqKKthwzjffVhO"
+              },
+              {
+                "id": "5HXmJUDuyLZHVA9vvAv3Rs",
+                "name": "R e s e n t m e n t",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5HXmJUDuyLZHVA9vvAv3Rs"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468353021
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5P77VD130ZXNaWgHvXWOvd",
+          "name": "PARTYPACK",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-10-16",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735f299cc74a469a635a7c2c11",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5P77VD130ZXNaWgHvXWOvd",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5P77VD130ZXNaWgHvXWOvd",
+            "name": "PARTYPACK",
+            "release_date": "2020-10-16",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735f299cc74a469a635a7c2c11",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/5P77VD130ZXNaWgHvXWOvd",
+            "tracks": [
+              {
+                "id": "6OcmKBMHWjHzuGgGtqRmnN",
+                "name": "PERSIAN RUGS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6OcmKBMHWjHzuGgGtqRmnN"
+              },
+              {
+                "id": "0NG9ybMT7mNmalvGAxcUZL",
+                "name": "WEST DISTRICT",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NG9ybMT7mNmalvGAxcUZL"
+              },
+              {
+                "id": "68S0IOeTv4HUMhNuJL1XNU",
+                "name": "THINGS & SUCH",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/68S0IOeTv4HUMhNuJL1XNU"
+              },
+              {
+                "id": "2YR3cBqGiJbz6AbqHc1V0R",
+                "name": "CANDY (feat. Nipsey Hussle)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0EeQBlQJFiAfJeVN2vT9s0",
+                    "name": "Nipsey Hussle"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2YR3cBqGiJbz6AbqHc1V0R"
+              },
+              {
+                "id": "16Iws3A39UjWr72wQ9nZvJ",
+                "name": "CUFFED UP (feat. Quavo)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0VRj0yCOv2FXJNP47XQnx5",
+                    "name": "Quavo"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/16Iws3A39UjWr72wQ9nZvJ"
+              },
+              {
+                "id": "6PMxIF3TIaKcErYNAIhKFE",
+                "name": "DON'T DO IT FOR YOU NO MORE",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6PMxIF3TIaKcErYNAIhKFE"
+              },
+              {
+                "id": "0qAYYDHudFP1xzunwEAeU5",
+                "name": "BUZZIN' (feat. Lil Yachty & Murda Beatz)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3CbYyyd8wH3RT6t0jwpdzC",
+                    "name": "Murda Beatz"
+                  },
+                  {
+                    "id": "6icQOAFXDZKsumw3YXyusw",
+                    "name": "Lil Yachty"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0qAYYDHudFP1xzunwEAeU5"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468353592
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2cqyfNd2KgFGf7Ta1z5tFW",
+          "name": "TWIST & TURN (feat. Drake & PARTYNEXTDOOR)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-08-06",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "62DmErcU7dqZbJaDqwsqzR",
+              "name": "Popcaan"
+            },
+            {
+              "id": "3TVXtAsR1Inumwj472S9r4",
+              "name": "Drake"
+            },
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f5de009dc795e6c67137cc0c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2cqyfNd2KgFGf7Ta1z5tFW",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2cqyfNd2KgFGf7Ta1z5tFW",
+            "name": "TWIST & TURN (feat. Drake & PARTYNEXTDOOR)",
+            "release_date": "2020-08-06",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "62DmErcU7dqZbJaDqwsqzR",
+                "name": "Popcaan"
+              },
+              {
+                "id": "3TVXtAsR1Inumwj472S9r4",
+                "name": "Drake"
+              },
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f5de009dc795e6c67137cc0c",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/2cqyfNd2KgFGf7Ta1z5tFW",
+            "tracks": [
+              {
+                "id": "7f3vBJIlhakSlzW6bQLNye",
+                "name": "TWIST & TURN (feat. Drake & PARTYNEXTDOOR)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "62DmErcU7dqZbJaDqwsqzR",
+                    "name": "Popcaan"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  },
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7f3vBJIlhakSlzW6bQLNye"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468353445
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4nTqAP44XDjSndKyr3QzhR",
+          "name": "Excitement",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-05-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "6Xgp2XMz1fhVYe7i6yNAax",
+              "name": "Trippie Redd"
+            },
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273b64a0b3803fc191e17d02c92",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4nTqAP44XDjSndKyr3QzhR",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4nTqAP44XDjSndKyr3QzhR",
+            "name": "Excitement",
+            "release_date": "2020-05-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "6Xgp2XMz1fhVYe7i6yNAax",
+                "name": "Trippie Redd"
+              },
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273b64a0b3803fc191e17d02c92",
+            "label": "1400 Entertainment, Inc. / 10K Projects",
+            "spotify_url": "https://open.spotify.com/album/4nTqAP44XDjSndKyr3QzhR",
+            "tracks": [
+              {
+                "id": "1ts4uYSkqSkik0bIF2CvQa",
+                "name": "Excitement",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "6Xgp2XMz1fhVYe7i6yNAax",
+                    "name": "Trippie Redd"
+                  },
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1ts4uYSkqSkik0bIF2CvQa"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468353620
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1uHGzrEgGnRgBlYKeC4wPX",
+          "name": "PARTYMOBILE",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-03-27",
+          "release_date_precision": "day",
+          "total_tracks": 15,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273ee69da86615a033409e8ab08",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1uHGzrEgGnRgBlYKeC4wPX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1uHGzrEgGnRgBlYKeC4wPX",
+            "name": "PARTYMOBILE",
+            "release_date": "2020-03-27",
+            "total_tracks": 15,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee69da86615a033409e8ab08",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/1uHGzrEgGnRgBlYKeC4wPX",
+            "tracks": [
+              {
+                "id": "0M0tUgXRkkpoeEOgzPwVWD",
+                "name": "NOTHING LESS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0M0tUgXRkkpoeEOgzPwVWD"
+              },
+              {
+                "id": "6H60e8itknY1xRBzBTq5nT",
+                "name": "TURN UP",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6H60e8itknY1xRBzBTq5nT"
+              },
+              {
+                "id": "3QKEl7fRXITQkoqz2OaHR8",
+                "name": "THE NEWS",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3QKEl7fRXITQkoqz2OaHR8"
+              },
+              {
+                "id": "5iKH20pL2a9Vu3jpIfcPwM",
+                "name": "SPLIT DECISION",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5iKH20pL2a9Vu3jpIfcPwM"
+              },
+              {
+                "id": "03ns6rzMoBHt91L4HIi3BX",
+                "name": "LOYAL (feat. Drake)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/03ns6rzMoBHt91L4HIi3BX"
+              },
+              {
+                "id": "3HE0qnw60B0KOKYmI6iNVZ",
+                "name": "TOUCH ME",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3HE0qnw60B0KOKYmI6iNVZ"
+              },
+              {
+                "id": "20653Ruox3oSYU9KOlTfLg",
+                "name": "TRAUMA",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/20653Ruox3oSYU9KOlTfLg"
+              },
+              {
+                "id": "7A0DkEaCqNEDlexDEazgyC",
+                "name": "SHOWING YOU",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7A0DkEaCqNEDlexDEazgyC"
+              },
+              {
+                "id": "2AmmFo2489WijrMVLcIYsq",
+                "name": "EYE ON IT",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2AmmFo2489WijrMVLcIYsq"
+              },
+              {
+                "id": "6EtQbj5VhDChZ7eW6BPmbl",
+                "name": "BELIEVE IT",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "5pKCCKE2ajJHZ9KAiaK11H",
+                    "name": "Rihanna"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6EtQbj5VhDChZ7eW6BPmbl"
+              },
+              {
+                "id": "4GpDrlvkM4l0myK4R8vcmT",
+                "name": "NEVER AGAIN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4GpDrlvkM4l0myK4R8vcmT"
+              },
+              {
+                "id": "0NH5NG6uyAht6S2ioXb1sb",
+                "name": "PGT",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0NH5NG6uyAht6S2ioXb1sb"
+              },
+              {
+                "id": "0iBHHUX6baFfDCs5cQzv5I",
+                "name": "ANOTHER DAY",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0iBHHUX6baFfDCs5cQzv5I"
+              },
+              {
+                "id": "1Pz2tj1ViKvXWNlJylJvDy",
+                "name": "SAVAGE ANTHEM",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Pz2tj1ViKvXWNlJylJvDy"
+              },
+              {
+                "id": "7uZEfxzf7aszC28YkqbyQ9",
+                "name": "LOYAL (feat. Drake and Bad Bunny) [Remix]",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "4q3ewBCX7sLwd24euuV69X",
+                    "name": "Bad Bunny"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7uZEfxzf7aszC28YkqbyQ9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468354198
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0iLW0bmww2cdnelnEm1x70",
+          "name": "PARTYMOBILE (Chopped Not Slopped)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2020-03-27",
+          "release_date_precision": "day",
+          "total_tracks": 30,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734b6508a25b1d711e329492ad",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0iLW0bmww2cdnelnEm1x70",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0iLW0bmww2cdnelnEm1x70",
+            "name": "PARTYMOBILE (Chopped Not Slopped)",
+            "release_date": "2020-03-27",
+            "total_tracks": 30,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734b6508a25b1d711e329492ad",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/0iLW0bmww2cdnelnEm1x70",
+            "tracks": [
+              {
+                "id": "0gHOM6dSNPg5Z3wKTdGDXq",
+                "name": "PURPLEPARTYMOBILE INTRO (ChoppedNotSlopped)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0gHOM6dSNPg5Z3wKTdGDXq"
+              },
+              {
+                "id": "0s6RgnZiAX7rTC6y1UogbR",
+                "name": "NOTHING LESS (ChoppedNotSlopped)",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0s6RgnZiAX7rTC6y1UogbR"
+              },
+              {
+                "id": "3Bwasn940qAORjbk56fKfe",
+                "name": "THE NEWS (ChoppedNotSlopped)",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3Bwasn940qAORjbk56fKfe"
+              },
+              {
+                "id": "1e5dEmjaa9lsBUKhnmkqjX",
+                "name": "TOUCH ME (ChoppedNotSlopped)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1e5dEmjaa9lsBUKhnmkqjX"
+              },
+              {
+                "id": "0fVM9MSAlpKBQlodDuE8uk",
+                "name": "SPLIT DECISION (ChoppedNotSlopped)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0fVM9MSAlpKBQlodDuE8uk"
+              },
+              {
+                "id": "6bPpPWc0UeJdnMlp2ybBjX",
+                "name": "TURN UP (ChoppedNotSlopped)",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bPpPWc0UeJdnMlp2ybBjX"
+              },
+              {
+                "id": "7jFdr2S0oh9BQUzMfkifT8",
+                "name": "NEVER AGAIN (ChoppedNotSlopped)",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7jFdr2S0oh9BQUzMfkifT8"
+              },
+              {
+                "id": "2GYly7sCTgL9eIBvMRgsaB",
+                "name": "BELIEVE IT (feat. Rihanna) [ChoppedNotSlopped]",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  },
+                  {
+                    "id": "5pKCCKE2ajJHZ9KAiaK11H",
+                    "name": "Rihanna"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2GYly7sCTgL9eIBvMRgsaB"
+              },
+              {
+                "id": "6DvPuCI1DpoHI43kySe598",
+                "name": "SHOWING YOU (ChoppedNotSlopped)",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6DvPuCI1DpoHI43kySe598"
+              },
+              {
+                "id": "5qWpT2ZHmH8QgiLlE6NRJg",
+                "name": "TRAUMA (ChoppedNotSlopped)",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5qWpT2ZHmH8QgiLlE6NRJg"
+              },
+              {
+                "id": "7eqofxNI2w5Mq3P6XuLLs2",
+                "name": "ANOTHER DAY (ChoppedNotSlopped)",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7eqofxNI2w5Mq3P6XuLLs2"
+              },
+              {
+                "id": "3W6w1gJbhK0k1dSMHfCrDZ",
+                "name": "PGT (ChoppedNotSlopped)",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3W6w1gJbhK0k1dSMHfCrDZ"
+              },
+              {
+                "id": "4dcto1iWUgGuFLTrbyHW8X",
+                "name": "EYE ON IT (ChoppedNotSlopped)",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4dcto1iWUgGuFLTrbyHW8X"
+              },
+              {
+                "id": "3r6bDRK73SkYtxGatAnER2",
+                "name": "LOYAL (feat. Drake and Bad Bunny) [Remix] [ChoppedNotSlopped]",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  },
+                  {
+                    "id": "4q3ewBCX7sLwd24euuV69X",
+                    "name": "Bad Bunny"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3r6bDRK73SkYtxGatAnER2"
+              },
+              {
+                "id": "1vHoky57F90mCG4wCCJxJA",
+                "name": "SAVAGE ANTHEM (ChoppedNotSlopped)",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Ld26D4Ya5Od7ZZpLanfQJ",
+                    "name": "DJ Candlestick"
+                  },
+                  {
+                    "id": "2LQF8AgyQUgLfquM92Rx8N",
+                    "name": "OG Ron C"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1vHoky57F90mCG4wCCJxJA"
+              },
+              {
+                "id": "3SoGuXl3kpghLhZjXLSTWY",
+                "name": "NOTHING LESS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3SoGuXl3kpghLhZjXLSTWY"
+              },
+              {
+                "id": "4d4VHr99uMfuGiwTEPoAYI",
+                "name": "TURN UP",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4d4VHr99uMfuGiwTEPoAYI"
+              },
+              {
+                "id": "70wbsBP4QuUxdxjMS9NNU4",
+                "name": "THE NEWS",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/70wbsBP4QuUxdxjMS9NNU4"
+              },
+              {
+                "id": "3c77ABrW1sRCK6FG7UPUde",
+                "name": "SPLIT DECISION",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3c77ABrW1sRCK6FG7UPUde"
+              },
+              {
+                "id": "7zSjHEpNT5X4WOTxT9FNPC",
+                "name": "LOYAL (feat. Drake)",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7zSjHEpNT5X4WOTxT9FNPC"
+              },
+              {
+                "id": "6mqJopv0j3uBzBVVViDLk2",
+                "name": "TOUCH ME",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6mqJopv0j3uBzBVVViDLk2"
+              },
+              {
+                "id": "5tYHUu39IwsFsQhmg4uDh0",
+                "name": "TRAUMA",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5tYHUu39IwsFsQhmg4uDh0"
+              },
+              {
+                "id": "0U3qBgUuSYjXsGyM3ybt92",
+                "name": "SHOWING YOU",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0U3qBgUuSYjXsGyM3ybt92"
+              },
+              {
+                "id": "4Z0NUE0pkTJTpOZobKrTJj",
+                "name": "EYE ON IT",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Z0NUE0pkTJTpOZobKrTJj"
+              },
+              {
+                "id": "3qT9P14B916YAnPENN2E3P",
+                "name": "BELIEVE IT (feat. Rihanna)",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "5pKCCKE2ajJHZ9KAiaK11H",
+                    "name": "Rihanna"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3qT9P14B916YAnPENN2E3P"
+              },
+              {
+                "id": "1Kivcvs9voQwE9xcvzPWSi",
+                "name": "NEVER AGAIN",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Kivcvs9voQwE9xcvzPWSi"
+              },
+              {
+                "id": "4p4Z7XLnRo0OEqeVURydBR",
+                "name": "PGT",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4p4Z7XLnRo0OEqeVURydBR"
+              },
+              {
+                "id": "0LZ6kH4r2PugYbEolOrfdw",
+                "name": "ANOTHER DAY",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0LZ6kH4r2PugYbEolOrfdw"
+              },
+              {
+                "id": "6LG3gMut7bBmqscmsGp6i9",
+                "name": "SAVAGE ANTHEM",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6LG3gMut7bBmqscmsGp6i9"
+              },
+              {
+                "id": "2RZ1pA3HolemGG2vhPSvjh",
+                "name": "LOYAL (feat. Drake and Bad Bunny) [Remix]",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  },
+                  {
+                    "id": "4q3ewBCX7sLwd24euuV69X",
+                    "name": "Bad Bunny"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2RZ1pA3HolemGG2vhPSvjh"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468354373
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5J7TcOyjO3dMWcSpZsebMX",
+          "name": "BELIEVE IT",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-03-26",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            },
+            {
+              "id": "5pKCCKE2ajJHZ9KAiaK11H",
+              "name": "Rihanna"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273d63177dc83b6a3b456926be9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5J7TcOyjO3dMWcSpZsebMX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5J7TcOyjO3dMWcSpZsebMX",
+            "name": "BELIEVE IT",
+            "release_date": "2020-03-26",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              },
+              {
+                "id": "5pKCCKE2ajJHZ9KAiaK11H",
+                "name": "Rihanna"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273d63177dc83b6a3b456926be9",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/5J7TcOyjO3dMWcSpZsebMX",
+            "tracks": [
+              {
+                "id": "4f9HwON7oXpXfMtFSNuZxB",
+                "name": "BELIEVE IT",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "5pKCCKE2ajJHZ9KAiaK11H",
+                    "name": "Rihanna"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4f9HwON7oXpXfMtFSNuZxB"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468354357
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "4LqqPWPW1uMW9tKDAQhMX5",
+          "name": "SPLIT DECISION",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-02-28",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f55434f0cfda9a26b277927a",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/4LqqPWPW1uMW9tKDAQhMX5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "4LqqPWPW1uMW9tKDAQhMX5",
+            "name": "SPLIT DECISION",
+            "release_date": "2020-02-28",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f55434f0cfda9a26b277927a",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/4LqqPWPW1uMW9tKDAQhMX5",
+            "tracks": [
+              {
+                "id": "70PQSi2UYcxAKKuXF2j9O2",
+                "name": "SPLIT DECISION",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/70PQSi2UYcxAKKuXF2j9O2"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468355050
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Em3kSxMguP2B3IUrbI2ly",
+          "name": "LOYAL (feat. Drake and Bad Bunny) [Remix]",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2020-02-07",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            },
+            {
+              "id": "3TVXtAsR1Inumwj472S9r4",
+              "name": "Drake"
+            },
+            {
+              "id": "4q3ewBCX7sLwd24euuV69X",
+              "name": "Bad Bunny"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273532ec5f1e7bf02e7c77baf7b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Em3kSxMguP2B3IUrbI2ly",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0Em3kSxMguP2B3IUrbI2ly",
+            "name": "LOYAL (feat. Drake and Bad Bunny) [Remix]",
+            "release_date": "2020-02-07",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              },
+              {
+                "id": "3TVXtAsR1Inumwj472S9r4",
+                "name": "Drake"
+              },
+              {
+                "id": "4q3ewBCX7sLwd24euuV69X",
+                "name": "Bad Bunny"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273532ec5f1e7bf02e7c77baf7b",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/0Em3kSxMguP2B3IUrbI2ly",
+            "tracks": [
+              {
+                "id": "0I8Lo2YF0YalWZNyS82ux7",
+                "name": "LOYAL (feat. Drake and Bad Bunny) [Remix]",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  },
+                  {
+                    "id": "4q3ewBCX7sLwd24euuV69X",
+                    "name": "Bad Bunny"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0I8Lo2YF0YalWZNyS82ux7"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468355055
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0Bi93CRqYXKmIzSPdYsB69",
+          "name": "LOYAL (feat. Drake)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-11-22",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            },
+            {
+              "id": "3TVXtAsR1Inumwj472S9r4",
+              "name": "Drake"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bffa85c5a33903b855493c83",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0Bi93CRqYXKmIzSPdYsB69",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0Bi93CRqYXKmIzSPdYsB69",
+            "name": "LOYAL (feat. Drake)",
+            "release_date": "2019-11-22",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              },
+              {
+                "id": "3TVXtAsR1Inumwj472S9r4",
+                "name": "Drake"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bffa85c5a33903b855493c83",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/0Bi93CRqYXKmIzSPdYsB69",
+            "tracks": [
+              {
+                "id": "6nL2TqEIb22cp07iYhf8qD",
+                "name": "LOYAL (feat. Drake)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6nL2TqEIb22cp07iYhf8qD"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468354919
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0QOFaZROUkSFKp1h0GZMPR",
+          "name": "THE NEWS",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2019-11-21",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2732272c76ad3ba77dac4bb738e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0QOFaZROUkSFKp1h0GZMPR",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0QOFaZROUkSFKp1h0GZMPR",
+            "name": "THE NEWS",
+            "release_date": "2019-11-21",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2732272c76ad3ba77dac4bb738e",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/0QOFaZROUkSFKp1h0GZMPR",
+            "tracks": [
+              {
+                "id": "45ev90DocCdvffoDLgkNbm",
+                "name": "THE NEWS",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/45ev90DocCdvffoDLgkNbm"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468355702
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3mUtCDHWEkt2xWuuoSL04G",
+          "name": "Seven Days",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2017-09-29",
+          "release_date_precision": "day",
+          "total_tracks": 7,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27393bbb66a55ecaed4d0d13217",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3mUtCDHWEkt2xWuuoSL04G",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3mUtCDHWEkt2xWuuoSL04G",
+            "name": "Seven Days",
+            "release_date": "2017-09-29",
+            "total_tracks": 7,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27393bbb66a55ecaed4d0d13217",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/3mUtCDHWEkt2xWuuoSL04G",
+            "tracks": [
+              {
+                "id": "2KYPmNOOgFsbM4PfXgHXPx",
+                "name": "Bad Intentions",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2KYPmNOOgFsbM4PfXgHXPx"
+              },
+              {
+                "id": "0j7HtOC4Iniq3DXiZpQbp1",
+                "name": "Never Played Me",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0j7HtOC4Iniq3DXiZpQbp1"
+              },
+              {
+                "id": "2jkevHvlZdWHjVydFXgNDC",
+                "name": "Damage",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "26VFTg2z8YR0cCuwLzESi2",
+                    "name": "Halsey"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2jkevHvlZdWHjVydFXgNDC"
+              },
+              {
+                "id": "6AMy2skuSKYIGNcBwededf",
+                "name": "Better Man (feat. Rick Ross)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "1sBkRIssrMs1AbVkOJbc7a",
+                    "name": "Rick Ross"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6AMy2skuSKYIGNcBwededf"
+              },
+              {
+                "id": "3bmQ6j9cPcAK85lHLcbdnN",
+                "name": "Best Friends",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3bmQ6j9cPcAK85lHLcbdnN"
+              },
+              {
+                "id": "7BahisT2p5GUeICfr7AXII",
+                "name": "The Right Way",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7BahisT2p5GUeICfr7AXII"
+              },
+              {
+                "id": "7wOBGcYknhm61RIz7obnT9",
+                "name": "Love Me Again",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7wOBGcYknhm61RIz7obnT9"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468355634
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "5egBAuwTqRrepUaEg0O8Mv",
+          "name": "One I Want (feat. PARTYNEXTDOOR)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-06-15",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "4HzKw8XcD0piJmDrrPRCYk",
+              "name": "Majid Jordan"
+            },
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27368af241106dffed78d032563",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/5egBAuwTqRrepUaEg0O8Mv",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "5egBAuwTqRrepUaEg0O8Mv",
+            "name": "One I Want (feat. PARTYNEXTDOOR)",
+            "release_date": "2017-06-15",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "4HzKw8XcD0piJmDrrPRCYk",
+                "name": "Majid Jordan"
+              },
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27368af241106dffed78d032563",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/5egBAuwTqRrepUaEg0O8Mv",
+            "tracks": [
+              {
+                "id": "6Fr1FvaHsuAuXLV36TwGuL",
+                "name": "One I Want (feat. PARTYNEXTDOOR)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "4HzKw8XcD0piJmDrrPRCYk",
+                    "name": "Majid Jordan"
+                  },
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6Fr1FvaHsuAuXLV36TwGuL"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468355691
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "67nioH65ESfHdXoOg5XQ3o",
+          "name": "COLOURS",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2017-06-02",
+          "release_date_precision": "day",
+          "total_tracks": 8,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2735fc0a698aa99b19700b65d6b",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/67nioH65ESfHdXoOg5XQ3o",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "67nioH65ESfHdXoOg5XQ3o",
+            "name": "COLOURS",
+            "release_date": "2017-06-02",
+            "total_tracks": 8,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2735fc0a698aa99b19700b65d6b",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/67nioH65ESfHdXoOg5XQ3o",
+            "tracks": [
+              {
+                "id": "2VPxXm1shOdtD0hxvYKO4T",
+                "name": "LET'S GET MARRIED",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2VPxXm1shOdtD0hxvYKO4T"
+              },
+              {
+                "id": "6lhJbuNVfyQM8WwZCGixZP",
+                "name": "GIRL FROM OAKLAND",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6lhJbuNVfyQM8WwZCGixZP"
+              },
+              {
+                "id": "4gOGf4PpLujHIFJ6Rphgvb",
+                "name": "JUS KNOW (feat. Travis Scott)",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "0Y5tJX1MQlPlqiwlOH1tJY",
+                    "name": "Travis Scott"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4gOGf4PpLujHIFJ6Rphgvb"
+              },
+              {
+                "id": "1Nov7SKIHxWuyCWEOE3K5s",
+                "name": "DON'T WORRY (feat. Ca$h Out)",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "7Kp7SzuRuNiPFCy7JIwnLx",
+                    "name": "Ca$h Out"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1Nov7SKIHxWuyCWEOE3K5s"
+              },
+              {
+                "id": "60PMPa7LDjktH7proDoGRX",
+                "name": "PEACE OF MIND",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/60PMPa7LDjktH7proDoGRX"
+              },
+              {
+                "id": "4LqT5i4FRFGHL0KcqMwEQM",
+                "name": "FREAK IN YOU",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4LqT5i4FRFGHL0KcqMwEQM"
+              },
+              {
+                "id": "1UYF4kjmVv3znBlZQf2Frj",
+                "name": "LOW BATTERY",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1UYF4kjmVv3znBlZQf2Frj"
+              },
+              {
+                "id": "5GDD1MKsaLB6RexMl0zZ1p",
+                "name": "RENDEZVOUS",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5GDD1MKsaLB6RexMl0zZ1p"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468356309
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0xW6EP9uRT2xHuNstrBxAc",
+          "name": "FREAK IN YOU (Sped Up)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2017-06-02",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273058cba0f2437dedd64420ade",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0xW6EP9uRT2xHuNstrBxAc",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0xW6EP9uRT2xHuNstrBxAc",
+            "name": "FREAK IN YOU (Sped Up)",
+            "release_date": "2017-06-02",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273058cba0f2437dedd64420ade",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/0xW6EP9uRT2xHuNstrBxAc",
+            "tracks": [
+              {
+                "id": "32lXX6Tsmxw2KtXVInBVZy",
+                "name": "FREAK IN YOU - Sped Up",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/32lXX6Tsmxw2KtXVInBVZy"
+              },
+              {
+                "id": "6oBa7rXjSWtetJKWg9FuVQ",
+                "name": "FREAK IN YOU",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6oBa7rXjSWtetJKWg9FuVQ"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468356254
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "1ld6Nabu1kC3vh2imARXQh",
+          "name": "COLOURS 2",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2017-06-02",
+          "release_date_precision": "day",
+          "total_tracks": 4,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273e71494ce3113976d2ba213b7",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/1ld6Nabu1kC3vh2imARXQh",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "1ld6Nabu1kC3vh2imARXQh",
+            "name": "COLOURS 2",
+            "release_date": "2017-06-02",
+            "total_tracks": 4,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273e71494ce3113976d2ba213b7",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/1ld6Nabu1kC3vh2imARXQh",
+            "tracks": [
+              {
+                "id": "3wGYTyrpDXo1KAHG1afign",
+                "name": "PEACE OF MIND",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3wGYTyrpDXo1KAHG1afign"
+              },
+              {
+                "id": "2IpkFvrV94ZNWB13NGNsC4",
+                "name": "FREAK IN YOU",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2IpkFvrV94ZNWB13NGNsC4"
+              },
+              {
+                "id": "5LiP7FpkSWZYGZXbVJieoi",
+                "name": "LOW BATTERY",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5LiP7FpkSWZYGZXbVJieoi"
+              },
+              {
+                "id": "2HPCgGDk11JFp40z0ZSuly",
+                "name": "RENDEZVOUS",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2HPCgGDk11JFp40z0ZSuly"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468356256
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "2xclonI4faQWl6lhqecGM5",
+          "name": "That's What I Like (PARTYNEXTDOOR Remix)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2017-04-18",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "0du5cEVh5yTK9QJze8zA0C",
+              "name": "Bruno Mars"
+            },
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273a3c2532b1d1dfbeb71314a80",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/2xclonI4faQWl6lhqecGM5",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "2xclonI4faQWl6lhqecGM5",
+            "name": "That's What I Like (PARTYNEXTDOOR Remix)",
+            "release_date": "2017-04-18",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "0du5cEVh5yTK9QJze8zA0C",
+                "name": "Bruno Mars"
+              },
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273a3c2532b1d1dfbeb71314a80",
+            "label": "Atlantic Records",
+            "spotify_url": "https://open.spotify.com/album/2xclonI4faQWl6lhqecGM5",
+            "tracks": [
+              {
+                "id": "64TkpV7m7f09JY7K436pju",
+                "name": "That's What I Like - PARTYNEXTDOOR Remix",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "0du5cEVh5yTK9QJze8zA0C",
+                    "name": "Bruno Mars"
+                  },
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/64TkpV7m7f09JY7K436pju"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468356852
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "37S0nv7yJ0hI8hBVg6XzzJ",
+          "name": "PARTYNEXTDOOR 3 (P3)",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2016-08-12",
+          "release_date_precision": "day",
+          "total_tracks": 16,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273c05f7aac1a4fd32d034715aa",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/37S0nv7yJ0hI8hBVg6XzzJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "37S0nv7yJ0hI8hBVg6XzzJ",
+            "name": "PARTYNEXTDOOR 3 (P3)",
+            "release_date": "2016-08-12",
+            "total_tracks": 16,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273c05f7aac1a4fd32d034715aa",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/37S0nv7yJ0hI8hBVg6XzzJ",
+            "tracks": [
+              {
+                "id": "5ZB2B0S8Z1aneQEHyThbF8",
+                "name": "High Hopes",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ZB2B0S8Z1aneQEHyThbF8"
+              },
+              {
+                "id": "2jIUgQMInVgGOXryTgIMAe",
+                "name": "Don't Run",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2jIUgQMInVgGOXryTgIMAe"
+              },
+              {
+                "id": "4UZGewidFtKjc0WLhQ8GT3",
+                "name": "Nobody",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4UZGewidFtKjc0WLhQ8GT3"
+              },
+              {
+                "id": "3jE9jmJkPiWQxeAkPhdS1b",
+                "name": "Not Nice",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3jE9jmJkPiWQxeAkPhdS1b"
+              },
+              {
+                "id": "6bCAmtLDh5jc4dR2pmsoFP",
+                "name": "Only U",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6bCAmtLDh5jc4dR2pmsoFP"
+              },
+              {
+                "id": "4jFK5ajSilf4Iif4hXVVmK",
+                "name": "Don't Know How",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4jFK5ajSilf4Iif4hXVVmK"
+              },
+              {
+                "id": "1lKXi37fy5Kt20XN3NbEcl",
+                "name": "Problems & Selfless",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1lKXi37fy5Kt20XN3NbEcl"
+              },
+              {
+                "id": "7ye67NNbkTaHYad1oBH0g2",
+                "name": "Temptations",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7ye67NNbkTaHYad1oBH0g2"
+              },
+              {
+                "id": "5QYZN1JVma5mwQmZd6nusm",
+                "name": "Spiteful",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5QYZN1JVma5mwQmZd6nusm"
+              },
+              {
+                "id": "2pdECoZHNYpcYVJx2t9CS4",
+                "name": "Joy",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2pdECoZHNYpcYVJx2t9CS4"
+              },
+              {
+                "id": "7FZep8YrEI3W5xs4Z3uMQO",
+                "name": "You've Been Missed",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7FZep8YrEI3W5xs4Z3uMQO"
+              },
+              {
+                "id": "3HdaKs7NqROb5WuNbnJcGs",
+                "name": "Transparency",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3HdaKs7NqROb5WuNbnJcGs"
+              },
+              {
+                "id": "50v3Cu6aZMByn2BZaNE4f4",
+                "name": "Brown Skin",
+                "track_number": 13,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/50v3Cu6aZMByn2BZaNE4f4"
+              },
+              {
+                "id": "7JqjQkYjlwR9Lph8ICS2nB",
+                "name": "1942",
+                "track_number": 14,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/7JqjQkYjlwR9Lph8ICS2nB"
+              },
+              {
+                "id": "07DFrL1wSWFpQHkx7lnIfP",
+                "name": "Come and See Me (feat. Drake)",
+                "track_number": 15,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/07DFrL1wSWFpQHkx7lnIfP"
+              },
+              {
+                "id": "3O8R2W1uuDLPOA8OBMM3Au",
+                "name": "Nothing Easy to Please",
+                "track_number": 16,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3O8R2W1uuDLPOA8OBMM3Au"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468356991
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "7b20vdQSLRi2KMPrJkX12m",
+          "name": "Come and See Me (feat. Drake)",
+          "album_type": "single",
+          "rr_type": "Single",
+          "release_date": "2016-03-23",
+          "release_date_precision": "day",
+          "total_tracks": 1,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273bfee0649f1b1438aa5ca80e9",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/7b20vdQSLRi2KMPrJkX12m",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "7b20vdQSLRi2KMPrJkX12m",
+            "name": "Come and See Me (feat. Drake)",
+            "release_date": "2016-03-23",
+            "total_tracks": 1,
+            "rr_type": "Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273bfee0649f1b1438aa5ca80e9",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/7b20vdQSLRi2KMPrJkX12m",
+            "tracks": [
+              {
+                "id": "1jDJsSnVkXx8MDzefoRZve",
+                "name": "Come and See Me (feat. Drake)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1jDJsSnVkXx8MDzefoRZve"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468356894
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3zwWIpIcftoO61vektNSgJ",
+          "name": "Dreamin",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2015-03-08",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273f10e740ecfb765b2369b2f6e",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3zwWIpIcftoO61vektNSgJ",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3zwWIpIcftoO61vektNSgJ",
+            "name": "Dreamin",
+            "release_date": "2015-03-08",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273f10e740ecfb765b2369b2f6e",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/3zwWIpIcftoO61vektNSgJ",
+            "tracks": [
+              {
+                "id": "1x9QTgYhQmw8BFXMuaTnXc",
+                "name": "Dreamin",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1x9QTgYhQmw8BFXMuaTnXc"
+              },
+              {
+                "id": "0QTTFBLAHUwQIBMWcAXzkM",
+                "name": "Dreamin - Slowed",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0QTTFBLAHUwQIBMWcAXzkM"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468357839
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "11sziv4CtA3MrrMv5Q1TTA",
+          "name": "PARTYNEXTDOOR TWO",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2014-07-29",
+          "release_date_precision": "day",
+          "total_tracks": 12,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b273800b67f45ded4ef1e75c9a9c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/11sziv4CtA3MrrMv5Q1TTA",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "11sziv4CtA3MrrMv5Q1TTA",
+            "name": "PARTYNEXTDOOR TWO",
+            "release_date": "2014-07-29",
+            "total_tracks": 12,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b273800b67f45ded4ef1e75c9a9c",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/11sziv4CtA3MrrMv5Q1TTA",
+            "tracks": [
+              {
+                "id": "1yUALQ2qidOKKCpxKnHKHK",
+                "name": "East Liberty",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1yUALQ2qidOKKCpxKnHKHK"
+              },
+              {
+                "id": "3ho0uNDLIH3ldqsEvDK90D",
+                "name": "SLS",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3ho0uNDLIH3ldqsEvDK90D"
+              },
+              {
+                "id": "1dN2FkOmwWrmV5bnvpwc91",
+                "name": "Sex on the Beach",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1dN2FkOmwWrmV5bnvpwc91"
+              },
+              {
+                "id": "3kxiadKXI0pWk5fdoJ3BVr",
+                "name": "Her Way",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3kxiadKXI0pWk5fdoJ3BVr"
+              },
+              {
+                "id": "0whmzGyFlTf0v1XHnIj38B",
+                "name": "Belong to the City",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0whmzGyFlTf0v1XHnIj38B"
+              },
+              {
+                "id": "4U3dF5NAqRiGaCcGlTzGCQ",
+                "name": "Grown Woman",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4U3dF5NAqRiGaCcGlTzGCQ"
+              },
+              {
+                "id": "2mwTT8QRJ9tQ7Ncf41Edeo",
+                "name": "FWU",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2mwTT8QRJ9tQ7Ncf41Edeo"
+              },
+              {
+                "id": "01kX7rwS8XO6XguNfluyWA",
+                "name": "Recognize (feat. Drake)",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/01kX7rwS8XO6XguNfluyWA"
+              },
+              {
+                "id": "6GZvUqV4zYAtHnM4In4wHv",
+                "name": "Options",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/6GZvUqV4zYAtHnM4In4wHv"
+              },
+              {
+                "id": "38AK2LDCRhFhnn3SJW0LkG",
+                "name": "Thirsty",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/38AK2LDCRhFhnn3SJW0LkG"
+              },
+              {
+                "id": "5ZftRgYMMp14rXZ4Sapa6Y",
+                "name": "Bout It",
+                "track_number": 11,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5ZftRgYMMp14rXZ4Sapa6Y"
+              },
+              {
+                "id": "46mtGZBquYoQ0obiySkLdO",
+                "name": "Muse",
+                "track_number": 12,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/46mtGZBquYoQ0obiySkLdO"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468357531
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "0BT5gxSjMY4P7MWs5WAqoX",
+          "name": "Her Way (Sped Up)",
+          "album_type": "single",
+          "rr_type": "EP / Single",
+          "release_date": "2014-07-29",
+          "release_date_precision": "day",
+          "total_tracks": 2,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b2734f09efbad59c282143b99873",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/0BT5gxSjMY4P7MWs5WAqoX",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "0BT5gxSjMY4P7MWs5WAqoX",
+            "name": "Her Way (Sped Up)",
+            "release_date": "2014-07-29",
+            "total_tracks": 2,
+            "rr_type": "EP / Single",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b2734f09efbad59c282143b99873",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/0BT5gxSjMY4P7MWs5WAqoX",
+            "tracks": [
+              {
+                "id": "3K2amGe5SBMcPO41y9OKmX",
+                "name": "Her Way (Sped Up)",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3K2amGe5SBMcPO41y9OKmX"
+              },
+              {
+                "id": "4l1cNOk0EDRqP3Dl10EmCm",
+                "name": "Her Way",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4l1cNOk0EDRqP3Dl10EmCm"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468357661
+            }
+          },
+          "tracklistStatus": "complete"
+        },
+        {
+          "id": "3JMlMEVOpqa3HoO9dzUN2s",
+          "name": "PARTYNEXTDOOR",
+          "album_type": "album",
+          "rr_type": "Album",
+          "release_date": "2013",
+          "release_date_precision": "year",
+          "total_tracks": 10,
+          "artists": [
+            {
+              "id": "2HPaUgqeutzr3jx5a9WyDV",
+              "name": "PARTYNEXTDOOR"
+            }
+          ],
+          "image": "https://i.scdn.co/image/ab67616d0000b27379fd57b58ee8c261d4cffa4c",
+          "label": null,
+          "spotify_url": "https://open.spotify.com/album/3JMlMEVOpqa3HoO9dzUN2s",
+          "source": "Spotify Artist-Release-Index",
+          "tracklist": {
+            "id": "3JMlMEVOpqa3HoO9dzUN2s",
+            "name": "PARTYNEXTDOOR",
+            "release_date": "2013",
+            "total_tracks": 10,
+            "rr_type": "Album",
+            "artists": [
+              {
+                "id": "2HPaUgqeutzr3jx5a9WyDV",
+                "name": "PARTYNEXTDOOR"
+              }
+            ],
+            "image": "https://i.scdn.co/image/ab67616d0000b27379fd57b58ee8c261d4cffa4c",
+            "label": "OVO Sound",
+            "spotify_url": "https://open.spotify.com/album/3JMlMEVOpqa3HoO9dzUN2s",
+            "tracks": [
+              {
+                "id": "1PTkPOrtayEuKIpAmGsaVn",
+                "name": "Welcome to the Party",
+                "track_number": 1,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1PTkPOrtayEuKIpAmGsaVn"
+              },
+              {
+                "id": "2dE5ZI5WqiTD4tObrisbj2",
+                "name": "Wild Bitches",
+                "track_number": 2,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2dE5ZI5WqiTD4tObrisbj2"
+              },
+              {
+                "id": "1YFvAy5VuWHoAo7QsU0Ghb",
+                "name": "Relax with Me",
+                "track_number": 3,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/1YFvAy5VuWHoAo7QsU0Ghb"
+              },
+              {
+                "id": "2IchEsujchRlSelGhqXytE",
+                "name": "Right Now",
+                "track_number": 4,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/2IchEsujchRlSelGhqXytE"
+              },
+              {
+                "id": "3cqbYM1nsq7ciB8kf15kDD",
+                "name": "Make a Mil",
+                "track_number": 5,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/3cqbYM1nsq7ciB8kf15kDD"
+              },
+              {
+                "id": "5BQ2TT09G1dwKUfI5CL05U",
+                "name": "Break from Toronto",
+                "track_number": 6,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5BQ2TT09G1dwKUfI5CL05U"
+              },
+              {
+                "id": "5m0vvCGLvdb16zG8P32UVZ",
+                "name": "TBH",
+                "track_number": 7,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5m0vvCGLvdb16zG8P32UVZ"
+              },
+              {
+                "id": "0G6aGXhHvB9QIiWEEuxgwL",
+                "name": "Wus Good / Curious",
+                "track_number": 8,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/0G6aGXhHvB9QIiWEEuxgwL"
+              },
+              {
+                "id": "5mBgz40UyYmsdsTPxbtDW4",
+                "name": "Over Here (feat. Drake)",
+                "track_number": 9,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  },
+                  {
+                    "id": "3TVXtAsR1Inumwj472S9r4",
+                    "name": "Drake"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/5mBgz40UyYmsdsTPxbtDW4"
+              },
+              {
+                "id": "4Z8iklsCvNnWP0zB9XPyta",
+                "name": "Ballin'",
+                "track_number": 10,
+                "artists": [
+                  {
+                    "id": "2HPaUgqeutzr3jx5a9WyDV",
+                    "name": "PARTYNEXTDOOR"
+                  }
+                ],
+                "spotify_url": "https://open.spotify.com/track/4Z8iklsCvNnWP0zB9XPyta"
+              }
+            ],
+            "_rr_cache": {
+              "cached": true,
+              "stale": false,
+              "cachedAt": 1798468358602
+            }
+          },
+          "tracklistStatus": "complete"
+        }
+      ],
       "features": null,
       "errors": [
         "Katalog: PARTYNEXTDOOR releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
-      "primaryStatus": "pending",
-      "status": "pending",
-      "pauseReason": "Spotify quota; retry when available"
+      "primaryStatus": "complete",
+      "status": "complete",
+      "pauseReason": "Spotify quota; retry when available",
+      "artist": {
+        "id": "2HPaUgqeutzr3jx5a9WyDV",
+        "name": "PARTYNEXTDOOR",
+        "spotify_url": "https://open.spotify.com/artist/2HPaUgqeutzr3jx5a9WyDV",
+        "image": "https://i.scdn.co/image/ab6761610000e5eb957320981e31e862bc2fb844",
+        "followers": null,
+        "popularity": 0,
+        "genres": []
+      },
+      "catalogComplete": true,
+      "catalogPages": 4,
+      "supplementaryTracksChecked": 5,
+      "supplementaryReleasesAdded": 0,
+      "featuresStatus": "pending",
+      "primaryRetrievedAt": "2027-01-02T19:18:41.668Z"
     },
     {
       "name": "Chris Brown",
@@ -162772,7 +166411,7 @@
       "pauseReason": "Spotify quota; retry when available"
     }
   ],
-  "updatedAt": "2027-01-02T19:18:05.176Z",
+  "updatedAt": "2027-01-02T19:18:41.668Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
