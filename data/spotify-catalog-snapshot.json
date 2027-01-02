@@ -66202,13 +66202,310 @@
           "tracklistStatus": "complete"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+          "name": "Sosa La M",
+          "spotify_url": "https://open.spotify.com/artist/6bM6rpwjhvxuKSQ2OJ2eQC"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 8,
+        "albums": [
+          {
+            "id": "2H2FFVVPzAYw3Qhw3IAxbb",
+            "name": "LOCKED IN (EUROLUXE)",
+            "release_date": "2026-11-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273b25f7e43f3a24f10f251bbd0",
+            "album_type": "album",
+            "total_tracks": 21,
+            "spotify_url": "https://open.spotify.com/album/2H2FFVVPzAYw3Qhw3IAxbb",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": [
+              {
+                "id": "2B4NX8e2ZYcXJGVeNE3SU2",
+                "name": "ICONIC (feat. Sosa La M)",
+                "artists": [
+                  {
+                    "id": "3DHtfeD4PsmR9YGhCP4VF7",
+                    "name": "Nemzzz"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-11-06",
+                "spotify_url": "https://open.spotify.com/track/2B4NX8e2ZYcXJGVeNE3SU2"
+              }
+            ]
+          },
+          {
+            "id": "4TsJ2n04bOqeu56rbJkSt1",
+            "name": "Baller & Fußball Rap - WM 2026",
+            "release_date": "2026-05-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273707dbf9f1cd64376f01dcbf2",
+            "album_type": "compilation",
+            "total_tracks": 56,
+            "spotify_url": "https://open.spotify.com/album/4TsJ2n04bOqeu56rbJkSt1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6wcTnmz909PpoEcW7bk7Nv",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/6wcTnmz909PpoEcW7bk7Nv"
+              }
+            ]
+          },
+          {
+            "id": "0vasepg3r2eMAqwfvibJWZ",
+            "name": "Deutschrap Top 50 2026",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b273785239608b0548d1dd648ad0",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/0vasepg3r2eMAqwfvibJWZ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2FYevebnFOsXz4BkxxLECf",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/2FYevebnFOsXz4BkxxLECf"
+              }
+            ]
+          },
+          {
+            "id": "436khdxbZ9K06S8WwXN5f8",
+            "name": "Deutschrap Sommer Vibes",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b27384021e9402d56420435b770f",
+            "album_type": "compilation",
+            "total_tracks": 61,
+            "spotify_url": "https://open.spotify.com/album/436khdxbZ9K06S8WwXN5f8",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1Tpnht2NoiTej7oCmIN7uh",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/1Tpnht2NoiTej7oCmIN7uh"
+              }
+            ]
+          },
+          {
+            "id": "7lifxSnRb4uXVMhj0xpcoM",
+            "name": "Best of Deutschrap 2026 by STOKED",
+            "release_date": "2026-04-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b27341dd40e41ce85fe4838ae093",
+            "album_type": "compilation",
+            "total_tracks": 66,
+            "spotify_url": "https://open.spotify.com/album/7lifxSnRb4uXVMhj0xpcoM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4aYLxRp7Q7XlBFIx0k4UKG",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/4aYLxRp7Q7XlBFIx0k4UKG"
+              }
+            ]
+          },
+          {
+            "id": "70wVZEB9vmrSVAQg450J5V",
+            "name": "4LAP",
+            "release_date": "2026-04-09",
+            "image": "https://i.scdn.co/image/ab67616d0000b273623ca6b8096c7e9b1aa8f135",
+            "album_type": "album",
+            "total_tracks": 26,
+            "spotify_url": "https://open.spotify.com/album/70wVZEB9vmrSVAQg450J5V",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4XZKmWXKMPXsIOhWrfQjZy",
+                "name": "Bend Over 2",
+                "artists": [
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-04-09",
+                "spotify_url": "https://open.spotify.com/track/4XZKmWXKMPXsIOhWrfQjZy"
+              }
+            ]
+          },
+          {
+            "id": "7HM5JPAI7Qpl7GlRaqEqs9",
+            "name": "Pumpen auf Deutschrap by STOKED",
+            "release_date": "2026-03-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731928e5935f1d9ea522556f4b",
+            "album_type": "compilation",
+            "total_tracks": 137,
+            "spotify_url": "https://open.spotify.com/album/7HM5JPAI7Qpl7GlRaqEqs9",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4JwIZdDXG4irAWw8noGruO",
+                "name": "Sauvage",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/4JwIZdDXG4irAWw8noGruO"
+              }
+            ]
+          },
+          {
+            "id": "0BVmp36JzMXkk8NETz2aoJ",
+            "name": "Gym Deutschrap 2026",
+            "release_date": "2026-03-06",
+            "image": "https://i.scdn.co/image/ab67616d0000b273081855a627c82e365824e090",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/0BVmp36JzMXkk8NETz2aoJ",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "1MRdWNh2d1HGfayGvHdaip",
+            "name": "Banditorinho 2",
+            "release_date": "2025-08-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee2b5b19ea4873b5c9a26834",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1MRdWNh2d1HGfayGvHdaip",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2Ed0ve2x6FVzEVKYVbPfGq",
+                "name": "Sauvage",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
+                    "name": "Sosa La M"
+                  }
+                ],
+                "release_date": "2025-08-14",
+                "spotify_url": "https://open.spotify.com/track/2Ed0ve2x6FVzEVKYVbPfGq"
+              }
+            ]
+          },
+          {
+            "id": "6APvLxtItXqJUlWy9yTob3",
+            "name": "RED BULL 64 BARS VOL. 1",
+            "release_date": "2024-09-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2734d8ed792520cb5cc02795086",
+            "album_type": "album",
+            "total_tracks": 8,
+            "spotify_url": "https://open.spotify.com/album/6APvLxtItXqJUlWy9yTob3",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "2v50i2uxL20zNAxKFJateV",
+            "name": "Moneydance",
+            "release_date": "2023-05-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a003baa4e8dbbfdd13d0c5bb",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/2v50i2uxL20zNAxKFJateV",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          },
+          {
+            "id": "0xt1UdKPoebfkCpnmycQjL",
+            "name": "PINDROP",
+            "release_date": "2023-03-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b2736186e19e7db259222566892f",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/0xt1UdKPoebfkCpnmycQjL",
+            "source": "Spotify appears_on; Tracklist nicht abrufbar",
+            "tracklist_available": false,
+            "tracks": []
+          }
+        ],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 12,
+        "appears_on_pages": 2,
+        "appears_on_complete": true,
+        "tracklists_checked": 7,
+        "tracklists_incomplete": 5,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Katalog: Sosa La M releases: HTTP 429",
         "Katalog: Sosa La M releases: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "partial",
       "pauseReason": "Spotify quota; retry when available",
       "artist": {
         "id": "6bM6rpwjhvxuKSQ2OJ2eQC",
@@ -66223,8 +66520,9 @@
       "catalogPages": 3,
       "supplementaryTracksChecked": 5,
       "supplementaryReleasesAdded": 0,
-      "featuresStatus": "pending",
-      "primaryRetrievedAt": "2026-12-27T11:00:59.201Z"
+      "featuresStatus": "partial",
+      "primaryRetrievedAt": "2026-12-27T11:00:59.201Z",
+      "retrievedAt": "2027-01-02T19:27:08.250Z"
     },
     {
       "name": "YC",
@@ -196181,7 +196479,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:27:02.767Z",
+  "updatedAt": "2027-01-02T19:27:08.250Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
