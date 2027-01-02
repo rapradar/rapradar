@@ -59008,7 +59008,696 @@
           "source": "Spotify Artist-Release-Index"
         }
       ],
-      "features": null,
+      "features": {
+        "artist": {
+          "id": "76LT1zhDz5oUDEwc8RQmBm",
+          "name": "Lolito",
+          "spotify_url": "https://open.spotify.com/artist/76LT1zhDz5oUDEwc8RQmBm"
+        },
+        "checked_tracks": 5,
+        "found_tracks": 20,
+        "albums": [
+          {
+            "id": "4kef8DZLl1B8LB9wU0dry1",
+            "name": "Real is Rare",
+            "release_date": "2026-12-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c662f14ccb69d63a908c9613",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/4kef8DZLl1B8LB9wU0dry1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "36YqxGecS01XXEHhsvIEId",
+                "name": "don't lie",
+                "artists": [
+                  {
+                    "id": "697ZbUKLJSEWWhtayAGxBY",
+                    "name": "Faroon"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2026-12-11",
+                "spotify_url": "https://open.spotify.com/track/36YqxGecS01XXEHhsvIEId"
+              }
+            ]
+          },
+          {
+            "id": "2B2YVw06ugz7f2xhvkLtm1",
+            "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+            "release_date": "2026-12-10",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d67a227d5e08bb4deb708590",
+            "album_type": "single",
+            "total_tracks": 2,
+            "spotify_url": "https://open.spotify.com/album/2B2YVw06ugz7f2xhvkLtm1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1xXpeVwibBSTzs8RpVdPEH",
+                "name": "BLACK (Remix) [feat. Nu51, G-Mac, Des, Yc, Blumengarten, Lolito, Teven, Saliou, Boondawg, Seso, THIZZY52, reezy, Jazeek, Manuellsen, Luciano, Sugar MMFK]",
+                "artists": [
+                  {
+                    "id": "0gue1dxQtQ28unbf9Z0x2f",
+                    "name": "Bantu Nation"
+                  },
+                  {
+                    "id": "1lAMEytqWfuvgQ8jyz8TWH",
+                    "name": "Nu51"
+                  },
+                  {
+                    "id": "3anm80VRRBU2mYBKvGQfoL",
+                    "name": "G-Mac"
+                  },
+                  {
+                    "id": "74rrdc9h8enZI0681hjxeJ",
+                    "name": "Des"
+                  },
+                  {
+                    "id": "2F0M1eZ2BZFNFPCq3eKCtA",
+                    "name": "Yc"
+                  },
+                  {
+                    "id": "5j3YjOV8eusoDutC6yPjhS",
+                    "name": "Blumengarten"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "4Gu3HeiC8HudZsnYp52Wg0",
+                    "name": "Teven"
+                  },
+                  {
+                    "id": "0IVTMmy722V3uUa9dqIHnY",
+                    "name": "Saliou"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  },
+                  {
+                    "id": "1NZBERHHFyWbPiwATjEukC",
+                    "name": "Seso"
+                  },
+                  {
+                    "id": "1dVKBw8iMPpS1almxwIVI3",
+                    "name": "THIZZY52"
+                  },
+                  {
+                    "id": "1ul8iLt2WnFe2UIyovjg7q",
+                    "name": "reezy"
+                  },
+                  {
+                    "id": "1E8mXBWN7AXZCOPYbOky4J",
+                    "name": "Jazeek"
+                  },
+                  {
+                    "id": "2iReGc3ItZlbaaSWymMJve",
+                    "name": "Manuellsen"
+                  },
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  }
+                ],
+                "release_date": "2026-12-10",
+                "spotify_url": "https://open.spotify.com/track/1xXpeVwibBSTzs8RpVdPEH"
+              }
+            ]
+          },
+          {
+            "id": "4TsJ2n04bOqeu56rbJkSt1",
+            "name": "Baller & Fußball Rap - WM 2026",
+            "release_date": "2026-05-30",
+            "image": "https://i.scdn.co/image/ab67616d0000b273707dbf9f1cd64376f01dcbf2",
+            "album_type": "compilation",
+            "total_tracks": 56,
+            "spotify_url": "https://open.spotify.com/album/4TsJ2n04bOqeu56rbJkSt1",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5kI41xCk7L6OM5qBp4Zn47",
+                "name": "MEDUSA",
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2026-05-30",
+                "spotify_url": "https://open.spotify.com/track/5kI41xCk7L6OM5qBp4Zn47"
+              }
+            ]
+          },
+          {
+            "id": "1lGqXSVPtXxS9S144Hh5vg",
+            "name": "Deutschrap Sommer",
+            "release_date": "2026-05-22",
+            "image": "https://i.scdn.co/image/ab67616d0000b27327369260c8c16b898b117386",
+            "album_type": "compilation",
+            "total_tracks": 55,
+            "spotify_url": "https://open.spotify.com/album/1lGqXSVPtXxS9S144Hh5vg",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1519uOFH3Vymu8OCYGSFWM",
+                "name": "EXCUSEZ MOI",
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "release_date": "2026-05-22",
+                "spotify_url": "https://open.spotify.com/track/1519uOFH3Vymu8OCYGSFWM"
+              }
+            ]
+          },
+          {
+            "id": "0vasepg3r2eMAqwfvibJWZ",
+            "name": "Deutschrap Top 50 2026",
+            "release_date": "2026-05-08",
+            "image": "https://i.scdn.co/image/ab67616d0000b273785239608b0548d1dd648ad0",
+            "album_type": "compilation",
+            "total_tracks": 50,
+            "spotify_url": "https://open.spotify.com/album/0vasepg3r2eMAqwfvibJWZ",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2qh6SBGpgeYfzh46d0OSD4",
+                "name": "MEDUSA",
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "76dRoxKtDwYkgCQePok9cU",
+                    "name": "Miksu / Macloud"
+                  }
+                ],
+                "release_date": "2026-05-08",
+                "spotify_url": "https://open.spotify.com/track/2qh6SBGpgeYfzh46d0OSD4"
+              }
+            ]
+          },
+          {
+            "id": "7lifxSnRb4uXVMhj0xpcoM",
+            "name": "Best of Deutschrap 2026 by STOKED",
+            "release_date": "2026-04-24",
+            "image": "https://i.scdn.co/image/ab67616d0000b27341dd40e41ce85fe4838ae093",
+            "album_type": "compilation",
+            "total_tracks": 66,
+            "spotify_url": "https://open.spotify.com/album/7lifxSnRb4uXVMhj0xpcoM",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5IVVhbBiFznT831t19Bqn9",
+                "name": "GENERATION NIKE TECH",
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2026-04-24",
+                "spotify_url": "https://open.spotify.com/track/5IVVhbBiFznT831t19Bqn9"
+              }
+            ]
+          },
+          {
+            "id": "7HM5JPAI7Qpl7GlRaqEqs9",
+            "name": "Pumpen auf Deutschrap by STOKED",
+            "release_date": "2026-03-20",
+            "image": "https://i.scdn.co/image/ab67616d0000b2731928e5935f1d9ea522556f4b",
+            "album_type": "compilation",
+            "total_tracks": 137,
+            "spotify_url": "https://open.spotify.com/album/7HM5JPAI7Qpl7GlRaqEqs9",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "4O13EeonClabP81eorI73x",
+                "name": "EXCUSEZ MOI",
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "46RrxZVxLkgEbraenPAmbz",
+                    "name": "Boondawg"
+                  }
+                ],
+                "release_date": "2026-03-20",
+                "spotify_url": "https://open.spotify.com/track/4O13EeonClabP81eorI73x"
+              }
+            ]
+          },
+          {
+            "id": "21M5e9ecP8SYF0AgdHVK3m",
+            "name": "30unter30",
+            "release_date": "2025-12-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273e5bf2306c0b9f76e7c256998",
+            "album_type": "album",
+            "total_tracks": 30,
+            "spotify_url": "https://open.spotify.com/album/21M5e9ecP8SYF0AgdHVK3m",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "2GAL7vm9ulR7TurRblbQK7",
+                "name": "Bist nicht safe",
+                "artists": [
+                  {
+                    "id": "3ZuBEj9ppJe8GSdKaMTfMN",
+                    "name": "Nimo"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2025-12-25",
+                "spotify_url": "https://open.spotify.com/track/2GAL7vm9ulR7TurRblbQK7"
+              }
+            ]
+          },
+          {
+            "id": "2cggSEmFKg90j03SUCx4KT",
+            "name": "Deutschrap Vibes by STOKED",
+            "release_date": "2025-11-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739a811efe32918bb7e1f1f961",
+            "album_type": "compilation",
+            "total_tracks": 54,
+            "spotify_url": "https://open.spotify.com/album/2cggSEmFKg90j03SUCx4KT",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1r7FiC923ZxwMAwZnGo2DA",
+                "name": "VOSSI BOP",
+                "artists": [
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2025-11-07",
+                "spotify_url": "https://open.spotify.com/track/1r7FiC923ZxwMAwZnGo2DA"
+              }
+            ]
+          },
+          {
+            "id": "1MRdWNh2d1HGfayGvHdaip",
+            "name": "Banditorinho 2",
+            "release_date": "2025-08-14",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ee2b5b19ea4873b5c9a26834",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/1MRdWNh2d1HGfayGvHdaip",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3hp6a3AGZ0eM0qwgxN5dqT",
+                "name": "AC Milan",
+                "artists": [
+                  {
+                    "id": "3CJKkU0XuElRT1z8rEtIYg",
+                    "name": "Luciano"
+                  },
+                  {
+                    "id": "4jttO6E7njGWy1AbSm714O",
+                    "name": "Amo49"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2025-08-14",
+                "spotify_url": "https://open.spotify.com/track/3hp6a3AGZ0eM0qwgxN5dqT"
+              }
+            ]
+          },
+          {
+            "id": "5rPz8zrzVaOwedv2mU8I6F",
+            "name": "Starke Männer hören traurige Musik",
+            "release_date": "2024-06-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739fb98af6c1008e3ab9fee5de",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/5rPz8zrzVaOwedv2mU8I6F",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "3O6DbnvlLqOwqr9zi41Qkg",
+                "name": "KOMPLEX",
+                "artists": [
+                  {
+                    "id": "04NbywySr8MPMdRZI9vJ5r",
+                    "name": "BAZU"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "6MdDUusn5bvREsqDJCD0RT",
+                    "name": "J-Racks"
+                  }
+                ],
+                "release_date": "2024-06-07",
+                "spotify_url": "https://open.spotify.com/track/3O6DbnvlLqOwqr9zi41Qkg"
+              }
+            ]
+          },
+          {
+            "id": "56NmBZH8l6rS9pug4IQ8oW",
+            "name": "Ganz Kurz",
+            "release_date": "2024-02-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b273ccd37c221eebc136dbfe1c48",
+            "album_type": "single",
+            "total_tracks": 3,
+            "spotify_url": "https://open.spotify.com/album/56NmBZH8l6rS9pug4IQ8oW",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "22ViPqFvxEqJGA8xQNiRbO",
+                "name": "Wer macht Faxen",
+                "artists": [
+                  {
+                    "id": "2nRcnwbRwaIsz5xzmRTVIR",
+                    "name": "OTW"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2024-02-02",
+                "spotify_url": "https://open.spotify.com/track/22ViPqFvxEqJGA8xQNiRbO"
+              }
+            ]
+          },
+          {
+            "id": "0ZLTSvaeQjI6iGRsspuySu",
+            "name": "RAYN 3",
+            "release_date": "2024-01-11",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c92cc3e133bc51474ec63020",
+            "album_type": "single",
+            "total_tracks": 5,
+            "spotify_url": "https://open.spotify.com/album/0ZLTSvaeQjI6iGRsspuySu",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "6ONoUbT4m46VGS1UjSPi4F",
+                "name": "Countdown",
+                "artists": [
+                  {
+                    "id": "3g5QiiBmEWt5a3WaW1zArB",
+                    "name": "jaynbeats"
+                  },
+                  {
+                    "id": "3p5fc6bu54bLBRlv6ZbWlV",
+                    "name": "Robin Rozay"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2024-01-11",
+                "spotify_url": "https://open.spotify.com/track/6ONoUbT4m46VGS1UjSPi4F"
+              }
+            ]
+          },
+          {
+            "id": "7zDlW8xASBRmwEtykfZJAA",
+            "name": "HUSTLE&DREAMS 2",
+            "release_date": "2022-09-02",
+            "image": "https://i.scdn.co/image/ab67616d0000b2735c3d0813a0b477050c06fc7f",
+            "album_type": "album",
+            "total_tracks": 20,
+            "spotify_url": "https://open.spotify.com/album/7zDlW8xASBRmwEtykfZJAA",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1eOLOgdnyeJDQijce7oiMo",
+                "name": "QUALITÄT",
+                "artists": [
+                  {
+                    "id": "1sTCIEpgsLumTVk5zDGW4S",
+                    "name": "MU$A386"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2022-09-02",
+                "spotify_url": "https://open.spotify.com/track/1eOLOgdnyeJDQijce7oiMo"
+              }
+            ]
+          },
+          {
+            "id": "6bPSfJ2HdKhjInoCn9SyAN",
+            "name": "Wir holn euch raus",
+            "release_date": "2022-07-01",
+            "image": "https://i.scdn.co/image/ab67616d0000b273a2daad8b3a941031d8f80743",
+            "album_type": "single",
+            "total_tracks": 1,
+            "spotify_url": "https://open.spotify.com/album/6bPSfJ2HdKhjInoCn9SyAN",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "693WlDVaYx8YjgG1kltmnz",
+                "name": "Wir holn euch raus",
+                "artists": [
+                  {
+                    "id": "7n5XQhqOwgpCWKo8r0VtiZ",
+                    "name": "Limit 29"
+                  },
+                  {
+                    "id": "2WF98XZm8JxtzckaDNo056",
+                    "name": "Shadow030"
+                  },
+                  {
+                    "id": "1sTCIEpgsLumTVk5zDGW4S",
+                    "name": "MU$A386"
+                  },
+                  {
+                    "id": "327HLWEW5lHsciwTnJK828",
+                    "name": "Poppa Notnice"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "4stIu1NRnlEvWdH2Danxru",
+                    "name": "Babybluu030"
+                  }
+                ],
+                "release_date": "2022-07-01",
+                "spotify_url": "https://open.spotify.com/track/693WlDVaYx8YjgG1kltmnz"
+              }
+            ]
+          },
+          {
+            "id": "2YfEt50wihKo6yMY2EUh6A",
+            "name": "Bendolero",
+            "release_date": "2022-01-07",
+            "image": "https://i.scdn.co/image/ab67616d0000b2738464cce608e48e29cd55c85c",
+            "album_type": "album",
+            "total_tracks": 11,
+            "spotify_url": "https://open.spotify.com/album/2YfEt50wihKo6yMY2EUh6A",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "7w2Mr1wwoYUVXfXTLEvQyv",
+                "name": "Anwalt holen",
+                "artists": [
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "18uRnEnpcl4oh0FXrAkwvu",
+                    "name": "Jstaaarjay"
+                  },
+                  {
+                    "id": "70nIzFsE2IX8AEkV9rBdqi",
+                    "name": "CSI"
+                  }
+                ],
+                "release_date": "2022-01-07",
+                "spotify_url": "https://open.spotify.com/track/7w2Mr1wwoYUVXfXTLEvQyv"
+              }
+            ]
+          },
+          {
+            "id": "0xc6OWfrSH9Jrki99TFW3Z",
+            "name": "Der erste Bulgare",
+            "release_date": "2021-03-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273d3b023c198e37d0d3ed9e7ba",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/0xc6OWfrSH9Jrki99TFW3Z",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5SYEkRP4crnR8epqtdUZgf",
+                "name": "Ein Fick auf die Bullen",
+                "artists": [
+                  {
+                    "id": "3lXz8nwBGa8sY893p3AnO2",
+                    "name": "Mufasa069"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2021-03-25",
+                "spotify_url": "https://open.spotify.com/track/5SYEkRP4crnR8epqtdUZgf"
+              }
+            ]
+          },
+          {
+            "id": "6HzRzx1Y0ji0hubRWxzKF3",
+            "name": "Tribut",
+            "release_date": "2021-02-25",
+            "image": "https://i.scdn.co/image/ab67616d0000b273c4a4906d350c9a8ef7e43306",
+            "album_type": "album",
+            "total_tracks": 12,
+            "spotify_url": "https://open.spotify.com/album/6HzRzx1Y0ji0hubRWxzKF3",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5W2hblSsbuVY94KLQ8m72w",
+                "name": "Veyron",
+                "artists": [
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  },
+                  {
+                    "id": "1JOw5QXFY896z0ZHd8DG5Q",
+                    "name": "Jstaarjay"
+                  }
+                ],
+                "release_date": "2021-02-25",
+                "spotify_url": "https://open.spotify.com/track/5W2hblSsbuVY94KLQ8m72w"
+              }
+            ]
+          },
+          {
+            "id": "7bgICSGzYHC5ywHtCTdwBx",
+            "name": "Generation Beton",
+            "release_date": "2020-03-05",
+            "image": "https://i.scdn.co/image/ab67616d0000b273cd24c25221edb716d074e358",
+            "album_type": "album",
+            "total_tracks": 14,
+            "spotify_url": "https://open.spotify.com/album/7bgICSGzYHC5ywHtCTdwBx",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "5p5EC8FrJYCD5z5SF3SR5s",
+                "name": "Malade",
+                "artists": [
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2020-03-05",
+                "spotify_url": "https://open.spotify.com/track/5p5EC8FrJYCD5z5SF3SR5s"
+              }
+            ]
+          },
+          {
+            "id": "1ujaLiw0t8jYew9doMYgPK",
+            "name": "Free Bantu Nation",
+            "release_date": "2019-06-13",
+            "image": "https://i.scdn.co/image/ab67616d0000b2739bf341307b47ccb69bf4cc2c",
+            "album_type": "album",
+            "total_tracks": 15,
+            "spotify_url": "https://open.spotify.com/album/1ujaLiw0t8jYew9doMYgPK",
+            "source": "Spotify appears_on + Album-Tracklist",
+            "tracklist_available": true,
+            "tracks": [
+              {
+                "id": "1WbqGLydkeu5f3PQ7WFt8F",
+                "name": "Day Date 100k",
+                "artists": [
+                  {
+                    "id": "5TfpwNDNvEPPjWk65OrtmV",
+                    "name": "Sugar MMFK"
+                  },
+                  {
+                    "id": "76LT1zhDz5oUDEwc8RQmBm",
+                    "name": "Lolito"
+                  }
+                ],
+                "release_date": "2019-06-13",
+                "spotify_url": "https://open.spotify.com/track/1WbqGLydkeu5f3PQ7WFt8F"
+              }
+            ]
+          }
+        ],
+        "collaboration_albums": [],
+        "appears_on_releases_checked": 20,
+        "appears_on_pages": 2,
+        "appears_on_complete": true,
+        "tracklists_checked": 20,
+        "tracklists_incomplete": 0,
+        "note": "Gastauftritte aus Spotifys vollständigem appears_on-Veröffentlichungskatalog mit Abgleich der jeweiligen Tracklists; ergänzend Spotify-Suchtreffer. Nicht geladene Tracklists werden als unvollständig ausgewiesen."
+      },
       "errors": [
         "Tracklist THANG: Lolito / THANG: HTTP 429",
         "Tracklist DIFFERENT TOUCH: Lolito / DIFFERENT TOUCH: HTTP 429",
@@ -59104,7 +59793,7 @@
         "Tracklist Gewissen: Lolito / Gewissen: HTTP 429 (QUOTA_EXCEEDED) – Das Spotify-API-Kontingent ist vorübergehend ausgeschöpft. Gespeicherte Spotify-Daten werden verwendet."
       ],
       "primaryStatus": "complete",
-      "status": "complete",
+      "status": "retrieved",
       "artist": {
         "id": "76LT1zhDz5oUDEwc8RQmBm",
         "name": "Lolito",
@@ -59116,10 +59805,11 @@
       },
       "catalogComplete": true,
       "catalogPages": 7,
-      "featuresStatus": "pending",
+      "featuresStatus": "complete",
       "primaryRetrievedAt": "2026-12-27T10:58:46.624Z",
       "supplementaryTracksChecked": 5,
-      "supplementaryReleasesAdded": 0
+      "supplementaryReleasesAdded": 0,
+      "retrievedAt": "2027-01-02T19:26:48.048Z"
     },
     {
       "name": "Sean OK",
@@ -194725,7 +195415,7 @@
       "primaryRetrievedAt": "2027-01-02T19:24:40.670Z"
     }
   ],
-  "updatedAt": "2027-01-02T19:26:41.887Z",
+  "updatedAt": "2027-01-02T19:26:48.048Z",
   "summary": {
     "artistsTotal": 39,
     "primaryComplete": 30,
