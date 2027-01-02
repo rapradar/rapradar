@@ -663,7 +663,7 @@ require('.rr-mp-panel #rrMpRoom>#rrMpGameArea{order:4!important;flex:0 0 auto!im
         "multiplayer room content must not create a nested scroll area")
 
 
-# v105 multiplayer: preloaded TTT questions, square Stream Duel and clear win state.
+# v106 multiplayer: one active room-code card, preloaded TTT questions, square Stream Duel and clear win state.
 require('rrMpPrepareQuestionPool()' in html and 'rrMp.questionPoolReady' in html and 'rrMp.questionPoolProgress' in html,
         "Tic Tac Toe must prepare a question pool before enabling board interactions")
 require('Bis zu 20 unterschiedliche Fragen werden für die Runde geladen.' in html and 'Geschätzte Wartezeit: 15 Sekunden' in html,
@@ -676,3 +676,10 @@ require('grid-template-columns:repeat(2,minmax(0,1fr))!important' in motion and 
         "Tic Tac Toe must use a two-by-two answer grid and show a winning line with a soft green finish")
 require('window.scrollTo({top:Math.max(0,window.scrollY+roomCodeCard.getBoundingClientRect().top-18)' in html,
         "entering a room must scroll to the room code rather than the top of the page")
+
+require('id="rrMpCodeCard" hidden' in html and '<strong id="rrMpRoomCode"></strong>' in html,
+        "room code card must start hidden with no fake 000000 placeholder")
+require('roomCodeCard.hidden=false' in html and '$("rrMpCodeCard").hidden=true' in html,
+        "room code must appear only after entering a real room and hide on leave")
+require('body.rr-mp-intro-page #rrMpCodeCard' in motion and 'order:0!important' in motion,
+        "room code must be hidden in setup and appear once at the top of an active room")
